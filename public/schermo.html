@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schermo grande</title>
+<link rel="stylesheet" href="/stile.css">
+<style>
+  #fx { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+  .tv { position: relative; z-index: 1; }
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<main class="tv" id="app"><div class="centro">Collegamento…</div></main>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/comune.js"></script>
+<script>
+const socket = io();
+const app = document.getElementById('app');
+socket.on('connect', () => socket.emit('schermo', {}, () => {}));
+socket.on('disconnect', () => app.replaceChildren(el('div', { class: 'centro' }, 'Connessione persa, riprovo…')));
+
+const FX = (() => {
+  const cv = document.getElementById('fx');
+  const ctx = cv.getContext('2d');
+  let mode = '';
+  let items = [];
+  let raf = null;
+
+  function resize() { cv.width = innerWidth; cv.height = innerHeight; }
+  addEventListener('resize', resize);
+  resize();
+
+  function set(m) {
+    if (m === mode) return;
+    mode = m;
+    items = [];
+    if (raf) { cancelAnimationFrame(raf); raf = null; }
+    ctx.clearRect(0, 0, cv.width, cv.height);
+    if (!mode) return;
+    const count = mode === 'coriandoli' ? 90 : 45;
+    const colori = ['#FFD66B', '#FF6B6B', '#6EC6FF', '#C9A7FF', '#7CF29C', '#FFFFFF'];
+    for (let i = 0; i < count; i++) {
+      items.push({
+        x: Math.random() * cv.width,
+        y: Math.random() * cv.height,
+        r: mode === 'coriandoli' ? 4 + Math.random() * 6 : 2 + Math.random() * 3,
+        vx: (Math.random() - 0.5) * (mode === 'coriandoli' ? 3 : 0.8),
+        vy: (mode === 'coriandoli' ? 2 + Math.random() * 3 : 0.6 + Math.random() * 1.2),
+        c: mode === 'coriandoli' ? colori[i % colori.length] : 'rgba(255,255,255,0.45)',
+      });
+    }
+    loop();
+  }
+
+  function loop() {
+    ctx.clearRect(0, 0, cv.width, cv.height);
+    for (const p of items) {
+      p.x += p.vx; p.y += p.vy;
+      if (p.y > cv.height) { p.y = -10; p.x = Math.random() * cv.width; }
+      if (p.x > cv.width) p.x = 0;
+      if (p.x < 0) p.x = cv.width;
+      ctx.fillStyle = p.c;
+      if (mode === 'coriandoli') ctx.fillRect(p.x, p.y, p.r, p.r * 0.6);
+      else { ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill(); }
+    }
+    raf = requestAnimationFrame(loop);
+  }
+  return { set };
+})();
+
+const Suoni = (() => {
+  let ctx = null, attivo = true;
+  function init() {
+    if (!ctx) { const AC = window.AudioContext || window.webkitAudioContext; if (AC) ctx = new AC(); }
+    if (ctx && ctx.state === 'suspended') ctx.resume();
+    return ctx;
+  }
+  function nota(freq, durata, ritardo = 0, tipo = 'sine', volume = 0.16) {
+    if (!attivo) return;
+    const c = init(); if (!c) return;
+    const t0 = c.currentTime + ritardo;
+    const osc = c.createOscillator(), gain = c.createGain();
+    osc.type = tipo; osc.frequency.setValueAtTime(freq, t0);
+    gain.gain.setValueAtTime(0.0001, t0);
+    gain.gain.exponentialRampToValueAtTime(volume, t0 + 0.015);
+    gain.gain.exponentialRampToValueAtTime(0.0001, t0 + durata);
+    osc.connect(gain); gain.connect(c.destination);
+    osc.start(t0); osc.stop(t0 + durata + 0.02);
+  }
+  return {
+    get attivo() { return attivo; },
+    toggle() { attivo = !attivo; if (attivo) { init(); nota(660, 0.12); } return attivo; },
+    sblocca() { init(); },
+    ingresso() { nota(523.25, 0.12, 0); nota(659.25, 0.18, 0.09); },
+    domanda() { nota(440, 0.1, 0, 'triangle'); nota(587.33, 0.16, 0.08, 'triangle'); },
+    tic(urgente) { nota(urgente ? 980 : 780, 0.06, 0, 'sine', urgente ? 0.18 : 0.1); },
+    risposta() { nota(880, 0.07, 0, 'sine', 0.08); },
+    giusta() { nota(523.25, 0.14, 0, 'triangle'); nota(659.25, 0.14, 0.1, 'triangle'); nota(783.99, 0.28, 0.2, 'triangle'); },
+    nessuno() { nota(311.13, 0.22, 0, 'sawtooth', 0.1); nota(233.08, 0.35, 0.18, 'sawtooth', 0.1); },
+    podio() { [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => nota(f, i === 3 ? 0.5 : 0.15, i * 0.12, 'triangle', 0.2)); }
+  };
+})();
+
+document.addEventListener('pointerdown', () => Suoni.sblocca(), { once: true });
+
+let codiceQr, qr, ultimaChiave = '', ultimiCollegati = 0, ultimiRisposti = 0, timerTic;
+
+function avviaTic(stato) {
+  clearInterval(timerTic);
+  if (stato.fase !== 'domanda') return;
+  const fine = performance.now() + stato.rimasti;
+  let ultimoSec = Math.ceil(stato.rimasti / 1000);
+  timerTic = setInterval(() => {
+    const sec = Math.max(0, Math.ceil((fine - performance.now()) / 1000));
+    if (sec !== ultimoSec && sec > 0 && sec <= 5) Suoni.tic(sec <= 2);
+    ultimoSec = sec;
+  }, 150);
+}
+
+socket.on('stato', s => {
+  clearInterval(orologio);
+  clearInterval(timerTic);
+  FX.set(s.fase === 'lobby' ? 'neve' : s.fase === 'finale' ? 'coriandoli' : '');
+
+  const chiave = `${s.fase}-${s.numero}`;
+  if (chiave !== ultimaChiave) {
+    if (s.fase === 'domanda' && !ultimaChiave.startsWith('pausa-')) Suoni.domanda();
+    else if (s.fase === 'soluzione') {
+      const indovinati = s.conteggi?.[s.domanda?.corretta] || 0;
+      if (indovinati > 0) Suoni.giusta(); else Suoni.nessuno();
+    } else if (s.fase === 'finale') Suoni.podio();
+    ultimaChiave = chiave;
+  } else if (s.fase === 'lobby' && s.collegati > ultimiCollegati) Suoni.ingresso();
+  else if (s.fase === 'domanda' && s.risposto > ultimiRisposti && s.risposto < s.collegati) Suoni.risposta();
+  ultimiCollegati = s.collegati;
+  ultimiRisposti = s.risposto;
+
+  const v = [];
+  if (s.fase === 'lobby') {
+    if (codiceQr !== s.codice) { codiceQr = s.codice; qr = el('img', { src: '/qr.svg?c=' + s.codice, alt: 'QR' }); }
+    const posti = Array.from({ length: s.max }, (_, i) => s.giocatori[i]
+      ? el('div', {}, `${s.giocatori[i].avatar || ''} ${s.giocatori[i].nome}`)
+      : el('div', { class: 'libero' }, 'Open seat'));
+    const btnAudio = el('button', {
+      type: 'button', class: 'secondario',
+      style: 'align-self:flex-end;font-size:0.65em;padding:8px 14px;min-height:auto',
+      onclick: () => { btnAudio.textContent = Suoni.toggle() ? 'Audio: ON' : 'Audio: OFF'; }
+    }, Suoni.attivo ? 'Audio: ON' : 'Audio: OFF');
+
+    v.push(el('div', { class: 'lobby' },
+      el('div', { class: 'ingresso' }, el('strong', {}, 'Scan to join / Inquadra'), qr, el('span', {}, s.indirizzo), el('span', {}, 'Room Code'), el('div', { class: 'codice' }, s.codice)),
+      el('div', { class: 'centro' }, btnAudio, el('h1', {}, s.titolo), el('p', { class: 'muto' }, `${s.collegati}/${s.max} players · ${s.totale} questions`), el('div', { class: 'nomi', style: 'width:100%' }, posti))));
+  } else if (s.domanda && s.fase !== 'classifica') {
+    const soluzione = s.fase === 'soluzione';
+    const tempo = el('span', { class: 'orologio' });
+    const badgeDoppia = s.doppia ? el('span', { style: 'background:#FFD66B;color:#111;padding:4px 12px;border-radius:10px;font-weight:800;font-size:0.7em' }, '⭐ DOUBLE POINTS') : null;
+    const imgDomanda = s.domanda.immagine
+      ? el('img', { src: s.domanda.immagine, alt: '', style: 'max-height:24vh;max-width:45vw;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,0.45);border:3px solid rgba(255,255,255,0.2)' })
+      : null;
+
+    v.push(el('div', { class: 'barra' }, el('span', {}, `Q ${s.numero}/${s.totale} · ${s.domanda.argomento}`),
+      badgeDoppia, soluzione ? null : tempo, soluzione ? null : el('span', {}, `${s.risposto}/${s.collegati} answered`)));
+    v.push(el('div', { class: 'centro', style: 'gap:1.8vh' },
+      imgDomanda,
+      el('h1', { style: imgDomanda ? 'font-size:1.55em' : '' }, s.domanda.testo),
+      s.domanda.testo_en
+        ? el('p', { class: 'muto', style: 'font-size:0.95em;font-style:italic;margin-top:-0.8vh' }, s.domanda.testo_en)
+        : null,
+      s.fase === 'pausa' ? el('p', { class: 'orologio' }, 'PAUSE') : null,
+      soluzione ? el('p', {}, `Correct: ${s.conteggi[s.domanda.corretta]} / ${s.collegati}`) : null));
+    v.push(el('div', { class: 'griglia' }, s.domanda.risposte.map((r, i) => {
+      const giusta = soluzione && i === s.domanda.corretta;
+      const classe = `opzione c${i}` + (soluzione ? (giusta ? ' giusta' : ' spenta') : '');
+      const rEn = s.domanda.risposte_en ? s.domanda.risposte_en[i] : '';
+      return el('div', { class: classe },
+        el('span', {}, `${LETTERE[i]}   ${r}${rEn && rEn !== r ? ' / ' + rEn : ''}${giusta ? ' ✓' : ''}`),
+        soluzione ? el('span', {}, s.conteggi[i]) : null);
+    })));
+    if (!soluzione) { contoAllaRovescia(tempo, s); avviaTic(s); }
+  } else if (s.fase === 'classifica') {
+    v.push(el('h1', {}, `Leaderboard · Q ${s.numero}/${s.totale}`));
+    if (s.annullata) v.push(el('p', { class: 'muto', style: 'text-align:center' }, 'Question cancelled'));
+    if (s.squadre?.length) {
+      v.push(el('div', { style: 'display:flex;justify-content:center;gap:2vw;margin-bottom:1vh' },
+        s.squadre.map(sq => el('div', { style: `background:${sq.nome === 'Verde' ? '#1E5631' : '#7A2021'};padding:1vh 2vw;border-radius:12px;font-weight:700` },
+          `${sq.nome === 'Verde' ? '🟢' : '🔴'} ${sq.nome}: ${sq.punti} avg pts`))));
+    }
+    v.push(el('div', { class: 'righe' }, s.classifica.map(r => el('div', { class: 'riga' },
+      el('span', {}, r.pos + '°'),
+      el('span', {}, `${r.avatar || ''} ${r.nome}${r.streak >= 3 ? ` 🔥${r.streak}` : ''}`),
+      el('span', { class: 'muto' }, r.mov > 0 ? `▲ ${r.mov}` : r.mov < 0 ? `▼ ${-r.mov}` : '='),
+      el('span', {}, `+${r.ultimi}`), el('span', {}, r.punti)))));
+  } else if (s.fase === 'finale') {
+    const primi = s.classifica.filter(r => r.pos === 1);
+    const altezze = ['34vh', '25vh', '18vh'], colori = ['#FFD66B', '#C9A7FF', '#6EC6FF'];
+    const podio = [1, 0, 2].map(i => {
+      const r = s.classifica[i]; if (!r) return el('div');
+      const grado = Math.min(r.pos, 3) - 1;
+      return el('div', {}, el('div', {}, `${r.avatar || ''} ${r.nome}`), el('div', {}, r.punti),
+        el('div', { class: 'gradino', style: `height:${altezze[grado]};background:${colori[grado]}` }, r.pos + '°'));
+    });
+    v.push(el('h1', {}, primi.length > 1 ? `Tie: ${primi.map(r => r.nome).join(', ')}` : `🏆 ${primi[0].avatar || ''} ${primi[0].nome} wins!`));
+    if (s.premi?.length) {
+      v.push(el('div', { style: 'display:flex;justify-content:center;gap:2vw;flex-wrap:wrap' },
+        s.premi.map(p => el('div', { style: 'background:#252B5C;padding:1vh 1.8vw;border-radius:14px;font-size:0.75em' },
+          el('strong', { style: 'color:#FFD66B' }, `${p.titolo}: `), `${p.nome} (${p.dettaglio})`))));
+    }
+    if (s.squadre?.length) {
+      v.push(el('div', { style: 'display:flex;justify-content:center;gap:2vw' },
+        s.squadre.map(sq => el('div', { style: `background:${sq.nome === 'Verde' ? '#1E5631' : '#7A2021'};padding:0.8vh 1.8vw;border-radius:12px;font-size:0.8em` },
+          `${sq.nome === 'Verde' ? '🟢' : '🔴'} Team ${sq.nome}: ${sq.punti} avg pts`))));
+    }
+    v.push(el('div', { class: 'centro' }, el('div', { class: 'podio' }, podio)));
+  }
+  app.replaceChildren(...v);
+});
+</script>
+</body>
+</html>

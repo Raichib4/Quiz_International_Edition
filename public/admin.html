@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Conduttore</title><link rel="stylesheet" href="/stile.css"></head>
+<body class="admin">
+<main class="pagina">
+  <form id="accesso" class="scheda" style="max-width:420px;width:100%;margin:12vh auto 0">
+    <h1>Console admin</h1>
+    <label for="pin">PIN del conduttore</label><input id="pin" type="password" inputmode="numeric" required>
+    <button>Accedi</button>
+  </form>
+  <p class="errore" id="errore" role="alert"></p>
+  <div id="app" style="display:flex;flex-direction:column;gap:18px"></div>
+</main>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/comune.js"></script>
+<script>
+const socket = io();
+const app = document.getElementById('app');
+const form = document.getElementById('accesso');
+const errore = document.getElementById('errore');
+let pin = '';
+const esito = r => { errore.textContent = r.errore || ''; };
+
+function accedi() {
+  socket.emit('admin', { pin }, r => { esito(r); form.hidden = !r.errore; if (r.errore) { pin = ''; app.replaceChildren(); } });
+}
+form.addEventListener('submit', e => { e.preventDefault(); pin = document.getElementById('pin').value; accedi(); });
+socket.on('connect', () => { errore.textContent = ''; if (pin) accedi(); });
+socket.on('disconnect', () => { clearInterval(orologio); app.replaceChildren(); errore.textContent = 'Connessione persa, riprovo…'; });
+
+const comando = azione => socket.emit('comando', { azione }, esito);
+const bottone = (testo, azione, classe, conferma) => el('button', { type: 'button', class: classe, onclick: () => {
+  if (!conferma || confirm(conferma)) comando(azione);
+} }, testo);
+const NOMI_FASI = { lobby: 'in attesa dei giocatori', domanda: 'domanda aperta', pausa: 'in pausa', soluzione: 'soluzione', classifica: 'leaderboard', finale: 'finita' };
+
+function selettoreQuiz(s) {
+  if (!['lobby', 'finale'].includes(s.fase) || !s.quizDisponibili?.length) return null;
+  const selectQuiz = el('select', { id: 'scelta-quiz' }, s.quizDisponibili.map(q =>
+    el('option', { value: q.file, selected: q.file === s.quizCorrente }, `${q.titolo} (${q.totale} domande)`)
+  ));
+  const opzioniLimite = [0, 10, 15, 20, 30].filter(n => n === 0 || n < s.totaleMazzo);
+  const selectLimite = el('select', { id: 'scelta-limite' }, opzioniLimite.map(n =>
+    el('option', { value: n, selected: n === (s.limiteDomande || 0) },
+      n === 0 ? `Tutte le domande (${s.totaleMazzo})` : `${n} domande casuali (su ${s.totaleMazzo})`)
+  ));
+
+  selectQuiz.addEventListener('change', () => {
+    if (s.fase === 'finale' && !confirm('Caricare il nuovo quiz e azzerare i punti?')) {
+      selectQuiz.value = s.quizCorrente; return;
+    }
+    const limitePredefinito = selectQuiz.value === '__misto__' && Number(selectLimite.value) === 0 ? 20 : Number(selectLimite.value);
+    socket.emit('cambiaQuiz', { file: selectQuiz.value, limite: limitePredefinito }, esito);
+  });
+
+  selectLimite.addEventListener('change', () => {
+    if (s.fase === 'finale' && !confirm('Avviare una nuova manche con questo numero di domande e azzerare i punti?')) {
+      selectLimite.value = s.limiteDomande || 0; return;
+    }
+    socket.emit('impostaLimite', { limite: Number(selectLimite.value) }, esito);
+  });
+
+  return el('div', { style: 'display:flex;flex-direction:column;gap:10px;margin-top:4px' },
+    el('label', { for: 'scelta-quiz' }, el('strong', {}, 'Categoria / Mazzo domande')),
+    selectQuiz,
+    el('label', { for: 'scelta-limite' }, el('strong', {}, 'Lunghezza manche')),
+    selectLimite
+  );
+}
+
+function opzioneCheck(id, titolo, desc, checked, onChange) {
+  const chk = el('input', { id, type: 'checkbox', checked, style: 'width:20px;height:20px;margin:0;cursor:pointer' });
+  chk.addEventListener('change', () => onChange(chk.checked));
+  return el('label', {
+    for: id,
+    style: 'display:flex;align-items:center;gap:10px;cursor:pointer;padding:8px 12px;background:#F5F6FB;border-radius:10px'
+  }, chk, el('span', {}, el('strong', {}, titolo), ` ${desc}`));
+}
+
+socket.on('stato', s => {
+  clearInterval(orologio);
+  const tempo = el('strong');
+  const annulla = () => s.annullata ? null : bottone('Annulla domanda', 'annulla', 'pericolo', 'Annullare questa domanda? Nessuno riceverà i suoi punti.');
+  const azioni = {
+    lobby: () => [el('button', { type: 'button', disabled: !s.collegati, onclick: () => comando('avvia') }, 'Avvia partita')],
+    domanda: () => [bottone('Pausa', 'pausa', 'secondario'), bottone('Chiudi risposte e mostra soluzione', 'chiudi'), annulla()],
+    pausa: () => [bottone('Riprendi', 'riprendi'), bottone('Chiudi risposte e mostra soluzione', 'chiudi', 'secondario'), annulla()],
+    soluzione: () => [bottone('Mostra leaderboard', 'classifica'), annulla()],
+    classifica: () => [bottone(s.numero >= s.totale ? 'Mostra il podio' : 'Prossima domanda', 'prossima'), annulla()],
+    finale: () => [bottone('Nuova manche (riestrai domande)', 'nuova', 'secondario', 'Azzerare i punti e preparare una nuova manche?')],
+  }[s.fase]();
+
+  const principale = el('section', { class: 'scheda principale' });
+  if (s.domanda) {
+    principale.append(
+      el('p', {}, `Domanda ${s.numero} di ${s.totale} · ${s.domanda.argomento}${s.doppia ? ' · ⭐ PUNTI DOPPI' : ''}`),
+      el('h2', {}, s.domanda.testo),
+      el('p', {}, 'Risposta corretta: ', el('strong', {}, `${LETTERE[s.domanda.corretta]} · ${s.domanda.risposte[s.domanda.corretta]}`)));
+    if (s.fase === 'domanda' || s.fase === 'pausa') principale.append(el('p', {}, 'Tempo: ', tempo, ' secondi'));
+    if (s.annullata) principale.append(el('p', {}, 'Domanda annullata.'));
+  } else if (s.fase === 'lobby') {
+    const linkIngresso = `${s.indirizzo}?codice=${s.codice}`;
+    const btnCopia = el('button', {
+      type: 'button', class: 'secondario',
+      onclick: async () => {
+        try { await navigator.clipboard.writeText(linkIngresso); btnCopia.textContent = 'Link copiato!'; }
+        catch { prompt('Copia il link:', linkIngresso); }
+      }
+    }, 'Copia link di ingresso');
+    principale.append(
+      el('div', { style: 'display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap' },
+        el('h2', {}, `Codice stanza: ${s.codice}`), btnCopia),
+      el('p', {}, `${s.totale} domande pronte. Apri /schermo sulla TV.`),
+      selettoreQuiz(s)
+    );
+  } else {
+    principale.append(el('h2', {}, 'Partita finita'), selettoreQuiz(s));
+  }
+  principale.append(
+    opzioneCheck('chk-auto', 'Modalità mani libere', '(avanza in automatico dopo 5 s)', s.autoAvanza, attivo => socket.emit('impostaAuto', { attivo }, esito)),
+    opzioneCheck('chk-sq', 'Modalità Squadre', '(Rossa vs Verde)', s.modalitaSquadre, attivo => socket.emit('impostaSquadre', { attivo }, esito)),
+    el('div', { class: 'comandi' }, azioni)
+  );
+  if (s.fase !== 'lobby' && s.fase !== 'finale') principale.append(el('div', { class: 'comandi' },
+    bottone('Interrompi partita', 'nuova', 'pericolo', 'Interrompere la partita? I punti verranno azzerati.')));
+
+  const elenco = el('aside', { class: 'scheda laterale' }, el('h2', {}, s.domanda ? `Hanno risposto ${s.risposto} su ${s.collegati}` : `Giocatori: ${s.collegati} su ${s.max}`),
+    s.giocatori.map(g => {
+      const riga = s.classifica.find(r => r.id === g.id);
+      const streak = riga.streak >= 3 ? ` 🔥${riga.streak}` : '';
+      const sqTag = s.modalitaSquadre ? (g.squadra === 'Verde' ? ' 🟢' : ' 🔴') : '';
+      const stato = !g.online ? 'Disconnesso' : s.fase === 'domanda' || s.fase === 'pausa' ? (g.risposto ? 'Ha risposto' : 'In attesa') : s.fase === 'lobby' ? 'Collegato' : `${riga.punti} pt${streak}`;
+      return el('div', { class: 'voce' }, el('strong', {}, `${g.avatar || ''} ${g.nome}${sqTag}`), el('span', {}, stato),
+        s.fase === 'lobby' ? el('button', { type: 'button', class: 'pericolo', 'aria-label': `Rimuovi ${g.nome}`, onclick: () => socket.emit('rimuovi', { id: g.id }, esito) }, 'Rimuovi') : null);
+    }));
+
+  const blocchi = [el('div', {}, el('h1', {}, `${s.titolo} · ${NOMI_FASI[s.fase]}`)), el('div', { class: 'colonne' }, principale, elenco)];
+
+  if (s.hallOfFame?.length) {
+    blocchi.push(el('section', { class: 'scheda' },
+      el('div', { style: 'display:flex;justify-content:space-between;align-items:center' },
+        el('h2', {}, '🏆 Hall of Fame della serata'),
+        bottone('Azzera storico', 'resetHoF', 'pericolo', 'Azzerare i punti cumulativi della serata?')),
+      s.hallOfFame.map((h, i) => el('div', { class: 'voce' },
+        el('strong', {}, `${i + 1}. ${h.avatar} ${h.nome}`),
+        el('span', {}, `${h.puntiTotali} pt · ${h.vittorie} vittorie (${h.manche} manche)`)))
+    ));
+  }
+
+  app.replaceChildren(...blocchi);
+  if (s.fase === 'domanda' || s.fase === 'pausa') contoAllaRovescia(tempo, s);
+});
+</script>
+</body>
+</html>

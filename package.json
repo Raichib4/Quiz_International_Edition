@@ -1,0 +1,13 @@
+{
+  "name": "quiz-natale-v2",
+  "version": "2.0.0",
+  "description": "Quiz natalizio multiplayer bilingue ITA/ENG con Socket.IO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  }
+}

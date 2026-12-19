@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Gioca</title><link rel="stylesheet" href="/stile.css"></head>
+<body>
+<main class="tel">
+  <form id="ingresso" hidden>
+    <h1>Join Quiz / Entra</h1>
+    <label for="codice">Room Code / Codice stanza</label><input id="codice" inputmode="numeric" maxlength="4" autocomplete="off" required>
+    <label for="nome">Your Name / Il tuo nome</label><input id="nome" maxlength="16" autocomplete="nickname" required>
+    <label>Avatar</label>
+    <div id="scelta-avatar" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px"></div>
+    <label for="squadra">Team / Squadra</label>
+    <select id="squadra"><option value="Rossa">🔴 Team Red / Rossa</option><option value="Verde">🟢 Team Green / Verde</option></select>
+    <label for="lingua">Language / Lingua</label>
+    <select id="lingua">
+      <option value="it">🇮🇹 Italiano</option>
+      <option value="en">🇬🇧 English</option>
+    </select>
+    <p class="errore" id="errore" role="alert"></p>
+    <button>Join / Entra</button>
+  </form>
+  <div id="app" style="flex:1;display:flex;flex-direction:column;gap:14px"></div>
+</main>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/comune.js"></script>
+<script>
+const socket = io();
+const app = document.getElementById('app');
+const form = document.getElementById('ingresso');
+const errore = document.getElementById('errore');
+const AVATAR = ['🎅', '🦌', '🎄', '⛄', '🎁', '🧝', '❄️', '⭐', '🔔', '🍪'];
+let avatarScelto = '🎅';
+
+const boxAvatar = document.getElementById('scelta-avatar');
+function disegnaAvatar() {
+  boxAvatar.replaceChildren(...AVATAR.map(a => el('button', {
+    type: 'button',
+    style: `font-size:22px;padding:6px 10px;border-radius:10px;border:2px solid ${avatarScelto === a ? '#FFD66B' : 'transparent'};background:${avatarScelto === a ? '#2E3570' : '#1E234A'}`,
+    onclick: () => { avatarScelto = a; disegnaAvatar(); }
+  }, a)));
+}
+disegnaAvatar();
+
+const memoria = {
+  leggi() { try { return localStorage.getItem('quizToken'); } catch { return this.v || null; } },
+  scrivi(t) { this.v = t; try { t ? localStorage.setItem('quizToken', t) : localStorage.removeItem('quizToken'); } catch {} }
+};
+document.getElementById('codice').value = new URLSearchParams(location.search).get('codice') || '';
+
+function mostraIngresso(msg = '') { clearInterval(orologio); app.replaceChildren(); form.hidden = false; errore.textContent = msg; }
+
+socket.on('connect', () => {
+  const token = memoria.leggi();
+  if (!token) return mostraIngresso();
+  socket.emit('rientra', { token }, r => { if (r.errore) { memoria.scrivi(null); mostraIngresso(); } });
+});
+socket.on('disconnect', () => { clearInterval(orologio); form.hidden = true; app.replaceChildren(el('div', { class: 'centro' }, 'Riconnessione…')); });
+socket.on('espulso', () => { memoria.scrivi(null); mostraIngresso('Sei stato rimosso dalla stanza'); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden && !socket.connected) socket.connect(); });
+
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  errore.textContent = '';
+  socket.emit('entra', {
+    codice: document.getElementById('codice').value,
+    nome: document.getElementById('nome').value,
+    avatar: avatarScelto,
+    squadra: document.getElementById('squadra').value,
+    lingua: document.getElementById('lingua').value
+  }, r => { if (r.errore) errore.textContent = r.errore; else memoria.scrivi(r.token); });
+});
+
+const centro = (...f) => el('div', { class: 'centro' }, f);
+
+socket.on('stato', s => {
+  clearInterval(orologio);
+  form.hidden = true;
+  const io_ = s.io;
+  const en = io_.lingua === 'en';
+  const testoD = s.domanda ? (en && s.domanda.testo_en ? s.domanda.testo_en : s.domanda.testo) : '';
+  const risposteD = s.domanda ? (en && s.domanda.risposte_en ? s.domanda.risposte_en : s.domanda.risposte) : [];
+  let v;
+  if (s.fase === 'lobby') {
+    v = [centro(
+      el('div', { style: 'font-size:60px' }, io_.avatar || '🎅'),
+      el('h1', {}, `Hi ${io_.nome}!`),
+      el('p', { class: 'muto' }, en ? 'Waiting for the host to start…' : 'In attesa del via…')
+    )];
+  } else if (s.fase === 'pausa') {
+    v = [centro(el('h1', {}, en ? 'Pause' : 'Pausa'), el('p', { class: 'muto' }, en ? 'Resuming soon…' : 'Riprendiamo subito…'))];
+  } else if (s.fase === 'domanda' && io_.scelta === null) {
+    const tempo = el('strong');
+    const avviso = el('p', { class: 'errore', role: 'alert' });
+    const badgeDoppia = s.doppia ? el('div', { style: 'background:#FFD66B;color:#111;padding:6px 12px;border-radius:10px;text-align:center;font-weight:800' }, en ? '⭐ DOUBLE POINTS ⭐' : '⭐ PUNTI DOPPI ⭐') : null;
+    const imgTel = s.domanda.immagine
+      ? el('img', { src: s.domanda.immagine, alt: '', style: 'max-height:110px;max-width:65%;align-self:center;border-radius:8px;border:2px solid rgba(255,255,255,0.2)' })
+      : null;
+    const eliminate = io_.opzioniEliminate || [];
+    const bottoni = risposteD.map((r, i) => {
+      const nascosta = eliminate.includes(i);
+      return el('button', {
+        class: `opzione c${i}`,
+        disabled: nascosta,
+        style: `background:var(--c);${nascosta ? 'opacity:0.25;text-decoration:line-through' : ''}`,
+        onclick: () => {
+          bottoni.forEach(b => b.disabled = true);
+          socket.timeout(5000).emit('rispondi', { scelta: i, numero: s.numero }, (err, res) => {
+            if (err || res.errore) { avviso.textContent = en ? 'Answer not sent, retry' : 'Risposta non inviata, riprova'; bottoni.forEach((b, j) => b.disabled = eliminate.includes(j)); }
+          });
+        }
+      }, `${LETTERE[i]} · ${r}`);
+    });
+    const btn5050 = !io_.aiutoUsato
+      ? el('button', {
+          type: 'button',
+          class: 'secondario',
+          style: 'font-size:0.9em;padding:10px',
+          onclick: () => socket.emit('usa5050', {}, r => { if (r.errore) avviso.textContent = r.errore; })
+        }, en ? '🪄 50/50 (½ points if used)' : '🪄 50/50 (punti dimezzati)')
+      : null;
+    v = [
+      el('div', { class: 'barra' }, el('span', {}, `Q ${s.numero}/${s.totale}`), el('span', {}, tempo, ' s')),
+      badgeDoppia, imgTel, el('h2', { style: imgTel ? 'font-size:1.15em' : '' }, testoD), ...bottoni, btn5050, avviso
+    ];
+    contoAllaRovescia(tempo, s);
+  } else if (s.fase === 'domanda') {
+    const i = io_.scelta;
+    v = [centro(el('h1', {}, en ? 'Answer sent!' : 'Risposta inviata!'), el('div', { class: `opzione c${i}`, style: 'padding:28px;font-size:26px;width:100%' }, `${LETTERE[i]} · ${risposteD[i]}`), el('p', { class: 'muto' }, en ? 'Waiting for others…' : 'In attesa degli altri…'))];
+  } else if (s.fase === 'soluzione' || s.fase === 'classifica') {
+    const c = s.domanda.corretta;
+    const esito = s.annullata ? (en ? 'Question cancelled' : 'Domanda annullata') : io_.ultimi > 0 ? (en ? 'Correct! 🎉' : 'Esatto! 🎉') : io_.scelta === null ? (en ? 'Time up!' : 'Tempo scaduto!') : (en ? 'Wrong!' : 'Sbagliato!');
+    const mov = io_.mov > 0 ? ` · ▲ ${io_.mov}` : io_.mov < 0 ? ` · ▼ ${-io_.mov}` : '';
+    const rigaBonus = io_.bonus > 0 ? el('p', { style: 'color:#FFD66B;font-weight:700' }, `Streak x${io_.streak}! (+${io_.bonus} bonus)`) : null;
+    const rigaSoluzione = !s.annullata && c !== undefined
+      ? el('p', { class: 'muto' }, `${en ? 'Answer' : 'Soluzione'}: ${LETTERE[c]} · ${risposteD[c]}`)
+      : null;
+    v = [centro(el('h1', {}, esito), el('div', { class: 'grande' }, `+${io_.ultimi}`), rigaBonus, rigaSoluzione,
+      el('p', {}, `${en ? 'Total' : 'Totale'}: ${io_.punti} pts`), el('p', {}, `${en ? 'Rank' : 'Posizione'}: ${io_.pos}°${mov}`))];
+  } else {
+    v = [centro(el('div', { style: 'font-size:60px' }, io_.avatar || '🏆'), el('h1', {}, en ? 'Game Over' : 'Fine partita'), el('div', { class: 'grande' }, `${io_.pos}°`), el('p', {}, `${io_.punti} pts`), el('p', { class: 'muto' }, en ? 'Look at the TV for the podium!' : 'Guarda la TV per il podio!'))];
+  }
+  app.replaceChildren(...v);
+});
+</script>
+</body>
+</html>
