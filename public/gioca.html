@@ -139,7 +139,7 @@ socket.on('stato', s => {
   } else {
     v = [centro(el('div', { style: 'font-size:60px' }, io_.avatar || '🏆'), el('h1', {}, en ? 'Game Over' : 'Fine partita'), el('div', { class: 'grande' }, `${io_.pos}°`), el('p', {}, `${io_.punti} pts`), el('p', { class: 'muto' }, en ? 'Look at the TV for the podium!' : 'Guarda la TV per il podio!'))];
   }
-  app.replaceChildren(...v);
+  app.replaceChildren(...v.filter(Boolean));
 });
 </script>
 </body>
