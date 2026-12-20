@@ -1,0 +1,1005 @@
+{
+  "titolo": "Cibo e Ricette del Mondo / World Food & Recipes",
+  "domande": [
+    {
+      "argomento": "Italia",
+      "argomento_en": "Italy",
+      "testo": "Qual è il formaggio tradizionale usato nella vera ricetta della pasta alla carbonara romana?",
+      "testo_en": "Which traditional cheese is used in the authentic Roman carbonara recipe?",
+      "risposte": [
+        "Parmigiano Reggiano",
+        "Pecorino Romano",
+        "Gorgonzola",
+        "Provolone"
+      ],
+      "risposte_en": [
+        "Parmigiano Reggiano",
+        "Pecorino Romano",
+        "Gorgonzola",
+        "Provolone"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Italia",
+      "argomento_en": "Italy",
+      "testo": "Quale taglio di carne di maiale si usa nella ricetta originale dell'amatriciana e della carbonara?",
+      "testo_en": "Which cut of cured pork is used in the authentic amatriciana and carbonara recipes?",
+      "risposte": [
+        "Prosciutto cotto",
+        "Guanciale",
+        "Mortadella",
+        "Speck"
+      ],
+      "risposte_en": [
+        "Cooked ham",
+        "Guanciale",
+        "Mortadella",
+        "Speck"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Italia",
+      "argomento_en": "Italy",
+      "testo": "Qual è la spezia che dà al risotto alla milanese il suo caratteristico colore giallo?",
+      "testo_en": "Which spice gives risotto alla milanese its signature yellow color?",
+      "risposte": [
+        "Curcuma",
+        "Zafferano",
+        "Paprika",
+        "Zenzero"
+      ],
+      "risposte_en": [
+        "Turmeric",
+        "Saffron",
+        "Paprika",
+        "Ginger"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Italia",
+      "argomento_en": "Italy",
+      "testo": "In quale città italiana è nata la ricetta tradizionale del pesto alla genovese?",
+      "testo_en": "In which Italian city did traditional pesto alla genovese originate?",
+      "risposte": [
+        "Torino",
+        "Genova",
+        "Bologna",
+        "Firenze"
+      ],
+      "risposte_en": [
+        "Turin",
+        "Genoa",
+        "Bologna",
+        "Florence"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Italia",
+      "argomento_en": "Italy",
+      "testo": "Quale formaggio morbido è l'ingrediente base della crema del tiramisù?",
+      "testo_en": "Which soft cheese is the base ingredient of tiramisù cream?",
+      "risposte": [
+        "Ricotta",
+        "Mascarpone",
+        "Robiola",
+        "Stracchino"
+      ],
+      "risposte_en": [
+        "Ricotta",
+        "Mascarpone",
+        "Robiola",
+        "Stracchino"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Italia",
+      "argomento_en": "Italy",
+      "testo": "Qual è il tipo di erba aromatica che completa la pizza Margherita insieme a pomodoro e mozzarella?",
+      "testo_en": "Which herb tops a classic Margherita pizza along with tomato and mozzarella?",
+      "risposte": [
+        "Prezzemolo",
+        "Basilico",
+        "Rosmarino",
+        "Menta"
+      ],
+      "risposte_en": [
+        "Parsley",
+        "Basil",
+        "Rosemary",
+        "Mint"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Italia",
+      "argomento_en": "Italy",
+      "testo": "Quale regione italiana è la patria del Parmigiano Reggiano e dell'aceto balsamico tradizionale?",
+      "testo_en": "Which Italian region is home to Parmigiano Reggiano and traditional balsamic vinegar?",
+      "risposte": [
+        "Toscana",
+        "Emilia-Romagna",
+        "Piemonte",
+        "Veneto"
+      ],
+      "risposte_en": [
+        "Tuscany",
+        "Emilia-Romagna",
+        "Piedmont",
+        "Veneto"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Spagna",
+      "argomento_en": "Spain",
+      "testo": "Qual è l'ingrediente principale della paella spagnola?",
+      "testo_en": "What is the main base ingredient of Spanish paella?",
+      "risposte": [
+        "Pasta",
+        "Riso",
+        "Patate",
+        "Couscous"
+      ],
+      "risposte_en": [
+        "Pasta",
+        "Rice",
+        "Potatoes",
+        "Couscous"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Spagna",
+      "argomento_en": "Spain",
+      "testo": "Come si chiama la zuppa fredda spagnola a base di pomodori, cetrioli, peperoni e pane?",
+      "testo_en": "What is the cold Spanish soup made with tomatoes, cucumbers, peppers, and bread called?",
+      "risposte": [
+        "Gulasch",
+        "Gazpacho",
+        "Minestrone",
+        "Ramen"
+      ],
+      "risposte_en": [
+        "Goulash",
+        "Gazpacho",
+        "Minestrone",
+        "Ramen"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Spagna",
+      "argomento_en": "Spain",
+      "testo": "Cosa sono le 'tapas' nella cultura culinaria spagnola?",
+      "testo_en": "What are 'tapas' in Spanish food culture?",
+      "risposte": [
+        "Dolci al cucchiaio",
+        "Piccoli assaggi e antipasti",
+        "Tipi di pane",
+        "Salse piccanti"
+      ],
+      "risposte_en": [
+        "Spoon desserts",
+        "Small plates and appetizers",
+        "Types of bread",
+        "Spicy sauces"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Francia",
+      "argomento_en": "France",
+      "testo": "Qual è la base principale della tradizionale zuppa francese 'soupe à l'oignon'?",
+      "testo_en": "What is the main ingredient of classic French 'soupe à l'oignon'?",
+      "risposte": [
+        "Porri",
+        "Cipolle",
+        "Aglio",
+        "Funghi"
+      ],
+      "risposte_en": [
+        "Leeks",
+        "Onions",
+        "Garlic",
+        "Mushrooms"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Francia",
+      "argomento_en": "France",
+      "testo": "Da quale regione della Francia prende il nome il celebre piatto di verdure stufate 'ratatouille'?",
+      "testo_en": "Which French region is the origin of the vegetable stew 'ratatouille'?",
+      "risposte": [
+        "Bretagna",
+        "Provenza",
+        "Normandia",
+        "Alsazia"
+      ],
+      "risposte_en": [
+        "Brittany",
+        "Provence",
+        "Normandy",
+        "Alsace"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Francia",
+      "argomento_en": "France",
+      "testo": "Come si chiama la famosa crema dolce francese servita con uno strato di zucchero caramellato croccante in superficie?",
+      "testo_en": "What is the famous French custard dessert topped with a layer of caramelized sugar called?",
+      "risposte": [
+        "Tiramisù",
+        "Crème brûlée",
+        "Mousse",
+        "Panna cotta"
+      ],
+      "risposte_en": [
+        "Tiramisù",
+        "Crème brûlée",
+        "Mousse",
+        "Panna cotta"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Francia",
+      "argomento_en": "France",
+      "testo": "Cosa sono gli 'escargot' nella cucina francese?",
+      "testo_en": "What are 'escargots' in French cuisine?",
+      "risposte": [
+        "Rane",
+        "Lumache",
+        "Ostriche",
+        "Cozze"
+      ],
+      "risposte_en": [
+        "Frogs",
+        "Snails",
+        "Oysters",
+        "Mussels"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Francia",
+      "argomento_en": "France",
+      "testo": "Quale tipo di farina si usa tradizionalmente per preparare le 'galettes' salate della Bretagna?",
+      "testo_en": "Which flour is traditionally used to make savory Breton 'galettes'?",
+      "risposte": [
+        "Farina di mais",
+        "Farina di grano saraceno",
+        "Farina di riso",
+        "Farina di castagne"
+      ],
+      "risposte_en": [
+        "Corn flour",
+        "Buckwheat flour",
+        "Rice flour",
+        "Chestnut flour"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Grecia",
+      "argomento_en": "Greece",
+      "testo": "Quale formaggio greco a pasta semi-dura si usa nell'insalata greca tradizionale?",
+      "testo_en": "Which traditional Greek cheese is used in a classic Greek salad?",
+      "risposte": [
+        "Halloumi",
+        "Feta",
+        "Mozzarella",
+        "Gouda"
+      ],
+      "risposte_en": [
+        "Halloumi",
+        "Feta",
+        "Mozzarella",
+        "Gouda"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Grecia",
+      "argomento_en": "Greece",
+      "testo": "Quali sono gli ingredienti principali della salsa greca tzatziki oltre allo yogurt?",
+      "testo_en": "What are the main ingredients in Greek tzatziki besides yogurt?",
+      "risposte": [
+        "Pomodoro e basilico",
+        "Cetriolo e aglio",
+        "Avocado e lime",
+        "Melanzana e menta"
+      ],
+      "risposte_en": [
+        "Tomato and basil",
+        "Cucumber and garlic",
+        "Avocado and lime",
+        "Eggplant and mint"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Grecia",
+      "argomento_en": "Greece",
+      "testo": "Come si chiama il celebre sformato greco a strati di melanzane, carne macinata e besciamella?",
+      "testo_en": "What is the famous Greek layered dish made with eggplant, minced meat, and béchamel sauce?",
+      "risposte": [
+        "Souvlaki",
+        "Moussaka",
+        "Gyros",
+        "Spanakopita"
+      ],
+      "risposte_en": [
+        "Souvlaki",
+        "Moussaka",
+        "Gyros",
+        "Spanakopita"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Europa",
+      "argomento_en": "Europe",
+      "testo": "In quale Paese è nata la zuppa densa di carne e paprika chiamata 'gulasch'?",
+      "testo_en": "In which country did the paprika-spiced meat stew 'goulash' originate?",
+      "risposte": [
+        "Germania",
+        "Ungheria",
+        "Polonia",
+        "Austria"
+      ],
+      "risposte_en": [
+        "Germany",
+        "Hungary",
+        "Poland",
+        "Austria"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Europa",
+      "argomento_en": "Europe",
+      "testo": "Come si chiama la celebre cotoletta di vitello impanata tipica di Vienna?",
+      "testo_en": "What is the famous breaded veal cutlet from Vienna called?",
+      "risposte": [
+        "Bratwurst",
+        "Wiener Schnitzel",
+        "Rösti",
+        "Strudel"
+      ],
+      "risposte_en": [
+        "Bratwurst",
+        "Wiener Schnitzel",
+        "Rösti",
+        "Strudel"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Europa",
+      "argomento_en": "Europe",
+      "testo": "Quali due ingredienti compongono il tradizionale piatto britannico 'fish and chips'?",
+      "testo_en": "Which two main ingredients make up the classic British dish 'fish and chips'?",
+      "risposte": [
+        "Pesce e riso",
+        "Pesce fritto e patatine fritte",
+        "Pollo e patate",
+        "Salmone e purè"
+      ],
+      "risposte_en": [
+        "Fish and rice",
+        "Fried fish and fries",
+        "Chicken and potatoes",
+        "Salmon and mash"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Europa",
+      "argomento_en": "Europe",
+      "testo": "Qual è l'ingrediente base delle tradizionali polpette svedesi 'köttbullar' servite spesso con salsa di mirtilli rossi?",
+      "testo_en": "What are traditional Swedish 'köttbullar' served with lingonberry sauce?",
+      "risposte": [
+        "Pesciolini fritti",
+        "Polpette di carne",
+        "Gnocchi di patate",
+        "Involtini di verza"
+      ],
+      "risposte_en": [
+        "Fried small fish",
+        "Meatballs",
+        "Potato dumplings",
+        "Cabbage rolls"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Europa",
+      "argomento_en": "Europe",
+      "testo": "Da quale Paese provengono i 'pierogi', ravioli ripieni spesso di patate, formaggio o carne?",
+      "testo_en": "Which country is famous for 'pierogi', dumplings often filled with potato, cheese, or meat?",
+      "risposte": [
+        "Svezia",
+        "Polonia",
+        "Spagna",
+        "Grecia"
+      ],
+      "risposte_en": [
+        "Sweden",
+        "Poland",
+        "Spain",
+        "Greece"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Europa",
+      "argomento_en": "Europe",
+      "testo": "Come si chiamano i celebri dolcetti portoghesi di pasta sfoglia ripieni di crema all'uovo originari di Lisbona?",
+      "testo_en": "What are the famous Portuguese custard tarts from Lisbon called?",
+      "risposte": [
+        "Churros",
+        "Pastéis de nata",
+        "Macaron",
+        "Cannoli"
+      ],
+      "risposte_en": [
+        "Churros",
+        "Pastéis de nata",
+        "Macarons",
+        "Cannoli"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Europa",
+      "argomento_en": "Europe",
+      "testo": "In quale Paese è tradizione intingere pezzi di pane nel formaggio fuso caldo della 'fondue'?",
+      "testo_en": "In which country is dipping bread into hot melted cheese 'fondue' a national tradition?",
+      "risposte": [
+        "Olanda",
+        "Svizzera",
+        "Danimarca",
+        "Belgio"
+      ],
+      "risposte_en": [
+        "Netherlands",
+        "Switzerland",
+        "Denmark",
+        "Belgium"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Giappone",
+      "argomento_en": "Japan",
+      "testo": "Quale ingrediente definisce veramente il 'sushi' (al di là del pesce crudo)?",
+      "testo_en": "Which ingredient truly defines 'sushi' (even more than raw fish)?",
+      "risposte": [
+        "Salsa di soia",
+        "Riso condito con aceto",
+        "Alga nori",
+        "Wasabi"
+      ],
+      "risposte_en": [
+        "Soy sauce",
+        "Vinegared rice",
+        "Nori seaweed",
+        "Wasabi"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Giappone",
+      "argomento_en": "Japan",
+      "testo": "Come si chiama la tradizionale zuppa giapponese di tagliolini serviti in brodo caldo con carne, uovo e alghe?",
+      "testo_en": "What is the famous Japanese noodle soup served in hot broth with meat, egg, and toppings?",
+      "risposte": [
+        "Tempura",
+        "Ramen",
+        "Pho",
+        "Pad Thai"
+      ],
+      "risposte_en": [
+        "Tempura",
+        "Ramen",
+        "Pho",
+        "Pad Thai"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Giappone",
+      "argomento_en": "Japan",
+      "testo": "Come si chiama la pasta verde molto piccante servita tradizionalmente insieme al sushi?",
+      "testo_en": "What is the spicy green paste traditionally served alongside sushi?",
+      "risposte": [
+        "Matcha",
+        "Wasabi",
+        "Pesto",
+        "Miso"
+      ],
+      "risposte_en": [
+        "Matcha",
+        "Wasabi",
+        "Pesto",
+        "Miso"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Giappone",
+      "argomento_en": "Japan",
+      "testo": "Cos'è il 'tempura' nella cucina giapponese?",
+      "testo_en": "What is 'tempura' in Japanese cuisine?",
+      "risposte": [
+        "Pesce alla griglia",
+        "Verdure e pesce in pastella fritta leggera",
+        "Riso saltato",
+        "Zuppa fredda"
+      ],
+      "risposte_en": [
+        "Grilled fish",
+        "Lightly battered deep-fried seafood and vegetables",
+        "Fried rice",
+        "Cold soup"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Asia",
+      "argomento_en": "Asia",
+      "testo": "Da quale Paese asiatico proviene il piatto di tagliolini di riso saltati 'Pad Thai'?",
+      "testo_en": "Which Asian country is the origin of the stir-fried rice noodle dish 'Pad Thai'?",
+      "risposte": [
+        "Cina",
+        "Thailandia",
+        "Vietnam",
+        "Giappone"
+      ],
+      "risposte_en": [
+        "China",
+        "Thailand",
+        "Vietnam",
+        "Japan"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Asia",
+      "argomento_en": "Asia",
+      "testo": "Come si chiama la famosa zuppa aromatica vietnamita con brodo caldo, tagliolini di riso ed erbe fresche?",
+      "testo_en": "What is the famous aromatic Vietnamese noodle soup with hot broth and fresh herbs called?",
+      "risposte": [
+        "Tom Yum",
+        "Pho",
+        "Ramen",
+        "Laksa"
+      ],
+      "risposte_en": [
+        "Tom Yum",
+        "Pho",
+        "Ramen",
+        "Laksa"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Asia",
+      "argomento_en": "Asia",
+      "testo": "Qual è il nome del tradizionale contorno coreano a base di cavolo fermentato e piccante?",
+      "testo_en": "What is the traditional Korean side dish made of fermented spicy cabbage called?",
+      "risposte": [
+        "Bibimbap",
+        "Kimchi",
+        "Tofu",
+        "Gyoza"
+      ],
+      "risposte_en": [
+        "Bibimbap",
+        "Kimchi",
+        "Tofu",
+        "Gyoza"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Asia",
+      "argomento_en": "Asia",
+      "testo": "Cos'è il pane 'naan' molto diffuso nella cucina indiana?",
+      "testo_en": "What is 'naan' in Indian cuisine?",
+      "risposte": [
+        "Un dolce fritto",
+        "Un pane piatto cotto in forno tandoor",
+        "Un tipo di riso",
+        "Una salsa di yogurt"
+      ],
+      "risposte_en": [
+        "A fried dessert",
+        "A flatbread cooked in a tandoor oven",
+        "A type of rice",
+        "A yogurt sauce"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Asia",
+      "argomento_en": "Asia",
+      "testo": "Cosa sono i 'dim sum' nella tradizione culinaria cinese (cantonese)?",
+      "testo_en": "What are 'dim sum' in Cantonese Chinese cuisine?",
+      "risposte": [
+        "Zuppe fredde",
+        "Piccole porzioni di ravioli e stuzzichini al vapore o fritti",
+        "Biscotti della fortuna",
+        "Tè aromatici"
+      ],
+      "risposte_en": [
+        "Cold soups",
+        "Bite-sized steamed or fried dumplings and dishes",
+        "Fortune cookies",
+        "Herbal teas"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Asia",
+      "argomento_en": "Asia",
+      "testo": "Quale celebre piatto cinese di Pechino è famoso per la pelle croccante servita in sottili crêpe?",
+      "testo_en": "Which famous Beijing dish is known for its crispy skin served with thin pancakes?",
+      "risposte": [
+        "Pollo al limone",
+        "Anatra alla pechinese",
+        "Maiale in agrodolce",
+        "Riso alla cantonese"
+      ],
+      "risposte_en": [
+        "Lemon chicken",
+        "Peking duck",
+        "Sweet and sour pork",
+        "Cantonese fried rice"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Medio Oriente",
+      "argomento_en": "Middle East",
+      "testo": "Qual è il legume principale usato per preparare l'hummus tradizionale?",
+      "testo_en": "Which legume is the main ingredient in traditional hummus?",
+      "risposte": [
+        "Fagioli neri",
+        "Ceci",
+        "Lenticchie",
+        "Piselli"
+      ],
+      "risposte_en": [
+        "Black beans",
+        "Chickpeas",
+        "Lentils",
+        "Peas"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Medio Oriente",
+      "argomento_en": "Middle East",
+      "testo": "Cosa sono i 'falafel' molto diffusi in Medio Oriente?",
+      "testo_en": "What are 'falafel' in Middle Eastern cuisine?",
+      "risposte": [
+        "Spiedini di agnello",
+        "Polpettine fritte di ceci o fave",
+        "Foglie di vite ripiene",
+        "Dolci al pistacchio"
+      ],
+      "risposte_en": [
+        "Lamb skewers",
+        "Deep-fried chickpea or fava bean patties",
+        "Stuffed grape leaves",
+        "Pistachio pastries"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Medio Oriente",
+      "argomento_en": "Middle East",
+      "testo": "Da quale seme si ricava la crema 'tahina' usata nell'hummus?",
+      "testo_en": "Which seed is used to make 'tahini', an essential ingredient in hummus?",
+      "risposte": [
+        "Girasole",
+        "Sesamo",
+        "Zucca",
+        "Lino"
+      ],
+      "risposte_en": [
+        "Sunflower",
+        "Sesame",
+        "Pumpkin",
+        "Flax"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Medio Oriente",
+      "argomento_en": "Middle East",
+      "testo": "Come si chiama il dolce ricco di pasta fillo, noci o pistacchi e miele diffuso tra Turchia e Medio Oriente?",
+      "testo_en": "What is the sweet pastry made of phyllo dough, nuts, and honey/syrup called?",
+      "risposte": [
+        "Cannolo",
+        "Baklava",
+        "Churro",
+        "Scone"
+      ],
+      "risposte_en": [
+        "Cannoli",
+        "Baklava",
+        "Churro",
+        "Scone"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Africa",
+      "argomento_en": "Africa",
+      "testo": "Quale alimento tipico del Nord Africa è fatto di piccoli granelli di semola di grano duro cotti al vapore?",
+      "testo_en": "Which North African staple is made from small steamed granules of durum wheat semolina?",
+      "risposte": [
+        "Quinoa",
+        "Couscous",
+        "Bulgur",
+        "Polenta"
+      ],
+      "risposte_en": [
+        "Quinoa",
+        "Couscous",
+        "Bulgur",
+        "Polenta"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Africa",
+      "argomento_en": "Africa",
+      "testo": "Come si chiama il caratteristico recipiente di terracotta con coperchio conico usato in Marocco per cuocere lo stufato omonimo?",
+      "testo_en": "What is the traditional Moroccan clay pot with a conical lid (and the stew cooked in it) called?",
+      "risposte": [
+        "Wok",
+        "Tajine",
+        "Casseruola",
+        "Pentola a pressione"
+      ],
+      "risposte_en": [
+        "Wok",
+        "Tagine",
+        "Casserole",
+        "Pressure cooker"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Americhe",
+      "argomento_en": "Americas",
+      "testo": "Qual è l'ingrediente principale della tradizionale salsa messicana guacamole?",
+      "testo_en": "What is the main ingredient in traditional Mexican guacamole?",
+      "risposte": [
+        "Pomodoro",
+        "Avocado",
+        "Peperone verde",
+        "Cetriolo"
+      ],
+      "risposte_en": [
+        "Tomato",
+        "Avocado",
+        "Green pepper",
+        "Cucumber"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Americhe",
+      "argomento_en": "Americas",
+      "testo": "In quale Paese sudamericano è nato il 'ceviche', piatto di pesce crudo marinato nel succo di lime?",
+      "testo_en": "Which South American country is famous as the birthplace of 'ceviche', raw fish cured in lime juice?",
+      "risposte": [
+        "Brasile",
+        "Perù",
+        "Argentina",
+        "Cile"
+      ],
+      "risposte_en": [
+        "Brazil",
+        "Peru",
+        "Argentina",
+        "Chile"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Americhe",
+      "argomento_en": "Americas",
+      "testo": "Quale condimento dolce ricavato dalla linfa di un albero è il simbolo della colazione in Canada?",
+      "testo_en": "Which sweet syrup tapped from tree sap is an icon of Canadian breakfast?",
+      "risposte": [
+        "Miele d'acacia",
+        "Sciroppo d'acero",
+        "Melassa",
+        "Caramello"
+      ],
+      "risposte_en": [
+        "Acacia honey",
+        "Maple syrup",
+        "Molasses",
+        "Caramel"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Americhe",
+      "argomento_en": "Americas",
+      "testo": "Da quale ingrediente sono fatti i tipici 'tacos' tradizionali messicani?",
+      "testo_en": "What are traditional Mexican 'tacos' tortillas usually made from?",
+      "risposte": [
+        "Riso",
+        "Mais",
+        "Avena",
+        "Orzo"
+      ],
+      "risposte_en": [
+        "Rice",
+        "Corn (maize)",
+        "Oats",
+        "Barley"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Americhe",
+      "argomento_en": "Americas",
+      "testo": "Come si chiama la tradizionale grigliata di carne tipica dell'Argentina?",
+      "testo_en": "What is the traditional Argentine barbecue gathering and cooking style called?",
+      "risposte": [
+        "Feijoada",
+        "Asado",
+        "Tapas",
+        "Paella"
+      ],
+      "risposte_en": [
+        "Feijoada",
+        "Asado",
+        "Tapas",
+        "Paella"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Americhe",
+      "argomento_en": "Americas",
+      "testo": "Qual è il piatto nazionale del Brasile a base di fagioli neri stufati e vari tagli di carne di maiale?",
+      "testo_en": "What is Brazil's iconic national stew made with black beans and pork?",
+      "risposte": [
+        "Ceviche",
+        "Feijoada",
+        "Churrasco",
+        "Empanada"
+      ],
+      "risposte_en": [
+        "Ceviche",
+        "Feijoada",
+        "Churrasco",
+        "Empanada"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Americhe",
+      "argomento_en": "Americas",
+      "testo": "Come si chiama il tipico street food canadese fatto di patatine fritte, formaggio fresco a grumi e salsa gravy calda?",
+      "testo_en": "What is the classic Canadian comfort food made with fries, cheese curds, and gravy?",
+      "risposte": [
+        "Hot dog",
+        "Poutine",
+        "Nachos",
+        "Clam chowder"
+      ],
+      "risposte_en": [
+        "Hot dog",
+        "Poutine",
+        "Nachos",
+        "Clam chowder"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Oceania",
+      "argomento_en": "Oceania",
+      "testo": "Qual è il nome del celebre dolce a base di meringa, panna e frutta fresca rivendicato sia da Australia sia da Nuova Zelanda?",
+      "testo_en": "What is the meringue-based dessert topped with cream and fruit claimed by both Australia and New Zealand?",
+      "risposte": [
+        "Sacher",
+        "Pavlova",
+        "Cheesecake",
+        "Crêpe"
+      ],
+      "risposte_en": [
+        "Sacher torte",
+        "Pavlova",
+        "Cheesecake",
+        "Crêpe"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cucina nel Mondo",
+      "argomento_en": "World Cuisine",
+      "testo": "Da quali semi tostati si ricava il cioccolato?",
+      "testo_en": "From which roasted beans is chocolate made?",
+      "risposte": [
+        "Caffè",
+        "Cacao",
+        "Vaniglia",
+        "Carruba"
+      ],
+      "risposte_en": [
+        "Coffee",
+        "Cacao (cocoa)",
+        "Vanilla",
+        "Carob"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    }
+  ]
+}

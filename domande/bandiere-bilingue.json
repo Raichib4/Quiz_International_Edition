@@ -1,0 +1,1055 @@
+{
+  "titolo": "Bandiere del Mondo / Flags of the World",
+  "domande": [
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/jp.png",
+      "risposte": [
+        "Corea del Sud",
+        "Giappone",
+        "Cina",
+        "Vietnam"
+      ],
+      "risposte_en": [
+        "South Korea",
+        "Japan",
+        "China",
+        "Vietnam"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/ca.png",
+      "risposte": [
+        "Stati Uniti",
+        "Australia",
+        "Canada",
+        "Nuova Zelanda"
+      ],
+      "risposte_en": [
+        "United States",
+        "Australia",
+        "Canada",
+        "New Zealand"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/br.png",
+      "risposte": [
+        "Argentina",
+        "Portogallo",
+        "Brasile",
+        "Colombia"
+      ],
+      "risposte_en": [
+        "Argentina",
+        "Portugal",
+        "Brazil",
+        "Colombia"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/fr.png",
+      "risposte": [
+        "Paesi Bassi",
+        "Francia",
+        "Belgio",
+        "Lussemburgo"
+      ],
+      "risposte_en": [
+        "Netherlands",
+        "France",
+        "Belgium",
+        "Luxembourg"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/de.png",
+      "risposte": [
+        "Belgio",
+        "Germania",
+        "Austria",
+        "Svizzera"
+      ],
+      "risposte_en": [
+        "Belgium",
+        "Germany",
+        "Austria",
+        "Switzerland"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/es.png",
+      "risposte": [
+        "Portogallo",
+        "Spagna",
+        "Messico",
+        "Colombia"
+      ],
+      "risposte_en": [
+        "Portugal",
+        "Spain",
+        "Mexico",
+        "Colombia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/pt.png",
+      "risposte": [
+        "Brasile",
+        "Spagna",
+        "Portogallo",
+        "Messico"
+      ],
+      "risposte_en": [
+        "Brazil",
+        "Spain",
+        "Portugal",
+        "Mexico"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/se.png",
+      "risposte": [
+        "Norvegia",
+        "Svezia",
+        "Finlandia",
+        "Danimarca"
+      ],
+      "risposte_en": [
+        "Norway",
+        "Sweden",
+        "Finland",
+        "Denmark"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/no.png",
+      "risposte": [
+        "Islanda",
+        "Norvegia",
+        "Svezia",
+        "Danimarca"
+      ],
+      "risposte_en": [
+        "Iceland",
+        "Norway",
+        "Sweden",
+        "Denmark"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/fi.png",
+      "risposte": [
+        "Svezia",
+        "Estonia",
+        "Finlandia",
+        "Grecia"
+      ],
+      "risposte_en": [
+        "Sweden",
+        "Estonia",
+        "Finland",
+        "Greece"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/dk.png",
+      "risposte": [
+        "Svizzera",
+        "Danimarca",
+        "Norvegia",
+        "Austria"
+      ],
+      "risposte_en": [
+        "Switzerland",
+        "Denmark",
+        "Norway",
+        "Austria"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/ch.png",
+      "risposte": [
+        "Danimarca",
+        "Svizzera",
+        "Austria",
+        "Tonga"
+      ],
+      "risposte_en": [
+        "Denmark",
+        "Switzerland",
+        "Austria",
+        "Tonga"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/gr.png",
+      "risposte": [
+        "Cipro",
+        "Grecia",
+        "Finlandia",
+        "Israele"
+      ],
+      "risposte_en": [
+        "Cyprus",
+        "Greece",
+        "Finland",
+        "Israel"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/ie.png",
+      "risposte": [
+        "Italia",
+        "Costa d'Avorio",
+        "Irlanda",
+        "India"
+      ],
+      "risposte_en": [
+        "Italy",
+        "Ivory Coast",
+        "Ireland",
+        "India"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/nl.png",
+      "risposte": [
+        "Francia",
+        "Paesi Bassi",
+        "Russia",
+        "Croazia"
+      ],
+      "risposte_en": [
+        "France",
+        "Netherlands",
+        "Russia",
+        "Croatia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/be.png",
+      "risposte": [
+        "Germania",
+        "Belgio",
+        "Romania",
+        "Spagna"
+      ],
+      "risposte_en": [
+        "Germany",
+        "Belgium",
+        "Romania",
+        "Spain"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/at.png",
+      "risposte": [
+        "Polonia",
+        "Austria",
+        "Svizzera",
+        "Lettonia"
+      ],
+      "risposte_en": [
+        "Poland",
+        "Austria",
+        "Switzerland",
+        "Latvia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/pl.png",
+      "risposte": [
+        "Indonesia",
+        "Monaco",
+        "Polonia",
+        "Repubblica Ceca"
+      ],
+      "risposte_en": [
+        "Indonesia",
+        "Monaco",
+        "Poland",
+        "Czech Republic"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/cz.png",
+      "risposte": [
+        "Slovacchia",
+        "Repubblica Ceca",
+        "Slovenia",
+        "Filippine"
+      ],
+      "risposte_en": [
+        "Slovakia",
+        "Czech Republic",
+        "Slovenia",
+        "Philippines"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/hu.png",
+      "risposte": [
+        "Bulgaria",
+        "Ungheria",
+        "Iran",
+        "Italia"
+      ],
+      "risposte_en": [
+        "Bulgaria",
+        "Hungary",
+        "Iran",
+        "Italy"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/ro.png",
+      "risposte": [
+        "Belgio",
+        "Romania",
+        "Ucraina",
+        "Andorra"
+      ],
+      "risposte_en": [
+        "Belgium",
+        "Romania",
+        "Ukraine",
+        "Andorra"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/ua.png",
+      "risposte": [
+        "Svezia",
+        "Ucraina",
+        "Kazakistan",
+        "Romania"
+      ],
+      "risposte_en": [
+        "Sweden",
+        "Ukraine",
+        "Kazakhstan",
+        "Romania"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/tr.png",
+      "risposte": [
+        "Tunisia",
+        "Turchia",
+        "Marocco",
+        "Pakistan"
+      ],
+      "risposte_en": [
+        "Tunisia",
+        "Turkey",
+        "Morocco",
+        "Pakistan"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/ar.png",
+      "risposte": [
+        "Uruguay",
+        "Argentina",
+        "Honduras",
+        "Guatemala"
+      ],
+      "risposte_en": [
+        "Uruguay",
+        "Argentina",
+        "Honduras",
+        "Guatemala"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/mx.png",
+      "risposte": [
+        "Italia",
+        "Messico",
+        "Ungheria",
+        "Iran"
+      ],
+      "risposte_en": [
+        "Italy",
+        "Mexico",
+        "Hungary",
+        "Iran"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/co.png",
+      "risposte": [
+        "Ecuador",
+        "Colombia",
+        "Venezuela",
+        "Bolivia"
+      ],
+      "risposte_en": [
+        "Ecuador",
+        "Colombia",
+        "Venezuela",
+        "Bolivia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/cl.png",
+      "risposte": [
+        "Cuba",
+        "Cile",
+        "Stati Uniti",
+        "Panama"
+      ],
+      "risposte_en": [
+        "Cuba",
+        "Chile",
+        "United States",
+        "Panama"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/pe.png",
+      "risposte": [
+        "Canada",
+        "Perù",
+        "Austria",
+        "Polonia"
+      ],
+      "risposte_en": [
+        "Canada",
+        "Peru",
+        "Austria",
+        "Poland"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/cu.png",
+      "risposte": [
+        "Porto Rico",
+        "Cuba",
+        "Cile",
+        "Repubblica Dominicana"
+      ],
+      "risposte_en": [
+        "Puerto Rico",
+        "Cuba",
+        "Chile",
+        "Dominican Republic"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/kr.png",
+      "risposte": [
+        "Giappone",
+        "Corea del Sud",
+        "Corea del Nord",
+        "Taiwan"
+      ],
+      "risposte_en": [
+        "Japan",
+        "South Korea",
+        "North Korea",
+        "Taiwan"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/cn.png",
+      "risposte": [
+        "Vietnam",
+        "Cina",
+        "Singapore",
+        "Corea del Nord"
+      ],
+      "risposte_en": [
+        "Vietnam",
+        "China",
+        "Singapore",
+        "North Korea"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/in.png",
+      "risposte": [
+        "Irlanda",
+        "India",
+        "Niger",
+        "Bangladesh"
+      ],
+      "risposte_en": [
+        "Ireland",
+        "India",
+        "Niger",
+        "Bangladesh"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/th.png",
+      "risposte": [
+        "Costa Rica",
+        "Thailandia",
+        "Cambogia",
+        "Laos"
+      ],
+      "risposte_en": [
+        "Costa Rica",
+        "Thailand",
+        "Cambodia",
+        "Laos"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/vn.png",
+      "risposte": [
+        "Cina",
+        "Vietnam",
+        "Marocco",
+        "Albania"
+      ],
+      "risposte_en": [
+        "China",
+        "Vietnam",
+        "Morocco",
+        "Albania"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/ph.png",
+      "risposte": [
+        "Repubblica Ceca",
+        "Filippine",
+        "Thailandia",
+        "Malaysia"
+      ],
+      "risposte_en": [
+        "Czech Republic",
+        "Philippines",
+        "Thailand",
+        "Malaysia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/sg.png",
+      "risposte": [
+        "Indonesia",
+        "Singapore",
+        "Polonia",
+        "Monaco"
+      ],
+      "risposte_en": [
+        "Indonesia",
+        "Singapore",
+        "Poland",
+        "Monaco"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/za.png",
+      "risposte": [
+        "Kenya",
+        "Sudafrica",
+        "Nigeria",
+        "Ghana"
+      ],
+      "risposte_en": [
+        "Kenya",
+        "South Africa",
+        "Nigeria",
+        "Ghana"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/eg.png",
+      "risposte": [
+        "Siria",
+        "Egitto",
+        "Iraq",
+        "Yemen"
+      ],
+      "risposte_en": [
+        "Syria",
+        "Egypt",
+        "Iraq",
+        "Yemen"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/ma.png",
+      "risposte": [
+        "Turchia",
+        "Marocco",
+        "Tunisia",
+        "Vietnam"
+      ],
+      "risposte_en": [
+        "Turkey",
+        "Morocco",
+        "Tunisia",
+        "Vietnam"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/ng.png",
+      "risposte": [
+        "Ghana",
+        "Nigeria",
+        "Senegal",
+        "Camerun"
+      ],
+      "risposte_en": [
+        "Ghana",
+        "Nigeria",
+        "Senegal",
+        "Cameroon"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/ke.png",
+      "risposte": [
+        "Tanzania",
+        "Kenya",
+        "Sudafrica",
+        "Etiopia"
+      ],
+      "risposte_en": [
+        "Tanzania",
+        "Kenya",
+        "South Africa",
+        "Ethiopia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/au.png",
+      "risposte": [
+        "Nuova Zelanda",
+        "Australia",
+        "Regno Unito",
+        "Fiji"
+      ],
+      "risposte_en": [
+        "New Zealand",
+        "Australia",
+        "United Kingdom",
+        "Fiji"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/nz.png",
+      "risposte": [
+        "Australia",
+        "Nuova Zelanda",
+        "Fiji",
+        "Samoa"
+      ],
+      "risposte_en": [
+        "Australia",
+        "New Zealand",
+        "Fiji",
+        "Samoa"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/is.png",
+      "risposte": [
+        "Norvegia",
+        "Islanda",
+        "Finlandia",
+        "Svezia"
+      ],
+      "risposte_en": [
+        "Norway",
+        "Iceland",
+        "Finland",
+        "Sweden"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/hr.png",
+      "risposte": [
+        "Serbia",
+        "Croazia",
+        "Slovenia",
+        "Slovacchia"
+      ],
+      "risposte_en": [
+        "Serbia",
+        "Croatia",
+        "Slovenia",
+        "Slovakia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/al.png",
+      "risposte": [
+        "Montenegro",
+        "Albania",
+        "Turchia",
+        "Macedonia del Nord"
+      ],
+      "risposte_en": [
+        "Montenegro",
+        "Albania",
+        "Turkey",
+        "North Macedonia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/il.png",
+      "risposte": [
+        "Grecia",
+        "Israele",
+        "Finlandia",
+        "Argentina"
+      ],
+      "risposte_en": [
+        "Greece",
+        "Israel",
+        "Finland",
+        "Argentina"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/ae.png",
+      "risposte": [
+        "Arabia Saudita",
+        "Emirati Arabi Uniti",
+        "Giordania",
+        "Kuwait"
+      ],
+      "risposte_en": [
+        "Saudi Arabia",
+        "United Arab Emirates",
+        "Jordan",
+        "Kuwait"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/jm.png",
+      "risposte": [
+        "Bahamas",
+        "Giamaica",
+        "Barbados",
+        "Trinidad e Tobago"
+      ],
+      "risposte_en": [
+        "Bahamas",
+        "Jamaica",
+        "Barbados",
+        "Trinidad and Tobago"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Bandiere",
+      "argomento_en": "Flags",
+      "testo": "Di quale nazione è questa bandiera?",
+      "testo_en": "Which country does this flag belong to?",
+      "immagine": "https://flagcdn.com/w640/uy.png",
+      "risposte": [
+        "Argentina",
+        "Uruguay",
+        "Grecia",
+        "Honduras"
+      ],
+      "risposte_en": [
+        "Argentina",
+        "Uruguay",
+        "Greece",
+        "Honduras"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    }
+  ]
+}

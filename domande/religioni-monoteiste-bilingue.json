@@ -1,0 +1,1005 @@
+{
+  "titolo": "Le 3 Religioni Monoteiste / The 3 Monotheistic Religions",
+  "domande": [
+    {
+      "argomento": "Comuni",
+      "argomento_en": "Shared Roots",
+      "testo": "Come sono collettivamente chiamate Ebraismo, Cristianesimo e Islam per il loro legame con lo stesso patriarca?",
+      "testo_en": "What are Judaism, Christianity, and Islam collectively called because they trace their roots to the same patriarch?",
+      "risposte": [
+        "Religioni vediche",
+        "Religioni abramitiche",
+        "Religioni elleniche",
+        "Religioni orientali"
+      ],
+      "risposte_en": [
+        "Vedic religions",
+        "Abrahamic religions",
+        "Hellenic religions",
+        "Eastern religions"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Comuni",
+      "argomento_en": "Shared Roots",
+      "testo": "Quale città è considerata sacra da tutte e tre le religioni monoteiste (Ebraismo, Cristianesimo e Islam)?",
+      "testo_en": "Which city is considered sacred by all three monotheistic religions (Judaism, Christianity, and Islam)?",
+      "risposte": [
+        "Roma",
+        "Gerusalemme",
+        "La Mecca",
+        "Il Cairo"
+      ],
+      "risposte_en": [
+        "Rome",
+        "Jerusalem",
+        "Mecca",
+        "Cairo"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Comuni",
+      "argomento_en": "Shared Roots",
+      "testo": "Quale profeta è riconosciuto come guida fondamentale in Ebraismo, Cristianesimo e Islam per aver liberato il popolo ebraico dall'Egitto?",
+      "testo_en": "Which prophet is honored in Judaism, Christianity, and Islam for leading the Israelites out of Egypt?",
+      "risposte": [
+        "Noè",
+        "Mosè",
+        "Davide",
+        "Salomone"
+      ],
+      "risposte_en": [
+        "Noah",
+        "Moses",
+        "David",
+        "Solomon"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Comuni",
+      "argomento_en": "Shared Roots",
+      "testo": "Quale delle tre religioni monoteiste è cronologicamente la più antica?",
+      "testo_en": "Which of the three monotheistic religions is chronologically the oldest?",
+      "risposte": [
+        "Cristianesimo",
+        "Ebraismo",
+        "Islam",
+        "Sono nate insieme"
+      ],
+      "risposte_en": [
+        "Christianity",
+        "Judaism",
+        "Islam",
+        "They began together"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Comuni",
+      "argomento_en": "Shared Roots",
+      "testo": "Cosa significa il termine 'monoteismo'?",
+      "testo_en": "What does the term 'monotheism' mean?",
+      "risposte": [
+        "Culto di molti dèi",
+        "Credenza in un solo Dio",
+        "Assenza di divinità",
+        "Culto della natura"
+      ],
+      "risposte_en": [
+        "Worship of many gods",
+        "Belief in a single God",
+        "No belief in gods",
+        "Worship of nature"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Come si chiama il libro sacro principale dell'Ebraismo che raccoglie i primi cinque libri della Bibbia ebraica?",
+      "testo_en": "What is the central sacred text of Judaism consisting of the first five books of the Hebrew Bible?",
+      "risposte": [
+        "Talmud",
+        "Torah",
+        "Corano",
+        "Veda"
+      ],
+      "risposte_en": [
+        "Talmud",
+        "Torah",
+        "Quran",
+        "Vedas"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Come si chiama il luogo di culto e di preghiera degli ebrei?",
+      "testo_en": "What is the Jewish house of worship and prayer called?",
+      "risposte": [
+        "Moschea",
+        "Sinagoga",
+        "Cattedrale",
+        "Tempio buddista"
+      ],
+      "risposte_en": [
+        "Mosque",
+        "Synagogue",
+        "Cathedral",
+        "Pagoda"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Quale giorno della settimana è dedicato al riposo sacro (Shabbat) nell'Ebraismo?",
+      "testo_en": "Which day of the week is observed as the sacred day of rest (Shabbat) in Judaism?",
+      "risposte": [
+        "Venerdì",
+        "Sabato (dal tramonto di venerdì)",
+        "Domenica",
+        "Lunedì"
+      ],
+      "risposte_en": [
+        "Friday",
+        "Saturday (from Friday sunset)",
+        "Sunday",
+        "Monday"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Come si chiama il candelabro a sette bracci, uno dei simboli più antichi dell'Ebraismo?",
+      "testo_en": "What is the seven-branched candelabrum that is one of the oldest symbols of Judaism?",
+      "risposte": [
+        "Stella di Davide",
+        "Menorah",
+        "Mezuzah",
+        "Shofar"
+      ],
+      "risposte_en": [
+        "Star of David",
+        "Menorah",
+        "Mezuzah",
+        "Shofar"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Quale festa ebraica ricorda la liberazione degli ebrei dalla schiavitù in Egitto?",
+      "testo_en": "Which Jewish holiday commemorates the liberation of the Israelites from slavery in Egypt?",
+      "risposte": [
+        "Hanukkah",
+        "Pesach (Pasqua ebraica)",
+        "Rosh Hashanah",
+        "Purim"
+      ],
+      "risposte_en": [
+        "Hanukkah",
+        "Passover (Pesach)",
+        "Rosh Hashanah",
+        "Purim"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Come si chiama il giorno più solenne dell'anno ebraico, dedicato al digiuno e all'espiazione?",
+      "testo_en": "What is the holiest day of the Jewish year, focused on fasting and atonement?",
+      "risposte": [
+        "Sukkot",
+        "Yom Kippur",
+        "Shavuot",
+        "Hanukkah"
+      ],
+      "risposte_en": [
+        "Sukkot",
+        "Yom Kippur",
+        "Shavuot",
+        "Hanukkah"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Qual è la festa ebraica delle luci, che dura otto giorni e usa un candelabro a nove bracci?",
+      "testo_en": "Which eight-day Jewish Festival of Lights uses a nine-branched candelabrum?",
+      "risposte": [
+        "Pesach",
+        "Hanukkah",
+        "Purim",
+        "Yom Kippur"
+      ],
+      "risposte_en": [
+        "Passover",
+        "Hanukkah",
+        "Purim",
+        "Yom Kippur"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Come si chiama la guida religiosa e studiosa della legge ebraica?",
+      "testo_en": "What is the title of a Jewish religious teacher and scholar of Jewish law?",
+      "risposte": [
+        "Imam",
+        "Rabbino",
+        "Vescovo",
+        "Diacono"
+      ],
+      "risposte_en": [
+        "Imam",
+        "Rabbi",
+        "Bishop",
+        "Deacon"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Quale luogo di Gerusalemme, ultimo resto del muro di sostegno del Secondo Tempio, è il più sacro per gli ebrei?",
+      "testo_en": "Which site in Jerusalem, a retaining wall of the Second Temple, is the holiest place of prayer for Jews?",
+      "risposte": [
+        "Cupola della Roccia",
+        "Muro del Pianto (Muro Occidentale)",
+        "Santo Sepolcro",
+        "Monte degli Ulivi"
+      ],
+      "risposte_en": [
+        "Dome of the Rock",
+        "Western Wall",
+        "Church of the Holy Sepulchre",
+        "Mount of Olives"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Come si chiamano le regole alimentari della tradizione ebraica?",
+      "testo_en": "What is the system of Jewish dietary laws called?",
+      "risposte": [
+        "Halal",
+        "Kosher (Kasherut)",
+        "Dharma",
+        "Haram"
+      ],
+      "risposte_en": [
+        "Halal",
+        "Kosher (Kashrut)",
+        "Dharma",
+        "Haram"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Su quale monte Mosè ricevette le Tavole della Legge (i Dieci Comandamenti)?",
+      "testo_en": "On which mountain did Moses receive the Ten Commandments?",
+      "risposte": [
+        "Monte Ararat",
+        "Monte Sinai",
+        "Monte Tabor",
+        "Monte Carmelo"
+      ],
+      "risposte_en": [
+        "Mount Ararat",
+        "Mount Sinai",
+        "Mount Tabor",
+        "Mount Carmel"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Come si chiama la cerimonia che segna il passaggio all'età adulta religiosa per i ragazzi ebrei a 13 anni?",
+      "testo_en": "What is the coming-of-age ceremony for Jewish boys at age 13 called?",
+      "risposte": [
+        "Bat Mitzvah",
+        "Bar Mitzvah",
+        "Brit Milah",
+        "Seder"
+      ],
+      "risposte_en": [
+        "Bat Mitzvah",
+        "Bar Mitzvah",
+        "Brit Milah",
+        "Seder"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Qual è il nome del copricapo rotondo indossato dagli ebrei osservanti durante la preghiera (e spesso ogni giorno)?",
+      "testo_en": "What is the small rounded skullcap traditionally worn by observant Jewish men called?",
+      "risposte": [
+        "Turbante",
+        "Kippah",
+        "Fez",
+        "Mitria"
+      ],
+      "risposte_en": [
+        "Turban",
+        "Kippah (yarmulke)",
+        "Fez",
+        "Mitre"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Come si chiama il Capodanno ebraico?",
+      "testo_en": "What is the Jewish New Year called?",
+      "risposte": [
+        "Yom Kippur",
+        "Rosh Hashanah",
+        "Purim",
+        "Sukkot"
+      ],
+      "risposte_en": [
+        "Yom Kippur",
+        "Rosh Hashanah",
+        "Purim",
+        "Sukkot"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Ebraismo",
+      "argomento_en": "Judaism",
+      "testo": "Qual è la raccolta di commenti rabbinici alla Torah che costituisce un testo centrale dello studio ebraico?",
+      "testo_en": "What is the central collection of rabbinic discussions and commentary on Jewish law called?",
+      "risposte": [
+        "Corano",
+        "Talmud",
+        "Vangelo",
+        "Salmi"
+      ],
+      "risposte_en": [
+        "Quran",
+        "Talmud",
+        "Gospel",
+        "Psalms"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Chi è la figura centrale del Cristianesimo?",
+      "testo_en": "Who is the central figure of Christianity?",
+      "risposte": [
+        "Mosè",
+        "Gesù di Nazareth",
+        "San Pietro",
+        "Giovanni Battista"
+      ],
+      "risposte_en": [
+        "Moses",
+        "Jesus of Nazareth",
+        "Saint Peter",
+        "John the Baptist"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Come si chiamano le due grandi parti della Bibbia cristiana?",
+      "testo_en": "What are the two main sections of the Christian Bible called?",
+      "risposte": [
+        "Torah e Talmud",
+        "Antico e Nuovo Testamento",
+        "Corano e Hadith",
+        "Genesi ed Esodo"
+      ],
+      "risposte_en": [
+        "Torah and Talmud",
+        "Old and New Testaments",
+        "Quran and Hadith",
+        "Genesis and Exodus"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Quanti sono i Vangeli canonici presenti nel Nuovo Testamento?",
+      "testo_en": "How many canonical Gospels are in the New Testament?",
+      "risposte": [
+        "3",
+        "4",
+        "5",
+        "12"
+      ],
+      "risposte_en": [
+        "3",
+        "4",
+        "5",
+        "12"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Quali sono i nomi dei quattro evangelisti canonici?",
+      "testo_en": "Who are the four canonical Gospel writers?",
+      "risposte": [
+        "Pietro, Paolo, Giacomo, Giuda",
+        "Matteo, Marco, Luca, Giovanni",
+        "Abramo, Isacco, Giacobbe, Giuseppe",
+        "Andrea, Filippo, Tommaso, Bartolomeo"
+      ],
+      "risposte_en": [
+        "Peter, Paul, James, Jude",
+        "Matthew, Mark, Luke, John",
+        "Abraham, Isaac, Jacob, Joseph",
+        "Andrew, Philip, Thomas, Bartholomew"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Quale festa cristiana celebra la risurrezione di Gesù dai morti?",
+      "testo_en": "Which Christian holiday celebrates the resurrection of Jesus?",
+      "risposte": [
+        "Natale",
+        "Pasqua",
+        "Epifania",
+        "Pentecoste"
+      ],
+      "risposte_en": [
+        "Christmas",
+        "Easter",
+        "Epiphany",
+        "Pentecost"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Quale festa cristiana celebra la nascita di Gesù il 25 dicembre nella tradizione occidentale?",
+      "testo_en": "Which Christian holiday celebrates the birth of Jesus on December 25 in Western tradition?",
+      "risposte": [
+        "Pasqua",
+        "Natale",
+        "Ascensione",
+        "Pentecoste"
+      ],
+      "risposte_en": [
+        "Easter",
+        "Christmas",
+        "Ascension",
+        "Pentecost"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "In quale città nacque Gesù secondo i Vangeli di Matteo e Luca?",
+      "testo_en": "In which town was Jesus born according to the Gospels of Matthew and Luke?",
+      "risposte": [
+        "Nazareth",
+        "Betlemme",
+        "Gerusalemme",
+        "Cafarnao"
+      ],
+      "risposte_en": [
+        "Nazareth",
+        "Bethlehem",
+        "Jerusalem",
+        "Capernaum"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Qual è il simbolo principale del Cristianesimo?",
+      "testo_en": "What is the primary symbol of Christianity?",
+      "risposte": [
+        "Mezzaluna e stella",
+        "La croce",
+        "La menorah",
+        "Il loto"
+      ],
+      "risposte_en": [
+        "Crescent and star",
+        "The cross",
+        "The menorah",
+        "The lotus"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Quale giorno della settimana è tradizionalmente il giorno di culto e preghiera per la maggior parte dei cristiani?",
+      "testo_en": "Which day of the week is the traditional day of worship for most Christians?",
+      "risposte": [
+        "Venerdì",
+        "Sabato",
+        "Domenica",
+        "Giovedì"
+      ],
+      "risposte_en": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Thursday"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Quanti erano gli apostoli scelti da Gesù?",
+      "testo_en": "How many apostles did Jesus choose?",
+      "risposte": [
+        "7",
+        "10",
+        "12",
+        "15"
+      ],
+      "risposte_en": [
+        "7",
+        "10",
+        "12",
+        "15"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Come si chiama il sacramento cristiano di ingresso nella comunità con l'acqua?",
+      "testo_en": "What is the Christian rite of entry into the community using water called?",
+      "risposte": [
+        "Cresima",
+        "Battesimo",
+        "Eucaristia",
+        "Matrimonio"
+      ],
+      "risposte_en": [
+        "Confirmation",
+        "Baptism",
+        "Eucharist",
+        "Matrimony"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Qual è il periodo di 40 giorni di preparazione alla Pasqua nel calendario cristiano?",
+      "testo_en": "What is the 40-day season of preparation before Easter in the Christian calendar?",
+      "risposte": [
+        "Avvento",
+        "Quaresima",
+        "Pentecoste",
+        "Epifania"
+      ],
+      "risposte_en": [
+        "Advent",
+        "Lent",
+        "Pentecost",
+        "Epiphany"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Quali sono le tre principali grandi tradizioni storiche del Cristianesimo?",
+      "testo_en": "What are the three largest major branches of Christianity?",
+      "risposte": [
+        "Sunnita, sciita, ibadita",
+        "Cattolica, ortodossa, protestante",
+        "Ortodossa, riformata, conservatrice",
+        "Romana, greca, ebraica"
+      ],
+      "risposte_en": [
+        "Sunni, Shia, Ibadi",
+        "Catholic, Orthodox, Protestant",
+        "Orthodox, Reform, Conservative",
+        "Roman, Greek, Hebrew"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Chi fu il monaco tedesco che nel 1517 diede inizio alla Riforma protestante?",
+      "testo_en": "Which German monk sparked the Protestant Reformation in 1517?",
+      "risposte": [
+        "San Francesco",
+        "Martin Lutero",
+        "Tommaso d'Aquino",
+        "Sant'Agostino"
+      ],
+      "risposte_en": [
+        "Francis of Assisi",
+        "Martin Luther",
+        "Thomas Aquinas",
+        "Augustine"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cristianesimo",
+      "argomento_en": "Christianity",
+      "testo": "Come si chiama la celebre preghiera insegnata direttamente da Gesù ai suoi discepoli?",
+      "testo_en": "What is the famous prayer Jesus taught his disciples called?",
+      "risposte": [
+        "Ave Maria",
+        "Padre Nostro",
+        "Gloria",
+        "Salve Regina"
+      ],
+      "risposte_en": [
+        "Hail Mary",
+        "The Lord's Prayer (Our Father)",
+        "Gloria",
+        "Hail Holy Queen"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Come si chiama il libro sacro dell'Islam?",
+      "testo_en": "What is the sacred text of Islam called?",
+      "risposte": [
+        "Torah",
+        "Corano",
+        "Bibbia",
+        "Talmud"
+      ],
+      "risposte_en": [
+        "Torah",
+        "Quran",
+        "Bible",
+        "Talmud"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Chi è considerato nell'Islam l'ultimo profeta, a cui fu rivelato il Corano?",
+      "testo_en": "Who is regarded in Islam as the final prophet to whom the Quran was revealed?",
+      "risposte": [
+        "Abramo",
+        "Maometto (Muhammad)",
+        "Mosè",
+        "Gesù"
+      ],
+      "risposte_en": [
+        "Abraham",
+        "Muhammad",
+        "Moses",
+        "Jesus"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Come si chiama il luogo di culto e di preghiera dei musulmani?",
+      "testo_en": "What is the Muslim house of worship called?",
+      "risposte": [
+        "Sinagoga",
+        "Moschea",
+        "Basilica",
+        "Tempio"
+      ],
+      "risposte_en": [
+        "Synagogue",
+        "Mosque",
+        "Basilica",
+        "Temple"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Quanti sono i 'Pilastri dell'Islam' che definiscono i doveri fondamentali del credente?",
+      "testo_en": "How many 'Pillars of Islam' define the core duties of a Muslim?",
+      "risposte": [
+        "3",
+        "5",
+        "7",
+        "10"
+      ],
+      "risposte_en": [
+        "3",
+        "5",
+        "7",
+        "10"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Qual è il mese sacro islamico dedicato al digiuno dall'alba al tramonto?",
+      "testo_en": "Which sacred month in the Islamic calendar is dedicated to fasting from dawn to sunset?",
+      "risposte": [
+        "Shabbat",
+        "Ramadan",
+        "Quaresima",
+        "Pesach"
+      ],
+      "risposte_en": [
+        "Shabbat",
+        "Ramadan",
+        "Lent",
+        "Passover"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Verso quale città si rivolgono i musulmani durante le preghiere quotidiane?",
+      "testo_en": "Toward which city do Muslims face during daily prayers?",
+      "risposte": [
+        "Gerusalemme",
+        "La Mecca",
+        "Medina",
+        "Istanbul"
+      ],
+      "risposte_en": [
+        "Jerusalem",
+        "Mecca",
+        "Medina",
+        "Istanbul"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Come si chiama il pellegrinaggio alla Mecca che ogni musulmano dovrebbe compiere almeno una volta nella vita, se possibile?",
+      "testo_en": "What is the pilgrimage to Mecca that Muslims are expected to make once in a lifetime if able?",
+      "risposte": [
+        "Salat",
+        "Hajj",
+        "Zakat",
+        "Shahada"
+      ],
+      "risposte_en": [
+        "Salat",
+        "Hajj",
+        "Zakat",
+        "Shahada"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Come si chiama l'edificio cubico al centro della Grande Moschea della Mecca?",
+      "testo_en": "What is the cube-shaped building at the center of the Great Mosque in Mecca called?",
+      "risposte": [
+        "Minareto",
+        "Kaaba",
+        "Cupola della Roccia",
+        "Al-Aqsa"
+      ],
+      "risposte_en": [
+        "Minaret",
+        "Kaaba",
+        "Dome of the Rock",
+        "Al-Aqsa"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Quante volte al giorno pregano tradizionalmente i musulmani osservanti (Salat)?",
+      "testo_en": "How many times a day do observant Muslims traditionally perform daily prayer (Salat)?",
+      "risposte": [
+        "3",
+        "5",
+        "7",
+        "2"
+      ],
+      "risposte_en": [
+        "3",
+        "5",
+        "7",
+        "2"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Quale giorno della settimana è dedicato alla preghiera comunitaria solenne nella moschea?",
+      "testo_en": "Which day of the week is the special day for congregational prayer in a mosque?",
+      "risposte": [
+        "Venerdì",
+        "Sabato",
+        "Domenica",
+        "Giovedì"
+      ],
+      "risposte_en": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Thursday"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Come si chiama l'alta torre di una moschea da cui viene diffuso il richiamo alla preghiera?",
+      "testo_en": "What is the tall tower of a mosque from which the call to prayer is made?",
+      "risposte": [
+        "Campanile",
+        "Minareto",
+        "Obelisco",
+        "Cupola"
+      ],
+      "risposte_en": [
+        "Bell tower",
+        "Minaret",
+        "Obelisk",
+        "Dome"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Qual è il nome della festa islamica che segna la fine del digiuno del Ramadan?",
+      "testo_en": "What is the Islamic festival marking the end of Ramadan called?",
+      "risposte": [
+        "Eid al-Fitr",
+        "Yom Kippur",
+        "Pesach",
+        "Hanukkah"
+      ],
+      "risposte_en": [
+        "Eid al-Fitr",
+        "Yom Kippur",
+        "Passover",
+        "Hanukkah"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Come si chiama la migrazione di Maometto dalla Mecca a Medina nel 622 d.C., che segna l'inizio del calendario islamico?",
+      "testo_en": "What is Muhammad's migration from Mecca to Medina in 622 AD, marking the start of the Islamic calendar, called?",
+      "risposte": [
+        "Hajj",
+        "Egira (Hijra)",
+        "Zakat",
+        "Sunna"
+      ],
+      "risposte_en": [
+        "Hajj",
+        "Hijra",
+        "Zakat",
+        "Sunnah"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Cosa significa la parola araba 'Islam'?",
+      "testo_en": "What does the Arabic word 'Islam' mean?",
+      "risposte": [
+        "Conoscenza",
+        "Sottomissione (alla volontà di Dio)",
+        "Preghiera",
+        "Pellegrinaggio"
+      ],
+      "risposte_en": [
+        "Knowledge",
+        "Submission (to the will of God)",
+        "Prayer",
+        "Pilgrimage"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Islam",
+      "argomento_en": "Islam",
+      "testo": "Quali sono i due principali rami storici dell'Islam?",
+      "testo_en": "What are the two largest historical branches of Islam?",
+      "risposte": [
+        "Cattolici e ortodossi",
+        "Sunniti e sciiti",
+        "Ortodossi e riformati",
+        "Sufi e ibaditi"
+      ],
+      "risposte_en": [
+        "Catholic and Orthodox",
+        "Sunni and Shia",
+        "Orthodox and Reform",
+        "Sufi and Ibadi"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    }
+  ]
+}
