@@ -1,0 +1,505 @@
+{
+  "titolo": "Fast Food del Mondo / Fast Food",
+  "domande": [
+    {
+      "argomento": "Catene Storiche",
+      "argomento_en": "Historic Chains",
+      "testo": "In quale città degli Stati Uniti fu aperto il primissimo ristorante McDonald's nel 1940?",
+      "testo_en": "In which US city was the very first McDonald's restaurant opened in 1940?",
+      "risposte": [
+        "Chicago",
+        "San Bernardino",
+        "New York",
+        "Atlanta"
+      ],
+      "risposte_en": [
+        "Chicago",
+        "San Bernardino",
+        "New York",
+        "Atlanta"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Catene Storiche",
+      "argomento_en": "Historic Chains",
+      "testo": "Quale celebre panino a due piani di McDonald's è composto da due hamburger, salsa speciale, lattuga, formaggio, cetriolini e cipolla?",
+      "testo_en": "Which iconic McDonald's double-decker burger features two patties, special sauce, lettuce, cheese, pickles, and onions?",
+      "risposte": [
+        "Quarter Pounder",
+        "Big Mac",
+        "McChicken",
+        "McRoyal Deluxe"
+      ],
+      "risposte_en": [
+        "Quarter Pounder",
+        "Big Mac",
+        "McChicken",
+        "McRoyal Deluxe"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Catene Storiche",
+      "argomento_en": "Historic Chains",
+      "testo": "Come si chiama il più celebre hamburger grigliato sulla fiamma di Burger King?",
+      "testo_en": "What is the name of Burger King's signature flame-grilled burger?",
+      "risposte": [
+        "Big King",
+        "Whopper",
+        "Double Cheeseburger",
+        "King Chicken"
+      ],
+      "risposte_en": [
+        "Big King",
+        "Whopper",
+        "Double Cheeseburger",
+        "King Chicken"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Catene Storiche",
+      "argomento_en": "Historic Chains",
+      "testo": "Che cosa significa l'acronimo KFC?",
+      "testo_en": "What does the acronym KFC stand for?",
+      "risposte": [
+        "Kentucky Fried Chicken",
+        "Kansas Fresh Chicken",
+        "King's Fried Chicken",
+        "Kentucky Fast Cuisine"
+      ],
+      "risposte_en": [
+        "Kentucky Fried Chicken",
+        "Kansas Fresh Chicken",
+        "King's Fried Chicken",
+        "Kentucky Fast Cuisine"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Catene Storiche",
+      "argomento_en": "Historic Chains",
+      "testo": "Chi è il fondatore di KFC, celebre per il suo ritratto con la barba bianca e il completo bianco?",
+      "testo_en": "Who founded KFC, famous for his white suit and goatee portrait?",
+      "risposte": [
+        "Ray Kroc",
+        "Harland Sanders (Colonnello Sanders)",
+        "Dave Thomas",
+        "Harlan Ford"
+      ],
+      "risposte_en": [
+        "Ray Kroc",
+        "Harland Sanders (Colonel Sanders)",
+        "Dave Thomas",
+        "Harlan Ford"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Catene Storiche",
+      "argomento_en": "Historic Chains",
+      "testo": "Quale catena statunitense è nota per i suoi panini farciti chiamati 'Sub' e per il pane cotto in negozio?",
+      "testo_en": "Which fast-food chain is famous for its made-to-order submarine sandwiches ('subs')?",
+      "risposte": [
+        "Wendy's",
+        "Subway",
+        "Taco Bell",
+        "Chipotle"
+      ],
+      "risposte_en": [
+        "Wendy's",
+        "Subway",
+        "Taco Bell",
+        "Chipotle"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Catene Storiche",
+      "argomento_en": "Historic Chains",
+      "testo": "Quale catena di fast food è specializzata in cucina tex-mex (tacos, burritos, quesadillas)?",
+      "testo_en": "Which fast-food chain specializes in Tex-Mex items like tacos, burritos, and quesadillas?",
+      "risposte": [
+        "Taco Bell",
+        "Popeyes",
+        "Five Guys",
+        "Shake Shack"
+      ],
+      "risposte_en": [
+        "Taco Bell",
+        "Popeyes",
+        "Five Guys",
+        "Shake Shack"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Pizza",
+      "argomento_en": "Pizza",
+      "testo": "Quale catena di pizzerie è famosa per le consegne a domicilio e il logo con una tessera del domino?",
+      "testo_en": "Which pizza chain is famous for delivery and its domino tile logo?",
+      "risposte": [
+        "Pizza Hut",
+        "Domino's Pizza",
+        "Little Caesars",
+        "Papa John's"
+      ],
+      "risposte_en": [
+        "Pizza Hut",
+        "Domino's Pizza",
+        "Little Caesars",
+        "Papa John's"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Storia",
+      "argomento_en": "History",
+      "testo": "Qual è stato uno dei primissimi marchi di fast food di hamburger negli Stati Uniti, fondato a Wichita nel 1921?",
+      "testo_en": "Which chain, founded in Wichita in 1921, is widely considered one of the first US hamburger fast-food chains?",
+      "risposte": [
+        "White Castle",
+        "Burger King",
+        "In-N-Out",
+        "Wendy's"
+      ],
+      "risposte_en": [
+        "White Castle",
+        "Burger King",
+        "In-N-Out",
+        "Wendy's"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fast Food nel Mondo",
+      "argomento_en": "Global Fast Food",
+      "testo": "Quale catena di hamburger nata in California è celebre per il suo 'menu segreto' e il motto 'Animal Style'?",
+      "testo_en": "Which California-based burger chain is famous for its 'not-so-secret menu' and 'Animal Style' burgers?",
+      "risposte": [
+        "Five Guys",
+        "In-N-Out Burger",
+        "Shake Shack",
+        "Carl's Jr."
+      ],
+      "risposte_en": [
+        "Five Guys",
+        "In-N-Out Burger",
+        "Shake Shack",
+        "Carl's Jr."
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fast Food nel Mondo",
+      "argomento_en": "Global Fast Food",
+      "testo": "In quale Paese è nata la celebre catena di fast food Jollibee, famosa per il pollo fritto e gli spaghetti dolci?",
+      "testo_en": "In which country did the fast-food chain Jollibee originate?",
+      "risposte": [
+        "Thailandia",
+        "Filippine",
+        "Corea del Sud",
+        "Malesia"
+      ],
+      "risposte_en": [
+        "Thailand",
+        "Philippines",
+        "South Korea",
+        "Malaysia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fast Food nel Mondo",
+      "argomento_en": "Global Fast Food",
+      "testo": "Quale catena britannica di sandwich e caffè è riconoscibile dal nome e dai suoi prodotti pronti freschi?",
+      "testo_en": "Which UK-based sandwich and coffee chain is known for fresh grab-and-go meals?",
+      "risposte": [
+        "Greggs",
+        "Pret A Manger",
+        "Costa",
+        "Nando's"
+      ],
+      "risposte_en": [
+        "Greggs",
+        "Pret A Manger",
+        "Costa",
+        "Nando's"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fast Food nel Mondo",
+      "argomento_en": "Global Fast Food",
+      "testo": "Da quale Paese proviene il celebre piatto di street food chiamato 'kebab' (döner kebab) diffuso in tutta Europa?",
+      "testo_en": "In which country did the döner kebab originate?",
+      "risposte": [
+        "Grecia",
+        "Turchia",
+        "Libano",
+        "Egitto"
+      ],
+      "risposte_en": [
+        "Greece",
+        "Turkey",
+        "Lebanon",
+        "Egypt"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Fast Food nel Mondo",
+      "argomento_en": "Global Fast Food",
+      "testo": "Quale catena di fast food specializzata in pollo alla griglia marinato al peri-peri è originaria del Sudafrica?",
+      "testo_en": "Which restaurant chain specializing in flame-grilled peri-peri chicken originated in South Africa?",
+      "risposte": [
+        "KFC",
+        "Nando's",
+        "Popeyes",
+        "El Pollo Loco"
+      ],
+      "risposte_en": [
+        "KFC",
+        "Nando's",
+        "Popeyes",
+        "El Pollo Loco"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fast Food nel Mondo",
+      "argomento_en": "Global Fast Food",
+      "testo": "Qual è il nome della celebre catena canadese di caffetterie e ciambelle fondata da un giocatore di hockey?",
+      "testo_en": "What is the famous Canadian coffee and doughnut chain founded by a hockey player?",
+      "risposte": [
+        "Dunkin'",
+        "Tim Hortons",
+        "Starbucks",
+        "Krispy Kreme"
+      ],
+      "risposte_en": [
+        "Dunkin'",
+        "Tim Hortons",
+        "Starbucks",
+        "Krispy Kreme"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Prodotti Iconici",
+      "argomento_en": "Iconic Items",
+      "testo": "Come si chiamano le tipiche crocchette di pollo impanate introdotte da McDonald's nel 1983?",
+      "testo_en": "What are McDonald's signature bite-sized breaded chicken pieces called?",
+      "risposte": [
+        "Chicken Tenders",
+        "Chicken McNuggets",
+        "Hot Wings",
+        "Popcorn Chicken"
+      ],
+      "risposte_en": [
+        "Chicken Tenders",
+        "Chicken McNuggets",
+        "Hot Wings",
+        "Popcorn Chicken"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Prodotti Iconici",
+      "argomento_en": "Iconic Items",
+      "testo": "Quale menu per bambini di McDonald's include sempre un piccolo giocattolo a sorpresa?",
+      "testo_en": "What is McDonald's signature kids' meal that comes with a toy?",
+      "risposte": [
+        "Kids Box",
+        "Happy Meal",
+        "Junior Menu",
+        "Fun Meal"
+      ],
+      "risposte_en": [
+        "Kids Box",
+        "Happy Meal",
+        "Junior Menu",
+        "Fun Meal"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Prodotti Iconici",
+      "argomento_en": "Iconic Items",
+      "testo": "Quale celebre catena americana offre arachidi gratuite in sala mentre si aspetta l'hamburger?",
+      "testo_en": "Which American burger chain is famous for offering complimentary in-shell peanuts to waiting customers?",
+      "risposte": [
+        "Shake Shack",
+        "Five Guys",
+        "Wendy's",
+        "Whataburger"
+      ],
+      "risposte_en": [
+        "Shake Shack",
+        "Five Guys",
+        "Wendy's",
+        "Whataburger"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Prodotti Iconici",
+      "argomento_en": "Iconic Items",
+      "testo": "In quale città degli Stati Uniti si trova il primo storico chiosco di Shake Shack (aperto a Madison Square Park)?",
+      "testo_en": "In which US city did Shake Shack begin as a hot dog cart in Madison Square Park?",
+      "risposte": [
+        "Chicago",
+        "New York",
+        "Los Angeles",
+        "Boston"
+      ],
+      "risposte_en": [
+        "Chicago",
+        "New York",
+        "Los Angeles",
+        "Boston"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Dolci & Colazione",
+      "argomento_en": "Desserts & Breakfast",
+      "testo": "Come si chiama il celebre gelato mescolato con pezzetti di biscotto o cioccolato servito da McDonald's?",
+      "testo_en": "What is McDonald's signature swirled soft-serve ice cream dessert called?",
+      "risposte": [
+        "Frosty",
+        "McFlurry",
+        "Blizzard",
+        "Sundae"
+      ],
+      "risposte_en": [
+        "Frosty",
+        "McFlurry",
+        "Blizzard",
+        "Sundae"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Dolci & Colazione",
+      "argomento_en": "Desserts & Breakfast",
+      "testo": "Quale catena di fast food è celebre per le sue patatine fritte servite con una forma a 'reticolo' o 'ricce' (e gli hamburger quadrati)?",
+      "testo_en": "Which American fast-food chain is famous for its square hamburger patties and the Frosty dessert?",
+      "risposte": [
+        "Burger King",
+        "Wendy's",
+        "Jack in the Box",
+        "Sonic"
+      ],
+      "risposte_en": [
+        "Burger King",
+        "Wendy's",
+        "Jack in the Box",
+        "Sonic"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Dolci & Colazione",
+      "argomento_en": "Desserts & Breakfast",
+      "testo": "Quale catena di ciambelle americana ha cambiato nome nel 2019 togliendo ufficialmente la parola 'Donuts' dal logo?",
+      "testo_en": "Which doughnut chain officially dropped the word 'Donuts' from its branding in 2019?",
+      "risposte": [
+        "Krispy Kreme",
+        "Dunkin'",
+        "Tim Hortons",
+        "Cinnabon"
+      ],
+      "risposte_en": [
+        "Krispy Kreme",
+        "Dunkin'",
+        "Tim Hortons",
+        "Cinnabon"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità",
+      "argomento_en": "Trivia",
+      "testo": "Quale catena di fast food usa tradizionalmente il motto 'Have It Your Way'?",
+      "testo_en": "Which fast-food chain is famous for the slogan 'Have It Your Way'?",
+      "risposte": [
+        "McDonald's",
+        "Burger King",
+        "Subway",
+        "Wendy's"
+      ],
+      "risposte_en": [
+        "McDonald's",
+        "Burger King",
+        "Subway",
+        "Wendy's"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Curiosità",
+      "argomento_en": "Trivia",
+      "testo": "In quale città si trova lo storico chiosco che ha reso famosa la 'Chicago-style hot dog' senza ketchup?",
+      "testo_en": "Which major US city is famous for its iconic hot dog style traditionally topped without ketchup?",
+      "risposte": [
+        "New York",
+        "Chicago",
+        "Detroit",
+        "Miami"
+      ],
+      "risposte_en": [
+        "New York",
+        "Chicago",
+        "Detroit",
+        "Miami"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Curiosità",
+      "argomento_en": "Trivia",
+      "testo": "Quale bevanda gassata viene storicamente servita quasi in esclusiva nei ristoranti McDonald's al posto della Pepsi?",
+      "testo_en": "Which major soda brand is famously served at McDonald's instead of Pepsi?",
+      "risposte": [
+        "Fanta",
+        "Coca-Cola",
+        "Sprite",
+        "Dr Pepper"
+      ],
+      "risposte_en": [
+        "Fanta",
+        "Coca-Cola",
+        "Sprite",
+        "Dr Pepper"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    }
+  ]
+}

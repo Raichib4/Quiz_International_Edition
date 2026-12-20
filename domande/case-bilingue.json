@@ -1,0 +1,505 @@
+{
+  "titolo": "Case del Mondo / Houses Around the World",
+  "domande": [
+    {
+      "argomento": "Architettura Tradizionale",
+      "argomento_en": "Traditional Architecture",
+      "testo": "Come si chiamano le tipiche costruzioni in pietra a secco con tetto a cono presenti in Puglia, soprattutto ad Alberobello?",
+      "testo_en": "What are the traditional dry-stone huts with conical roofs found in Puglia, Italy, called?",
+      "risposte": [
+        "Masserie",
+        "Trulli",
+        "Dammusi",
+        "Nuraghi"
+      ],
+      "risposte_en": [
+        "Masserie",
+        "Trulli",
+        "Dammusi",
+        "Nuraghi"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Architettura Tradizionale",
+      "argomento_en": "Traditional Architecture",
+      "testo": "Quale tipo di abitazione tradizionale in legno, con tetto spiovente e lunghi balconi, è tipica delle Alpi svizzere e austriache?",
+      "testo_en": "What type of traditional wooden house with gently sloping roofs is typical of the Alps?",
+      "risposte": [
+        "Baita / Chalet",
+        "Cottage",
+        "Hacienda",
+        "Riad"
+      ],
+      "risposte_en": [
+        "Chalet",
+        "Cottage",
+        "Hacienda",
+        "Riad"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Architettura Tradizionale",
+      "argomento_en": "Traditional Architecture",
+      "testo": "Come si chiama la tradizionale abitazione a cupola fatta di blocchi di neve pressata costruita dagli Inuit?",
+      "testo_en": "What is the traditional dome-shaped shelter made of blocks of packed snow built by the Inuit called?",
+      "risposte": [
+        "Yurta",
+        "Igloo",
+        "Tepee",
+        "Palafitta"
+      ],
+      "risposte_en": [
+        "Yurt",
+        "Igloo",
+        "Tipi",
+        "Stilt house"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Architettura Tradizionale",
+      "argomento_en": "Traditional Architecture",
+      "testo": "Qual è il nome della tenda circolare portatile in feltro usata tradizionalmente dai nomadi in Mongolia e Asia centrale?",
+      "testo_en": "What is the portable circular felt tent traditionally used by nomads in Mongolia called?",
+      "risposte": [
+        "Igloo",
+        "Yurta",
+        "Wigwam",
+        "Capanna"
+      ],
+      "risposte_en": [
+        "Igloo",
+        "Yurt",
+        "Wigwam",
+        "Hut"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Architettura Tradizionale",
+      "argomento_en": "Traditional Architecture",
+      "testo": "Come si chiamano le tipiche case tradizionali costruite su pali piantati nell'acqua o sul fango?",
+      "testo_en": "What are houses built on piles over water or marshy ground called?",
+      "risposte": [
+        "Palafitte",
+        "Trulli",
+        "Dammusi",
+        "Loft"
+      ],
+      "risposte_en": [
+        "Stilt houses",
+        "Trulli",
+        "Dammusi",
+        "Lofts"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Architettura Tradizionale",
+      "argomento_en": "Traditional Architecture",
+      "testo": "In Marocco, come si chiama la tipica casa o palazzo tradizionale con un giardino o cortile interno circondato da stanze?",
+      "testo_en": "In Morocco, what is a traditional house or palace with an interior garden or courtyard called?",
+      "risposte": [
+        "Kasbah",
+        "Riad",
+        "Hacienda",
+        "Villa"
+      ],
+      "risposte_en": [
+        "Kasbah",
+        "Riad",
+        "Hacienda",
+        "Villa"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Tipologie Urbane",
+      "argomento_en": "Urban Housing",
+      "testo": "Come viene chiamato in genere un grande appartamento ricavato da un ex spazio industriale (come un magazzino o una fabbrica)?",
+      "testo_en": "What is a large open-plan apartment converted from a former industrial building called?",
+      "risposte": [
+        "Mansarda",
+        "Loft",
+        "Attico",
+        "Monolocale"
+      ],
+      "risposte_en": [
+        "Attic apartment",
+        "Loft",
+        "Penthouse",
+        "Studio"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Tipologie Urbane",
+      "argomento_en": "Urban Housing",
+      "testo": "Come si definisce un appartamento di lusso situato all'ultimo piano di un palazzo, spesso dotato di un'ampia terrazza?",
+      "testo_en": "What is a luxury apartment located on the top floor of a building, often with a large terrace, called?",
+      "risposte": [
+        "Seminterrato",
+        "Attico (Penthouse)",
+        "Bilocale",
+        "Sottotetto"
+      ],
+      "risposte_en": [
+        "Basement",
+        "Penthouse",
+        "Two-room flat",
+        "Garret"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Tipologie Urbane",
+      "argomento_en": "Urban Housing",
+      "testo": "Nel gergo immobiliare italiano, quante stanze abitabili (esclusi bagno e disimpegno) ha un 'trilocale'?",
+      "testo_en": "In Italian real estate terms, how many main rooms (excluding bathroom) does a 'trilocale' typically have?",
+      "risposte": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "risposte_en": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Tipologie Urbane",
+      "argomento_en": "Urban Housing",
+      "testo": "Come si chiama in Gran Bretagna una tipica casa a schiera in mattoni rossi molto diffusa in epoca vittoriana?",
+      "testo_en": "In the UK, what is a row of joined houses sharing side walls called?",
+      "risposte": [
+        "Bungalow",
+        "Terraced house",
+        "Ranch",
+        "Chalet"
+      ],
+      "risposte_en": [
+        "Bungalow",
+        "Terraced house",
+        "Ranch",
+        "Chalet"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Parti della Casa",
+      "argomento_en": "Parts of the House",
+      "testo": "Come si chiama lo spazio abitabile ricavato direttamente sotto le falde del tetto di un edificio?",
+      "testo_en": "What is the living space built directly under the sloping roof of a house called?",
+      "risposte": [
+        "Cantina",
+        "Mansarda",
+        "Veranda",
+        "Patio"
+      ],
+      "risposte_en": [
+        "Cellar",
+        "Attic / Mansard",
+        "Veranda",
+        "Patio"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Parti della Casa",
+      "argomento_en": "Parts of the House",
+      "testo": "In architettura, che cos'è una 'loggia' rispetto a un balcone sporgente?",
+      "testo_en": "In architecture, how does a loggia differ from a projecting balcony?",
+      "risposte": [
+        "È coperta e incassata all'interno del perimetro dell'edificio",
+        "È sempre fatta di legno",
+        "Si trova solo al piano terra",
+        "Non ha parapetto"
+      ],
+      "risposte_en": [
+        "It is covered and recessed inside the building's footprint",
+        "It is always made of wood",
+        "It is only on the ground floor",
+        "It has no railing"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Parti della Casa",
+      "argomento_en": "Parts of the House",
+      "testo": "Come si chiama l'apertura circolare o ovale sul tetto o sulla facciata di una casa o di una chiesa per far entrare luce?",
+      "testo_en": "What is a circular or oval window on a roof or facade, often allowing light in, called?",
+      "risposte": [
+        "Oculo (o oblò)",
+        "Camino",
+        "Lesena",
+        "Capriata"
+      ],
+      "risposte_en": [
+        "Oculus",
+        "Chimney",
+        "Pilaster",
+        "Truss"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Case Famose",
+      "argomento_en": "Famous Houses",
+      "testo": "In quale città si trova la Casa Bianca, residenza ufficiale del Presidente degli Stati Uniti?",
+      "testo_en": "In which city is the White House located?",
+      "risposte": [
+        "New York",
+        "Washington, D.C.",
+        "Filadelfia",
+        "Boston"
+      ],
+      "risposte_en": [
+        "New York",
+        "Washington, D.C.",
+        "Philadelphia",
+        "Boston"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Case Famose",
+      "argomento_en": "Famous Houses",
+      "testo": "Quale famosa villa progettata da Frank Lloyd Wright in Pennsylvania è costruita direttamente sopra un torrente?",
+      "testo_en": "Which famous house designed by Frank Lloyd Wright is built directly over a waterfall in Pennsylvania?",
+      "risposte": [
+        "Villa Savoye",
+        "La Casa sulla Cascata (Fallingwater)",
+        "Casa Batlló",
+        "Villa Necchi Campiglio"
+      ],
+      "risposte_en": [
+        "Villa Savoye",
+        "Fallingwater",
+        "Casa Batlló",
+        "Villa Necchi Campiglio"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Case Famose",
+      "argomento_en": "Famous Houses",
+      "testo": "A Barcellona, quale celebre palazzo residenziale dalla facciata ondulata e colorata fu progettato da Antoni Gaudí?",
+      "testo_en": "In Barcelona, which colorful residential building with a wave-like facade was redesigned by Antoni Gaudí?",
+      "risposte": [
+        "Casa Batlló",
+        "Villa Borghese",
+        "Palazzo Ducale",
+        "Casa Malaparte"
+      ],
+      "risposte_en": [
+        "Casa Batlló",
+        "Villa Borghese",
+        "Doge's Palace",
+        "Casa Malaparte"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Case Famose",
+      "argomento_en": "Famous Houses",
+      "testo": "Come si chiama la celebre residenza reale britannica a Londra?",
+      "testo_en": "What is the official London residence of the British monarch?",
+      "risposte": [
+        "Castello di Windsor",
+        "Buckingham Palace",
+        "Kensington Palace",
+        "Tower of London"
+      ],
+      "risposte_en": [
+        "Windsor Castle",
+        "Buckingham Palace",
+        "Kensington Palace",
+        "Tower of London"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Storia dell'Abitare",
+      "argomento_en": "History of Housing",
+      "testo": "Nell'antica Roma, come si chiamava la grande casa unifamiliare delle famiglie patrizie?",
+      "testo_en": "In ancient Rome, what was the single-family house of wealthy patrician families called?",
+      "risposte": [
+        "Insula",
+        "Domus",
+        "Villa",
+        "Thermae"
+      ],
+      "risposte_en": [
+        "Insula",
+        "Domus",
+        "Villa",
+        "Thermae"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Storia dell'Abitare",
+      "argomento_en": "History of Housing",
+      "testo": "Sempre nell'antica Roma, come venivano chiamati i palazzi condominiali a più piani abitati dai cittadini più poveri?",
+      "testo_en": "In ancient Rome, what were the multi-story apartment buildings for lower-class citizens called?",
+      "risposte": [
+        "Domus",
+        "Insulae",
+        "Terme",
+        "Fori"
+      ],
+      "risposte_en": [
+        "Domus",
+        "Insulae",
+        "Thermae",
+        "Forums"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Efficienza Energetica",
+      "argomento_en": "Energy Efficiency",
+      "testo": "In Europa, quale lettera indica generalmente la classe energetica più efficiente per un'abitazione?",
+      "testo_en": "In European energy labels for buildings, which letter generally represents the highest energy efficiency?",
+      "risposte": [
+        "Classe A",
+        "Classe G",
+        "Classe D",
+        "Classe Z"
+      ],
+      "risposte_en": [
+        "Class A",
+        "Class G",
+        "Class D",
+        "Class Z"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Efficienza Energetica",
+      "argomento_en": "Energy Efficiency",
+      "testo": "Come viene chiamata la casa progettata per mantenere una temperatura confortevole con un consumo energetico quasi nullo?",
+      "testo_en": "What is a building standard designed to maintain a comfortable temperature with very low energy use called?",
+      "risposte": [
+        "Casa prefabbricata",
+        "Casa passiva (Passivhaus)",
+        "Casa colonica",
+        "Casa galleggiante"
+      ],
+      "risposte_en": [
+        "Prefab house",
+        "Passive house",
+        "Farmhouse",
+        "Houseboat"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Materiali",
+      "argomento_en": "Materials",
+      "testo": "Quale materiale da costruzione tradizionale è fatto di terra cruda, sabbia e paglia essiccati al sole?",
+      "testo_en": "Which traditional building material is made from earth, sand, water, and straw dried in the sun?",
+      "risposte": [
+        "Cemento armato",
+        "Adobe (mattoni di fango)",
+        "Granito",
+        "Acciaio"
+      ],
+      "risposte_en": [
+        "Reinforced concrete",
+        "Adobe",
+        "Granite",
+        "Steel"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Architettura Tradizionale",
+      "argomento_en": "Traditional Architecture",
+      "testo": "Sull'isola di Pantelleria, come si chiamano le tipiche abitazioni rurali in pietra lavica con tetti bianchi a cupola?",
+      "testo_en": "On the Italian island of Pantelleria, what are the traditional lava-stone houses with white domed roofs called?",
+      "risposte": [
+        "Dammusi",
+        "Trulli",
+        "Sassi",
+        "Stazzi"
+      ],
+      "risposte_en": [
+        "Dammusi",
+        "Trulli",
+        "Sassi",
+        "Stazzi"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Architettura Tradizionale",
+      "argomento_en": "Traditional Architecture",
+      "testo": "In quale città della Basilicata si trovano i celebri 'Sassi', antiche abitazioni scavate nella roccia?",
+      "testo_en": "In which city in southern Italy are the famous 'Sassi' cave dwellings located?",
+      "risposte": [
+        "Potenza",
+        "Matera",
+        "Lecce",
+        "Alberobello"
+      ],
+      "risposte_en": [
+        "Potenza",
+        "Matera",
+        "Lecce",
+        "Alberobello"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Tipologie",
+      "argomento_en": "Housing Types",
+      "testo": "Come si chiama una casa indipendente a un solo piano, spesso con tetto spiovente e portico, molto diffusa in Nord America e Australia?",
+      "testo_en": "What is a single-story detached house, often with a porch and low-pitched roof, commonly called?",
+      "risposte": [
+        "Bungalow",
+        "Grattacielo",
+        "Duplex",
+        "Castello"
+      ],
+      "risposte_en": [
+        "Bungalow",
+        "Skyscraper",
+        "Duplex",
+        "Castle"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    }
+  ]
+}

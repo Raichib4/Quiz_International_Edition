@@ -1,0 +1,505 @@
+{
+  "titolo": "Giochi di Società, da Tavolo ed Elettronici / Board & Video Games",
+  "domande": [
+    {
+      "argomento": "Giochi da Tavolo",
+      "argomento_en": "Board Games",
+      "testo": "Nel celebre gioco da tavolo 'Monopoly', come si chiama la casella in cui si riceve una somma di denaro ogni volta che ci si passa sopra?",
+      "testo_en": "In the board game 'Monopoly', what is the name of the space where players collect money each time they pass it?",
+      "risposte": [
+        "Parcheggio gratuito",
+        "Via! (GO)",
+        "In prigione",
+        "Tassa patrimoniale"
+      ],
+      "risposte_en": [
+        "Free Parking",
+        "GO",
+        "In Jail",
+        "Luxury Tax"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Giochi da Tavolo",
+      "argomento_en": "Board Games",
+      "testo": "Quale gioco da tavolo di strategia e contrattazione ambientato su un'isola esagonale fu creato da Klaus Teuber nel 1995?",
+      "testo_en": "Which strategy and trading board game set on a hexagonal island was created by Klaus Teuber in 1995?",
+      "risposte": [
+        "Carcassonne",
+        "Catan (I coloni di Catan)",
+        "Ticket to Ride",
+        "Risiko!"
+      ],
+      "risposte_en": [
+        "Carcassonne",
+        "Catan (The Settlers of Catan)",
+        "Ticket to Ride",
+        "Risk"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Giochi da Tavolo",
+      "argomento_en": "Board Games",
+      "testo": "In 'Risiko!' (Risk), quante carte territorio o quanti carri armati si usano al massimo per lanciare un attacco in un singolo tiro di dadi?",
+      "testo_en": "In 'Risk', what is the maximum number of dice an attacker can roll at once?",
+      "risposte": [
+        "2 dadi",
+        "3 dadi",
+        "4 dadi",
+        "5 dadi"
+      ],
+      "risposte_en": [
+        "2 dice",
+        "3 dice",
+        "4 dice",
+        "5 dice"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Giochi da Tavolo",
+      "argomento_en": "Board Games",
+      "testo": "Quale gioco da tavolo di investigazione sfida i giocatori a scoprire l'assassino, l'arma e la stanza del delitto?",
+      "testo_en": "Which classic mystery board game challenges players to deduce the killer, weapon, and room?",
+      "risposte": [
+        "Cluedo (Clue)",
+        "Indovina Chi?",
+        "Scotland Yard",
+        "Taboo"
+      ],
+      "risposte_en": [
+        "Clue (Cluedo)",
+        "Guess Who?",
+        "Scotland Yard",
+        "Taboo"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Giochi da Tavolo",
+      "argomento_en": "Board Games",
+      "testo": "Nel gioco 'Ticket to Ride', che cosa collegano i giocatori sulla mappa usando piccoli vagoni colorati?",
+      "testo_en": "In 'Ticket to Ride', what do players connect across the map using colored plastic train cars?",
+      "risposte": [
+        "Porti marittimi",
+        "Città con tratte ferroviarie",
+        "Aeroporti",
+        "Stazioni spaziali"
+      ],
+      "risposte_en": [
+        "Seaports",
+        "Cities with railway routes",
+        "Airports",
+        "Space stations"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Giochi di Società",
+      "argomento_en": "Party Games",
+      "testo": "In 'Trivial Pursuit', quanti spicchi colorati (categorie) bisogna raccogliere nel proprio segnaposto per vincere?",
+      "testo_en": "In 'Trivial Pursuit', how many colored wedges must a player collect to win?",
+      "risposte": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "risposte_en": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Giochi di Società",
+      "argomento_en": "Party Games",
+      "testo": "In 'Taboo', qual è la regola principale quando si descrive la parola da far indovinare alla propria squadra?",
+      "testo_en": "In 'Taboo', what is the main rule when describing the target word to your team?",
+      "risposte": [
+        "Non si può parlare",
+        "Non si possono usare le parole vietate sulla carta",
+        "Bisogna disegnarla",
+        "Bisogna mimarla"
+      ],
+      "risposte_en": [
+        "You cannot speak",
+        "You cannot use the forbidden words on the card",
+        "You must draw it",
+        "You must act it out"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Giochi di Società",
+      "argomento_en": "Party Games",
+      "testo": "Quale celebre gioco di società chiede ai giocatori di far indovinare una parola o frase solo disegnando su un foglio?",
+      "testo_en": "Which classic party game requires players to draw clues so their team can guess a word?",
+      "risposte": [
+        "Pictionary",
+        "Scarabeo",
+        "Jenga",
+        "Dixit"
+      ],
+      "risposte_en": [
+        "Pictionary",
+        "Scrabble",
+        "Jenga",
+        "Dixit"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Giochi di Società",
+      "argomento_en": "Party Games",
+      "testo": "In 'Jenga', quanti blocchi di legno compongono la torre iniziale standard?",
+      "testo_en": "In standard 'Jenga', how many wooden blocks make up the starting tower?",
+      "risposte": [
+        "36",
+        "48",
+        "54",
+        "60"
+      ],
+      "risposte_en": [
+        "36",
+        "48",
+        "54",
+        "60"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Giochi di Società",
+      "argomento_en": "Party Games",
+      "testo": "Quale gioco di carte e immaginazione creato da Jean-Louis Roubira usa carte illustrate oniriche e brevi frasi o indizi?",
+      "testo_en": "Which storytelling card game designed by Jean-Louis Roubira uses dreamlike illustrated cards?",
+      "risposte": [
+        "Dixit",
+        "Nome in Codice",
+        "Bang!",
+        "Uno"
+      ],
+      "risposte_en": [
+        "Dixit",
+        "Codenames",
+        "Bang!",
+        "Uno"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Giochi di Strategia Classici",
+      "argomento_en": "Classic Strategy",
+      "testo": "Negli scacchi, quale pezzo è l'unico che può saltare sopra gli altri pezzi sulla scacchiera?",
+      "testo_en": "In chess, which piece is the only one that can jump over other pieces?",
+      "risposte": [
+        "Alfiere",
+        "Torre",
+        "Cavallo",
+        "Regina"
+      ],
+      "risposte_en": [
+        "Bishop",
+        "Rook",
+        "Knight",
+        "Queen"
+      ],
+      "corretta": 2,
+      "secondi": 15
+    },
+    {
+      "argomento": "Giochi di Strategia Classici",
+      "argomento_en": "Classic Strategy",
+      "testo": "Quante caselle in totale compongono una scacchiera standard (8x8)?",
+      "testo_en": "How many total squares are on a standard chessboard (8x8)?",
+      "risposte": [
+        "48",
+        "56",
+        "64",
+        "72"
+      ],
+      "risposte_en": [
+        "48",
+        "56",
+        "64",
+        "72"
+      ],
+      "corretta": 2,
+      "secondi": 15
+    },
+    {
+      "argomento": "Giochi di Strategia Classici",
+      "argomento_en": "Classic Strategy",
+      "testo": "Quale antichissimo gioco da tavolo strategico originario della Cina si gioca su una griglia di 19x19 linee con pietre bianche e nere?",
+      "testo_en": "Which ancient Chinese strategy board game is played on a 19x19 grid with black and white stones?",
+      "risposte": [
+        "Shogi",
+        "Go",
+        "Mahjong",
+        "Backgammon"
+      ],
+      "risposte_en": [
+        "Shogi",
+        "Go",
+        "Mahjong",
+        "Backgammon"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Giochi di Parole",
+      "argomento_en": "Word Games",
+      "testo": "Nel gioco dello 'Scarabeo' (Scrabble), qual è il punteggio assegnato alla lettera più rara nella versione inglese (Q e Z)?",
+      "testo_en": "In the English version of 'Scrabble', how many points are the letters Q and Z worth?",
+      "risposte": [
+        "5 punti",
+        "8 punti",
+        "10 punti",
+        "12 punti"
+      ],
+      "risposte_en": [
+        "5 points",
+        "8 points",
+        "10 points",
+        "12 points"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Giochi Moderni",
+      "argomento_en": "Modern Board Games",
+      "testo": "Quale famoso gioco cooperativo da tavolo mette i giocatori nei panni di specialisti che cercano di fermare la diffusione di quattro malattie nel mondo?",
+      "testo_en": "Which cooperative board game puts players in the role of specialists trying to stop four global diseases?",
+      "risposte": [
+        "Pandemic",
+        "Carcassonne",
+        "Azul",
+        "7 Wonders"
+      ],
+      "risposte_en": [
+        "Pandemic",
+        "Carcassonne",
+        "Azul",
+        "7 Wonders"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Videogiochi Classici",
+      "argomento_en": "Classic Video Games",
+      "testo": "Quale celebre videogioco arcade del 1980 ha come protagonista un personaggio giallo che mangia pallini in un labirinto fuggendo da quattro fantasmi?",
+      "testo_en": "Which iconic 1980 arcade game features a yellow character eating pellets in a maze while avoiding four ghosts?",
+      "risposte": [
+        "Space Invaders",
+        "Pac-Man",
+        "Donkey Kong",
+        "Frogger"
+      ],
+      "risposte_en": [
+        "Space Invaders",
+        "Pac-Man",
+        "Donkey Kong",
+        "Frogger"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Videogiochi Classici",
+      "argomento_en": "Classic Video Games",
+      "testo": "Chi ha creato 'Tetris' nel 1984 in Unione Sovietica?",
+      "testo_en": "Who created the puzzle video game 'Tetris' in 1984?",
+      "risposte": [
+        "Shigeru Miyamoto",
+        "Alexey Pajitnov",
+        "Hideo Kojima",
+        "Toru Iwatani"
+      ],
+      "risposte_en": [
+        "Shigeru Miyamoto",
+        "Alexey Pajitnov",
+        "Hideo Kojima",
+        "Toru Iwatani"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Videogiochi",
+      "argomento_en": "Video Games",
+      "testo": "Quale videogioco sandbox sviluppato da Mojang è il videogioco più venduto della storia?",
+      "testo_en": "Which sandbox game developed by Mojang is the best-selling video game of all time?",
+      "risposte": [
+        "Tetris",
+        "Minecraft",
+        "Grand Theft Auto V",
+        "Fortnite"
+      ],
+      "risposte_en": [
+        "Tetris",
+        "Minecraft",
+        "Grand Theft Auto V",
+        "Fortnite"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Videogiochi",
+      "argomento_en": "Video Games",
+      "testo": "Come si chiama l'idraulico protagonista di una delle saghe più famose di Nintendo, creato da Shigeru Miyamoto?",
+      "testo_en": "What is the name of Nintendo's iconic Italian plumber mascot created by Shigeru Miyamoto?",
+      "risposte": [
+        "Sonic",
+        "Mario",
+        "Link",
+        "Mega Man"
+      ],
+      "risposte_en": [
+        "Sonic",
+        "Mario",
+        "Link",
+        "Mega Man"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Videogiochi",
+      "argomento_en": "Video Games",
+      "testo": "Nella serie 'The Legend of Zelda', qual è il nome del protagonista giocabile che il giocatore controlla?",
+      "testo_en": "In 'The Legend of Zelda' series, what is the name of the main playable hero?",
+      "risposte": [
+        "Zelda",
+        "Link",
+        "Ganon",
+        "Epona"
+      ],
+      "risposte_en": [
+        "Zelda",
+        "Link",
+        "Ganon",
+        "Epona"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Videogiochi",
+      "argomento_en": "Video Games",
+      "testo": "Quale console ibrida (da casa e portatile) è stata lanciata da Nintendo nel 2017?",
+      "testo_en": "Which hybrid home-and-handheld console was released by Nintendo in 2017?",
+      "risposte": [
+        "Nintendo Wii U",
+        "Nintendo Switch",
+        "Nintendo 3DS",
+        "GameCube"
+      ],
+      "risposte_en": [
+        "Nintendo Wii U",
+        "Nintendo Switch",
+        "Nintendo 3DS",
+        "GameCube"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Videogiochi",
+      "argomento_en": "Video Games",
+      "testo": "Quale serie di videogiochi calcistici creata da EA Sports si chiamava originariamente 'FIFA' prima di cambiare nome nel 2023?",
+      "testo_en": "What is the new name of EA Sports' flagship football video game series after retiring the 'FIFA' name in 2023?",
+      "risposte": [
+        "eFootball",
+        "EA Sports FC",
+        "Pro Evolution Soccer",
+        "Football Manager"
+      ],
+      "risposte_en": [
+        "eFootball",
+        "EA Sports FC",
+        "Pro Evolution Soccer",
+        "Football Manager"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Videogiochi",
+      "argomento_en": "Video Games",
+      "testo": "Quale famoso gioco di simulazione di vita permette ai giocatori di creare personaggi e costruire case controllando i loro bisogni quotidiani?",
+      "testo_en": "Which hit life-simulation game lets players create virtual people, build homes, and manage daily life?",
+      "risposte": [
+        "SimCity",
+        "The Sims",
+        "Animal Crossing",
+        "Stardew Valley"
+      ],
+      "risposte_en": [
+        "SimCity",
+        "The Sims",
+        "Animal Crossing",
+        "Stardew Valley"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Giochi di Ruolo",
+      "argomento_en": "Role-Playing Games",
+      "testo": "In 'Dungeons & Dragons' (D&D), quale dado viene usato principalmente per determinare il successo o il fallimento della maggior parte delle azioni?",
+      "testo_en": "In 'Dungeons & Dragons' (D&D), which die is primarily used to resolve most actions and checks?",
+      "risposte": [
+        "Dado a 6 facce (d6)",
+        "Dado a 10 facce (d10)",
+        "Dado a 20 facce (d20)",
+        "Dado a 100 facce (d100)"
+      ],
+      "risposte_en": [
+        "6-sided die (d6)",
+        "10-sided die (d10)",
+        "20-sided die (d20)",
+        "100-sided die (d100)"
+      ],
+      "corretta": 2,
+      "secondi": 15
+    },
+    {
+      "argomento": "Esports & Online",
+      "argomento_en": "Esports & Online",
+      "testo": "In quale celebre gioco Battle Royale di Epic Games i giocatori atterrano su un'isola e possono anche costruire strutture per difendersi?",
+      "testo_en": "Which Epic Games battle royale game became famous for combining shooting with building structures?",
+      "risposte": [
+        "Call of Duty: Warzone",
+        "Fortnite",
+        "PUBG",
+        "Apex Legends"
+      ],
+      "risposte_en": [
+        "Call of Duty: Warzone",
+        "Fortnite",
+        "PUBG",
+        "Apex Legends"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    }
+  ]
+}

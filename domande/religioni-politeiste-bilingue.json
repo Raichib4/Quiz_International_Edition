@@ -1,0 +1,205 @@
+{
+  "titolo": "Religioni Politeiste / Polytheistic Religions",
+  "domande": [
+    {
+      "argomento": "Induismo",
+      "argomento_en": "Hinduism",
+      "testo": "Come si chiama la triade divina suprema dell'Induismo formata da Brahma, Vishnu e Shiva?",
+      "testo_en": "What is the supreme divine triad in Hinduism formed by Brahma, Vishnu, and Shiva?",
+      "risposte": [
+        "Trimurti",
+        "Nirvana",
+        "Karma",
+        "Samsara"
+      ],
+      "risposte_en": [
+        "Trimurti",
+        "Nirvana",
+        "Karma",
+        "Samsara"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Induismo",
+      "argomento_en": "Hinduism",
+      "testo": "Nell'Induismo, quale divinità dalla testa di elefante è invocata come colui che rimuove gli ostacoli?",
+      "testo_en": "In Hinduism, which elephant-headed deity is revered as the remover of obstacles?",
+      "risposte": [
+        "Hanuman",
+        "Ganesha",
+        "Krishna",
+        "Indra"
+      ],
+      "risposte_en": [
+        "Hanuman",
+        "Ganesha",
+        "Krishna",
+        "Indra"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Religione Egizia",
+      "argomento_en": "Egyptian Religion",
+      "testo": "Nell'antica religione egizia, quale dio con la testa di sciacallo presiedeva all'imbalsamazione e alla pesatura del cuore?",
+      "testo_en": "In ancient Egyptian religion, which jackal-headed god oversaw mummification and the weighing of the heart?",
+      "risposte": [
+        "Horus",
+        "Ra",
+        "Anubi",
+        "Osiride"
+      ],
+      "risposte_en": [
+        "Horus",
+        "Ra",
+        "Anubis",
+        "Osiris"
+      ],
+      "corretta": 2,
+      "secondi": 15
+    },
+    {
+      "argomento": "Religione Egizia",
+      "argomento_en": "Egyptian Religion",
+      "testo": "Quale divinità egizia era il dio del Sole, spesso raffigurato con un disco solare sopra il capo?",
+      "testo_en": "Which ancient Egyptian deity was the god of the Sun, often depicted with a sun disk on his head?",
+      "risposte": [
+        "Seth",
+        "Ra",
+        "Thot",
+        "Ptah"
+      ],
+      "risposte_en": [
+        "Set",
+        "Ra",
+        "Thoth",
+        "Ptah"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Shintoismo",
+      "argomento_en": "Shintoism",
+      "testo": "Come vengono chiamati gli spiriti o le divinità venerate nello Shintoismo giapponese?",
+      "testo_en": "What are the spirits or gods worshipped in Japanese Shintoism called?",
+      "risposte": [
+        "Kami",
+        "Bodhisattva",
+        "Asura",
+        "Deva"
+      ],
+      "risposte_en": [
+        "Kami",
+        "Bodhisattva",
+        "Asura",
+        "Deva"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Shintoismo",
+      "argomento_en": "Shintoism",
+      "testo": "Come si chiama la tradizionale porta d'ingresso che segna il passaggio dal mondo profano a quello sacro nei santuari shintoisti?",
+      "testo_en": "What is the traditional gate marking the entrance to a Shinto shrine called?",
+      "risposte": [
+        "Pagoda",
+        "Torii",
+        "Stupa",
+        "Ziggurat"
+      ],
+      "risposte_en": [
+        "Pagoda",
+        "Torii",
+        "Stupa",
+        "Ziggurat"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Religione Norrena",
+      "argomento_en": "Norse Religion",
+      "testo": "Nella religione norrena, qual è il nome del dio del tuono armato del martello Mjölnir?",
+      "testo_en": "In Norse religion, who is the god of thunder who wields the hammer Mjölnir?",
+      "risposte": [
+        "Odino",
+        "Loki",
+        "Thor",
+        "Freyr"
+      ],
+      "risposte_en": [
+        "Odin",
+        "Loki",
+        "Thor",
+        "Freyr"
+      ],
+      "corretta": 2,
+      "secondi": 15
+    },
+    {
+      "argomento": "Religione Norrena",
+      "argomento_en": "Norse Religion",
+      "testo": "Nella mitologia norrena, come si chiama la grande sala di Odino dove vanno i guerrieri caduti in battaglia?",
+      "testo_en": "In Norse mythology, what is the name of Odin's hall where slain warriors go?",
+      "risposte": [
+        "Asgard",
+        "Midgard",
+        "Valhalla",
+        "Helheim"
+      ],
+      "risposte_en": [
+        "Asgard",
+        "Midgard",
+        "Valhalla",
+        "Helheim"
+      ],
+      "corretta": 2,
+      "secondi": 15
+    },
+    {
+      "argomento": "Religione Greca e Romana",
+      "argomento_en": "Greek & Roman Religion",
+      "testo": "Qual è il nome romano di Poseidone, il dio del mare nella religione greca?",
+      "testo_en": "What is the Roman equivalent of Poseidon, the Greek god of the sea?",
+      "risposte": [
+        "Giove",
+        "Nettuno",
+        "Plutone",
+        "Marte"
+      ],
+      "risposte_en": [
+        "Jupiter",
+        "Neptune",
+        "Pluto",
+        "Mars"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Religioni Mesoamericane",
+      "argomento_en": "Mesoamerican Religions",
+      "testo": "Nella religione azteca, quale divinità era raffigurata come un 'serpente piumato'?",
+      "testo_en": "In Aztec religion, which major deity was represented as a feathered serpent?",
+      "risposte": [
+        "Tezcatlipoca",
+        "Tlaloc",
+        "Quetzalcoatl",
+        "Huitzilopochtli"
+      ],
+      "risposte_en": [
+        "Tezcatlipoca",
+        "Tlaloc",
+        "Quetzalcoatl",
+        "Huitzilopochtli"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "titolo": "Il Corpo Umano / The Human Body",
+  "domande": [
+    {
+      "argomento": "Scheletro",
+      "argomento_en": "Skeleton",
+      "testo": "Quante ossa compongono lo scheletro di un adulto medio?",
+      "testo_en": "How many bones make up the average adult human skeleton?",
+      "risposte": [
+        "186",
+        "206",
+        "226",
+        "256"
+      ],
+      "risposte_en": [
+        "186",
+        "206",
+        "226",
+        "256"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Scheletro",
+      "argomento_en": "Skeleton",
+      "testo": "Qual è l'osso più piccolo del corpo umano, situato nell'orecchio medio?",
+      "testo_en": "What is the smallest bone in the human body, located in the middle ear?",
+      "risposte": [
+        "Martello",
+        "Incudine",
+        "Staffa",
+        "Falange"
+      ],
+      "risposte_en": [
+        "Malleus",
+        "Incus",
+        "Stapes",
+        "Phalanx"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Scheletro",
+      "argomento_en": "Skeleton",
+      "testo": "Quale osso protegge principalmente il cervello formando la scatola cranica insieme ad altri segmenti?",
+      "testo_en": "Which bone is the only movable bone in the human skull (excluding ear ossicles)?",
+      "risposte": [
+        "Mandibola",
+        "Mascella",
+        "Osso frontale",
+        "Zigomo"
+      ],
+      "risposte_en": [
+        "Mandible (jawbone)",
+        "Maxilla",
+        "Frontal bone",
+        "Zygomatic bone"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Sistema Circolatorio",
+      "argomento_en": "Circulatory System",
+      "testo": "Quante camere (cavità) ha il cuore umano?",
+      "testo_en": "How many chambers does the human heart have?",
+      "risposte": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "risposte_en": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "corretta": 2,
+      "secondi": 15
+    },
+    {
+      "argomento": "Sistema Circolatorio",
+      "argomento_en": "Circulatory System",
+      "testo": "Quali cellule del sangue hanno il compito principale di trasportare l'ossigeno dai polmoni ai tessuti?",
+      "testo_en": "Which blood cells are primarily responsible for carrying oxygen from the lungs to tissues?",
+      "risposte": [
+        "Globuli bianchi (leucociti)",
+        "Globuli rossi (eritrociti)",
+        "Piastrine",
+        "Linfociti"
+      ],
+      "risposte_en": [
+        "White blood cells",
+        "Red blood cells",
+        "Platelets",
+        "Lymphocytes"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Sistema Circolatorio",
+      "argomento_en": "Circulatory System",
+      "testo": "Quale gruppo sanguigno è generalmente considerato il 'donatore universale' di globuli rossi?",
+      "testo_en": "Which blood type is generally considered the 'universal donor' for red blood cells?",
+      "risposte": [
+        "AB positivo",
+        "A negativo",
+        "0 negativo (O-)",
+        "B positivo"
+      ],
+      "risposte_en": [
+        "AB positive",
+        "A negative",
+        "O negative",
+        "B positive"
+      ],
+      "corretta": 2,
+      "secondi": 15
+    },
+    {
+      "argomento": "Sistema Circolatorio",
+      "argomento_en": "Circulatory System",
+      "testo": "Quali vasi sanguigni riportano normalmente il sangue dalla periferia del corpo verso il cuore?",
+      "testo_en": "Which blood vessels carry blood back toward the heart?",
+      "risposte": [
+        "Arterie",
+        "Vene",
+        "Arteriole",
+        "Aorta"
+      ],
+      "risposte_en": [
+        "Arteries",
+        "Veins",
+        "Arterioles",
+        "Aorta"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Organi Interni",
+      "argomento_en": "Internal Organs",
+      "testo": "Qual è l'organo interno più grande e pesante del corpo umano?",
+      "testo_en": "What is the largest and heaviest internal organ in the human body?",
+      "risposte": [
+        "Cuore",
+        "Fegato",
+        "Polmone destro",
+        "Rene"
+      ],
+      "risposte_en": [
+        "Heart",
+        "Liver",
+        "Right lung",
+        "Kidney"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Organi Interni",
+      "argomento_en": "Internal Organs",
+      "testo": "Qual è l'organo esterno più esteso e pesante del corpo umano?",
+      "testo_en": "What is the largest external organ of the human body?",
+      "risposte": [
+        "Pelle (cute)",
+        "Cuoio capelluto",
+        "Muscolo quadricipite",
+        "Fegato"
+      ],
+      "risposte_en": [
+        "Skin",
+        "Scalp",
+        "Quadriceps muscle",
+        "Liver"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Organi Interni",
+      "argomento_en": "Internal Organs",
+      "testo": "Quale organo è principalmente responsabile della filtrazione del sangue per produrre l'urina?",
+      "testo_en": "Which paired organs are primarily responsible for filtering waste from the blood to produce urine?",
+      "risposte": [
+        "Polmoni",
+        "Reni",
+        "Milza",
+        "Pancreas"
+      ],
+      "risposte_en": [
+        "Lungs",
+        "Kidneys",
+        "Spleen",
+        "Pancreas"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Organi Interni",
+      "argomento_en": "Internal Organs",
+      "testo": "Quale ghiandola/organo produce sia gli enzimi digestivi sia l'ormone insulina?",
+      "testo_en": "Which organ produces both digestive enzymes and the hormone insulin?",
+      "risposte": [
+        "Fegato",
+        "Pancreas",
+        "Cistifellea",
+        "Tiroide"
+      ],
+      "risposte_en": [
+        "Liver",
+        "Pancreas",
+        "Gallbladder",
+        "Thyroid"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Sistema Respiratorio",
+      "argomento_en": "Respiratory System",
+      "testo": "Quanti lobi ha normalmente il polmone destro rispetto al polmone sinistro?",
+      "testo_en": "How many lobes does the right human lung typically have?",
+      "risposte": [
+        "2 lobi",
+        "3 lobi",
+        "4 lobi",
+        "1 lobo"
+      ],
+      "risposte_en": [
+        "2 lobes",
+        "3 lobes",
+        "4 lobes",
+        "1 lobe"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Sistema Respiratorio",
+      "argomento_en": "Respiratory System",
+      "testo": "Quale muscolo a forma di cupola separa il torace dall'addome ed è il principale motore della respirazione?",
+      "testo_en": "Which dome-shaped muscle separates the chest from the abdomen and drives breathing?",
+      "risposte": [
+        "Deltoide",
+        "Diaframma",
+        "Trapezio",
+        "Pettorale"
+      ],
+      "risposte_en": [
+        "Deltoid",
+        "Diaphragm",
+        "Trapezius",
+        "Pectoral"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Sistema Respiratorio",
+      "argomento_en": "Respiratory System",
+      "testo": "Come si chiamano le minuscole sacche d'aria nei polmoni dove avviene lo scambio tra ossigeno e anidride carbonica?",
+      "testo_en": "What are the tiny air sacs in the lungs where gas exchange occurs called?",
+      "risposte": [
+        "Bronchi",
+        "Alveoli",
+        "Villi",
+        "Nefroni"
+      ],
+      "risposte_en": [
+        "Bronchi",
+        "Alveoli",
+        "Villi",
+        "Nephrons"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Sistema Digerente",
+      "argomento_en": "Digestive System",
+      "testo": "In quale tratto dell'apparato digerente avviene la maggior parte dell'assorbimento delle sostanze nutritive?",
+      "testo_en": "In which part of the digestive system does most nutrient absorption take place?",
+      "risposte": [
+        "Stomaco",
+        "Intestino tenue",
+        "Esofago",
+        "Intestino crasso"
+      ],
+      "risposte_en": [
+        "Stomach",
+        "Small intestine",
+        "Esophagus",
+        "Large intestine"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Sistema Digerente",
+      "argomento_en": "Digestive System",
+      "testo": "Quale acido forte è presente nei succhi gastrici dello stomaco per facilitare la digestione e uccidere i batteri?",
+      "testo_en": "Which strong acid is produced in the stomach to aid digestion?",
+      "risposte": [
+        "Acido solforico",
+        "Acido cloridrico",
+        "Acido citrico",
+        "Acido lattico"
+      ],
+      "risposte_en": [
+        "Sulfuric acid",
+        "Hydrochloric acid",
+        "Citric acid",
+        "Lactic acid"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Sistema Nervoso",
+      "argomento_en": "Nervous System",
+      "testo": "Come si chiama l'unità cellulare fondamentale del sistema nervoso che trasmette gli impulsi elettrici?",
+      "testo_en": "What is the fundamental nerve cell that transmits electrical impulses called?",
+      "risposte": [
+        "Nefrone",
+        "Neurone",
+        "Osteocita",
+        "Eritrocita"
+      ],
+      "risposte_en": [
+        "Nephron",
+        "Neuron",
+        "Osteocyte",
+        "Erythrocyte"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Sistema Nervoso",
+      "argomento_en": "Nervous System",
+      "testo": "Quale parte dell'encefalo coordina principalmente l'equilibrio, la postura e la precisione dei movimenti?",
+      "testo_en": "Which part of the brain primarily coordinates balance, posture, and fine motor control?",
+      "risposte": [
+        "Corteccia visiva",
+        "Cervelletto",
+        "Midollo spinale",
+        "Ipotalamo"
+      ],
+      "risposte_en": [
+        "Visual cortex",
+        "Cerebellum",
+        "Spinal cord",
+        "Hypothalamus"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Sensi",
+      "argomento_en": "Senses",
+      "testo": "Quale parte trasparente dell'occhio regola la quantità di luce in entrata restringendo o dilatando la pupilla?",
+      "testo_en": "Which colored part of the eye controls the size of the pupil and the amount of light entering?",
+      "risposte": [
+        "Retina",
+        "Iride",
+        "Cornea",
+        "Cristallino"
+      ],
+      "risposte_en": [
+        "Retina",
+        "Iris",
+        "Cornea",
+        "Lens"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Sensi",
+      "argomento_en": "Senses",
+      "testo": "Come si chiama la struttura a forma di chiocciola nell'orecchio interno che trasforma le vibrazioni sonore in segnali nervosi?",
+      "testo_en": "What is the spiral-shaped organ in the inner ear that converts sound vibrations into nerve signals called?",
+      "risposte": [
+        "Coclea",
+        "Timpano",
+        "Padiglione",
+        "Staffa"
+      ],
+      "risposte_en": [
+        "Cochlea",
+        "Eardrum",
+        "Pinna",
+        "Stapes"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Muscoli",
+      "argomento_en": "Muscles",
+      "testo": "Qual è il muscolo più potente del corpo umano rispetto alla pressione esercitata (o quale forma i glutei)? Quale muscolo è il più grande per massa?",
+      "testo_en": "Which is the largest muscle by mass in the human body?",
+      "risposte": [
+        "Bicipite brachiale",
+        "Grande gluteo",
+        "Sartorio",
+        "Masseterino"
+      ],
+      "risposte_en": [
+        "Biceps brachii",
+        "Gluteus maximus",
+        "Sartorius",
+        "Masseter"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Muscoli",
+      "argomento_en": "Muscles",
+      "testo": "Come si chiama il robusto tendine che collega i muscoli del polpaccio all'osso del tallone?",
+      "testo_en": "What is the strong tendon connecting the calf muscles to the heel bone called?",
+      "risposte": [
+        "Tendine rotuleo",
+        "Tendine d'Achille",
+        "Legamento crociato",
+        "Tendine bicipitale"
+      ],
+      "risposte_en": [
+        "Patellar tendon",
+        "Achilles tendon",
+        "Cruciate ligament",
+        "Biceps tendon"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Denti",
+      "argomento_en": "Teeth",
+      "testo": "Quanti denti ha normalmente una dentatura permanente adulta completa (inclusi i denti del giudizio)?",
+      "testo_en": "How many teeth are in a complete permanent adult set (including wisdom teeth)?",
+      "risposte": [
+        "28",
+        "30",
+        "32",
+        "36"
+      ],
+      "risposte_en": [
+        "28",
+        "30",
+        "32",
+        "36"
+      ],
+      "corretta": 2,
+      "secondi": 15
+    },
+    {
+      "argomento": "Denti",
+      "argomento_en": "Teeth",
+      "testo": "Qual è la sostanza più dura del corpo umano, che riveste la corona dei denti?",
+      "testo_en": "What is the hardest substance in the human body, covering the outer layer of teeth?",
+      "risposte": [
+        "Dentina",
+        "Smalto dentale",
+        "Osso corticale",
+        "Cartilagine"
+      ],
+      "risposte_en": [
+        "Dentin",
+        "Tooth enamel",
+        "Cortical bone",
+        "Cartilage"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Genetica",
+      "argomento_en": "Genetics",
+      "testo": "Quante coppie di cromosomi si trovano normalmente in una cellula somatica umana?",
+      "testo_en": "How many pairs of chromosomes are typically found in a human somatic cell?",
+      "risposte": [
+        "21 coppie",
+        "22 coppie",
+        "23 coppie",
+        "24 coppie"
+      ],
+      "risposte_en": [
+        "21 pairs",
+        "22 pairs",
+        "23 pairs",
+        "24 pairs"
+      ],
+      "corretta": 2,
+      "secondi": 15
+    }
+  ]
+}
