@@ -1,0 +1,505 @@
+{
+  "titolo": "Animali Domestici / Pets",
+  "domande": [
+    {
+      "argomento": "Cani",
+      "argomento_en": "Dogs",
+      "testo": "Quale razza canina è storicamente conosciuta per essere originaria dell'antico Egitto e spesso associata alle divinità?",
+      "testo_en": "Which dog breed is famous for originating in ancient Egypt and being closely linked to royalty?",
+      "risposte": [
+        "Saluki",
+        "Border Collie",
+        "Beagle",
+        "Dalmatian"
+      ],
+      "risposte_en": [
+        "Saluki",
+        "Border Collie",
+        "Beagle",
+        "Dalmatian"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cani",
+      "argomento_en": "Dogs",
+      "testo": "Quale parte del corpo di un cane ha una trama unica, paragonabile alle impronte digitali umane?",
+      "testo_en": "Which part of a dog's body has a unique pattern comparable to a human fingerprint?",
+      "risposte": [
+        "La coda",
+        "Il tartufo (naso)",
+        "Il palato",
+        "Le orecchie"
+      ],
+      "risposte_en": [
+        "The tail",
+        "The nose print",
+        "The roof of the mouth",
+        "The ears"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Cani",
+      "argomento_en": "Dogs",
+      "testo": "Quale razza di cane è nota per la caratteristica lingua di colore nero-bluastro?",
+      "testo_en": "Which dog breed is famous for its distinctive blue-black tongue?",
+      "risposte": [
+        "Samoyedo",
+        "Chow Chow",
+        "Akita",
+        "Shiba Inu"
+      ],
+      "risposte_en": [
+        "Samoyed",
+        "Chow Chow",
+        "Akita",
+        "Shiba Inu"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Cani",
+      "argomento_en": "Dogs",
+      "testo": "Quale razza è considerata la più piccola al mondo secondo lo standard della FCI?",
+      "testo_en": "Which dog breed is generally recognized as the smallest in the world?",
+      "risposte": [
+        "Chihuahua",
+        "Yorkshire Terrier",
+        "Pomerania",
+        "Bassotto"
+      ],
+      "risposte_en": [
+        "Chihuahua",
+        "Yorkshire Terrier",
+        "Pomeranian",
+        "Dachshund"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Cani",
+      "argomento_en": "Dogs",
+      "testo": "Come si chiama il senso di olfatto molto sviluppato dei cani legato all'organo di Jacobson?",
+      "testo_en": "What is the specialized organ that lets dogs detect pheromones and subtle scents?",
+      "risposte": [
+        "Organo vomeronasale",
+        "Coclea",
+        "Bulbo retinico",
+        "Ghiandola pineale"
+      ],
+      "risposte_en": [
+        "Vomeronasal organ",
+        "Cochlea",
+        "Retinal bulb",
+        "Pineal gland"
+      ],
+      "corretta": 0,
+      "secondi": 25
+    },
+    {
+      "argomento": "Gatti",
+      "argomento_en": "Cats",
+      "testo": "In media, quante dita ha un gatto su ciascuna delle zampe anteriori?",
+      "testo_en": "On average, how many toes does a typical cat have on each front paw?",
+      "risposte": [
+        "4",
+        "5",
+        "6",
+        "3"
+      ],
+      "risposte_en": [
+        "4",
+        "5",
+        "6",
+        "3"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Gatti",
+      "argomento_en": "Cats",
+      "testo": "Quale gusto i gatti non riescono generalmente a percepire a causa della mancanza di specifici recettori?",
+      "testo_en": "Which taste are cats generally unable to detect due to a missing receptor gene?",
+      "risposte": [
+        "Salato",
+        "Dolce",
+        "Amaro",
+        "Acido"
+      ],
+      "risposte_en": [
+        "Salty",
+        "Sweet",
+        "Bitter",
+        "Sour"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Gatti",
+      "argomento_en": "Cats",
+      "testo": "Come si chiamano i peli sensoriali lunghi e rigidi ai lati del muso del gatto?",
+      "testo_en": "What are the long, sensitive sensory hairs on a cat's muzzle called?",
+      "risposte": [
+        "Vibrisse",
+        "Ciglia",
+        "Aculei",
+        "Stami"
+      ],
+      "risposte_en": [
+        "Vibrissae (whiskers)",
+        "Cilia",
+        "Quills",
+        "Stamens"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Gatti",
+      "argomento_en": "Cats",
+      "testo": "Quale razza di gatto è celebre per essere priva di pelo?",
+      "testo_en": "Which cat breed is famous for being largely hairless?",
+      "risposte": [
+        "Ragdoll",
+        "Sphynx",
+        "Siamese",
+        "Certosino"
+      ],
+      "risposte_en": [
+        "Ragdoll",
+        "Sphynx",
+        "Siamese",
+        "Chartreux"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Gatti",
+      "argomento_en": "Cats",
+      "testo": "Quanti anni vive in media un gatto domestico che vive sempre in casa?",
+      "testo_en": "What is the typical average lifespan of an indoor domestic cat?",
+      "risposte": [
+        "5-7 anni",
+        "12-18 anni",
+        "25-30 anni",
+        "8-10 anni"
+      ],
+      "risposte_en": [
+        "5–7 years",
+        "12–18 years",
+        "25–30 years",
+        "8–10 years"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Conigli",
+      "argomento_en": "Rabbits",
+      "testo": "Quale caratteristica anatomica hanno i denti del coniglio?",
+      "testo_en": "What is a notable characteristic of a rabbit's teeth?",
+      "risposte": [
+        "Cadono ogni anno",
+        "Crescono continuamente per tutta la vita",
+        "Sono solo inferiori",
+        "Non hanno smalto"
+      ],
+      "risposte_en": [
+        "They fall out yearly",
+        "They grow continuously throughout life",
+        "They only have bottom teeth",
+        "They have no enamel"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Conigli",
+      "argomento_en": "Rabbits",
+      "testo": "Come si chiama il comportamento di gioia in cui il coniglio salta in aria ruotando il corpo?",
+      "testo_en": "What is the joyful jump-and-twist leap rabbits perform called?",
+      "risposte": [
+        "Binky",
+        "Zoomie",
+        "Pounce",
+        "Flop"
+      ],
+      "risposte_en": [
+        "Binky",
+        "Zoomie",
+        "Pounce",
+        "Flop"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Pesci",
+      "argomento_en": "Fish",
+      "testo": "Qual è il pesce d'acquario più diffuso e storicamente allevato fin dall'antica Cina?",
+      "testo_en": "Which freshwater fish was among the earliest domesticated and kept in ponds in ancient China?",
+      "risposte": [
+        "Pesce rosso (Carassius auratus)",
+        "Pesce pagliaccio",
+        "Guppy",
+        "Neon"
+      ],
+      "risposte_en": [
+        "Goldfish (Carassius auratus)",
+        "Clownfish",
+        "Guppy",
+        "Neon tetra"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Pesci",
+      "argomento_en": "Fish",
+      "testo": "Quale pesce d'acqua dolce è noto anche come 'pesce combattente siamese'?",
+      "testo_en": "Which popular aquarium fish is commonly known as the Siamese fighting fish?",
+      "risposte": [
+        "Betta splendens",
+        "Discus",
+        "Scalare",
+        "Piranha"
+      ],
+      "risposte_en": [
+        "Betta splendens",
+        "Discus",
+        "Angelfish",
+        "Piranha"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Uccelli",
+      "argomento_en": "Birds",
+      "testo": "Quale pappagallo domestico africano è celebre per la sua straordinaria capacità di imitare la voce umana?",
+      "testo_en": "Which African parrot species is renowned for its exceptional ability to mimic human speech?",
+      "risposte": [
+        "Cenerino (African Grey)",
+        "Cocorita",
+        "Calopsitta",
+        "Inseparabile"
+      ],
+      "risposte_en": [
+        "African Grey",
+        "Budgerigar",
+        "Cockatiel",
+        "Lovebird"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Uccelli",
+      "argomento_en": "Birds",
+      "testo": "Da quale Paese proviene la cocorita (ondulato), uno degli uccelli domestici più diffusi al mondo?",
+      "testo_en": "To which country is the budgerigar (parakeet) native?",
+      "risposte": [
+        "Brasile",
+        "Australia",
+        "India",
+        "Sudafrica"
+      ],
+      "risposte_en": [
+        "Brazil",
+        "Australia",
+        "India",
+        "South Africa"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Roditori",
+      "argomento_en": "Rodents",
+      "testo": "Quale vitamina la cavia (porcellino d'India) non è in grado di produrre da sola e deve assumere con la dieta?",
+      "testo_en": "Which vitamin can guinea pigs not synthesize on their own and must get from food?",
+      "risposte": [
+        "Vitamina A",
+        "Vitamina C",
+        "Vitamina D",
+        "Vitamina K"
+      ],
+      "risposte_en": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Roditori",
+      "argomento_en": "Rodents",
+      "testo": "Quale piccolo roditore domestico è celebre per immagazzinare cibo nelle sue grandi tasche guanciali?",
+      "testo_en": "Which small pet rodent is famous for storing food in its expandable cheek pouches?",
+      "risposte": [
+        "Cincillà",
+        "Criceto",
+        "Degu",
+        "Porcellino d'India"
+      ],
+      "risposte_en": [
+        "Chinchilla",
+        "Hamster",
+        "Degu",
+        "Guinea pig"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Rettili",
+      "argomento_en": "Reptiles",
+      "testo": "Quale lucertola esotica molto diffusa come animale domestico è nota per cambiare leggermente colore e muovere gli occhi indipendentemente?",
+      "testo_en": "Which pet reptile is famous for eyes that move independently?",
+      "risposte": [
+        "Iguana",
+        "Camaleonte",
+        "Geco leopardino",
+        "Drago barbuto"
+      ],
+      "risposte_en": [
+        "Iguana",
+        "Chameleon",
+        "Leopard gecko",
+        "Bearded dragon"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Rettili",
+      "argomento_en": "Reptiles",
+      "testo": "Come si chiama il rettile australiano spesso allevato nei terrari che può gonfiare la gola quando si sente minacciato?",
+      "testo_en": "Which Australian pet lizard can puff out its spiky beard when threatened?",
+      "risposte": [
+        "Drago barbuto (Pogona)",
+        "Geco crestato",
+        "Pitone reale",
+        "Testuggine"
+      ],
+      "risposte_en": [
+        "Bearded dragon",
+        "Crested gecko",
+        "Ball python",
+        "Tortoise"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Salute",
+      "argomento_en": "Health & Care",
+      "testo": "Quale alimento di uso comune è tossico per i cani a causa della teobromina?",
+      "testo_en": "Which common human food is toxic to dogs because it contains theobromine?",
+      "risposte": [
+        "Mela senza semi",
+        "Cioccolato",
+        "Carota",
+        "Riso bollito"
+      ],
+      "risposte_en": [
+        "Seedless apple",
+        "Chocolate",
+        "Carrot",
+        "Plain boiled rice"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Salute",
+      "argomento_en": "Health & Care",
+      "testo": "Quale fiore da appartamento o giardino è particolarmente tossico per i gatti anche in piccole quantità?",
+      "testo_en": "Which common flower is notoriously toxic to cats even in small amounts?",
+      "risposte": [
+        "Giglio (Lilium)",
+        "Erba gatta",
+        "Margherita",
+        "Girasole"
+      ],
+      "risposte_en": [
+        "Lily",
+        "Catnip",
+        "Daisy",
+        "Sunflower"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Comportamento",
+      "argomento_en": "Behavior",
+      "testo": "Che cos'è l'etologia?",
+      "testo_en": "What does the science of ethology study?",
+      "risposte": [
+        "La dieta degli animali",
+        "Il comportamento degli animali",
+        "Le ossa degli animali",
+        "I vaccini veterinari"
+      ],
+      "risposte_en": [
+        "Animal diets",
+        "Animal behavior",
+        "Animal skeletons",
+        "Veterinary vaccines"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Cavalli",
+      "argomento_en": "Horses",
+      "testo": "Qual è la particolarità della vista del cavallo legata alla posizione laterale degli occhi?",
+      "testo_en": "Because horses' eyes sit on the sides of their heads, what kind of vision do they mostly have?",
+      "risposte": [
+        "Visione quasi a 360° con piccoli punti ciechi",
+        "Solo visione notturna",
+        "Solo in bianco e nero",
+        "Solo frontale"
+      ],
+      "risposte_en": [
+        "Nearly 360° vision with small blind spots",
+        "Only night vision",
+        "Strictly black-and-white",
+        "Only straight ahead"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità",
+      "argomento_en": "Trivia",
+      "testo": "Quale animale domestico è tradizionalmente noto come 'furetto' e appartiene alla famiglia dei mustelidi?",
+      "testo_en": "To which family of mammals does the domesticated ferret belong?",
+      "risposte": [
+        "Roditori",
+        "Mustelidi",
+        "Felini",
+        "Lagomorfi"
+      ],
+      "risposte_en": [
+        "Rodents",
+        "Mustelids",
+        "Felines",
+        "Lagomorphs"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    }
+  ]
+}
