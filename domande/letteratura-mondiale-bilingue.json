@@ -1,0 +1,1005 @@
+{
+  "titolo": "Letteratura Mondiale (Romanzi e Poesie) / World Literature",
+  "domande": [
+    {
+      "argomento": "Classici Antichi",
+      "argomento_en": "Ancient Classics",
+      "testo": "Chi è considerato l'autore dell'Iliade e dell'Odissea?",
+      "testo_en": "Who is traditionally credited as the author of the Iliad and the Odyssey?",
+      "risposte": [
+        "Virgilio",
+        "Omero",
+        "Sofocle",
+        "Ovidio"
+      ],
+      "risposte_en": [
+        "Virgil",
+        "Homer",
+        "Sophocles",
+        "Ovid"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Classici Antichi",
+      "argomento_en": "Ancient Classics",
+      "testo": "Quale poeta romano scrisse l'Eneide, narrando il viaggio di Enea verso l'Italia?",
+      "testo_en": "Which Roman poet wrote the Aeneid, telling the story of Aeneas's journey to Italy?",
+      "risposte": [
+        "Orazio",
+        "Virgilio",
+        "Ovidio",
+        "Catullo"
+      ],
+      "risposte_en": [
+        "Horace",
+        "Virgil",
+        "Ovid",
+        "Catullus"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Poesia Italiana",
+      "argomento_en": "Italian Poetry",
+      "testo": "Come si chiamano le tre cantiche in cui è divisa la Divina Commedia di Dante Alighieri?",
+      "testo_en": "What are the three parts of Dante Alighieri's Divine Comedy?",
+      "risposte": [
+        "Inferno, Limbo, Paradiso",
+        "Inferno, Purgatorio, Paradiso",
+        "Notte, Alba, Giorno",
+        "Terra, Mare, Cielo"
+      ],
+      "risposte_en": [
+        "Inferno, Limbo, Paradiso",
+        "Inferno, Purgatorio, Paradiso",
+        "Night, Dawn, Day",
+        "Earth, Sea, Sky"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Poesia Italiana",
+      "argomento_en": "Italian Poetry",
+      "testo": "Quale poeta del Trecento dedicò il suo celebre 'Canzoniere' all'amata Laura?",
+      "testo_en": "Which 14th-century Italian poet dedicated his famous 'Canzoniere' to Laura?",
+      "risposte": [
+        "Dante Alighieri",
+        "Francesco Petrarca",
+        "Giovanni Boccaccio",
+        "Ludovico Ariosto"
+      ],
+      "risposte_en": [
+        "Dante Alighieri",
+        "Francesco Petrarch",
+        "Giovanni Boccaccio",
+        "Ludovico Ariosto"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Classici Europei",
+      "argomento_en": "European Classics",
+      "testo": "Quale raccolta di cento novelle scritte da Giovanni Boccaccio è ambientata durante la peste del 1348?",
+      "testo_en": "Which collection of one hundred tales by Giovanni Boccaccio is set during the 1348 plague?",
+      "risposte": [
+        "I racconti di Canterbury",
+        "Decameron",
+        "Le mille e una notte",
+        "Il Principe"
+      ],
+      "risposte_en": [
+        "The Canterbury Tales",
+        "Decameron",
+        "One Thousand and One Nights",
+        "The Prince"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Classici Europei",
+      "argomento_en": "European Classics",
+      "testo": "Chi scrisse 'Don Chisciotte della Mancia', spesso considerato il primo romanzo moderno?",
+      "testo_en": "Who wrote 'Don Quixote', often considered the first modern novel?",
+      "risposte": [
+        "Lope de Vega",
+        "Miguel de Cervantes",
+        "Federico García Lorca",
+        "Gabriel García Márquez"
+      ],
+      "risposte_en": [
+        "Lope de Vega",
+        "Miguel de Cervantes",
+        "Federico García Lorca",
+        "Gabriel García Márquez"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Teatro e Poesia",
+      "argomento_en": "Drama & Poetry",
+      "testo": "In quale tragedia di William Shakespeare compare il celebre monologo 'Essere o non essere'?",
+      "testo_en": "In which William Shakespeare tragedy does the 'To be, or not to be' soliloquy appear?",
+      "risposte": [
+        "Macbeth",
+        "Amleto",
+        "Otello",
+        "Re Lear"
+      ],
+      "risposte_en": [
+        "Macbeth",
+        "Hamlet",
+        "Othello",
+        "King Lear"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Teatro e Poesia",
+      "argomento_en": "Drama & Poetry",
+      "testo": "In quale città italiana è ambientata la storia d'amore di 'Romeo e Giulietta'?",
+      "testo_en": "In which Italian city is 'Romeo and Juliet' set?",
+      "risposte": [
+        "Venezia",
+        "Verona",
+        "Firenze",
+        "Padova"
+      ],
+      "risposte_en": [
+        "Venice",
+        "Verona",
+        "Florence",
+        "Padua"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Inglesi",
+      "argomento_en": "English Novels",
+      "testo": "Quale autrice inglese pubblicò nel 1813 il celebre romanzo 'Orgoglio e pregiudizio'?",
+      "testo_en": "Which English author published the classic novel 'Pride and Prejudice' in 1813?",
+      "risposte": [
+        "Emily Brontë",
+        "Jane Austen",
+        "Mary Shelley",
+        "Virginia Woolf"
+      ],
+      "risposte_en": [
+        "Emily Brontë",
+        "Jane Austen",
+        "Mary Shelley",
+        "Virginia Woolf"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Inglesi",
+      "argomento_en": "English Novels",
+      "testo": "Chi scrisse il romanzo gotico 'Frankenstein; o il moderno Prometeo' nel 1818?",
+      "testo_en": "Who wrote the Gothic novel 'Frankenstein; or, The Modern Prometheus' in 1818?",
+      "risposte": [
+        "Bram Stoker",
+        "Mary Shelley",
+        "Edgar Allan Poe",
+        "Robert Louis Stevenson"
+      ],
+      "risposte_en": [
+        "Bram Stoker",
+        "Mary Shelley",
+        "Edgar Allan Poe",
+        "Robert Louis Stevenson"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Italiani",
+      "argomento_en": "Italian Novels",
+      "testo": "Chi sono i due giovani protagonisti de 'I promessi sposi' di Alessandro Manzoni?",
+      "testo_en": "Who are the two young engaged protagonists of Alessandro Manzoni's 'The Betrothed'?",
+      "risposte": [
+        "Lorenzo e Agnese",
+        "Renzo e Lucia",
+        "Paolo e Francesca",
+        "Orlando e Angelica"
+      ],
+      "risposte_en": [
+        "Lorenzo and Agnese",
+        "Renzo and Lucia",
+        "Paolo and Francesca",
+        "Orlando and Angelica"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Poesia Italiana",
+      "argomento_en": "Italian Poetry",
+      "testo": "Quale poeta italiano dell'Ottocento scrisse la celebre lirica 'L'infinito' ('Sempre caro mi fu quest'ermo colle')?",
+      "testo_en": "Which 19th-century Italian poet wrote the famous poem 'L'infinito'?",
+      "risposte": [
+        "Ugo Foscolo",
+        "Giacomo Leopardi",
+        "Giosuè Carducci",
+        "Giovanni Pascoli"
+      ],
+      "risposte_en": [
+        "Ugo Foscolo",
+        "Giacomo Leopardi",
+        "Giosuè Carducci",
+        "Giovanni Pascoli"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Francesi",
+      "argomento_en": "French Novels",
+      "testo": "Quale scrittore francese è l'autore de 'I miserabili' e di 'Notre-Dame de Paris'?",
+      "testo_en": "Which French writer authored 'Les Misérables' and 'The Hunchback of Notre-Dame'?",
+      "risposte": [
+        "Alexandre Dumas",
+        "Victor Hugo",
+        "Émile Zola",
+        "Honoré de Balzac"
+      ],
+      "risposte_en": [
+        "Alexandre Dumas",
+        "Victor Hugo",
+        "Émile Zola",
+        "Honoré de Balzac"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Francesi",
+      "argomento_en": "French Novels",
+      "testo": "Come si chiama il protagonista de 'Il conte di Montecristo' di Alexandre Dumas?",
+      "testo_en": "What is the name of the protagonist of 'The Count of Monte Cristo' by Alexandre Dumas?",
+      "risposte": [
+        "Jean Valjean",
+        "Edmond Dantès",
+        "D'Artagnan",
+        "Julien Sorel"
+      ],
+      "risposte_en": [
+        "Jean Valjean",
+        "Edmond Dantès",
+        "D'Artagnan",
+        "Julien Sorel"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Francesi",
+      "argomento_en": "French Novels",
+      "testo": "Chi scrisse il celebre romanzo 'Madame Bovary', capolavoro del realismo francese?",
+      "testo_en": "Who wrote 'Madame Bovary', a masterpiece of French realism?",
+      "risposte": [
+        "Stendhal",
+        "Gustave Flaubert",
+        "Marcel Proust",
+        "Albert Camus"
+      ],
+      "risposte_en": [
+        "Stendhal",
+        "Gustave Flaubert",
+        "Marcel Proust",
+        "Albert Camus"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Poesia Europea",
+      "argomento_en": "European Poetry",
+      "testo": "Quale poeta francese pubblicò nel 1857 la celebre e scandalosa raccolta 'I fiori del male'?",
+      "testo_en": "Which French poet published the famous collection 'Les Fleurs du mal' in 1857?",
+      "risposte": [
+        "Arthur Rimbaud",
+        "Charles Baudelaire",
+        "Paul Verlaine",
+        "Stéphane Mallarmé"
+      ],
+      "risposte_en": [
+        "Arthur Rimbaud",
+        "Charles Baudelaire",
+        "Paul Verlaine",
+        "Stéphane Mallarmé"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Russi",
+      "argomento_en": "Russian Novels",
+      "testo": "Chi scrisse 'Delitto e castigo', romanzo incentrato sul tormento morale di Raskol'nikov?",
+      "testo_en": "Who wrote 'Crime and Punishment', centered on the moral torment of Raskolnikov?",
+      "risposte": [
+        "Lev Tolstoj",
+        "Fëdor Dostoevskij",
+        "Anton Čechov",
+        "Nikolaj Gogol'"
+      ],
+      "risposte_en": [
+        "Leo Tolstoy",
+        "Fyodor Dostoevsky",
+        "Anton Chekhov",
+        "Nikolai Gogol"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Russi",
+      "argomento_en": "Russian Novels",
+      "testo": "Quale grande scrittore russo è l'autore di 'Guerra e pace' e di 'Anna Karenina'?",
+      "testo_en": "Which Russian author wrote 'War and Peace' and 'Anna Karenina'?",
+      "risposte": [
+        "Fëdor Dostoevskij",
+        "Lev Tolstoj",
+        "Michail Bulgakov",
+        "Boris Pasternak"
+      ],
+      "risposte_en": [
+        "Fyodor Dostoevsky",
+        "Leo Tolstoy",
+        "Mikhail Bulgakov",
+        "Boris Pasternak"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Russi",
+      "argomento_en": "Russian Novels",
+      "testo": "In quale romanzo russo di Michail Bulgakov il diavolo visita la Mosca degli anni '30?",
+      "testo_en": "In which Russian novel by Mikhail Bulgakov does the devil visit 1930s Moscow?",
+      "risposte": [
+        "Il dottor Živago",
+        "Il maestro e Margherita",
+        "I fratelli Karamazov",
+        "Le anime morte"
+      ],
+      "risposte_en": [
+        "Doctor Zhivago",
+        "The Master and Margarita",
+        "The Brothers Karamazov",
+        "Dead Souls"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Inglesi",
+      "argomento_en": "English Novels",
+      "testo": "Chi scrisse 'Oliver Twist', 'David Copperfield' e 'Canto di Natale'?",
+      "testo_en": "Who wrote 'Oliver Twist', 'David Copperfield', and 'A Christmas Carol'?",
+      "risposte": [
+        "Oscar Wilde",
+        "Charles Dickens",
+        "Thomas Hardy",
+        "George Eliot"
+      ],
+      "risposte_en": [
+        "Oscar Wilde",
+        "Charles Dickens",
+        "Thomas Hardy",
+        "George Eliot"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Inglesi",
+      "argomento_en": "English Novels",
+      "testo": "In quale romanzo di Oscar Wilde il ritratto del protagonista invecchia e si corrompe al posto suo?",
+      "testo_en": "In which Oscar Wilde novel does a portrait age and decay instead of its subject?",
+      "risposte": [
+        "Il fantasma di Canterville",
+        "Il ritratto di Dorian Gray",
+        "L'importanza di chiamarsi Ernesto",
+        "Dracula"
+      ],
+      "risposte_en": [
+        "The Canterville Ghost",
+        "The Picture of Dorian Gray",
+        "The Importance of Being Earnest",
+        "Dracula"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Inglesi",
+      "argomento_en": "English Novels",
+      "testo": "Quale autrice scrisse 'Cime tempestose', unico suo romanzo pubblicato nel 1847?",
+      "testo_en": "Which English author wrote 'Wuthering Heights', published in 1847?",
+      "risposte": [
+        "Charlotte Brontë",
+        "Emily Brontë",
+        "Jane Austen",
+        "George Sand"
+      ],
+      "risposte_en": [
+        "Charlotte Brontë",
+        "Emily Brontë",
+        "Jane Austen",
+        "George Sand"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Americani",
+      "argomento_en": "American Novels",
+      "testo": "Chi è l'autore di 'Moby Dick', che racconta la caccia ossessiva del capitano Achab alla balena bianca?",
+      "testo_en": "Who wrote 'Moby-Dick', about Captain Ahab's obsession with the white whale?",
+      "risposte": [
+        "Mark Twain",
+        "Herman Melville",
+        "Nathaniel Hawthorne",
+        "Jack London"
+      ],
+      "risposte_en": [
+        "Mark Twain",
+        "Herman Melville",
+        "Nathaniel Hawthorne",
+        "Jack London"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Poesia Americana",
+      "argomento_en": "American Poetry",
+      "testo": "Quale scrittore e poeta statunitense scrisse la celebre poesia 'Il corvo' (The Raven)?",
+      "testo_en": "Which American writer and poet wrote the famous poem 'The Raven'?",
+      "risposte": [
+        "Walt Whitman",
+        "Edgar Allan Poe",
+        "Emily Dickinson",
+        "Robert Frost"
+      ],
+      "risposte_en": [
+        "Walt Whitman",
+        "Edgar Allan Poe",
+        "Emily Dickinson",
+        "Robert Frost"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Poesia Americana",
+      "argomento_en": "American Poetry",
+      "testo": "Quale poeta americano è autore della raccolta 'Foglie d'erba' (Leaves of Grass)?",
+      "testo_en": "Which American poet authored the landmark collection 'Leaves of Grass'?",
+      "risposte": [
+        "Walt Whitman",
+        "T. S. Eliot",
+        "Ezra Pound",
+        "Langston Hughes"
+      ],
+      "risposte_en": [
+        "Walt Whitman",
+        "T. S. Eliot",
+        "Ezra Pound",
+        "Langston Hughes"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Americani",
+      "argomento_en": "American Novels",
+      "testo": "Chi scrisse 'Il grande Gatsby', simbolo degli 'anni ruggenti' americani?",
+      "testo_en": "Who wrote 'The Great Gatsby', capturing the Jazz Age in America?",
+      "risposte": [
+        "Ernest Hemingway",
+        "F. Scott Fitzgerald",
+        "John Steinbeck",
+        "William Faulkner"
+      ],
+      "risposte_en": [
+        "Ernest Hemingway",
+        "F. Scott Fitzgerald",
+        "John Steinbeck",
+        "William Faulkner"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Americani",
+      "argomento_en": "American Novels",
+      "testo": "Quale romanzo di Ernest Hemingway racconta la sfida solitaria di un vecchio pescatore cubano con un enorme marlin?",
+      "testo_en": "Which Ernest Hemingway novella follows an aging Cuban fisherman's struggle with a giant marlin?",
+      "risposte": [
+        "Per chi suona la campana",
+        "Il vecchio e il mare",
+        "Addio alle armi",
+        "Fiesta"
+      ],
+      "risposte_en": [
+        "For Whom the Bell Tolls",
+        "The Old Man and the Sea",
+        "A Farewell to Arms",
+        "The Sun Also Rises"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Americani",
+      "argomento_en": "American Novels",
+      "testo": "Chi è l'autore di 'Il buio oltre la siepe' (To Kill a Mockingbird)?",
+      "testo_en": "Who wrote 'To Kill a Mockingbird'?",
+      "risposte": [
+        "Harper Lee",
+        "Toni Morrison",
+        "Truman Capote",
+        "J. D. Salinger"
+      ],
+      "risposte_en": [
+        "Harper Lee",
+        "Toni Morrison",
+        "Truman Capote",
+        "J. D. Salinger"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Americani",
+      "argomento_en": "American Novels",
+      "testo": "Come si chiama il giovane protagonista ribelle de 'Il giovane Holden' di J. D. Salinger?",
+      "testo_en": "What is the name of the teenage protagonist in J. D. Salinger's 'The Catcher in the Rye'?",
+      "risposte": [
+        "Huckleberry Finn",
+        "Holden Caulfield",
+        "Jay Gatsby",
+        "Atticus Finch"
+      ],
+      "risposte_en": [
+        "Huckleberry Finn",
+        "Holden Caulfield",
+        "Jay Gatsby",
+        "Atticus Finch"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Novecento Europeo",
+      "argomento_en": "20th-Century Europe",
+      "testo": "In quale racconto di Franz Kafka il protagonista Gregor Samsa si sveglia trasformato in un enorme insetto?",
+      "testo_en": "In which Franz Kafka novella does Gregor Samsa wake up transformed into a giant insect?",
+      "risposte": [
+        "Il processo",
+        "La metamorfosi",
+        "Il castello",
+        "La colonia penale"
+      ],
+      "risposte_en": [
+        "The Trial",
+        "The Metamorphosis",
+        "The Castle",
+        "In the Penal Colony"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Novecento Europeo",
+      "argomento_en": "20th-Century Europe",
+      "testo": "Quale scrittore irlandese pubblicò nel 1922 il monumentale romanzo 'Ulisse', ambientato a Dublino in un solo giorno?",
+      "testo_en": "Which Irish writer published 'Ulysses' in 1922, set in Dublin over a single day?",
+      "risposte": [
+        "Samuel Beckett",
+        "James Joyce",
+        "W. B. Yeats",
+        "George Bernard Shaw"
+      ],
+      "risposte_en": [
+        "Samuel Beckett",
+        "James Joyce",
+        "W. B. Yeats",
+        "George Bernard Shaw"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Novecento Europeo",
+      "argomento_en": "20th-Century Europe",
+      "testo": "Chi scrisse i romanzi distopici '1984' e 'La fattoria degli animali'?",
+      "testo_en": "Who wrote the dystopian novels '1984' and 'Animal Farm'?",
+      "risposte": [
+        "Aldous Huxley",
+        "George Orwell",
+        "Ray Bradbury",
+        "H. G. Wells"
+      ],
+      "risposte_en": [
+        "Aldous Huxley",
+        "George Orwell",
+        "Ray Bradbury",
+        "H. G. Wells"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Novecento Europeo",
+      "argomento_en": "20th-Century Europe",
+      "testo": "Quale scrittore inglese scrisse nel 1932 il romanzo distopico 'Il mondo nuovo' (Brave New World)?",
+      "testo_en": "Which English author wrote the 1932 dystopian novel 'Brave New World'?",
+      "risposte": [
+        "George Orwell",
+        "Aldous Huxley",
+        "Anthony Burgess",
+        "William Golding"
+      ],
+      "risposte_en": [
+        "George Orwell",
+        "Aldous Huxley",
+        "Anthony Burgess",
+        "William Golding"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Novecento Europeo",
+      "argomento_en": "20th-Century Europe",
+      "testo": "Chi è l'autore francese de 'Il piccolo principe'?",
+      "testo_en": "Who wrote the beloved French novella 'The Little Prince'?",
+      "risposte": [
+        "Jules Verne",
+        "Antoine de Saint-Exupéry",
+        "Albert Camus",
+        "Marcel Proust"
+      ],
+      "risposte_en": [
+        "Jules Verne",
+        "Antoine de Saint-Exupéry",
+        "Albert Camus",
+        "Marcel Proust"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Novecento Europeo",
+      "argomento_en": "20th-Century Europe",
+      "testo": "Quale celebre opera in sette volumi di Marcel Proust inizia con il ricordo legato a una madeleine?",
+      "testo_en": "Which seven-volume novel by Marcel Proust famously includes a memory triggered by a madeleine?",
+      "risposte": [
+        "Lo straniero",
+        "Alla ricerca del tempo perduto",
+        "La peste",
+        "La nausea"
+      ],
+      "risposte_en": [
+        "The Stranger",
+        "In Search of Lost Time",
+        "The Plague",
+        "Nausea"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Novecento Europeo",
+      "argomento_en": "20th-Century Europe",
+      "testo": "Chi scrisse 'Lo straniero', romanzo simbolo dell'esistenzialismo e dell'assurdo?",
+      "testo_en": "Who wrote 'The Stranger', a classic novel of the absurd?",
+      "risposte": [
+        "Jean-Paul Sartre",
+        "Albert Camus",
+        "André Gide",
+        "Simone de Beauvoir"
+      ],
+      "risposte_en": [
+        "Jean-Paul Sartre",
+        "Albert Camus",
+        "André Gide",
+        "Simone de Beauvoir"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Italiani",
+      "argomento_en": "Italian Novels",
+      "testo": "Chi è l'autore del romanzo 'Il nome della rosa', giallo medievale ambientato in un'abbazia?",
+      "testo_en": "Who wrote 'The Name of the Rose', a medieval mystery set in a monastery?",
+      "risposte": [
+        "Italo Calvino",
+        "Umberto Eco",
+        "Dino Buzzati",
+        "Leonardo Sciascia"
+      ],
+      "risposte_en": [
+        "Italo Calvino",
+        "Umberto Eco",
+        "Dino Buzzati",
+        "Leonardo Sciascia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Italiani",
+      "argomento_en": "Italian Novels",
+      "testo": "Quale scrittore italiano scrisse la trilogia 'I nostri antenati', che include 'Il barone rampante'?",
+      "testo_en": "Which Italian author wrote 'Our Ancestors', including 'The Baron in the Trees'?",
+      "risposte": [
+        "Italo Svevo",
+        "Italo Calvino",
+        "Luigi Pirandello",
+        "Primo Levi"
+      ],
+      "risposte_en": [
+        "Italo Svevo",
+        "Italo Calvino",
+        "Luigi Pirandello",
+        "Primo Levi"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Italiani",
+      "argomento_en": "Italian Novels",
+      "testo": "Quale autore siciliano, premio Nobel nel 1934, scrisse 'Il fu Mattia Pascal' e 'Uno, nessuno e centomila'?",
+      "testo_en": "Which Sicilian Nobel laureate wrote 'The Late Mattia Pascal' and 'One, No One and One Hundred Thousand'?",
+      "risposte": [
+        "Giovanni Verga",
+        "Luigi Pirandello",
+        "Giuseppe Tomasi di Lampedusa",
+        "Salvatore Quasimodo"
+      ],
+      "risposte_en": [
+        "Giovanni Verga",
+        "Luigi Pirandello",
+        "Giuseppe Tomasi di Lampedusa",
+        "Salvatore Quasimodo"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Romanzi Italiani",
+      "argomento_en": "Italian Novels",
+      "testo": "Chi scrisse 'Il Gattopardo', celebre romanzo sulla nobiltà siciliana ai tempi di Garibaldi?",
+      "testo_en": "Who wrote 'The Leopard', about Sicilian nobility during Italian unification?",
+      "risposte": [
+        "Giovanni Verga",
+        "Giuseppe Tomasi di Lampedusa",
+        "Alberto Moravia",
+        "Cesare Pavese"
+      ],
+      "risposte_en": [
+        "Giovanni Verga",
+        "Giuseppe Tomasi di Lampedusa",
+        "Alberto Moravia",
+        "Cesare Pavese"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Poesia Italiana",
+      "argomento_en": "Italian Poetry",
+      "testo": "Quale poeta italiano dell'ermetismo scrisse la celeberrima poesia di due versi 'Mattina' ('M'illumino d'immenso')?",
+      "testo_en": "Which Italian poet wrote the ultra-short famous poem 'Mattina' ('M'illumino d'immenso')?",
+      "risposte": [
+        "Eugenio Montale",
+        "Giuseppe Ungaretti",
+        "Umberto Saba",
+        "Gabriele D'Annunzio"
+      ],
+      "risposte_en": [
+        "Eugenio Montale",
+        "Giuseppe Ungaretti",
+        "Umberto Saba",
+        "Gabriele D'Annunzio"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Poesia Italiana",
+      "argomento_en": "Italian Poetry",
+      "testo": "Quale poeta ligure, premio Nobel nel 1975, pubblicò la raccolta 'Ossi di seppia'?",
+      "testo_en": "Which Italian poet and 1975 Nobel laureate published 'Cuttlefish Bones' (Ossi di seppia)?",
+      "risposte": [
+        "Salvatore Quasimodo",
+        "Eugenio Montale",
+        "Giovanni Pascoli",
+        "Cesare Pavese"
+      ],
+      "risposte_en": [
+        "Salvatore Quasimodo",
+        "Eugenio Montale",
+        "Giovanni Pascoli",
+        "Cesare Pavese"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Letteratura Latinoamericana",
+      "argomento_en": "Latin American Literature",
+      "testo": "Chi scrisse 'Cent'anni di solitudine', capolavoro del realismo magico?",
+      "testo_en": "Who wrote 'One Hundred Years of Solitude', a masterpiece of magical realism?",
+      "risposte": [
+        "Jorge Luis Borges",
+        "Gabriel García Márquez",
+        "Mario Vargas Llosa",
+        "Isabel Allende"
+      ],
+      "risposte_en": [
+        "Jorge Luis Borges",
+        "Gabriel García Márquez",
+        "Mario Vargas Llosa",
+        "Isabel Allende"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Poesia Mondiale",
+      "argomento_en": "World Poetry",
+      "testo": "Quale poeta cileno, premio Nobel nel 1971, è celebre per i suoi 'Venti poesie d'amore e una canzone disperata'?",
+      "testo_en": "Which Chilean Nobel laureate is famous for 'Twenty Love Poems and a Song of Despair'?",
+      "risposte": [
+        "Octavio Paz",
+        "Pablo Neruda",
+        "Federico García Lorca",
+        "Jorge Luis Borges"
+      ],
+      "risposte_en": [
+        "Octavio Paz",
+        "Pablo Neruda",
+        "Federico García Lorca",
+        "Jorge Luis Borges"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Letteratura Europea",
+      "argomento_en": "European Literature",
+      "testo": "Quale poeta spagnolo fu autore del 'Romancero gitano' e della tragedia 'La casa di Bernarda Alba'?",
+      "testo_en": "Which Spanish poet and playwright wrote 'Gypsy Ballads' and 'The House of Bernarda Alba'?",
+      "risposte": [
+        "Pablo Neruda",
+        "Federico García Lorca",
+        "Antonio Machado",
+        "Pedro Calderón"
+      ],
+      "risposte_en": [
+        "Pablo Neruda",
+        "Federico García Lorca",
+        "Antonio Machado",
+        "Pedro Calderón"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Poesia Asiatica",
+      "argomento_en": "Asian Poetry",
+      "testo": "Qual è il nome della celebre forma poetica giapponese composta tradizionalmente da tre versi (5-7-5 sillabe)?",
+      "testo_en": "What is the traditional Japanese poetic form made of three lines (5-7-5 syllables)?",
+      "risposte": [
+        "Sonetto",
+        "Haiku",
+        "Ode",
+        "Ballata"
+      ],
+      "risposte_en": [
+        "Sonnet",
+        "Haiku",
+        "Ode",
+        "Ballad"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Letteratura Asiatica",
+      "argomento_en": "Asian Literature",
+      "testo": "Quale scrittore giapponese contemporaneo ha scritto 'Norwegian Wood' e 'Kafka sulla spiaggia'?",
+      "testo_en": "Which contemporary Japanese novelist wrote 'Norwegian Wood' and 'Kafka on the Shore'?",
+      "risposte": [
+        "Yukio Mishima",
+        "Haruki Murakami",
+        "Kazuo Ishiguro",
+        "Banana Yoshimoto"
+      ],
+      "risposte_en": [
+        "Yukio Mishima",
+        "Haruki Murakami",
+        "Kazuo Ishiguro",
+        "Banana Yoshimoto"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Letteratura Europea",
+      "argomento_en": "European Literature",
+      "testo": "Chi scrisse 'L'insostenibile leggerezza dell'essere', ambientato nella Praga della Primavera del 1968?",
+      "testo_en": "Who wrote 'The Unbearable Lightness of Being', set around the 1968 Prague Spring?",
+      "risposte": [
+        "Václav Havel",
+        "Milan Kundera",
+        "Franz Kafka",
+        "Günter Grass"
+      ],
+      "risposte_en": [
+        "Václav Havel",
+        "Milan Kundera",
+        "Franz Kafka",
+        "Günter Grass"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Letteratura Contemporanea",
+      "argomento_en": "Contemporary Literature",
+      "testo": "Quale scrittore brasiliano è l'autore del romanzo filosofico bestseller 'L'alchimista'?",
+      "testo_en": "Which Brazilian author wrote the global bestseller 'The Alchemist'?",
+      "risposte": [
+        "Jorge Amado",
+        "Paulo Coelho",
+        "Mario Vargas Llosa",
+        "Carlos Ruiz Zafón"
+      ],
+      "risposte_en": [
+        "Jorge Amado",
+        "Paulo Coelho",
+        "Mario Vargas Llosa",
+        "Carlos Ruiz Zafón"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fantasy",
+      "argomento_en": "Fantasy",
+      "testo": "Chi ha creato l'universo narrativo de 'Lo Hobbit' e 'Il Signore degli Anelli'?",
+      "testo_en": "Who created the world of 'The Hobbit' and 'The Lord of the Rings'?",
+      "risposte": [
+        "C. S. Lewis",
+        "J. R. R. Tolkien",
+        "George R. R. Martin",
+        "J. K. Rowling"
+      ],
+      "risposte_en": [
+        "C. S. Lewis",
+        "J. R. R. Tolkien",
+        "George R. R. Martin",
+        "J. K. Rowling"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    }
+  ]
+}
