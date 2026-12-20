@@ -1,0 +1,505 @@
+{
+  "titolo": "Harry Potter (Medio-Difficile) / Harry Potter (Hard)",
+  "domande": [
+    {
+      "argomento": "Oggetti Magici",
+      "argomento_en": "Magical Objects",
+      "testo": "Qual è il nucleo della bacchetta di sambuco (Elder Wand)?",
+      "testo_en": "What is the core of the Elder Wand?",
+      "risposte": [
+        "Crine di unicorno",
+        "Piuma di fenice",
+        "Pelo di coda di Thestral",
+        "Corda di cuore di drago"
+      ],
+      "risposte_en": [
+        "Unicorn hair",
+        "Phoenix feather",
+        "Thestral tail hair",
+        "Dragon heartstring"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Incantesimi",
+      "argomento_en": "Spells",
+      "testo": "Quale incantesimo viene usato per aprire l'accesso al Passaporta o per rivelare gli ultimi incantesimi lanciati da una bacchetta?",
+      "testo_en": "Which spell forces a wand to reveal the last spells it cast?",
+      "risposte": [
+        "Priori Incantatem",
+        "Prior Incantato",
+        "Finite Incantatem",
+        "Aparecium"
+      ],
+      "risposte_en": [
+        "Priori Incantatem",
+        "Prior Incantato",
+        "Finite Incantatem",
+        "Aparecium"
+      ],
+      "corretta": 1,
+      "secondi": 25
+    },
+    {
+      "argomento": "Hogwarts",
+      "argomento_en": "Hogwarts",
+      "testo": "Qual è il nome completo del fondatore di Serpeverde (Slytherin)?",
+      "testo_en": "What is the full name of the founder of Slytherin house?",
+      "risposte": [
+        "Salazar Serpeverde",
+        "Godric Serpeverde",
+        "Corvonero Serpeverde",
+        "Phineas Serpeverde"
+      ],
+      "risposte_en": [
+        "Salazar Slytherin",
+        "Godric Slytherin",
+        "Rowena Slytherin",
+        "Phineas Slytherin"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Pozioni",
+      "argomento_en": "Potions",
+      "testo": "Quale ingrediente fondamentale nella Pozione Polisucco permette di assumere le sembianze di una persona specifica?",
+      "testo_en": "Which key ingredient in Polyjuice Potion links it to the specific person being imitated?",
+      "risposte": [
+        "Corno di bicorno",
+        "Un frammento del suo corpo (es. un capello)",
+        "Sangue di drago",
+        "Bezoar"
+      ],
+      "risposte_en": [
+        "Bicorn horn",
+        "A piece of the person's body (e.g. a hair)",
+        "Dragon blood",
+        "Bezoar"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Personaggi",
+      "argomento_en": "Characters",
+      "testo": "Come si chiamava l'elfo domestico della famiglia Crouch?",
+      "testo_en": "What was the name of the Crouch family's house-elf?",
+      "risposte": [
+        "Dobby",
+        "Kreacher",
+        "Winky",
+        "Hokey"
+      ],
+      "risposte_en": [
+        "Dobby",
+        "Kreacher",
+        "Winky",
+        "Hokey"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Creature",
+      "argomento_en": "Creatures",
+      "testo": "Qual è il nome del drago che Harry Potter deve affrontare nella prima prova del Torneo Tremaghi?",
+      "testo_en": "Which breed of dragon does Harry Potter face in the first task of the Triwizard Tournament?",
+      "risposte": [
+        "Vipertoro peruviano",
+        "Ungaro Spinato",
+        "Grugnocorto svedese",
+        "Gallese Verde Comune"
+      ],
+      "risposte_en": [
+        "Peruvian Vipertooth",
+        "Hungarian Horntail",
+        "Swedish Short-Snout",
+        "Common Welsh Green"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Luoghi",
+      "argomento_en": "Locations",
+      "testo": "A che numero di Grimmauld Place si trova la casa della famiglia Black (quartier generale dell'Ordine della Fenice)?",
+      "testo_en": "What is the street number of the Black family home at Grimmauld Place?",
+      "risposte": [
+        "Numero 4",
+        "Numero 12",
+        "Numero 7",
+        "Numero 13"
+      ],
+      "risposte_en": [
+        "Number 4",
+        "Number 12",
+        "Number 7",
+        "Number 13"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Storia della Magia",
+      "argomento_en": "History of Magic",
+      "testo": "In quale anno è stato fondato il Ministero della Magia britannico secondo la lore ufficiale (o più semplicemente, qual era la data incisa sul boccino d'oro di Silente)?",
+      "testo_en": "What inscription was written on the Golden Snitch Dumbledore left to Harry?",
+      "risposte": [
+        "Io sono il prescelto",
+        "Mi apro alla chiusura",
+        "Il tempo è scaduto",
+        "Ricorda il passato"
+      ],
+      "risposte_en": [
+        "I am the chosen one",
+        "I open at the close",
+        "Time is up",
+        "Remember the past"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Doni della Morte",
+      "argomento_en": "Deathly Hallows",
+      "testo": "Chi era il proprietario originale del Mantello dell'Invisibilità nella storia dei Tre Fratelli?",
+      "testo_en": "Which of the Peverell brothers was the original owner of the Cloak of Invisibility?",
+      "risposte": [
+        "Antioch Peverell",
+        "Cadmus Peverell",
+        "Ignotus Peverell",
+        "Marvolo Peverell"
+      ],
+      "risposte_en": [
+        "Antioch Peverell",
+        "Cadmus Peverell",
+        "Ignotus Peverell",
+        "Marvolo Peverell"
+      ],
+      "corretta": 2,
+      "secondi": 25
+    },
+    {
+      "argomento": "Incantesimi",
+      "argomento_en": "Spells",
+      "testo": "Quale incantesimo usa Hermione per riparare gli occhiali di Harry sul treno Hogwarts Express?",
+      "testo_en": "Which spell does Hermione use to fix Harry's glasses on the Hogwarts Express?",
+      "risposte": [
+        "Oculus Reparo",
+        "Alohomora",
+        "Lumos",
+        "Expelliarmus"
+      ],
+      "risposte_en": [
+        "Oculus Reparo",
+        "Alohomora",
+        "Lumos",
+        "Expelliarmus"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Personaggi",
+      "argomento_en": "Characters",
+      "testo": "Qual è il secondo nome di Albus Silente? (Uno dei suoi nomi di mezzo)",
+      "testo_en": "Which of the following is one of Albus Dumbledore's middle names?",
+      "risposte": [
+        "Percival",
+        "Gideon",
+        "Fabian",
+        "Garrick"
+      ],
+      "risposte_en": [
+        "Percival",
+        "Gideon",
+        "Fabian",
+        "Garrick"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Horcrux",
+      "argomento_en": "Horcruxes",
+      "testo": "Quale di questi oggetti NON era uno degli Horcrux creati intenzionalmente o involontariamente da Voldemort?",
+      "testo_en": "Which of the following was NOT one of Voldemort's Horcruxes?",
+      "risposte": [
+        "Il diario di Tom Riddle",
+        "La spada di Grifondoro",
+        "Il diadema di Corvonero",
+        "La coppa di Tassorosso"
+      ],
+      "risposte_en": [
+        "Tom Riddle's diary",
+        "The Sword of Gryffindor",
+        "Ravenclaw's diadem",
+        "Hufflepuff's cup"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Quidditch",
+      "argomento_en": "Quidditch",
+      "testo": "Quanti punti vale la cattura del Boccino d'Oro in una partita di Quidditch?",
+      "testo_en": "How many points is catching the Golden Snitch worth in Quidditch?",
+      "risposte": [
+        "100",
+        "150",
+        "200",
+        "50"
+      ],
+      "risposte_en": [
+        "100",
+        "150",
+        "200",
+        "50"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Professori",
+      "argomento_en": "Professors",
+      "testo": "Quale materia insegnava la professoressa Bathsheba Babbling a Hogwarts?",
+      "testo_en": "Which subject did Professor Bathsheba Babbling teach at Hogwarts?",
+      "risposte": [
+        "Aritmanzia",
+        "Antiche Rune",
+        "Astronomia",
+        "Divinazione"
+      ],
+      "risposte_en": [
+        "Arithmancy",
+        "Study of Ancient Runes",
+        "Astronomy",
+        "Divination"
+      ],
+      "corretta": 1,
+      "secondi": 25
+    },
+    {
+      "argomento": "Personaggi",
+      "argomento_en": "Characters",
+      "testo": "Qual è la forma del Patronus di Severus Piton?",
+      "testo_en": "What form does Severus Snape's Patronus take?",
+      "risposte": [
+        "Un lupo",
+        "Una cerva",
+        "Un cane",
+        "Una lontra"
+      ],
+      "risposte_en": [
+        "A wolf",
+        "A doe",
+        "A dog",
+        "An otter"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Creature",
+      "argomento_en": "Creatures",
+      "testo": "Come si chiama il cane a tre teste di Hagrid che protegge la Pietra Filosofale?",
+      "testo_en": "What is the name of Hagrid's three-headed dog guarding the Philosopher's Stone?",
+      "risposte": [
+        "Norberto",
+        "Fuffi (Fluffy)",
+        "Aragog",
+        "Zanna (Fang)"
+      ],
+      "risposte_en": [
+        "Norbert",
+        "Fluffy",
+        "Aragog",
+        "Fang"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Oggetti Magici",
+      "argomento_en": "Magical Objects",
+      "testo": "Che tipo di legno compone la prima bacchetta di Harry Potter?",
+      "testo_en": "What wood is Harry Potter's first wand made of?",
+      "risposte": [
+        "Agrifoglio",
+        "Salice",
+        "Vite",
+        "Tasso"
+      ],
+      "risposte_en": [
+        "Holly",
+        "Willow",
+        "Vine",
+        "Yew"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Pozioni",
+      "argomento_en": "Potions",
+      "testo": "Come viene chiamata comunemente la pozione 'Felix Felicis'?",
+      "testo_en": "What is the common nickname for the potion Felix Felicis?",
+      "risposte": [
+        "Amortentia",
+        "Fortuna Liquida",
+        "Veritaserum",
+        "Elisir di lunga vita"
+      ],
+      "risposte_en": [
+        "Amortentia",
+        "Liquid Luck",
+        "Veritaserum",
+        "Elixir of Life"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Personaggi",
+      "argomento_en": "Characters",
+      "testo": "Chi ha scritto il libro 'Storia della Magia' adottato a Hogwarts?",
+      "testo_en": "Who wrote the textbook 'A History of Magic'?",
+      "risposte": [
+        "Gilderoy Allock",
+        "Bathilda Bath (Bagshot)",
+        "Miranda Gadula",
+        "Newt Scamander"
+      ],
+      "risposte_en": [
+        "Gilderoy Lockhart",
+        "Bathilda Bagshot",
+        "Miranda Goshawk",
+        "Newt Scamander"
+      ],
+      "corretta": 1,
+      "secondi": 25
+    },
+    {
+      "argomento": "Hogwarts",
+      "argomento_en": "Hogwarts",
+      "testo": "Come si chiama il fantasma della casa di Corvonero (la Dama Grigia)?",
+      "testo_en": "What is the true name of the Ravenclaw house ghost, the Grey Lady?",
+      "risposte": [
+        "Helena Corvonero",
+        "Rowena Corvonero",
+        "Mirtilla Malcontenta",
+        "Millicent Bulstrode"
+      ],
+      "risposte_en": [
+        "Helena Ravenclaw",
+        "Rowena Ravenclaw",
+        "Moaning Myrtle",
+        "Millicent Bulstrode"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Famiglia Weasley",
+      "argomento_en": "Weasley Family",
+      "testo": "Qual è il lavoro di Charlie Weasley in Romania?",
+      "testo_en": "What is Charlie Weasley's job in Romania?",
+      "risposte": [
+        "Spezzaincantesimi alla Gringott",
+        "Studioso di draghi",
+        "Giocatore di Quidditch",
+        "Auror al Ministero"
+      ],
+      "risposte_en": [
+        "Curse-breaker at Gringotts",
+        "Dragon researcher",
+        "Quidditch player",
+        "Ministry Auror"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Luoghi",
+      "argomento_en": "Locations",
+      "testo": "Qual è il nome del pub di Londra che funge da ingresso nascosto per Diagon Alley?",
+      "testo_en": "What is the name of the London pub that serves as the hidden entrance to Diagon Alley?",
+      "risposte": [
+        "I Tre Manici di Scopa",
+        "Il Paiolo Magico",
+        "La Testa di Porco",
+        "Il Cavallino Rampante"
+      ],
+      "risposte_en": [
+        "The Three Broomsticks",
+        "The Leaky Cauldron",
+        "The Hog's Head",
+        "The Prancing Pony"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Incantesimi",
+      "argomento_en": "Spells",
+      "testo": "Quale incantesimo è necessario per evocare il Marchio Nero nel cielo?",
+      "testo_en": "Which incantation conjures the Dark Mark in the sky?",
+      "risposte": [
+        "Avada Kedavra",
+        "Morsmordre",
+        "Crucio",
+        "Sectumsempra"
+      ],
+      "risposte_en": [
+        "Avada Kedavra",
+        "Morsmordre",
+        "Crucio",
+        "Sectumsempra"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Creature",
+      "argomento_en": "Creatures",
+      "testo": "Da quale sostanza naturale si ottiene il Bezoar, antidoto per quasi tutti i veleni?",
+      "testo_en": "Where is a bezoar, an antidote to most poisons, found?",
+      "risposte": [
+        "Nella coda di un basilisco",
+        "Nello stomaco di una capra",
+        "Nelle lacrime di fenice",
+        "Nel corno di un unicorno"
+      ],
+      "risposte_en": [
+        "In a basilisk's tail",
+        "In a goat's stomach",
+        "In phoenix tears",
+        "In a unicorn's horn"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Personaggi",
+      "argomento_en": "Characters",
+      "testo": "Chi era il vero proprietario della bacchetta di sambuco subito prima che Harry la conquistasse nel settimo libro?",
+      "testo_en": "Who was the true master of the Elder Wand just before Harry disarmed him?",
+      "risposte": [
+        "Severus Piton",
+        "Albus Silente",
+        "Draco Malfoy",
+        "Lord Voldemort"
+      ],
+      "risposte_en": [
+        "Severus Snape",
+        "Albus Dumbledore",
+        "Draco Malfoy",
+        "Lord Voldemort"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    }
+  ]
+}

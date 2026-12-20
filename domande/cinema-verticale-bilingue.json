@@ -1,0 +1,505 @@
+{
+  "titolo": "Cinema (Verticale) / Cinema",
+  "domande": [
+    {
+      "argomento": "Registi",
+      "argomento_en": "Directors",
+      "testo": "Quale regista ha diretto 'Pulp Fiction', 'Kill Bill' e 'Bastardi senza gloria'?",
+      "testo_en": "Which filmmaker directed 'Pulp Fiction', 'Kill Bill', and 'Inglourious Basterds'?",
+      "risposte": [
+        "Martin Scorsese",
+        "Quentin Tarantino",
+        "Guy Ritchie",
+        "Robert Rodriguez"
+      ],
+      "risposte_en": [
+        "Martin Scorsese",
+        "Quentin Tarantino",
+        "Guy Ritchie",
+        "Robert Rodriguez"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Registi",
+      "argomento_en": "Directors",
+      "testo": "Quale regista ha firmato la trilogia de 'Il padrino' e 'Apocalypse Now'?",
+      "testo_en": "Which director made 'The Godfather' trilogy and 'Apocalypse Now'?",
+      "risposte": [
+        "Brian De Palma",
+        "Francis Ford Coppola",
+        "Steven Spielberg",
+        "Ridley Scott"
+      ],
+      "risposte_en": [
+        "Brian De Palma",
+        "Francis Ford Coppola",
+        "Steven Spielberg",
+        "Ridley Scott"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Registi",
+      "argomento_en": "Directors",
+      "testo": "Quale regista britannico ha diretto '2001: Odissea nello spazio', 'Arancia meccanica' e 'Shining'?",
+      "testo_en": "Which filmmaker directed '2001: A Space Odyssey', 'A Clockwork Orange', and 'The Shining'?",
+      "risposte": [
+        "Alfred Hitchcock",
+        "Stanley Kubrick",
+        "Christopher Nolan",
+        "David Lynch"
+      ],
+      "risposte_en": [
+        "Alfred Hitchcock",
+        "Stanley Kubrick",
+        "Christopher Nolan",
+        "David Lynch"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cinema Italiano",
+      "argomento_en": "Italian Cinema",
+      "testo": "Chi ha diretto 'La dolce vita' (1960) e '8½' (1963)?",
+      "testo_en": "Who directed 'La Dolce Vita' (1960) and '8½' (1963)?",
+      "risposte": [
+        "Luchino Visconti",
+        "Federico Fellini",
+        "Michelangelo Antonioni",
+        "Vittorio De Sica"
+      ],
+      "risposte_en": [
+        "Luchino Visconti",
+        "Federico Fellini",
+        "Michelangelo Antonioni",
+        "Vittorio De Sica"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Cinema Italiano",
+      "argomento_en": "Italian Cinema",
+      "testo": "Quale film italiano di Roberto Benigni ha vinto 3 premi Oscar nel 1999?",
+      "testo_en": "Which Roberto Benigni film won 3 Academy Awards in 1999?",
+      "risposte": [
+        "Nuovo Cinema Paradiso",
+        "La vita è bella",
+        "La grande bellezza",
+        "Il postino"
+      ],
+      "risposte_en": [
+        "Cinema Paradiso",
+        "Life Is Beautiful",
+        "The Great Beauty",
+        "Il Postino"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Cinema Italiano",
+      "argomento_en": "Italian Cinema",
+      "testo": "Chi ha diretto 'La grande bellezza', vincitore dell'Oscar come miglior film straniero nel 2014?",
+      "testo_en": "Who directed 'The Great Beauty', winner of the 2014 Oscar for Best Foreign Language Film?",
+      "risposte": [
+        "Matteo Garrone",
+        "Paolo Sorrentino",
+        "Luca Guadagnino",
+        "Nanni Moretti"
+      ],
+      "risposte_en": [
+        "Matteo Garrone",
+        "Paolo Sorrentino",
+        "Luca Guadagnino",
+        "Nanni Moretti"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Cinema Italiano",
+      "argomento_en": "Italian Cinema",
+      "testo": "Quale regista italiano è celebre per la 'Trilogia del dollaro' e 'C'era una volta in America'?",
+      "testo_en": "Which Italian director is famous for the 'Dollars Trilogy' and 'Once Upon a Time in America'?",
+      "risposte": [
+        "Dario Argento",
+        "Sergio Leone",
+        "Dino Risi",
+        "Mario Monicelli"
+      ],
+      "risposte_en": [
+        "Dario Argento",
+        "Sergio Leone",
+        "Dino Risi",
+        "Mario Monicelli"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Oscar",
+      "argomento_en": "Oscars",
+      "testo": "Quale film sudcoreano del 2019 è stato il primo film non in lingua inglese a vincere l'Oscar come Miglior Film?",
+      "testo_en": "Which 2019 South Korean film became the first non-English-language winner of Best Picture?",
+      "risposte": [
+        "Oldboy",
+        "Parasite",
+        "Memorie di un assassino",
+        "Train to Busan"
+      ],
+      "risposte_en": [
+        "Oldboy",
+        "Parasite",
+        "Memories of Murder",
+        "Train to Busan"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Oscar",
+      "argomento_en": "Oscars",
+      "testo": "Quale film diretto da Christopher Nolan ha vinto l'Oscar come Miglior Film nel 2024?",
+      "testo_en": "Which Christopher Nolan film won Best Picture at the 2024 Academy Awards?",
+      "risposte": [
+        "Dunkirk",
+        "Oppenheimer",
+        "Inception",
+        "Interstellar"
+      ],
+      "risposte_en": [
+        "Dunkirk",
+        "Oppenheimer",
+        "Inception",
+        "Interstellar"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Oscar",
+      "argomento_en": "Oscars",
+      "testo": "Quale di questi tre film detiene a pari merito il record di 11 premi Oscar vinti?",
+      "testo_en": "Which of these films is tied for the record of 11 Academy Awards won?",
+      "risposte": [
+        "Via col vento",
+        "Titanic",
+        "Forrest Gump",
+        "Gladiator"
+      ],
+      "risposte_en": [
+        "Gone with the Wind",
+        "Titanic",
+        "Forrest Gump",
+        "Gladiator"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fantascienza",
+      "argomento_en": "Sci-Fi",
+      "testo": "Quale attore interpreta Rick Deckard in 'Blade Runner' (1982)?",
+      "testo_en": "Which actor plays Rick Deckard in 'Blade Runner' (1982)?",
+      "risposte": [
+        "Kurt Russell",
+        "Harrison Ford",
+        "Mel Gibson",
+        "Arnold Schwarzenegger"
+      ],
+      "risposte_en": [
+        "Kurt Russell",
+        "Harrison Ford",
+        "Mel Gibson",
+        "Arnold Schwarzenegger"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Fantascienza",
+      "argomento_en": "Sci-Fi",
+      "testo": "In 'Matrix' (1999), di che colore è la pillola che Neo sceglie per scoprire la verità?",
+      "testo_en": "In 'The Matrix' (1999), which pill color does Neo take to learn the truth?",
+      "risposte": [
+        "Blu",
+        "Rossa",
+        "Verde",
+        "Gialla"
+      ],
+      "risposte_en": [
+        "Blue",
+        "Red",
+        "Green",
+        "Yellow"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Fantascienza",
+      "argomento_en": "Sci-Fi",
+      "testo": "Chi ha diretto i film di 'Dune' (2021 e 2024)?",
+      "testo_en": "Who directed the 2021 and 2024 adaptations of 'Dune'?",
+      "risposte": [
+        "Ridley Scott",
+        "Denis Villeneuve",
+        "James Cameron",
+        "J. J. Abrams"
+      ],
+      "risposte_en": [
+        "Ridley Scott",
+        "Denis Villeneuve",
+        "James Cameron",
+        "J. J. Abrams"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Animazione",
+      "argomento_en": "Animation",
+      "testo": "Quale studio giapponese ha prodotto 'La città incantata' e 'Il mio vicino Totoro'?",
+      "testo_en": "Which Japanese studio produced 'Spirited Away' and 'My Neighbor Totoro'?",
+      "risposte": [
+        "Toei Animation",
+        "Studio Ghibli",
+        "Madhouse",
+        "Kyoto Animation"
+      ],
+      "risposte_en": [
+        "Toei Animation",
+        "Studio Ghibli",
+        "Madhouse",
+        "Kyoto Animation"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Animazione",
+      "argomento_en": "Animation",
+      "testo": "Qual è stato il primo lungometraggio realizzato interamente in animazione digitale (1995)?",
+      "testo_en": "What was the first feature-length film made entirely with computer animation (1995)?",
+      "risposte": [
+        "Shrek",
+        "Toy Story",
+        "A Bug's Life",
+        "Monsters & Co."
+      ],
+      "risposte_en": [
+        "Shrek",
+        "Toy Story",
+        "A Bug's Life",
+        "Monsters, Inc."
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Classici",
+      "argomento_en": "Classics",
+      "testo": "Chi è il regista di 'Psycho', 'La finestra sul cortile' e 'La donna che visse due volte'?",
+      "testo_en": "Who directed 'Psycho', 'Rear Window', and 'Vertigo'?",
+      "risposte": [
+        "Billy Wilder",
+        "Alfred Hitchcock",
+        "Orson Welles",
+        "John Ford"
+      ],
+      "risposte_en": [
+        "Billy Wilder",
+        "Alfred Hitchcock",
+        "Orson Welles",
+        "John Ford"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Classici",
+      "argomento_en": "Classics",
+      "testo": "Quale parola pronuncia in punto di morte Charles Foster Kane in 'Quarto potere' (Citizen Kane)?",
+      "testo_en": "What final word does Charles Foster Kane whisper in 'Citizen Kane'?",
+      "risposte": [
+        "Xanadu",
+        "Rosebud",
+        "Liberty",
+        "Aurora"
+      ],
+      "risposte_en": [
+        "Xanadu",
+        "Rosebud",
+        "Liberty",
+        "Aurora"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Classici",
+      "argomento_en": "Classics",
+      "testo": "In quale città si svolge il classico del 1942 'Casablanca'?",
+      "testo_en": "In which country is the 1942 classic 'Casablanca' set?",
+      "risposte": [
+        "Egitto",
+        "Marocco",
+        "Algeria",
+        "Tunisia"
+      ],
+      "risposte_en": [
+        "Egypt",
+        "Morocco",
+        "Algeria",
+        "Tunisia"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Colonne Sonore",
+      "argomento_en": "Soundtracks",
+      "testo": "Quale compositore italiano ha firmato le colonne sonore di 'C'era una volta il West' e 'Mission'?",
+      "testo_en": "Which Italian composer scored 'Once Upon a Time in the West' and 'The Mission'?",
+      "risposte": [
+        "Nino Rota",
+        "Ennio Morricone",
+        "Nicola Piovani",
+        "Armando Trovajoli"
+      ],
+      "risposte_en": [
+        "Nino Rota",
+        "Ennio Morricone",
+        "Nicola Piovani",
+        "Armando Trovajoli"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Colonne Sonore",
+      "argomento_en": "Soundtracks",
+      "testo": "Chi ha composto le colonne sonore di 'Star Wars', 'Indiana Jones' e 'Jurassic Park'?",
+      "testo_en": "Who composed the film scores for 'Star Wars', 'Indiana Jones', and 'Jurassic Park'?",
+      "risposte": [
+        "Hans Zimmer",
+        "John Williams",
+        "Howard Shore",
+        "Danny Elfman"
+      ],
+      "risposte_en": [
+        "Hans Zimmer",
+        "John Williams",
+        "Howard Shore",
+        "Danny Elfman"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Attori",
+      "argomento_en": "Actors",
+      "testo": "Quale attore interpreta Tony Montana in 'Scarface' (1983)?",
+      "testo_en": "Which actor plays Tony Montana in 'Scarface' (1983)?",
+      "risposte": [
+        "Robert De Niro",
+        "Al Pacino",
+        "Joe Pesci",
+        "Harvey Keitel"
+      ],
+      "risposte_en": [
+        "Robert De Niro",
+        "Al Pacino",
+        "Joe Pesci",
+        "Harvey Keitel"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Attori",
+      "argomento_en": "Actors",
+      "testo": "Quale attore ha interpretato il Joker ne 'Il cavaliere oscuro' (2008) vincendo un Oscar postumo?",
+      "testo_en": "Which actor won a posthumous Oscar for playing the Joker in 'The Dark Knight' (2008)?",
+      "risposte": [
+        "Joaquin Phoenix",
+        "Heath Ledger",
+        "Jack Nicholson",
+        "Jared Leto"
+      ],
+      "risposte_en": [
+        "Joaquin Phoenix",
+        "Heath Ledger",
+        "Jack Nicholson",
+        "Jared Leto"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Thriller & Horror",
+      "argomento_en": "Thriller & Horror",
+      "testo": "Quale regista ha diretto 'Il silenzio degli innocenti' (1991)?",
+      "testo_en": "Who directed 'The Silence of the Lambs' (1991)?",
+      "risposte": [
+        "David Fincher",
+        "Jonathan Demme",
+        "Michael Mann",
+        "Brian De Palma"
+      ],
+      "risposte_en": [
+        "David Fincher",
+        "Jonathan Demme",
+        "Michael Mann",
+        "Brian De Palma"
+      ],
+      "corretta": 1,
+      "secondi": 25
+    },
+    {
+      "argomento": "Thriller & Horror",
+      "argomento_en": "Thriller & Horror",
+      "testo": "In 'Il sesto senso' (1999), quale celebre frase pronuncia il giovane Cole?",
+      "testo_en": "In 'The Sixth Sense' (1999), what famous line does young Cole say?",
+      "risposte": [
+        "Vedo la gente morta",
+        "Loro sono già qui",
+        "Non siamo soli",
+        "È solo un sogno"
+      ],
+      "risposte_en": [
+        "I see dead people",
+        "They're already here",
+        "We are not alone",
+        "It's just a dream"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Saga",
+      "argomento_en": "Franchises",
+      "testo": "Come si chiama il pianeta deserto d'origine di Luke Skywalker in 'Star Wars'?",
+      "testo_en": "What is the name of the desert planet where Luke Skywalker grows up in 'Star Wars'?",
+      "risposte": [
+        "Jakku",
+        "Tatooine",
+        "Hoth",
+        "Endor"
+      ],
+      "risposte_en": [
+        "Jakku",
+        "Tatooine",
+        "Hoth",
+        "Endor"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    }
+  ]
+}
