@@ -1,0 +1,1005 @@
+{
+  "titolo": "Geografia Difficile / Hard Geography",
+  "domande": [
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale dello Sri Lanka (sede amministrativa e legislativa)?",
+      "testo_en": "What is the official administrative and legislative capital of Sri Lanka?",
+      "risposte": [
+        "Colombo",
+        "Sri Jayawardenepura Kotte",
+        "Kandy",
+        "Galle"
+      ],
+      "risposte_en": [
+        "Colombo",
+        "Sri Jayawardenepura Kotte",
+        "Kandy",
+        "Galle"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale della Bolivia (sede costituzionale e giudiziaria)?",
+      "testo_en": "What is the constitutional and judicial capital of Bolivia?",
+      "risposte": [
+        "La Paz",
+        "Sucre",
+        "Santa Cruz",
+        "Cochabamba"
+      ],
+      "risposte_en": [
+        "La Paz",
+        "Sucre",
+        "Santa Cruz",
+        "Cochabamba"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale del Myanmar (Birmania) dal 2006?",
+      "testo_en": "What has been the capital of Myanmar (Burma) since 2006?",
+      "risposte": [
+        "Yangon",
+        "Mandalay",
+        "Naypyidaw",
+        "Bagan"
+      ],
+      "risposte_en": [
+        "Yangon",
+        "Mandalay",
+        "Naypyidaw",
+        "Bagan"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale del Kazakistan?",
+      "testo_en": "What is the capital city of Kazakhstan?",
+      "risposte": [
+        "Almaty",
+        "Astana",
+        "Shymkent",
+        "Karaganda"
+      ],
+      "risposte_en": [
+        "Almaty",
+        "Astana",
+        "Shymkent",
+        "Karaganda"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale della Costa d'Avorio?",
+      "testo_en": "What is the official capital of Ivory Coast (Côte d'Ivoire)?",
+      "risposte": [
+        "Abidjan",
+        "Yamoussoukro",
+        "Bouaké",
+        "San-Pédro"
+      ],
+      "risposte_en": [
+        "Abidjan",
+        "Yamoussoukro",
+        "Bouaké",
+        "San-Pédro"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale della Tanzania?",
+      "testo_en": "What is the official capital of Tanzania?",
+      "risposte": [
+        "Dar es Salaam",
+        "Dodoma",
+        "Arusha",
+        "Zanzibar"
+      ],
+      "risposte_en": [
+        "Dar es Salaam",
+        "Dodoma",
+        "Arusha",
+        "Zanzibar"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale del Belize?",
+      "testo_en": "What is the capital city of Belize?",
+      "risposte": [
+        "Belize City",
+        "Belmopan",
+        "San Ignacio",
+        "Dangriga"
+      ],
+      "risposte_en": [
+        "Belize City",
+        "Belmopan",
+        "San Ignacio",
+        "Dangriga"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale della Nuova Zelanda?",
+      "testo_en": "What is the capital city of New Zealand?",
+      "risposte": [
+        "Auckland",
+        "Wellington",
+        "Christchurch",
+        "Queenstown"
+      ],
+      "risposte_en": [
+        "Auckland",
+        "Wellington",
+        "Christchurch",
+        "Queenstown"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale della Nigeria?",
+      "testo_en": "What is the capital city of Nigeria?",
+      "risposte": [
+        "Lagos",
+        "Abuja",
+        "Kano",
+        "Ibadan"
+      ],
+      "risposte_en": [
+        "Lagos",
+        "Abuja",
+        "Kano",
+        "Ibadan"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale del Pakistan?",
+      "testo_en": "What is the capital city of Pakistan?",
+      "risposte": [
+        "Karachi",
+        "Lahore",
+        "Islamabad",
+        "Peshawar"
+      ],
+      "risposte_en": [
+        "Karachi",
+        "Lahore",
+        "Islamabad",
+        "Peshawar"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale del Bhutan?",
+      "testo_en": "What is the capital city of Bhutan?",
+      "risposte": [
+        "Paro",
+        "Thimphu",
+        "Punakha",
+        "Phuentsholing"
+      ],
+      "risposte_en": [
+        "Paro",
+        "Thimphu",
+        "Punakha",
+        "Phuentsholing"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale della Mongolia?",
+      "testo_en": "What is the capital city of Mongolia?",
+      "risposte": [
+        "Astana",
+        "Ulan Bator",
+        "Biškek",
+        "Tashkent"
+      ],
+      "risposte_en": [
+        "Astana",
+        "Ulaanbaatar",
+        "Bishkek",
+        "Tashkent"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale del Suriname?",
+      "testo_en": "What is the capital city of Suriname?",
+      "risposte": [
+        "Georgetown",
+        "Paramaribo",
+        "Cayenne",
+        "Asunción"
+      ],
+      "risposte_en": [
+        "Georgetown",
+        "Paramaribo",
+        "Cayenne",
+        "Asunción"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale del Liechtenstein?",
+      "testo_en": "What is the capital city of Liechtenstein?",
+      "risposte": [
+        "Zurigo",
+        "Vaduz",
+        "Berna",
+        "Schaan"
+      ],
+      "risposte_en": [
+        "Zurich",
+        "Vaduz",
+        "Bern",
+        "Schaan"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali",
+      "argomento_en": "Capitals",
+      "testo": "Qual è la capitale della Macedonia del Nord?",
+      "testo_en": "What is the capital city of North Macedonia?",
+      "risposte": [
+        "Tirana",
+        "Skopje",
+        "Podgorica",
+        "Sofia"
+      ],
+      "risposte_en": [
+        "Tirana",
+        "Skopje",
+        "Podgorica",
+        "Sofia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Confini",
+      "argomento_en": "Borders",
+      "testo": "Quali sono i due soli Paesi al mondo completamente circondati da altri Paesi senza sbocco al mare (double-landlocked)?",
+      "testo_en": "Which are the only two doubly landlocked countries in the world?",
+      "risposte": [
+        "Svizzera e Austria",
+        "Liechtenstein e Uzbekistan",
+        "Nepal e Bhutan",
+        "Paraguay e Bolivia"
+      ],
+      "risposte_en": [
+        "Switzerland and Austria",
+        "Liechtenstein and Uzbekistan",
+        "Nepal and Bhutan",
+        "Paraguay and Bolivia"
+      ],
+      "corretta": 1,
+      "secondi": 25
+    },
+    {
+      "argomento": "Confini",
+      "argomento_en": "Borders",
+      "testo": "Qual è il Paese con il maggior numero di fusi orari al mondo (inclusi i territori d'oltremare)?",
+      "testo_en": "Which country has the most time zones in the world (including overseas territories)?",
+      "risposte": [
+        "Russia",
+        "Stati Uniti",
+        "Francia",
+        "Cina"
+      ],
+      "risposte_en": [
+        "Russia",
+        "United States",
+        "France",
+        "China"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Confini",
+      "argomento_en": "Borders",
+      "testo": "Con quale Stato la Francia condivide il suo confine terrestre più lungo?",
+      "testo_en": "With which country does France share its longest land border?",
+      "risposte": [
+        "Spagna",
+        "Italia",
+        "Brasile",
+        "Belgio"
+      ],
+      "risposte_en": [
+        "Spain",
+        "Italy",
+        "Brazil",
+        "Belgium"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Confini",
+      "argomento_en": "Borders",
+      "testo": "Quali sono i due soli Stati del Sud America che non hanno sbocco sul mare?",
+      "testo_en": "Which are the only two landlocked countries in South America?",
+      "risposte": [
+        "Ecuador e Uruguay",
+        "Bolivia e Paraguay",
+        "Cile e Perù",
+        "Colombia e Suriname"
+      ],
+      "risposte_en": [
+        "Ecuador and Uruguay",
+        "Bolivia and Paraguay",
+        "Chile and Peru",
+        "Colombia and Suriname"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Confini",
+      "argomento_en": "Borders",
+      "testo": "Quale fiume attraversa il maggior numero di Paesi al mondo (10)?",
+      "testo_en": "Which river flows through the most countries in the world (10)?",
+      "risposte": [
+        "Nilo",
+        "Danubio",
+        "Reno",
+        "Mekong"
+      ],
+      "risposte_en": [
+        "Nile",
+        "Danube",
+        "Rhine",
+        "Mekong"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Confini",
+      "argomento_en": "Borders",
+      "testo": "Quale Paese ha il maggior numero di confini terrestri con altri Stati (14, a pari merito con la Cina)?",
+      "testo_en": "Which country shares the most land borders with other nations (14, tied with China)?",
+      "risposte": [
+        "Brasile",
+        "Russia",
+        "Germania",
+        "India"
+      ],
+      "risposte_en": [
+        "Brazil",
+        "Russia",
+        "Germany",
+        "India"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Confini",
+      "argomento_en": "Borders",
+      "testo": "Quale piccolo Stato europeo si trova interamente circondato dal territorio italiano oltre a San Marino?",
+      "testo_en": "Besides San Marino, which enclave country is completely surrounded by Italy?",
+      "risposte": [
+        "Monaco",
+        "Città del Vaticano",
+        "Andorra",
+        "Malta"
+      ],
+      "risposte_en": [
+        "Monaco",
+        "Vatican City",
+        "Andorra",
+        "Malta"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Confini",
+      "argomento_en": "Borders",
+      "testo": "Qual è l'unico Stato dell'Africa meridionale interamente circondato dal Sudafrica?",
+      "testo_en": "Which country is completely surrounded by South Africa?",
+      "risposte": [
+        "Eswatini",
+        "Lesotho",
+        "Botswana",
+        "Namibia"
+      ],
+      "risposte_en": [
+        "Eswatini",
+        "Lesotho",
+        "Botswana",
+        "Namibia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mari e Stretti",
+      "argomento_en": "Seas & Straits",
+      "testo": "Qual è il punto più profondo conosciuto degli oceani terrestri?",
+      "testo_en": "What is the deepest known point in Earth's oceans?",
+      "risposte": [
+        "Fossa di Giava",
+        "Abisso Challenger (Fossa delle Marianne)",
+        "Fossa di Puerto Rico",
+        "Fossa delle Tonga"
+      ],
+      "risposte_en": [
+        "Java Trench",
+        "Challenger Deep (Mariana Trench)",
+        "Puerto Rico Trench",
+        "Tonga Trench"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mari e Stretti",
+      "argomento_en": "Seas & Straits",
+      "testo": "Quale mare non ha alcuna costa terrestre ed è delimitato esclusivamente da correnti oceaniche?",
+      "testo_en": "Which sea has no land boundaries and is defined only by ocean currents?",
+      "risposte": [
+        "Mar Rosso",
+        "Mar dei Sargassi",
+        "Mar Caspio",
+        "Mar Nero"
+      ],
+      "risposte_en": [
+        "Red Sea",
+        "Sargasso Sea",
+        "Caspian Sea",
+        "Black Sea"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mari e Stretti",
+      "argomento_en": "Seas & Straits",
+      "testo": "Quale stretto separa l'isola di Sumatra dalla penisola malese ed è uno dei passaggi navali più trafficati al mondo?",
+      "testo_en": "Which strait separates Sumatra from the Malay Peninsula?",
+      "risposte": [
+        "Stretto di Hormuz",
+        "Stretto di Malacca",
+        "Stretto di Bering",
+        "Stretto di Drake"
+      ],
+      "risposte_en": [
+        "Strait of Hormuz",
+        "Strait of Malacca",
+        "Bering Strait",
+        "Drake Passage"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mari e Stretti",
+      "argomento_en": "Seas & Straits",
+      "testo": "Quale stretto separa il Golfo Persico dal Golfo di Oman?",
+      "testo_en": "Which strait connects the Persian Gulf to the Gulf of Oman?",
+      "risposte": [
+        "Stretto di Bab el-Mandeb",
+        "Stretto di Hormuz",
+        "Stretto dei Dardanelli",
+        "Stretto di Gibilterra"
+      ],
+      "risposte_en": [
+        "Bab el-Mandeb",
+        "Strait of Hormuz",
+        "Dardanelles",
+        "Strait of Gibraltar"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mari e Stretti",
+      "argomento_en": "Seas & Straits",
+      "testo": "Quale stretto separa la Terra del Fuoco (Sud America) dall'Antartide?",
+      "testo_en": "Which body of water separates South America (Cape Horn) from Antarctica?",
+      "risposte": [
+        "Canale di Magellano",
+        "Passaggio di Drake",
+        "Stretto di Bering",
+        "Stretto di Cook"
+      ],
+      "risposte_en": [
+        "Strait of Magellan",
+        "Drake Passage",
+        "Bering Strait",
+        "Cook Strait"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mari e Stretti",
+      "argomento_en": "Seas & Straits",
+      "testo": "Qual è il lago più profondo e più antico del mondo?",
+      "testo_en": "Which is the deepest and oldest freshwater lake in the world?",
+      "risposte": [
+        "Lago Tanganica",
+        "Lago Baikal",
+        "Lago Superiore",
+        "Lago Vittoria"
+      ],
+      "risposte_en": [
+        "Lake Tanganyika",
+        "Lake Baikal",
+        "Lake Superior",
+        "Lake Victoria"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mari e Stretti",
+      "argomento_en": "Seas & Straits",
+      "testo": "Quale grande lago salato in Asia centrale ha perso gran parte della sua superficie a causa della deviazione dei fiumi?",
+      "testo_en": "Which Central Asian lake shrank dramatically due to river diversion?",
+      "risposte": [
+        "Mar Caspio",
+        "Lago d'Aral",
+        "Lago Balkhash",
+        "Lago Issyk-Kul"
+      ],
+      "risposte_en": [
+        "Caspian Sea",
+        "Aral Sea",
+        "Lake Balkhash",
+        "Lake Issyk-Kul"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Montagne e Vulcani",
+      "argomento_en": "Mountains & Volcanoes",
+      "testo": "Quale montagna è considerata la più alta del mondo se misurata dalla base (sottomarina) alla vetta?",
+      "testo_en": "Which mountain is tallest when measured from its underwater base to its peak?",
+      "risposte": [
+        "Everest",
+        "Mauna Kea",
+        "Chimborazo",
+        "Aconcagua"
+      ],
+      "risposte_en": [
+        "Everest",
+        "Mauna Kea",
+        "Chimborazo",
+        "Aconcagua"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Montagne e Vulcani",
+      "argomento_en": "Mountains & Volcanoes",
+      "testo": "Quale vetta delle Ande in Ecuador è il punto sulla superficie terrestre più lontano dal centro della Terra?",
+      "testo_en": "Which Andean peak in Ecuador is the point on Earth's surface farthest from the center of the Earth?",
+      "risposte": [
+        "Aconcagua",
+        "Chimborazo",
+        "Cotopaxi",
+        "Huascarán"
+      ],
+      "risposte_en": [
+        "Aconcagua",
+        "Chimborazo",
+        "Cotopaxi",
+        "Huascarán"
+      ],
+      "corretta": 1,
+      "secondi": 25
+    },
+    {
+      "argomento": "Montagne e Vulcani",
+      "argomento_en": "Mountains & Volcanoes",
+      "testo": "Qual è la cima più alta dell'America Meridionale?",
+      "testo_en": "What is the highest peak in South America?",
+      "risposte": [
+        "Fitz Roy",
+        "Aconcagua",
+        "Ojos del Salado",
+        "Chimborazo"
+      ],
+      "risposte_en": [
+        "Fitz Roy",
+        "Aconcagua",
+        "Ojos del Salado",
+        "Chimborazo"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Montagne e Vulcani",
+      "argomento_en": "Mountains & Volcanoes",
+      "testo": "Qual è la cima più alta dell'America Settentrionale?",
+      "testo_en": "What is the highest peak in North America?",
+      "risposte": [
+        "Monte Logan",
+        "Denali (Monte McKinley)",
+        "Pico de Orizaba",
+        "Monte Rainier"
+      ],
+      "risposte_en": [
+        "Mount Logan",
+        "Denali (Mount McKinley)",
+        "Pico de Orizaba",
+        "Mount Rainier"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Montagne e Vulcani",
+      "argomento_en": "Mountains & Volcanoes",
+      "testo": "Qual è il monte più alto dell'Antartide?",
+      "testo_en": "What is the highest mountain in Antarctica?",
+      "risposte": [
+        "Monte Erebus",
+        "Massiccio Vinson",
+        "Monte Kirkpatrick",
+        "Monte Sidley"
+      ],
+      "risposte_en": [
+        "Mount Erebus",
+        "Vinson Massif",
+        "Mount Kirkpatrick",
+        "Mount Sidley"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Montagne e Vulcani",
+      "argomento_en": "Mountains & Volcanoes",
+      "testo": "Qual è il monte più alto d'Europa se si include il Caucaso?",
+      "testo_en": "What is the highest mountain in Europe if the Caucasus range is included?",
+      "risposte": [
+        "Monte Bianco",
+        "Monte Elbrus",
+        "Cervino",
+        "Monte Rosa"
+      ],
+      "risposte_en": [
+        "Mont Blanc",
+        "Mount Elbrus",
+        "Matterhorn",
+        "Monte Rosa"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Deserti e Climi",
+      "argomento_en": "Deserts & Climate",
+      "testo": "Qual è il deserto non polare più arido della Terra?",
+      "testo_en": "Which is the driest non-polar desert on Earth?",
+      "risposte": [
+        "Sahara",
+        "Atacama",
+        "Gobi",
+        "Namib"
+      ],
+      "risposte_en": [
+        "Sahara",
+        "Atacama",
+        "Gobi",
+        "Namib"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Deserti e Climi",
+      "argomento_en": "Deserts & Climate",
+      "testo": "In quale Paese si trova il deserto del Namib, considerato tra i più antichi del mondo?",
+      "testo_en": "In which country is the Namib Desert primarily located?",
+      "risposte": [
+        "Botswana",
+        "Namibia",
+        "Sudafrica",
+        "Angola"
+      ],
+      "risposte_en": [
+        "Botswana",
+        "Namibia",
+        "South Africa",
+        "Angola"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Deserti e Climi",
+      "argomento_en": "Deserts & Climate",
+      "testo": "Qual è il punto più basso sulla terraferma (circa 430 m sotto il livello del mare)?",
+      "testo_en": "What is the lowest point on dry land on Earth (~430 m below sea level)?",
+      "risposte": [
+        "Valle della Morte",
+        "Riva del Mar Morto",
+        "Depressione di Qattara",
+        "Depressione della Dancalia"
+      ],
+      "risposte_en": [
+        "Death Valley",
+        "Dead Sea shore",
+        "Qattara Depression",
+        "Danakil Depression"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Isole e Arcipelaghi",
+      "argomento_en": "Islands & Archipelagos",
+      "testo": "Quale Paese ha il maggior numero di isole al mondo secondo le stime ufficiali (oltre 200.000)?",
+      "testo_en": "Which country has the most islands in the world by official count (over 200,000)?",
+      "risposte": [
+        "Indonesia",
+        "Svezia",
+        "Filippine",
+        "Giappone"
+      ],
+      "risposte_en": [
+        "Indonesia",
+        "Sweden",
+        "Philippines",
+        "Japan"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Isole e Arcipelaghi",
+      "argomento_en": "Islands & Archipelagos",
+      "testo": "Qual è la seconda isola più grande del mondo per superficie dopo la Groenlandia?",
+      "testo_en": "What is the second-largest island in the world by area after Greenland?",
+      "risposte": [
+        "Borneo",
+        "Nuova Guinea",
+        "Madagascar",
+        "Baffin"
+      ],
+      "risposte_en": [
+        "Borneo",
+        "New Guinea",
+        "Madagascar",
+        "Baffin"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Isole e Arcipelaghi",
+      "argomento_en": "Islands & Archipelagos",
+      "testo": "Qual è l'unica isola al mondo il cui territorio è diviso tra tre Stati sovrani (Indonesia, Malesia e Brunei)?",
+      "testo_en": "Which is the only island in the world divided among three sovereign countries (Indonesia, Malaysia, and Brunei)?",
+      "risposte": [
+        "Nuova Guinea",
+        "Borneo",
+        "Cipro",
+        "Hispaniola"
+      ],
+      "risposte_en": [
+        "New Guinea",
+        "Borneo",
+        "Cyprus",
+        "Hispaniola"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Isole e Arcipelaghi",
+      "argomento_en": "Islands & Archipelagos",
+      "testo": "A quale Stato appartiene politicamente l'isola di Socotra, famosa per l'albero sangue di drago?",
+      "testo_en": "To which country does the island of Socotra belong?",
+      "risposte": [
+        "Oman",
+        "Yemen",
+        "Somalia",
+        "Etiopia"
+      ],
+      "risposte_en": [
+        "Oman",
+        "Yemen",
+        "Somalia",
+        "Ethiopia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Isole e Arcipelaghi",
+      "argomento_en": "Islands & Archipelagos",
+      "testo": "Quale arcipelago disabitato francese si trova nell'Oceano Indiano meridionale ed è uno dei luoghi più remoti della Terra?",
+      "testo_en": "Which remote French archipelago lies in the southern Indian Ocean?",
+      "risposte": [
+        "Isole Falkland",
+        "Isole Kerguelen",
+        "Azzorre",
+        "Svalbard"
+      ],
+      "risposte_en": [
+        "Falkland Islands",
+        "Kerguelen Islands",
+        "Azores",
+        "Svalbard"
+      ],
+      "corretta": 1,
+      "secondi": 25
+    },
+    {
+      "argomento": "Curiosità",
+      "argomento_en": "Trivia",
+      "testo": "Qual è la capitale di Stato più settentrionale del mondo?",
+      "testo_en": "What is the northernmost capital city of a sovereign state in the world?",
+      "risposte": [
+        "Oslo",
+        "Reykjavík",
+        "Helsinki",
+        "Nuuk"
+      ],
+      "risposte_en": [
+        "Oslo",
+        "Reykjavík",
+        "Helsinki",
+        "Nuuk"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità",
+      "argomento_en": "Trivia",
+      "testo": "Quale città è l'unica metropoli al mondo ad estendersi su due continenti (Europa e Asia)?",
+      "testo_en": "Which major city spans two continents (Europe and Asia) across the Bosphorus?",
+      "risposte": [
+        "Il Cairo",
+        "Istanbul",
+        "Mosca",
+        "Atene"
+      ],
+      "risposte_en": [
+        "Cairo",
+        "Istanbul",
+        "Moscow",
+        "Athens"
+      ],
+      "corretta": 1,
+      "secondi": 15
+    },
+    {
+      "argomento": "Curiosità",
+      "argomento_en": "Trivia",
+      "testo": "Quale Stato africano ha una capitale che porta il nome di un ex presidente statunitense (Monrovia)?",
+      "testo_en": "Which African country's capital (Monrovia) is named after a U.S. president?",
+      "risposte": [
+        "Sierra Leone",
+        "Liberia",
+        "Ghana",
+        "Gambia"
+      ],
+      "risposte_en": [
+        "Sierra Leone",
+        "Liberia",
+        "Ghana",
+        "Gambia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità",
+      "argomento_en": "Trivia",
+      "testo": "Quale Paese ha la costa marittima più lunga del mondo?",
+      "testo_en": "Which country has the longest coastline in the world?",
+      "risposte": [
+        "Russia",
+        "Canada",
+        "Indonesia",
+        "Norvegia"
+      ],
+      "risposte_en": [
+        "Russia",
+        "Canada",
+        "Indonesia",
+        "Norway"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità",
+      "argomento_en": "Trivia",
+      "testo": "Qual è il nome del punto in mezzo all'Oceano Pacifico più lontano da qualsiasi terraferma?",
+      "testo_en": "What is the name of the oceanic pole of inaccessibility in the South Pacific, farthest from any land?",
+      "risposte": [
+        "Punto Null",
+        "Punto Nemo",
+        "Capo Horn",
+        "Atollo di Bikini"
+      ],
+      "risposte_en": [
+        "Null Island",
+        "Point Nemo",
+        "Cape Horn",
+        "Bikini Atoll"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità",
+      "argomento_en": "Trivia",
+      "testo": "In quale Stato si trova il lago di Maracaibo, celebre per avere la più alta frequenza di fulmini al mondo?",
+      "testo_en": "In which country is Lake Maracaibo, famous for having the most lightning strikes on Earth?",
+      "risposte": [
+        "Colombia",
+        "Venezuela",
+        "Brasile",
+        "Ecuador"
+      ],
+      "risposte_en": [
+        "Colombia",
+        "Venezuela",
+        "Brazil",
+        "Ecuador"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    }
+  ]
+}
