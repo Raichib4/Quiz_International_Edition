@@ -212,6 +212,14 @@ socket.on('stato', s => {
           `${({ Rossa: '🔴', Verde: '🟢', Blu: '🔵', Gialla: '🟡' }[sq.nome] || '')} Team ${sq.nome}: ${sq.punti} avg pts`))));
     }
     v.push(el('div', { class: 'centro' }, el('div', { class: 'podio' }, podio)));
+    const altri = s.classifica.slice(3);
+    if (altri.length) {
+      v.push(el('div', { class: 'righe', style: 'margin-top:1vh' }, altri.map(r => el('div', { class: 'riga' },
+        el('span', {}, r.pos + '°'),
+        el('span', {}, `${r.avatar || ''} ${r.nome}${r.streak >= 3 ? ` 🔥${r.streak}` : ''}`),
+        el('span', { class: 'muto' }, r.mov > 0 ? `▲ ${r.mov}` : r.mov < 0 ? `▼ ${-r.mov}` : '='),
+        el('span', {}, `+${r.ultimi}`), el('span', {}, r.punti)))));
+    }
   }
   app.replaceChildren(...v);
 });
