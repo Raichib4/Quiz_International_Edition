@@ -1,0 +1,505 @@
+{
+  "titolo": "Serie A ultimi 5 anni / Serie A Last 5 Years",
+  "domande": [
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi ha vinto la Serie A 2020-21?",
+      "testo_en": "Who won Serie A in 2020-21?",
+      "risposte": [
+        "Milan",
+        "Inter",
+        "Juventus",
+        "Atalanta"
+      ],
+      "risposte_en": [
+        "Milan",
+        "Inter",
+        "Juventus",
+        "Atalanta"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi ha vinto la Serie A 2021-22?",
+      "testo_en": "Who won Serie A in 2021-22?",
+      "risposte": [
+        "Inter",
+        "Napoli",
+        "Milan",
+        "Juventus"
+      ],
+      "risposte_en": [
+        "Inter",
+        "Napoli",
+        "Milan",
+        "Juventus"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi ha vinto la Serie A 2022-23?",
+      "testo_en": "Who won Serie A in 2022-23?",
+      "risposte": [
+        "Napoli",
+        "Lazio",
+        "Inter",
+        "Milan"
+      ],
+      "risposte_en": [
+        "Napoli",
+        "Lazio",
+        "Inter",
+        "Milan"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi ha vinto la Serie A 2023-24?",
+      "testo_en": "Who won Serie A in 2023-24?",
+      "risposte": [
+        "Milan",
+        "Juventus",
+        "Inter",
+        "Atalanta"
+      ],
+      "risposte_en": [
+        "Milan",
+        "Juventus",
+        "Inter",
+        "Atalanta"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi ha vinto la Serie A 2024-25?",
+      "testo_en": "Who won Serie A in 2024-25?",
+      "risposte": [
+        "Inter",
+        "Napoli",
+        "Atalanta",
+        "Juventus"
+      ],
+      "risposte_en": [
+        "Inter",
+        "Napoli",
+        "Atalanta",
+        "Juventus"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi è stato capocannoniere 2020-21 con 29 gol?",
+      "testo_en": "Who was top scorer in 2020-21 with 29 goals?",
+      "risposte": [
+        "Lukaku",
+        "Immobile",
+        "Cristiano Ronaldo",
+        "Lautaro"
+      ],
+      "risposte_en": [
+        "Lukaku",
+        "Immobile",
+        "Cristiano Ronaldo",
+        "Lautaro"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi è stato capocannoniere 2021-22 con 27 gol?",
+      "testo_en": "Who was top scorer in 2021-22 with 27 goals?",
+      "risposte": [
+        "Immobile",
+        "Vlahović",
+        "Osimhen",
+        "Abraham"
+      ],
+      "risposte_en": [
+        "Immobile",
+        "Vlahović",
+        "Osimhen",
+        "Abraham"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi è stato capocannoniere 2022-23 con 26 gol?",
+      "testo_en": "Who was top scorer in 2022-23 with 26 goals?",
+      "risposte": [
+        "Lautaro",
+        "Osimhen",
+        "Kvaratskhelia",
+        "Dybala"
+      ],
+      "risposte_en": [
+        "Lautaro",
+        "Osimhen",
+        "Kvaratskhelia",
+        "Dybala"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi è stato capocannoniere 2023-24 con 24 gol?",
+      "testo_en": "Who was top scorer in 2023-24 with 24 goals?",
+      "risposte": [
+        "Vlahović",
+        "Giroud",
+        "Lautaro Martínez",
+        "Osimhen"
+      ],
+      "risposte_en": [
+        "Vlahović",
+        "Giroud",
+        "Lautaro Martínez",
+        "Osimhen"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi è stato capocannoniere 2024-25 con 25 gol?",
+      "testo_en": "Who was top scorer in 2024-25 with 25 goals?",
+      "risposte": [
+        "Retegui",
+        "Kean",
+        "Lautaro",
+        "Lookman"
+      ],
+      "risposte_en": [
+        "Retegui",
+        "Kean",
+        "Lautaro",
+        "Lookman"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi allenava l’Inter campione 2020-21?",
+      "testo_en": "Who coached title-winning Inter in 2020-21?",
+      "risposte": [
+        "Simone Inzaghi",
+        "Antonio Conte",
+        "Luciano Spalletti",
+        "José Mourinho"
+      ],
+      "risposte_en": [
+        "Simone Inzaghi",
+        "Antonio Conte",
+        "Luciano Spalletti",
+        "José Mourinho"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi allenava il Milan campione 2021-22?",
+      "testo_en": "Who coached title-winning Milan in 2021-22?",
+      "risposte": [
+        "Stefano Pioli",
+        "Gennaro Gattuso",
+        "Marco Giampaolo",
+        "Paulo Fonseca"
+      ],
+      "risposte_en": [
+        "Stefano Pioli",
+        "Gennaro Gattuso",
+        "Marco Giampaolo",
+        "Paulo Fonseca"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi allenava il Napoli campione 2022-23?",
+      "testo_en": "Who coached title-winning Napoli in 2022-23?",
+      "risposte": [
+        "Carlo Ancelotti",
+        "Gennaro Gattuso",
+        "Luciano Spalletti",
+        "Antonio Conte"
+      ],
+      "risposte_en": [
+        "Carlo Ancelotti",
+        "Gennaro Gattuso",
+        "Luciano Spalletti",
+        "Antonio Conte"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi allenava l’Inter campione 2023-24?",
+      "testo_en": "Who coached title-winning Inter in 2023-24?",
+      "risposte": [
+        "Antonio Conte",
+        "Simone Inzaghi",
+        "Roberto Mancini",
+        "Walter Mazzarri"
+      ],
+      "risposte_en": [
+        "Antonio Conte",
+        "Simone Inzaghi",
+        "Roberto Mancini",
+        "Walter Mazzarri"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi allenava il Napoli campione 2024-25?",
+      "testo_en": "Who coached title-winning Napoli in 2024-25?",
+      "risposte": [
+        "Luciano Spalletti",
+        "Rudi Garcia",
+        "Walter Mazzarri",
+        "Antonio Conte"
+      ],
+      "risposte_en": [
+        "Luciano Spalletti",
+        "Rudi Garcia",
+        "Walter Mazzarri",
+        "Antonio Conte"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Dopo quanti anni il Napoli tornò campione nel 2023?",
+      "testo_en": "After how many years did Napoli become champions again in 2023?",
+      "risposte": [
+        "23",
+        "28",
+        "33",
+        "38"
+      ],
+      "risposte_en": [
+        "23",
+        "28",
+        "33",
+        "38"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Lo scudetto Inter 2023-24 fu il numero?",
+      "testo_en": "Inter’s 2023-24 title was their number?",
+      "risposte": [
+        "18°",
+        "19°",
+        "20°",
+        "21°"
+      ],
+      "risposte_en": [
+        "18°",
+        "19°",
+        "20°",
+        "21°"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi segnò il gol scudetto del Napoli a Udine nel 2023?",
+      "testo_en": "Who scored Napoli’s title-clinching goal at Udine in 2023?",
+      "risposte": [
+        "Kvaratskhelia",
+        "Osimhen",
+        "Zielinski",
+        "Elmas"
+      ],
+      "risposte_en": [
+        "Kvaratskhelia",
+        "Osimhen",
+        "Zielinski",
+        "Elmas"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Quale squadra arrivò seconda nel 2022-23?",
+      "testo_en": "Which team finished second in 2022-23?",
+      "risposte": [
+        "Inter",
+        "Milan",
+        "Lazio",
+        "Roma"
+      ],
+      "risposte_en": [
+        "Inter",
+        "Milan",
+        "Lazio",
+        "Roma"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Quale squadra arrivò seconda nel 2024-25?",
+      "testo_en": "Which team finished second in 2024-25?",
+      "risposte": [
+        "Atalanta",
+        "Inter",
+        "Juventus",
+        "Roma"
+      ],
+      "risposte_en": [
+        "Atalanta",
+        "Inter",
+        "Juventus",
+        "Roma"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi fu MVP Serie A 2022-23?",
+      "testo_en": "Who was Serie A MVP in 2022-23?",
+      "risposte": [
+        "Osimhen",
+        "Kvaratskhelia",
+        "Lautaro",
+        "Leão"
+      ],
+      "risposte_en": [
+        "Osimhen",
+        "Kvaratskhelia",
+        "Lautaro",
+        "Leão"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi fu MVP Serie A 2023-24?",
+      "testo_en": "Who was Serie A MVP in 2023-24?",
+      "risposte": [
+        "Lautaro Martínez",
+        "Çalhanoğlu",
+        "Barella",
+        "Dybala"
+      ],
+      "risposte_en": [
+        "Lautaro Martínez",
+        "Çalhanoğlu",
+        "Barella",
+        "Dybala"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Chi fu MVP Serie A 2024-25?",
+      "testo_en": "Who was Serie A MVP in 2024-25?",
+      "risposte": [
+        "Retegui",
+        "McTominay",
+        "Lautaro",
+        "Barella"
+      ],
+      "risposte_en": [
+        "Retegui",
+        "McTominay",
+        "Lautaro",
+        "Barella"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "Quale club vinse due scudetti nelle ultime cinque stagioni complete fino al 2024-25, oltre al Napoli?",
+      "testo_en": "Besides Napoli, which club won two titles in the five completed seasons up to 2024-25?",
+      "risposte": [
+        "Milan",
+        "Juventus",
+        "Inter",
+        "Atalanta"
+      ],
+      "risposte_en": [
+        "Milan",
+        "Juventus",
+        "Inter",
+        "Atalanta"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Serie A ultimi 5 anni",
+      "argomento_en": "Serie A last 5 years",
+      "testo": "In quale stagione il Milan vinse il suo 19° scudetto?",
+      "testo_en": "In which season did Milan win their 19th title?",
+      "risposte": [
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24"
+      ],
+      "risposte_en": [
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    }
+  ]
+}
