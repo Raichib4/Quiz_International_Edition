@@ -1,0 +1,145 @@
+# Quiz Natale v2 — Quiz Multiplayer Bilingue (ITA / ENG)
+
+Applicazione web multiplayer in tempo reale per serate quiz in famiglia e con amici, basata su **Node.js** e **Socket.IO**. Pensata per essere proiettata su TV o monitor (`/schermo`), controllata dal conduttore (`/admin`) e giocata dagli ospiti dal proprio smartphone (`/gioca` o via QR code).
+
+---
+
+## Funzionalità principali
+
+* **Multiplayer in tempo reale:** fino a **12 giocatori** collegati contemporaneamente (configurabile in `game.js` tramite `MAX_GIOCATORI`).
+* **Bilingue (Italiano / Inglese):** ogni giocatore sceglie la propria lingua all'ingresso e vede domande e risposte tradotte sul proprio schermo.
+* **Accesso rapido con QR Code:** la schermata principale genera automaticamente un QR code (`/qr.svg`) con il codice stanza già compilato.
+* **Tre viste dedicate:**
+  * `/gioca` (e `/`) — interfaccia smartphone per i giocatori.
+  * `/schermo` — schermata condivisa per TV o proiettore (QR code, domanda, timer, grafico risposte, classifica e podio).
+  * `/admin` — console conduttore protetta da PIN per scegliere il mazzo, impostare il numero di domande, gestire pausa/avanzamento e visualizzare la Hall of Fame.
+* **Estrazione senza ripetizioni:** `game.js` tiene in memoria le domande già uscite per ciascun mazzo (incluso il *Misto Totale*) e fa un reshuffle automatico solo dopo che tutte le domande sono uscite almeno una volta.
+* **Caricamento automatico dei mazzi:** qualsiasi file `.json` valido inserito nella cartella `domande/` compare automaticamente nel menu admin e viene aggregato nel mazzo **Misto Totale (Tutte le categorie)**.
+* **Modalità di gioco avanzate:**
+  * Modalità **Squadre** (Rossa vs Verde) con classifica a media punti.
+  * Aiuto **50/50** (uno per partita per giocatore, elimina due risposte errate dimezzando i punti della domanda).
+  * **Bonus Streak** (+100 punti dalla 3ª risposta corretta consecutiva; +200 sull'ultima domanda).
+  * **Ultima domanda a punti doppi** (quando la partita ha almeno 2 domande).
+  * **Avanzamento automatico** opzionale tra soluzione, classifica e domanda successiva.
+  * **Premi speciali** a fine partita (*Cecchino / Sharpshooter* e *Il più veloce / Fastest*) e **Hall of Fame** cumulativa della serata.
+
+---
+
+## Struttura del progetto
+
+```text
+.
+├── server.js          # Server HTTP, Socket.IO, rotte pagine, QR code e gestione PIN admin
+├── game.js            # Motore di gioco (stato partita, punteggi, timer, estrazione senza ripetizioni)
+├── package.json       # Dipendenze e script di avvio
+├── public/
+│   ├── gioca.html     # Interfaccia giocatore (smartphone)
+│   ├── schermo.html   # Interfaccia TV / proiettore
+│   ├── admin.html     # Console conduttore
+│   ├── comune.js      # Logica client condivisa
+│   └── stile.css      # Stili dell'applicazione
+└── domande/           # Mazzi di domande in formato JSON (caricati automaticamente)
+```
+
+---
+
+## Avvio in locale
+
+### Requisiti
+* **Node.js** 18 o superiore
+
+### Installazione e avvio
+```bash
+npm install
+npm start
+```
+
+Di default il server parte sulla porta `3000` e carica `domande/esempio.json` come mazzo iniziale (puoi comunque cambiare mazzo in qualsiasi momento da `/admin`).
+
+Per avviare direttamente con un altro mazzo:
+```bash
+node server.js domande/cultura-generale-difficile-bilingue.json
+```
+
+All'avvio la console stampa l'indirizzo locale e il **PIN admin** generato casualmente (se non impostato via variabile d'ambiente).
+
+---
+
+## Variabili d'ambiente
+
+| Variabile | Default | Descrizione |
+| :--- | :--- | :--- |
+| `PORT` | `3000` | Porta HTTP su cui ascolta il server. |
+| `ADMIN_PIN` | Casuale (6 cifre) | PIN fisso per accedere alla console `/admin` (consigliato in produzione). |
+| `PUBLIC_URL` | `RENDER_EXTERNAL_URL` o IP locale | URL pubblico usato per generare il link e il QR code (`/qr.svg`). |
+
+---
+
+## Deploy su Render.com
+
+1. Collega il repository GitHub a un nuovo **Web Service** su Render.
+2. Imposta i comandi:
+   * **Build Command:** `npm install`
+   * **Start Command:** `npm start`
+3. Aggiungi la variabile d'ambiente **`ADMIN_PIN`** (es. un codice di 6 cifre a tua scelta). Render imposta automaticamente `PORT` e `RENDER_EXTERNAL_URL`.
+4. Ogni `git push` o modifica su GitHub (inclusa l'aggiunta di nuovi file JSON in `domande/`) avvia automaticamente un nuovo deploy.
+
+> **Nota sul piano gratuito di Render:** dopo circa 15 minuti di inattività il server entra in standby e, al riavvio successivo, la memoria della sessione (Hall of Fame e storico domande usate) viene azzerata.
+
+---
+
+## Aggiungere nuovi mazzi di domande
+
+Basta aggiungere un file `.json` nella cartella `domande/` e fare commit. Non serve modificare il codice.
+
+### Naming convention consigliata
+* **Nome file:** `<tema>-<livello>-bilingue.json` (tutto minuscolo, parole separate da trattini, senza accenti).
+  * Esempi: `sport-difficile-bilingue.json`, `storia-del-mondo-medio-difficile-bilingue.json`, `vini-e-spumanti-bilingue.json`.
+* **Titolo nel JSON:** `<Tema IT> (<Livello>) / <Theme EN> (<Level>)`.
+
+### Schema JSON
+
+```json
+{
+  "titolo": "Esempio (Difficile) / Example (Hard)",
+  "domande": [
+    {
+      "argomento": "Storia",
+      "argomento_en": "History",
+      "testo": "Testo della domanda in italiano?",
+      "testo_en": "Question text in English?",
+      "risposte": [
+        "Opzione A",
+        "Opzione B",
+        "Opzione C",
+        "Opzione D"
+      ],
+      "risposte_en": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    }
+  ]
+}
+```
+
+### Regole di validazione (`validaQuiz`)
+* `titolo`: stringa obbligatoria non vuota.
+* `domande`: array non vuoto.
+* `testo`: stringa obbligatoria; `risposte`: array di esattamente **4** stringhe non vuote.
+* `corretta`: intero tra `0` e `3` (indice della risposta corretta prima del mescolamento automatico).
+* `secondi` *(opzionale, default 20)*: numero tra `5` e `120`.
+* `argomento`, `argomento_en`, `testo_en`, `risposte_en`, `immagine` *(opzionali)*: campi aggiuntivi per bilinguismo e domande con immagine.
+
+---
+
+## Sistema di punteggio
+
+* **Risposta corretta:** `500` punti base + fino a `500` punti di velocità in proporzione al tempo residuo.
+* **Aiuto 50/50:** dimezza i punti ottenuti su quella domanda.
+* **Streak (serie positiva):** dalla 3ª risposta esatta di fila, `+100` punti bonus (`+200` sull'ultima domanda).
+* **Ultima domanda:** punteggio base raddoppiato (`×2`).
