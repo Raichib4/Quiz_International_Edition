@@ -1,6 +1,8 @@
 # Quiz International Edition — Quiz Multiplayer Bilingue (ITA / ENG)
 
-Applicazione web multiplayer in tempo reale per serate quiz in famiglia e con amici, basata su **Node.js** e **Socket.IO**. Pensata per essere proiettata su TV o monitor (`/schermo`), controllata dal conduttore (`/admin`) e giocata dagli ospiti dal proprio smartphone (`/gioca` o via QR code).
+Applicazione web multiplayer in tempo reale per serate quiz in famiglia e con amici, basata su **Node.js** e **Socket.IO**. Pensata per essere proiettata su TV o monitor (`/schermo`), controllata dal conduttore (`/admin`) e giocata dagli ospiti dal proprio smartphone (`/gioca` o via QR code), anche da remoto.
+
+Demo Render: https://quiz-international-edition.onrender.com
 
 ---
 
@@ -8,13 +10,15 @@ Applicazione web multiplayer in tempo reale per serate quiz in famiglia e con am
 
 * **Multiplayer in tempo reale:** fino a **15 giocatori** collegati contemporaneamente (configurabile in `game.js` tramite `MAX_GIOCATORI`).
 * **Bilingue (Italiano / Inglese):** ogni giocatore sceglie la propria lingua all'ingresso e vede domande e risposte tradotte sul proprio schermo.
+* **Avatar:** 26 icone a scelta, natalizie e non.
 * **Accesso rapido con QR Code:** la schermata principale genera automaticamente un QR code (`/qr.svg`) con il codice stanza già compilato.
 * **Tre viste dedicate:**
-  * `/gioca` (e `/`) — interfaccia smartphone per i giocatori.
-  * `/schermo` — schermata condivisa per TV o proiettore (QR code, domanda, timer, grafico risposte, classifica e podio).
+  * `/gioca` (e `/`) — interfaccia smartphone per i giocatori, con classifica completa in fondo per chi gioca da remoto e non vede lo schermo condiviso.
+  * `/schermo` — schermata condivisa per TV o proiettore (QR code, domanda, timer, grafico risposte, classifica, podio e classifica finale completa).
   * `/admin` — console conduttore protetta da PIN per scegliere il mazzo, impostare il numero di domande, gestire pausa/avanzamento e visualizzare la Hall of Fame.
+* **39 mazzi, 1.460 domande:** caricati automaticamente dalla cartella `domande/`, ordinati e raggruppati per categoria nella dropdown admin.
+* **Misto Totale:** aggrega tutte le categorie, deduplicando le domande ripetute tra mazzi.
 * **Estrazione senza ripetizioni:** `game.js` tiene in memoria le domande già uscite per ciascun mazzo (incluso il *Misto Totale*) e fa un reshuffle automatico solo dopo che tutte le domande sono uscite almeno una volta.
-* **Caricamento automatico dei mazzi:** qualsiasi file `.json` valido inserito nella cartella `domande/` compare automaticamente nel menu admin e viene aggregato nel mazzo **Misto Totale (Tutte le categorie)**.
 * **Modalità di gioco avanzate:**
   * Modalità **Squadre** (Rossa, Verde, Blu, Gialla) con classifica a media punti.
   * Aiuto **50/50** (uno per partita per giocatore, elimina due risposte errate dimezzando i punti della domanda).
@@ -33,12 +37,16 @@ Applicazione web multiplayer in tempo reale per serate quiz in famiglia e con am
 ├── game.js            # Motore di gioco (stato partita, punteggi, timer, estrazione senza ripetizioni)
 ├── package.json       # Dipendenze e script di avvio
 ├── public/
-│   ├── gioca.html     # Interfaccia giocatore (smartphone)
+│   ├── gioca.html     # Interfaccia giocatore (smartphone, classifica completa in fondo)
 │   ├── schermo.html   # Interfaccia TV / proiettore
 │   ├── admin.html     # Console conduttore
 │   ├── comune.js      # Logica client condivisa
 │   └── stile.css      # Stili dell'applicazione
-└── domande/           # Mazzi di domande in formato JSON (caricati automaticamente)
+├── domande/           # Mazzi di domande in formato JSON (caricati automaticamente)
+├── scripts/
+│   └── validate.js    # Controllo naming convention, schema e duplicati dei mazzi
+└── test/
+    └── game.test.js   # Test base del motore di gioco
 ```
 
 ---
@@ -50,11 +58,18 @@ Applicazione web multiplayer in tempo reale per serate quiz in famiglia e con am
 
 ### Installazione e avvio
 ```bash
+git clone https://github.com/Raichib4/Quiz_International_Edition.git
+cd Quiz_International_Edition
 npm install
 npm start
 ```
 
 Di default il server parte sulla porta `3000` e carica `domande/cultura__generale__base__it-en.json` come mazzo iniziale (puoi comunque cambiare mazzo in qualsiasi momento da `/admin`).
+
+Poi apri:
+* Schermo condiviso: `http://localhost:3000/schermo`
+* Conduttore: `http://localhost:3000/admin`
+* Giocatori: `http://localhost:3000/gioca`
 
 Per avviare direttamente con un altro mazzo:
 ```bash
@@ -62,6 +77,12 @@ node server.js domande/cultura__generale__difficile__it-en.json
 ```
 
 All'avvio la console stampa l'indirizzo locale e il **PIN admin** generato casualmente (se non impostato via variabile d'ambiente).
+
+### Controlli
+```bash
+npm test
+npm run validate
+```
 
 ---
 
@@ -90,9 +111,9 @@ All'avvio la console stampa l'indirizzo locale e il **PIN admin** generato casua
 
 ## Aggiungere nuovi mazzi di domande
 
-Basta aggiungere un file `.json` nella cartella `domande/` e fare commit. Non serve modificare il codice.
+Basta aggiungere un file `.json` nella cartella `domande/` e fare commit. Non serve modificare il codice: il mazzo compare nella dropdown admin, raggruppato per categoria, e viene incluso nel Misto Totale.
 
-### Naming convention consigliata
+### Naming convention
 * **Nome file:** `<categoria>__<argomento>__<livello>__it-en.json` (tutto minuscolo, senza accenti; livelli: `base`, `medio`, `difficile`).
   * Esempi: `sport__generale__difficile__it-en.json`, `storia__mondo__medio__it-en.json`, `cibo__vini-spumanti__base__it-en.json`.
 * **Titolo nel JSON:** `<Tema IT> (<Livello>) / <Theme EN> (<Level>)`.
@@ -130,10 +151,10 @@ Basta aggiungere un file `.json` nella cartella `domande/` e fare commit. Non se
 ### Regole di validazione (`validaQuiz`)
 * `titolo`: stringa obbligatoria non vuota.
 * `domande`: array non vuoto.
-* `testo`: stringa obbligatoria; `risposte`: array di esattamente **4** stringhe non vuote.
+* `testo` e `testo_en`: stringhe obbligatorie; `risposte` e `risposte_en`: array di esattamente **4** stringhe non vuote.
 * `corretta`: intero tra `0` e `3` (indice della risposta corretta prima del mescolamento automatico).
 * `secondi` *(opzionale, default 20)*: numero tra `5` e `120`.
-* `argomento`, `argomento_en`, `testo_en`, `risposte_en`, `immagine` *(opzionali)*: campi aggiuntivi per bilinguismo e domande con immagine.
+* `argomento`, `argomento_en`, `immagine` *(opzionali)*: campi aggiuntivi per categoria e domande con immagine.
 
 ---
 
