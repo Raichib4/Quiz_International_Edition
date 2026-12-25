@@ -8,7 +8,7 @@ Demo Render: https://quiz-international-edition.onrender.com
 
 ## Funzionalità principali
 
-* **Multiplayer in tempo reale:** fino a **15 giocatori** collegati contemporaneamente (configurabile in `game.js` tramite `MAX_GIOCATORI`).
+* **Multiplayer in tempo reale:** fino a **20 giocatori** collegati contemporaneamente (configurabile in `game.js` tramite `MAX_GIOCATORI`).
 * **Bilingue (Italiano / Inglese):** ogni giocatore sceglie la propria lingua all'ingresso e vede domande e risposte tradotte sul proprio schermo.
 * **Avatar:** 28 icone a scelta, natalizie e non.
 * **Accesso rapido con QR Code:** la schermata principale genera automaticamente un QR code (`/qr.svg`) con il codice stanza già compilato.

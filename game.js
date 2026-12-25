@@ -2,7 +2,7 @@
 // Regole del gioco: nessuna dipendenza dalla rete.
 const crypto = require('crypto');
 
-const MAX_GIOCATORI = 15;
+const MAX_GIOCATORI = 20;
 const SQUADRE = ['Rossa', 'Verde', 'Blu', 'Gialla'];
 const AVATAR_DISPONIBILI = ['🎅', '🦌', '🎄', '⛄', '🎁', '🧝', '❄️', '⭐', '🔔', '🍪', '🦊', '🐼', '🦉', '🐙', '🦄', '🐸', '🦁', '🐯', '🚀', '🎸', '⚽', '🏀', '🎮', '🍕', '🍩', '🌈', '💚', '🔪'];
 
