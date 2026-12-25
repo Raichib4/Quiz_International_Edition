@@ -11,7 +11,7 @@ const { Partita, validaQuiz } = require('./game');
 const PORT = Number(process.env.PORT) || 3000;
 const PIN = process.env.ADMIN_PIN || String(crypto.randomInt(100000, 1000000));
 const DIR_DOMANDE = path.join(__dirname, 'domande');
-const FILE_QUIZ = process.argv[2] || path.join(DIR_DOMANDE, 'esempio.json');
+const FILE_QUIZ = process.argv[2] || path.join(DIR_DOMANDE, 'cultura__generale__base__it-en.json');
 const PUBLIC_URL = (process.env.PUBLIC_URL || process.env.RENDER_EXTERNAL_URL || '').replace(/\/$/, '');
 
 function ipLocale() {
@@ -25,33 +25,52 @@ function leggiQuiz(percorso) {
   return validaQuiz(JSON.parse(fs.readFileSync(percorso, 'utf8').replace(/^\uFEFF/, '')));
 }
 
+const LIVELLI = { base: 0, medio: 1, difficile: 2 };
+function metadatiFile(file) {
+  const [categoria = '', argomento = '', livello = ''] = file.replace(/\.json$/i, '').split('__');
+  return { categoria, argomento, livello, ordineLivello: LIVELLI[livello] ?? 99 };
+}
+let cacheQuiz = null;
 function caricaTuttiQuiz() {
+  if (cacheQuiz) return cacheQuiz;
   if (!fs.existsSync(DIR_DOMANDE)) return [];
-  return fs.readdirSync(DIR_DOMANDE)
+  cacheQuiz = fs.readdirSync(DIR_DOMANDE)
     .filter(f => f.toLowerCase().endsWith('.json'))
+    .sort((a, b) => a.localeCompare(b, 'it'))
     .map(file => {
       try {
         const q = leggiQuiz(path.join(DIR_DOMANDE, file));
-        return { file, titolo: q.titolo, totale: q.domande.length, domande: q.domande };
-      } catch {
+        return { file, titolo: q.titolo, totale: q.domande.length, domande: q.domande, ...metadatiFile(file) };
+      } catch (e) {
+        console.error(`Quiz ignorato ${file}: ${e.message}`);
         return null;
       }
     })
-    .filter(Boolean);
+    .filter(Boolean)
+    .sort((a, b) =>
+      a.categoria.localeCompare(b.categoria, 'it') ||
+      a.argomento.localeCompare(b.argomento, 'it') ||
+      a.ordineLivello - b.ordineLivello ||
+      a.titolo.localeCompare(b.titolo, 'it'));
+  return cacheQuiz;
 }
 
 function creaMazzoMisto(tutti) {
-  const domande = tutti.flatMap(q =>
-    q.domande.map(d => ({
-      ...d,
-      argomento: d.argomento ? `${q.titolo} · ${d.argomento}` : q.titolo,
-    }))
-  );
+  const viste = new Set();
+  const domande = [];
+  for (const q of tutti) {
+    for (const d of q.domande) {
+      const chiave = `${d.testo.trim().toLowerCase()}|${d.immagine || ''}`;
+      if (viste.has(chiave)) continue;
+      viste.add(chiave);
+      domande.push({ ...d, argomento: d.argomento ? `${q.titolo} · ${d.argomento}` : q.titolo });
+    }
+  }
   return { titolo: 'Misto Totale (Tutte le categorie)', domande };
 }
 
 function elencaQuiz() {
-  const singoli = caricaTuttiQuiz().map(({ file, titolo, totale }) => ({ file, titolo, totale }));
+  const singoli = caricaTuttiQuiz().map(({ file, titolo, totale, categoria, argomento, livello }) => ({ file, titolo, totale, categoria, argomento, livello }));
   const totMisto = singoli.reduce((acc, q) => acc + q.totale, 0);
   if (singoli.length > 1) {
     return [{ file: '__misto__', titolo: 'Misto Totale (Tutte le categorie)', totale: totMisto }, ...singoli];
@@ -71,6 +90,9 @@ const PAGINE = { '/': 'gioca.html', '/gioca': 'gioca.html', '/schermo': 'schermo
 const TIPI = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript' };
 
 const server = http.createServer(async (req, res) => {
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('Referrer-Policy', 'no-referrer');
+  res.setHeader('X-Frame-Options', 'SAMEORIGIN');
   const url = req.url.split('?')[0];
   if (url === '/qr.svg') {
     const svg = await QRCode.toString(`${base}/gioca?codice=${partita.codice}`, { type: 'svg', margin: 1 });

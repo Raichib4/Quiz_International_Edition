@@ -13,6 +13,9 @@ function validaQuiz(quiz) {
     if (typeof d.testo !== 'string' || !d.testo.trim()) throw new Error(`${n}: manca il testo`);
     if (!Array.isArray(d.risposte) || d.risposte.length !== 4 || d.risposte.some(r => typeof r !== 'string' || !r.trim()))
       throw new Error(`${n}: servono 4 risposte`);
+    if (typeof d.testo_en !== 'string' || !d.testo_en.trim()) throw new Error(`${n}: manca il testo in inglese`);
+    if (!Array.isArray(d.risposte_en) || d.risposte_en.length !== 4 || d.risposte_en.some(r => typeof r !== 'string' || !r.trim()))
+      throw new Error(`${n}: servono 4 risposte in inglese`);
     if (!Number.isInteger(d.corretta) || d.corretta < 0 || d.corretta > 3) throw new Error(`${n}: "corretta" deve essere 0, 1, 2 o 3`);
     if (d.secondi !== undefined && !(Number.isFinite(d.secondi) && d.secondi >= 5 && d.secondi <= 120))
       throw new Error(`${n}: "secondi" deve essere tra 5 e 120`);
@@ -70,7 +73,7 @@ class Partita {
   }
 
   chiaveDomanda(d) {
-    return d.testo.trim().toLowerCase();
+    return `${d.testo.trim().toLowerCase()}|${d.immagine || ''}`;
   }
 
   ottieniUsate() {

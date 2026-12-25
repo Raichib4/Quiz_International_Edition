@@ -36,8 +36,16 @@ const NOMI_FASI = { lobby: 'in attesa dei giocatori', domanda: 'domanda aperta',
 
 function selettoreQuiz(s) {
   if (!['lobby', 'finale'].includes(s.fase) || !s.quizDisponibili?.length) return null;
-  const selectQuiz = el('select', { id: 'scelta-quiz' }, s.quizDisponibili.map(q =>
-    el('option', { value: q.file, selected: q.file === s.quizCorrente }, `${q.titolo} (${q.totale} domande)`)
+  const gruppi = new Map();
+  for (const q of s.quizDisponibili) {
+    const nomeGruppo = q.file === '__misto__' ? 'Misto' : (q.categoria ? q.categoria[0].toUpperCase() + q.categoria.slice(1) : 'Altro');
+    if (!gruppi.has(nomeGruppo)) gruppi.set(nomeGruppo, []);
+    gruppi.get(nomeGruppo).push(q);
+  }
+  const selectQuiz = el('select', { id: 'scelta-quiz' }, [...gruppi.entries()].map(([nomeGruppo, quiz]) =>
+    el('optgroup', { label: nomeGruppo }, quiz.map(q =>
+      el('option', { value: q.file, selected: q.file === s.quizCorrente }, `${q.titolo} (${q.totale} domande)`)
+    ))
   ));
   const opzioniLimite = [0, 10, 15, 20, 30].filter(n => n === 0 || n < s.totaleMazzo);
   const selectLimite = el('select', { id: 'scelta-limite' }, opzioniLimite.map(n =>

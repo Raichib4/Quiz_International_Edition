@@ -1,4 +1,4 @@
-# Quiz Natale v2 — Quiz Multiplayer Bilingue (ITA / ENG)
+# Quiz International Edition — Quiz Multiplayer Bilingue (ITA / ENG)
 
 Applicazione web multiplayer in tempo reale per serate quiz in famiglia e con amici, basata su **Node.js** e **Socket.IO**. Pensata per essere proiettata su TV o monitor (`/schermo`), controllata dal conduttore (`/admin`) e giocata dagli ospiti dal proprio smartphone (`/gioca` o via QR code).
 
@@ -54,11 +54,11 @@ npm install
 npm start
 ```
 
-Di default il server parte sulla porta `3000` e carica `domande/esempio.json` come mazzo iniziale (puoi comunque cambiare mazzo in qualsiasi momento da `/admin`).
+Di default il server parte sulla porta `3000` e carica `domande/cultura__generale__base__it-en.json` come mazzo iniziale (puoi comunque cambiare mazzo in qualsiasi momento da `/admin`).
 
 Per avviare direttamente con un altro mazzo:
 ```bash
-node server.js domande/cultura-generale-difficile-bilingue.json
+node server.js domande/cultura__generale__difficile__it-en.json
 ```
 
 All'avvio la console stampa l'indirizzo locale e il **PIN admin** generato casualmente (se non impostato via variabile d'ambiente).
@@ -93,8 +93,8 @@ All'avvio la console stampa l'indirizzo locale e il **PIN admin** generato casua
 Basta aggiungere un file `.json` nella cartella `domande/` e fare commit. Non serve modificare il codice.
 
 ### Naming convention consigliata
-* **Nome file:** `<tema>-<livello>-bilingue.json` (tutto minuscolo, parole separate da trattini, senza accenti).
-  * Esempi: `sport-difficile-bilingue.json`, `storia-del-mondo-medio-difficile-bilingue.json`, `vini-e-spumanti-bilingue.json`.
+* **Nome file:** `<categoria>__<argomento>__<livello>__it-en.json` (tutto minuscolo, senza accenti; livelli: `base`, `medio`, `difficile`).
+  * Esempi: `sport__generale__difficile__it-en.json`, `storia__mondo__medio__it-en.json`, `cibo__vini-spumanti__base__it-en.json`.
 * **Titolo nel JSON:** `<Tema IT> (<Livello>) / <Theme EN> (<Level>)`.
 
 ### Schema JSON
