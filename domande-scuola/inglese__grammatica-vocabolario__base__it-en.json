@@ -1,0 +1,505 @@
+{
+  "titolo": "Inglese prima media: grammatica e vocabolario / English Year 7: Grammar and Vocabulary",
+  "domande": [
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "Choose the correct sentence.",
+      "testo_en": "Choose the correct sentence.",
+      "risposte": [
+        "She go to school every day.",
+        "She goes to school every day.",
+        "She going to school every day.",
+        "She gone to school every day."
+      ],
+      "risposte_en": [
+        "She go to school every day.",
+        "She goes to school every day.",
+        "She going to school every day.",
+        "She gone to school every day."
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "What is the past simple of “go”?",
+      "testo_en": "What is the past simple of “go”?",
+      "risposte": [
+        "goed",
+        "went",
+        "gone",
+        "going"
+      ],
+      "risposte_en": [
+        "goed",
+        "went",
+        "gone",
+        "going"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "Choose the correct question.",
+      "testo_en": "Choose the correct question.",
+      "risposte": [
+        "Where do you live?",
+        "Where you live?",
+        "Where does you live?",
+        "Where lives you?"
+      ],
+      "risposte_en": [
+        "Where do you live?",
+        "Where you live?",
+        "Where does you live?",
+        "Where lives you?"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "“I have got two ___.”",
+      "testo_en": "“I have got two ___.”",
+      "risposte": [
+        "childs",
+        "children",
+        "childrens",
+        "child"
+      ],
+      "risposte_en": [
+        "childs",
+        "children",
+        "childrens",
+        "child"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "What does “library” mean in Italian?",
+      "testo_en": "What does “library” mean in Italian?",
+      "risposte": [
+        "Libreria negozio",
+        "Biblioteca",
+        "Libro",
+        "Scuola"
+      ],
+      "risposte_en": [
+        "Bookshop",
+        "Library",
+        "Book",
+        "School"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "Choose the correct comparative.",
+      "testo_en": "Choose the correct comparative.",
+      "risposte": [
+        "more big",
+        "bigger",
+        "biggest than",
+        "more bigger"
+      ],
+      "risposte_en": [
+        "more big",
+        "bigger",
+        "biggest than",
+        "more bigger"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "“She is ___ than her brother.”",
+      "testo_en": "“She is ___ than her brother.”",
+      "risposte": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "risposte_en": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "What is the opposite of “always”?",
+      "testo_en": "What is the opposite of “always”?",
+      "risposte": [
+        "often",
+        "sometimes",
+        "never",
+        "usually"
+      ],
+      "risposte_en": [
+        "often",
+        "sometimes",
+        "never",
+        "usually"
+      ],
+      "corretta": 2,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "Choose the correct preposition: “The book is ___ the table.”",
+      "testo_en": "Choose the correct preposition: “The book is ___ the table.”",
+      "risposte": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "risposte_en": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "“I ___ TV now.”",
+      "testo_en": "“I ___ TV now.”",
+      "risposte": [
+        "watch",
+        "am watching",
+        "watches",
+        "watched yesterday"
+      ],
+      "risposte_en": [
+        "watch",
+        "am watching",
+        "watches",
+        "watched yesterday"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "What time is “half past seven”?",
+      "testo_en": "What time is “half past seven”?",
+      "risposte": [
+        "7:15",
+        "7:30",
+        "7:45",
+        "8:30"
+      ],
+      "risposte_en": [
+        "7:15",
+        "7:30",
+        "7:45",
+        "8:30"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "Choose the correct possessive.",
+      "testo_en": "Choose the correct possessive.",
+      "risposte": [
+        "This is Anna book.",
+        "This is Anna’s book.",
+        "This is Annas book.",
+        "This is book Anna."
+      ],
+      "risposte_en": [
+        "This is Anna book.",
+        "This is Anna’s book.",
+        "This is Annas book.",
+        "This is book Anna."
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "“There ___ three apples.”",
+      "testo_en": "“There ___ three apples.”",
+      "risposte": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "risposte_en": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "What does “usually” mean?",
+      "testo_en": "What does “usually” mean?",
+      "risposte": [
+        "Mai",
+        "Di solito",
+        "Ieri",
+        "Domani"
+      ],
+      "risposte_en": [
+        "Never",
+        "Usually",
+        "Yesterday",
+        "Tomorrow"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "Choose the correct sentence.",
+      "testo_en": "Choose the correct sentence.",
+      "risposte": [
+        "I don’t like pizza.",
+        "I doesn’t like pizza.",
+        "I not like pizza.",
+        "I no like pizza."
+      ],
+      "risposte_en": [
+        "I don’t like pizza.",
+        "I doesn’t like pizza.",
+        "I not like pizza.",
+        "I no like pizza."
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "What is the plural of “tooth”?",
+      "testo_en": "What is the plural of “tooth”?",
+      "risposte": [
+        "tooths",
+        "teeth",
+        "toothes",
+        "teeths"
+      ],
+      "risposte_en": [
+        "tooths",
+        "teeth",
+        "toothes",
+        "teeths"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "“He can ___ very well.”",
+      "testo_en": "“He can ___ very well.”",
+      "risposte": [
+        "swims",
+        "swim",
+        "swimming",
+        "swam yesterday"
+      ],
+      "risposte_en": [
+        "swims",
+        "swim",
+        "swimming",
+        "swam yesterday"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "Choose the correct word: “I have a ___ at 9 o’clock.”",
+      "testo_en": "Choose the correct word: “I have a ___ at 9 o’clock.”",
+      "risposte": [
+        "lesson",
+        "homework",
+        "subject",
+        "timetable"
+      ],
+      "risposte_en": [
+        "lesson",
+        "homework",
+        "subject",
+        "timetable"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "What does “borrow” mean?",
+      "testo_en": "What does “borrow” mean?",
+      "risposte": [
+        "Prestare",
+        "Prendere in prestito",
+        "Comprare",
+        "Perdere"
+      ],
+      "risposte_en": [
+        "Lend",
+        "Borrow",
+        "Buy",
+        "Lose"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "“Yesterday we ___ football.”",
+      "testo_en": "“Yesterday we ___ football.”",
+      "risposte": [
+        "play",
+        "plays",
+        "played",
+        "are playing now"
+      ],
+      "risposte_en": [
+        "play",
+        "plays",
+        "played",
+        "are playing now"
+      ],
+      "corretta": 2,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "Choose the correct question tag idea: “You are Italian, ___?”",
+      "testo_en": "Choose the correct question tag: “You are Italian, ___?”",
+      "risposte": [
+        "aren’t you",
+        "isn’t you",
+        "don’t you",
+        "are you not"
+      ],
+      "risposte_en": [
+        "aren’t you",
+        "isn’t you",
+        "don’t you",
+        "are you not"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "What is “aunt” in Italian?",
+      "testo_en": "What is “aunt” in Italian?",
+      "risposte": [
+        "Zia",
+        "Cugina",
+        "Nonna",
+        "Sorella"
+      ],
+      "risposte_en": [
+        "Aunt",
+        "Cousin",
+        "Grandmother",
+        "Sister"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "“My birthday is ___ May.”",
+      "testo_en": "“My birthday is ___ May.”",
+      "risposte": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "risposte_en": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "Choose the correct sentence.",
+      "testo_en": "Choose the correct sentence.",
+      "risposte": [
+        "How many students are there?",
+        "How much students are there?",
+        "How many student is there?",
+        "How much student are there?"
+      ],
+      "risposte_en": [
+        "How many students are there?",
+        "How much students are there?",
+        "How many student is there?",
+        "How much student are there?"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Inglese prima media",
+      "argomento_en": "English Year 7",
+      "testo": "What does “wear” mean?",
+      "testo_en": "What does “wear” mean?",
+      "risposte": [
+        "Indossare",
+        "Mangiare",
+        "Scrivere",
+        "Ascoltare"
+      ],
+      "risposte_en": [
+        "Wear",
+        "Eat",
+        "Write",
+        "Listen"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    }
+  ]
+}

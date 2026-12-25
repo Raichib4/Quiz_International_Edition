@@ -1,0 +1,505 @@
+{
+  "titolo": "Geografia prima media: Italia ed Europa / Geography Year 7: Italy and Europe",
+  "domande": [
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Qual è il fiume più lungo d’Italia?",
+      "testo_en": "What is Italy’s longest river?",
+      "risposte": [
+        "Arno",
+        "Tevere",
+        "Po",
+        "Adige"
+      ],
+      "risposte_en": [
+        "Arno",
+        "Tiber",
+        "Po",
+        "Adige"
+      ],
+      "corretta": 2,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Qual è la montagna più alta d’Italia?",
+      "testo_en": "What is Italy’s highest mountain?",
+      "risposte": [
+        "Monte Rosa",
+        "Monte Bianco",
+        "Gran Paradiso",
+        "Cervino"
+      ],
+      "risposte_en": [
+        "Monte Rosa",
+        "Mont Blanc",
+        "Gran Paradiso",
+        "Matterhorn"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "La Pianura Padana è formata dai sedimenti di quale fiume?",
+      "testo_en": "The Po Plain is formed by sediments of which river?",
+      "risposte": [
+        "Po",
+        "Tevere",
+        "Arno",
+        "Piave"
+      ],
+      "risposte_en": [
+        "Po",
+        "Tiber",
+        "Arno",
+        "Piave"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Quale mare bagna la costa adriatica italiana?",
+      "testo_en": "Which sea borders Italy’s Adriatic coast?",
+      "risposte": [
+        "Tirreno",
+        "Ionio",
+        "Adriatico",
+        "Ligure"
+      ],
+      "risposte_en": [
+        "Tyrrhenian",
+        "Ionian",
+        "Adriatic",
+        "Ligurian"
+      ],
+      "corretta": 2,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "La capitale della Francia è?",
+      "testo_en": "The capital of France is?",
+      "risposte": [
+        "Lione",
+        "Parigi",
+        "Marsiglia",
+        "Lilla"
+      ],
+      "risposte_en": [
+        "Lyon",
+        "Paris",
+        "Marseille",
+        "Lille"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "La capitale della Spagna è?",
+      "testo_en": "The capital of Spain is?",
+      "risposte": [
+        "Barcellona",
+        "Valencia",
+        "Madrid",
+        "Siviglia"
+      ],
+      "risposte_en": [
+        "Barcelona",
+        "Valencia",
+        "Madrid",
+        "Seville"
+      ],
+      "corretta": 2,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "La capitale del Regno Unito è?",
+      "testo_en": "The capital of the United Kingdom is?",
+      "risposte": [
+        "Dublino",
+        "Londra",
+        "Edimburgo",
+        "Cardiff"
+      ],
+      "risposte_en": [
+        "Dublin",
+        "London",
+        "Edinburgh",
+        "Cardiff"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Quale fiume attraversa Londra?",
+      "testo_en": "Which river flows through London?",
+      "risposte": [
+        "Senna",
+        "Tamigi",
+        "Reno",
+        "Danubio"
+      ],
+      "risposte_en": [
+        "Seine",
+        "Thames",
+        "Rhine",
+        "Danube"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Quale fiume attraversa Parigi?",
+      "testo_en": "Which river flows through Paris?",
+      "risposte": [
+        "Loira",
+        "Rodano",
+        "Senna",
+        "Garonna"
+      ],
+      "risposte_en": [
+        "Loire",
+        "Rhône",
+        "Seine",
+        "Garonne"
+      ],
+      "corretta": 2,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Il Danubio sfocia nel?",
+      "testo_en": "The Danube flows into the?",
+      "risposte": [
+        "Mar Mediterraneo",
+        "Mar Nero",
+        "Mar Baltico",
+        "Oceano Atlantico"
+      ],
+      "risposte_en": [
+        "Mediterranean Sea",
+        "Black Sea",
+        "Baltic Sea",
+        "Atlantic Ocean"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Qual è il continente più grande?",
+      "testo_en": "What is the largest continent?",
+      "risposte": [
+        "Africa",
+        "America",
+        "Asia",
+        "Europa"
+      ],
+      "risposte_en": [
+        "Africa",
+        "America",
+        "Asia",
+        "Europe"
+      ],
+      "corretta": 2,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Qual è l’oceano più grande?",
+      "testo_en": "What is the largest ocean?",
+      "risposte": [
+        "Atlantico",
+        "Indiano",
+        "Pacifico",
+        "Artico"
+      ],
+      "risposte_en": [
+        "Atlantic",
+        "Indian",
+        "Pacific",
+        "Arctic"
+      ],
+      "corretta": 2,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "L’Equatore divide la Terra in?",
+      "testo_en": "The Equator divides Earth into?",
+      "risposte": [
+        "Est e Ovest",
+        "Emisfero nord e sud",
+        "Tropici",
+        "Fusi orari"
+      ],
+      "risposte_en": [
+        "East and West",
+        "Northern and southern hemispheres",
+        "Tropics",
+        "Time zones"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Le coordinate geografiche sono?",
+      "testo_en": "Geographical coordinates are?",
+      "risposte": [
+        "Altitudine e profondità",
+        "Latitudine e longitudine",
+        "Temperatura e pioggia",
+        "Scala e legenda"
+      ],
+      "risposte_en": [
+        "Altitude and depth",
+        "Latitude and longitude",
+        "Temperature and rain",
+        "Scale and legend"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "In una carta geografica, la scala indica?",
+      "testo_en": "On a map, scale indicates?",
+      "risposte": [
+        "Il nord",
+        "Il rapporto tra carta e realtà",
+        "La popolazione",
+        "Il clima"
+      ],
+      "risposte_en": [
+        "North",
+        "Ratio between map and reality",
+        "Population",
+        "Climate"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Quale clima ha l’Italia in gran parte?",
+      "testo_en": "What climate does most of Italy have?",
+      "risposte": [
+        "Tropicale",
+        "Mediterraneo",
+        "Desertico",
+        "Polare"
+      ],
+      "risposte_en": [
+        "Tropical",
+        "Mediterranean",
+        "Desert",
+        "Polar"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "La macchia mediterranea è tipica di?",
+      "testo_en": "Mediterranean scrub is typical of?",
+      "risposte": [
+        "Alpi",
+        "Coste mediterranee",
+        "Pianura padana",
+        "Appennino settentrionale"
+      ],
+      "risposte_en": [
+        "Alps",
+        "Mediterranean coasts",
+        "Po Plain",
+        "Northern Apennines"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Quale regione italiana è un’isola?",
+      "testo_en": "Which Italian region is an island?",
+      "risposte": [
+        "Calabria",
+        "Sardegna",
+        "Puglia",
+        "Liguria"
+      ],
+      "risposte_en": [
+        "Calabria",
+        "Sardinia",
+        "Puglia",
+        "Liguria"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Lo stretto di Messina separa?",
+      "testo_en": "The Strait of Messina separates?",
+      "risposte": [
+        "Sardegna e Corsica",
+        "Sicilia e Calabria",
+        "Italia e Albania",
+        "Elba e Toscana"
+      ],
+      "risposte_en": [
+        "Sardinia and Corsica",
+        "Sicily and Calabria",
+        "Italy and Albania",
+        "Elba and Tuscany"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Qual è la capitale della Germania?",
+      "testo_en": "What is Germany’s capital?",
+      "risposte": [
+        "Monaco",
+        "Amburgo",
+        "Berlino",
+        "Colonia"
+      ],
+      "risposte_en": [
+        "Munich",
+        "Hamburg",
+        "Berlin",
+        "Cologne"
+      ],
+      "corretta": 2,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Qual è la capitale dei Paesi Bassi?",
+      "testo_en": "What is the Netherlands’ capital?",
+      "risposte": [
+        "Rotterdam",
+        "Amsterdam",
+        "Utrecht",
+        "Eindhoven"
+      ],
+      "risposte_en": [
+        "Rotterdam",
+        "Amsterdam",
+        "Utrecht",
+        "Eindhoven"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Quale catena montuosa separa Italia e Francia?",
+      "testo_en": "Which mountain range separates Italy and France?",
+      "risposte": [
+        "Pirenei",
+        "Alpi",
+        "Appennini",
+        "Carpazi"
+      ],
+      "risposte_en": [
+        "Pyrenees",
+        "Alps",
+        "Apennines",
+        "Carpathians"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Il Vesuvio si trova in quale regione?",
+      "testo_en": "Mount Vesuvius is in which region?",
+      "risposte": [
+        "Lazio",
+        "Campania",
+        "Puglia",
+        "Calabria"
+      ],
+      "risposte_en": [
+        "Lazio",
+        "Campania",
+        "Puglia",
+        "Calabria"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "Quale lago è il più grande d’Italia?",
+      "testo_en": "Which is Italy’s largest lake?",
+      "risposte": [
+        "Lago di Como",
+        "Lago Maggiore",
+        "Lago di Garda",
+        "Lago Trasimeno"
+      ],
+      "risposte_en": [
+        "Lake Como",
+        "Lake Maggiore",
+        "Lake Garda",
+        "Lake Trasimeno"
+      ],
+      "corretta": 2,
+      "secondi": 30
+    },
+    {
+      "argomento": "Geografia prima media",
+      "argomento_en": "Geography Year 7",
+      "testo": "La densità di popolazione si calcola come?",
+      "testo_en": "Population density is calculated as?",
+      "risposte": [
+        "Abitanti per km²",
+        "Abitanti per città",
+        "Nati meno morti",
+        "Abitanti per famiglia"
+      ],
+      "risposte_en": [
+        "Inhabitants per km²",
+        "Inhabitants per city",
+        "Births minus deaths",
+        "Inhabitants per family"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    }
+  ]
+}

@@ -2,12 +2,12 @@
 const fs = require('fs');
 const path = require('path');
 const { validaQuiz } = require('../game');
-const dir = path.join(__dirname, '..', 'domande');
-const files = fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort();
+const dirs = ['domande', 'domande-scuola'].map(d => path.join(__dirname, '..', d));
+const files = dirs.flatMap(dir => fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(file => ({ dir, file })) : []);
 const viste = new Map();
 let totale = 0;
 let duplicati = 0;
-for (const file of files) {
+for (const { dir, file } of files) {
   if (!/^[a-z0-9-]+__[a-z0-9-]+__(base|medio|difficile)__it-en\.json$/.test(file)) {
     throw new Error(`${file}: naming convention non rispettata`);
   }

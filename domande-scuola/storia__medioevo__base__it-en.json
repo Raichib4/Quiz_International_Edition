@@ -1,0 +1,505 @@
+{
+  "titolo": "Storia prima media: Medioevo / History Year 7: Middle Ages",
+  "domande": [
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "In che anno cadde l’Impero romano d’Occidente?",
+      "testo_en": "In which year did the Western Roman Empire fall?",
+      "risposte": [
+        "395",
+        "476",
+        "527",
+        "800"
+      ],
+      "risposte_en": [
+        "395",
+        "476",
+        "527",
+        "800"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Chi fu il primo re dei Franchi a convertirsi al cristianesimo?",
+      "testo_en": "Who was the first Frankish king to convert to Christianity?",
+      "risposte": [
+        "Carlo Magno",
+        "Clodoveo",
+        "Pipino il Breve",
+        "Teodorico"
+      ],
+      "risposte_en": [
+        "Charlemagne",
+        "Clovis",
+        "Pepin the Short",
+        "Theodoric"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "I Longobardi arrivarono in Italia nel?",
+      "testo_en": "The Lombards arrived in Italy in?",
+      "risposte": [
+        "476",
+        "568",
+        "774",
+        "962"
+      ],
+      "risposte_en": [
+        "476",
+        "568",
+        "774",
+        "962"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Quale città fu capitale del regno longobardo?",
+      "testo_en": "Which city was capital of the Lombard kingdom?",
+      "risposte": [
+        "Roma",
+        "Milano",
+        "Pavia",
+        "Ravenna"
+      ],
+      "risposte_en": [
+        "Rome",
+        "Milan",
+        "Pavia",
+        "Ravenna"
+      ],
+      "corretta": 2,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Chi incoronò Carlo Magno imperatore nella notte di Natale dell’800?",
+      "testo_en": "Who crowned Charlemagne emperor on Christmas night 800?",
+      "risposte": [
+        "Papa Leone III",
+        "Papa Gregorio I",
+        "Papa Urbano II",
+        "Papa Innocenzo III"
+      ],
+      "risposte_en": [
+        "Pope Leo III",
+        "Pope Gregory I",
+        "Pope Urban II",
+        "Pope Innocent III"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Il feudalesimo si basava soprattutto su?",
+      "testo_en": "Feudalism was mainly based on?",
+      "risposte": [
+        "Commercio marittimo",
+        "Terra e fedeltà personale",
+        "Industria",
+        "Democrazia"
+      ],
+      "risposte_en": [
+        "Maritime trade",
+        "Land and personal loyalty",
+        "Industry",
+        "Democracy"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Cosa erano le curtis medievali?",
+      "testo_en": "What were medieval curtis?",
+      "risposte": [
+        "Città libere",
+        "Grandi aziende agricole autosufficienti",
+        "Porti commerciali",
+        "Università"
+      ],
+      "risposte_en": [
+        "Free cities",
+        "Large self-sufficient farm estates",
+        "Trade ports",
+        "Universities"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "I Vichinghi provenivano da?",
+      "testo_en": "The Vikings came from?",
+      "risposte": [
+        "Scandinavia",
+        "Grecia",
+        "Arabia",
+        "Ungheria"
+      ],
+      "risposte_en": [
+        "Scandinavia",
+        "Greece",
+        "Arabia",
+        "Hungary"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Chi guidò la conquista normanna dell’Inghilterra nel 1066?",
+      "testo_en": "Who led the Norman conquest of England in 1066?",
+      "risposte": [
+        "Alfredo il Grande",
+        "Guglielmo il Conquistatore",
+        "Riccardo Cuor di Leone",
+        "Enrico II"
+      ],
+      "risposte_en": [
+        "Alfred the Great",
+        "William the Conqueror",
+        "Richard the Lionheart",
+        "Henry II"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "La prima crociata fu indetta da?",
+      "testo_en": "The First Crusade was called by?",
+      "risposte": [
+        "Papa Urbano II",
+        "Papa Leone III",
+        "Federico Barbarossa",
+        "San Francesco"
+      ],
+      "risposte_en": [
+        "Pope Urban II",
+        "Pope Leo III",
+        "Frederick Barbarossa",
+        "St Francis"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Gerusalemme fu conquistata dai crociati nel?",
+      "testo_en": "Jerusalem was conquered by crusaders in?",
+      "risposte": [
+        "1096",
+        "1099",
+        "1187",
+        "1204"
+      ],
+      "risposte_en": [
+        "1096",
+        "1099",
+        "1187",
+        "1204"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Chi riprese Gerusalemme ai crociati nel 1187?",
+      "testo_en": "Who retook Jerusalem from crusaders in 1187?",
+      "risposte": [
+        "Saladino",
+        "Gengis Khan",
+        "Tamerlano",
+        "Solimano"
+      ],
+      "risposte_en": [
+        "Saladin",
+        "Genghis Khan",
+        "Tamerlane",
+        "Suleiman"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "I Comuni medievali nacquero soprattutto in?",
+      "testo_en": "Medieval communes arose mainly in?",
+      "risposte": [
+        "Italia centro-settentrionale",
+        "Sicilia",
+        "Sardegna",
+        "Calabria"
+      ],
+      "risposte_en": [
+        "Central-northern Italy",
+        "Sicily",
+        "Sardinia",
+        "Calabria"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "La battaglia di Legnano del 1176 vide i Comuni contro?",
+      "testo_en": "The Battle of Legnano in 1176 saw communes against?",
+      "risposte": [
+        "Carlo Magno",
+        "Federico Barbarossa",
+        "Federico II",
+        "Ottone I"
+      ],
+      "risposte_en": [
+        "Charlemagne",
+        "Frederick Barbarossa",
+        "Frederick II",
+        "Otto I"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Federico II di Svevia era anche re di?",
+      "testo_en": "Frederick II of Swabia was also king of?",
+      "risposte": [
+        "Francia",
+        "Sicilia",
+        "Inghilterra",
+        "Spagna"
+      ],
+      "risposte_en": [
+        "France",
+        "Sicily",
+        "England",
+        "Spain"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Quale ordine religioso fondò San Francesco?",
+      "testo_en": "Which religious order did St Francis found?",
+      "risposte": [
+        "Domenicani",
+        "Francescani",
+        "Benedettini",
+        "Cistercensi"
+      ],
+      "risposte_en": [
+        "Dominicans",
+        "Franciscans",
+        "Benedictines",
+        "Cistercians"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "La Magna Carta fu concessa in Inghilterra nel?",
+      "testo_en": "Magna Carta was granted in England in?",
+      "risposte": [
+        "1066",
+        "1215",
+        "1348",
+        "1453"
+      ],
+      "risposte_en": [
+        "1066",
+        "1215",
+        "1348",
+        "1453"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "La peste nera arrivò in Europa intorno al?",
+      "testo_en": "The Black Death reached Europe around?",
+      "risposte": [
+        "1200",
+        "1347",
+        "1453",
+        "1492"
+      ],
+      "risposte_en": [
+        "1200",
+        "1347",
+        "1453",
+        "1492"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Costantinopoli cadde in mano ottomana nel?",
+      "testo_en": "Constantinople fell to the Ottomans in?",
+      "risposte": [
+        "1204",
+        "1348",
+        "1453",
+        "1492"
+      ],
+      "risposte_en": [
+        "1204",
+        "1348",
+        "1453",
+        "1492"
+      ],
+      "corretta": 2,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Chi era Maometto?",
+      "testo_en": "Who was Muhammad?",
+      "risposte": [
+        "Fondatore dell’islam",
+        "Imperatore bizantino",
+        "Re dei Franchi",
+        "Papa medievale"
+      ],
+      "risposte_en": [
+        "Founder of Islam",
+        "Byzantine emperor",
+        "King of the Franks",
+        "Medieval pope"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "L’Egira, inizio del calendario islamico, avvenne nel?",
+      "testo_en": "The Hijra, start of Islamic calendar, happened in?",
+      "risposte": [
+        "570",
+        "622",
+        "711",
+        "800"
+      ],
+      "risposte_en": [
+        "570",
+        "622",
+        "711",
+        "800"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Gli Arabi conquistarono la Sicilia a partire dal?",
+      "testo_en": "Arabs conquered Sicily starting in?",
+      "risposte": [
+        "711",
+        "827",
+        "1061",
+        "1091"
+      ],
+      "risposte_en": [
+        "711",
+        "827",
+        "1061",
+        "1091"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "I Normanni conquistarono la Sicilia strappandola a?",
+      "testo_en": "Normans conquered Sicily taking it from?",
+      "risposte": [
+        "Bizantini e Arabi",
+        "Longobardi",
+        "Vichinghi",
+        "Mongoli"
+      ],
+      "risposte_en": [
+        "Byzantines and Arabs",
+        "Lombards",
+        "Vikings",
+        "Mongols"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Cosa significa “medioevo”?",
+      "testo_en": "What does “Middle Ages” mean?",
+      "risposte": [
+        "Età di mezzo",
+        "Età buia",
+        "Età dei castelli",
+        "Età delle crociate"
+      ],
+      "risposte_en": [
+        "Middle age",
+        "Dark age",
+        "Age of castles",
+        "Age of crusades"
+      ],
+      "corretta": 0,
+      "secondi": 30
+    },
+    {
+      "argomento": "Storia prima media",
+      "argomento_en": "History Year 7",
+      "testo": "Quale invenzione cinese si diffuse in Europa nel Medioevo?",
+      "testo_en": "Which Chinese invention spread to Europe in the Middle Ages?",
+      "risposte": [
+        "Stampa a caratteri mobili di Gutenberg",
+        "Polvere da sparo",
+        "Macchina a vapore",
+        "Telefono"
+      ],
+      "risposte_en": [
+        "Gutenberg movable type",
+        "Gunpowder",
+        "Steam engine",
+        "Telephone"
+      ],
+      "corretta": 1,
+      "secondi": 30
+    }
+  ]
+}
