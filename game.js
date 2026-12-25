@@ -56,6 +56,7 @@ class Partita {
     this.autoAvanza = false;
     this.modalitaSquadre = false;
     this.hallOfFame = new Map();
+    this.usatePerQuiz = new Map(); // storico domande già uscite per ciascun mazzo
     this.onChange = onChange;
     this.now = now;
     this.codice = String(crypto.randomInt(1000, 10000));
@@ -64,10 +65,40 @@ class Partita {
     this.azzera();
   }
 
+  chiaveQuiz() {
+    return this.quizOriginale.titolo;
+  }
+
+  chiaveDomanda(d) {
+    return d.testo.trim().toLowerCase();
+  }
+
+  ottieniUsate() {
+    const k = this.chiaveQuiz();
+    if (!this.usatePerQuiz.has(k)) this.usatePerQuiz.set(k, new Set());
+    return this.usatePerQuiz.get(k);
+  }
+
   preparaMazzo() {
     const tutte = this.quizOriginale.domande;
     const n = Number(this.limiteDomande) || 0;
-    const selezionate = n > 0 && n < tutte.length ? mescola(tutte).slice(0, n) : tutte;
+    const quante = n > 0 && n < tutte.length ? n : tutte.length;
+    const usate = this.ottieniUsate();
+
+    const nonUsate = tutte.filter(d => !usate.has(this.chiaveDomanda(d)));
+    let selezionate;
+
+    if (nonUsate.length >= quante) {
+      selezionate = mescola(nonUsate).slice(0, quante);
+    } else {
+      const primaParte = mescola(nonUsate);
+      const chiaviPrima = new Set(primaParte.map(d => this.chiaveDomanda(d)));
+      const resto = tutte.filter(d => !chiaviPrima.has(this.chiaveDomanda(d)));
+      const mancanti = quante - primaParte.length;
+      const secondaParte = mescola(resto).slice(0, mancanti);
+      selezionate = [...primaParte, ...secondaParte];
+    }
+
     this.quiz = {
       titolo: this.quizOriginale.titolo,
       domande: selezionate.map(mescolaRisposte),
@@ -234,6 +265,15 @@ class Partita {
 
   apriDomanda() {
     this.indice++;
+    const d = this.domanda;
+    if (d) {
+      const usate = this.ottieniUsate();
+      const totaleUniche = new Set(this.quizOriginale.domande.map(x => this.chiaveDomanda(x))).size;
+      if (usate.size >= totaleUniche) {
+        usate.clear();
+      }
+      usate.add(this.chiaveDomanda(d));
+    }
     this.risposte = new Map();
     this.annullata = false;
     for (const g of this.giocatori.values()) Object.assign(g, { ultimi: 0, mov: 0, bonus: 0, opzioniEliminate: [] });
@@ -349,6 +389,10 @@ class Partita {
       this.onChange();
     } else if (azione === 'resetHoF') {
       this.hallOfFame.clear();
+      this.onChange();
+    } else if (azione === 'resetUsate') {
+      this.usatePerQuiz.clear();
+      this.azzera();
       this.onChange();
     } else {
       throw new Error('Comando non disponibile in questo momento');
