@@ -16,7 +16,7 @@ Demo Render: https://quiz-international-edition.onrender.com
   * `/gioca` (e `/`) — interfaccia smartphone per i giocatori, con classifica completa in fondo per chi gioca da remoto e non vede lo schermo condiviso.
   * `/schermo` — schermata condivisa per TV o proiettore (QR code, domanda, timer, grafico risposte, classifica, podio e classifica finale completa).
   * `/admin` — console conduttore protetta da PIN per scegliere il mazzo, impostare il numero di domande, gestire pausa/avanzamento e visualizzare la Hall of Fame.
-* **42 mazzi, 1.525 domande:** caricati automaticamente dalla cartella `domande/`, ordinati e raggruppati per categoria nella dropdown admin.
+* **43 mazzi, 1.550 domande:** caricati automaticamente dalla cartella `domande/`, ordinati e raggruppati per categoria nella dropdown admin.
 * **Misto Totale:** aggrega tutte le categorie, deduplicando le domande ripetute tra mazzi.
 * **Estrazione senza ripetizioni:** `game.js` tiene in memoria le domande già uscite per ciascun mazzo (incluso il *Misto Totale*) e fa un reshuffle automatico solo dopo che tutte le domande sono uscite almeno una volta.
 * **Modalità di gioco avanzate:**

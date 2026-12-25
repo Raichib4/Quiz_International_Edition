@@ -1,0 +1,505 @@
+{
+  "titolo": "Curiosità di archeologia / Archaeology Curiosities",
+  "domande": [
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Dove si trova Göbekli Tepe, tra i più antichi complessi monumentali noti?",
+      "testo_en": "Where is Göbekli Tepe, among the oldest known monumental complexes?",
+      "risposte": [
+        "Turchia",
+        "Egitto",
+        "Perù",
+        "Grecia"
+      ],
+      "risposte_en": [
+        "Turkey",
+        "Egypt",
+        "Peru",
+        "Greece"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Chi decifrò i geroglifici egizi usando la Stele di Rosetta?",
+      "testo_en": "Who deciphered Egyptian hieroglyphs using the Rosetta Stone?",
+      "risposte": [
+        "Howard Carter",
+        "Jean-François Champollion",
+        "Heinrich Schliemann",
+        "Arthur Evans"
+      ],
+      "risposte_en": [
+        "Howard Carter",
+        "Jean-François Champollion",
+        "Heinrich Schliemann",
+        "Arthur Evans"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "La tomba di Tutankhamon fu scoperta nel?",
+      "testo_en": "Tutankhamun’s tomb was discovered in?",
+      "risposte": [
+        "1902",
+        "1912",
+        "1922",
+        "1932"
+      ],
+      "risposte_en": [
+        "1902",
+        "1912",
+        "1922",
+        "1932"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Dove si trovano le linee di Nazca?",
+      "testo_en": "Where are the Nazca Lines?",
+      "risposte": [
+        "Messico",
+        "Perù",
+        "Bolivia",
+        "Cile"
+      ],
+      "risposte_en": [
+        "Mexico",
+        "Peru",
+        "Bolivia",
+        "Chile"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Quale civiltà costruì Machu Picchu?",
+      "testo_en": "Which civilization built Machu Picchu?",
+      "risposte": [
+        "Maya",
+        "Aztechi",
+        "Inca",
+        "Olmec"
+      ],
+      "risposte_en": [
+        "Maya",
+        "Aztecs",
+        "Inca",
+        "Olmecs"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "L’esercito di terracotta proteggeva la tomba di quale imperatore?",
+      "testo_en": "The Terracotta Army guarded which emperor’s tomb?",
+      "risposte": [
+        "Qin Shi Huang",
+        "Han Wudi",
+        "Kublai Khan",
+        "Tang Taizong"
+      ],
+      "risposte_en": [
+        "Qin Shi Huang",
+        "Han Wudi",
+        "Kublai Khan",
+        "Tang Taizong"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Dove fu trovata Ötzi, la mummia del Similaun?",
+      "testo_en": "Where was Ötzi the Iceman found?",
+      "risposte": [
+        "Alpi svizzere",
+        "Alpi austro-italiane",
+        "Pirenei",
+        "Caucaso"
+      ],
+      "risposte_en": [
+        "Swiss Alps",
+        "Austro-Italian Alps",
+        "Pyrenees",
+        "Caucasus"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Quale scrittura fu decifrata da Michael Ventris?",
+      "testo_en": "Which script did Michael Ventris decipher?",
+      "risposte": [
+        "Lineare A",
+        "Lineare B",
+        "Cuneiforme",
+        "Geroglifico maya"
+      ],
+      "risposte_en": [
+        "Linear A",
+        "Linear B",
+        "Cuneiform",
+        "Maya hieroglyphs"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Petra, la città rosa, si trova in quale paese?",
+      "testo_en": "Petra, the rose city, is in which country?",
+      "risposte": [
+        "Giordania",
+        "Siria",
+        "Libano",
+        "Israele"
+      ],
+      "risposte_en": [
+        "Jordan",
+        "Syria",
+        "Lebanon",
+        "Israel"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Angkor Wat fu costruito per quale religione, originariamente?",
+      "testo_en": "Angkor Wat was originally built for which religion?",
+      "risposte": [
+        "Buddhismo",
+        "Induismo",
+        "Islam",
+        "Taoismo"
+      ],
+      "risposte_en": [
+        "Buddhism",
+        "Hinduism",
+        "Islam",
+        "Taoism"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Quale città fu sepolta dall’eruzione del Vesuvio nel 79 d.C. insieme a Ercolano?",
+      "testo_en": "Which city was buried by Vesuvius in AD 79 along with Herculaneum?",
+      "risposte": [
+        "Ostia",
+        "Pompei",
+        "Capua",
+        "Paestum"
+      ],
+      "risposte_en": [
+        "Ostia",
+        "Pompeii",
+        "Capua",
+        "Paestum"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "I moai sono le statue monumentali di quale isola?",
+      "testo_en": "Moai are the monumental statues of which island?",
+      "risposte": [
+        "Isola di Pasqua",
+        "Galápagos",
+        "Madeira",
+        "Socotra"
+      ],
+      "risposte_en": [
+        "Easter Island",
+        "Galápagos",
+        "Madeira",
+        "Socotra"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Dove si trova Stonehenge?",
+      "testo_en": "Where is Stonehenge?",
+      "risposte": [
+        "Irlanda",
+        "Scozia",
+        "Inghilterra",
+        "Galles"
+      ],
+      "risposte_en": [
+        "Ireland",
+        "Scotland",
+        "England",
+        "Wales"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Quale popolo costruì le piramidi di Giza?",
+      "testo_en": "Which people built the pyramids of Giza?",
+      "risposte": [
+        "Romani",
+        "Egizi",
+        "Fenici",
+        "Assiri"
+      ],
+      "risposte_en": [
+        "Romans",
+        "Egyptians",
+        "Phoenicians",
+        "Assyrians"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "La Stele di Rosetta è scritta in quanti sistemi?",
+      "testo_en": "The Rosetta Stone is written in how many scripts?",
+      "risposte": [
+        "Uno",
+        "Due",
+        "Tre",
+        "Quattro"
+      ],
+      "risposte_en": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Chi scavò Troia e Micene nell’Ottocento?",
+      "testo_en": "Who excavated Troy and Mycenae in the 19th century?",
+      "risposte": [
+        "Heinrich Schliemann",
+        "Arthur Evans",
+        "Howard Carter",
+        "Flinders Petrie"
+      ],
+      "risposte_en": [
+        "Heinrich Schliemann",
+        "Arthur Evans",
+        "Howard Carter",
+        "Flinders Petrie"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Dove si trova il palazzo di Cnosso?",
+      "testo_en": "Where is the palace of Knossos?",
+      "risposte": [
+        "Cipro",
+        "Creta",
+        "Rodì",
+        "Sicilia"
+      ],
+      "risposte_en": [
+        "Cyprus",
+        "Crete",
+        "Rhodes",
+        "Sicily"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Quale animale fu trovato conservato in una tomba egizia a milioni di esemplari mummificati?",
+      "testo_en": "Which animal was found mummified in millions in Egyptian tombs?",
+      "risposte": [
+        "Cane",
+        "Gatto",
+        "Cavallo",
+        "Falco"
+      ],
+      "risposte_en": [
+        "Dog",
+        "Cat",
+        "Horse",
+        "Falcon"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Le pitture di Lascaux rappresentano soprattutto?",
+      "testo_en": "The Lascaux paintings mainly depict?",
+      "risposte": [
+        "Navi",
+        "Animali",
+        "Mappe stellari",
+        "Battaglie"
+      ],
+      "risposte_en": [
+        "Ships",
+        "Animals",
+        "Star maps",
+        "Battles"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Dove si trova la grotta di Altamira, famosa per i bisonti dipinti?",
+      "testo_en": "Where is Altamira cave, famous for painted bison?",
+      "risposte": [
+        "Francia",
+        "Spagna",
+        "Italia",
+        "Portogallo"
+      ],
+      "risposte_en": [
+        "France",
+        "Spain",
+        "Italy",
+        "Portugal"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Quale civiltà scrisse in cuneiforme su tavolette d’argilla?",
+      "testo_en": "Which civilization wrote in cuneiform on clay tablets?",
+      "risposte": [
+        "Sumeri",
+        "Maya",
+        "Vichinghi",
+        "Etruschi"
+      ],
+      "risposte_en": [
+        "Sumerians",
+        "Maya",
+        "Vikings",
+        "Etruscans"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Il tesoro di Priamo è associato a quale sito?",
+      "testo_en": "The Treasure of Priam is associated with which site?",
+      "risposte": [
+        "Micene",
+        "Troia",
+        "Cnosso",
+        "Babilonia"
+      ],
+      "risposte_en": [
+        "Mycenae",
+        "Troy",
+        "Knossos",
+        "Babylon"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Dove furono scoperti i Rotoli del Mar Morto?",
+      "testo_en": "Where were the Dead Sea Scrolls discovered?",
+      "risposte": [
+        "Qumran",
+        "Masada",
+        "Gerico",
+        "Betlemme"
+      ],
+      "risposte_en": [
+        "Qumran",
+        "Masada",
+        "Jericho",
+        "Bethlehem"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "Quale struttura romana a Roma era un mercato coperto a più piani?",
+      "testo_en": "Which Roman structure in Rome was a multi-storey covered market?",
+      "risposte": [
+        "Mercati di Traiano",
+        "Terme di Caracalla",
+        "Circo Massimo",
+        "Foro Boario"
+      ],
+      "risposte_en": [
+        "Trajan’s Market",
+        "Baths of Caracalla",
+        "Circus Maximus",
+        "Forum Boarium"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Curiosità di archeologia",
+      "argomento_en": "Archaeology curiosities",
+      "testo": "La Venere di Willendorf risale circa a quanti anni fa?",
+      "testo_en": "The Venus of Willendorf dates to about how many years ago?",
+      "risposte": [
+        "5.000",
+        "12.000",
+        "30.000",
+        "100.000"
+      ],
+      "risposte_en": [
+        "5,000",
+        "12,000",
+        "30,000",
+        "100,000"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    }
+  ]
+}
