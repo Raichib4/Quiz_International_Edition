@@ -211,15 +211,13 @@ socket.on('stato', s => {
         s.squadre.map(sq => el('div', { style: `background:${({ Rossa: '#7A2021', Verde: '#1E5631', Blu: '#1D4E89', Gialla: '#8A6D00' }[sq.nome] || '#252B5C')};padding:0.8vh 1.8vw;border-radius:12px;font-size:0.8em` },
           `${({ Rossa: '🔴', Verde: '🟢', Blu: '🔵', Gialla: '🟡' }[sq.nome] || '')} Team ${sq.nome}: ${sq.punti} avg pts`))));
     }
-    v.push(el('div', { class: 'centro' }, el('div', { class: 'podio' }, podio)));
-    const altri = s.classifica.slice(3);
-    if (altri.length) {
-      v.push(el('div', { class: 'righe', style: 'margin-top:1vh' }, altri.map(r => el('div', { class: 'riga' },
+    v.push(el('div', { style: 'display:grid;grid-template-columns:minmax(0,1.15fr) minmax(320px,0.85fr);gap:3vw;align-items:end;width:100%' },
+      el('div', { class: 'centro' }, el('div', { class: 'podio' }, podio)),
+      el('div', { class: 'righe', style: 'align-self:center;max-height:62vh;overflow:auto' }, s.classifica.map(r => el('div', { class: 'riga' },
         el('span', {}, r.pos + '°'),
         el('span', {}, `${r.avatar || ''} ${r.nome}${r.streak >= 3 ? ` 🔥${r.streak}` : ''}`),
         el('span', { class: 'muto' }, r.mov > 0 ? `▲ ${r.mov}` : r.mov < 0 ? `▼ ${-r.mov}` : '='),
-        el('span', {}, `+${r.ultimi}`), el('span', {}, r.punti)))));
-    }
+        el('span', {}, `+${r.ultimi}`), el('span', {}, r.punti))))));
   }
   app.replaceChildren(...v);
 });
