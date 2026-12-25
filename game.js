@@ -4,7 +4,7 @@ const crypto = require('crypto');
 
 const MAX_GIOCATORI = 15;
 const SQUADRE = ['Rossa', 'Verde', 'Blu', 'Gialla'];
-const AVATAR_DISPONIBILI = ['🎅', '🦌', '🎄', '⛄', '🎁', '🧝', '❄️', '⭐', '🔔', '🍪'];
+const AVATAR_DISPONIBILI = ['🎅', '🦌', '🎄', '⛄', '🎁', '🧝', '❄️', '⭐', '🔔', '🍪', '🦊', '🐼', '🦉', '🐙', '🦄', '🐸', '🦁', '🐯', '🚀', '🎸', '⚽', '🏀', '🎮', '🍕', '🍩', '🌈'];
 
 function validaQuiz(quiz) {
   if (!quiz || typeof quiz.titolo !== 'string' || !quiz.titolo.trim()) throw new Error('Manca il titolo del quiz');
