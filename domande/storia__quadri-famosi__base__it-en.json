@@ -399,6 +399,132 @@
       "corretta": 2,
       "secondi": 25,
       "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20School%20of%20Athens.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto Bal au moulin de la Galette?",
+      "testo_en": "Who painted Bal du moulin de la Galette?",
+      "risposte": [
+        "Pierre-Auguste Renoir",
+        "Claude Monet",
+        "Edgar Degas",
+        "Camille Pissarro"
+      ],
+      "risposte_en": [
+        "Pierre-Auguste Renoir",
+        "Claude Monet",
+        "Edgar Degas",
+        "Camille Pissarro"
+      ],
+      "corretta": 0,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste%20Renoir%2C%20Le%20Moulin%20de%20la%20Galette.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto questa ballerina, La stella?",
+      "testo_en": "Who painted this dancer, The Star?",
+      "risposte": [
+        "Edgar Degas",
+        "Henri de Toulouse-Lautrec",
+        "Mary Cassatt",
+        "Berthe Morisot"
+      ],
+      "risposte_en": [
+        "Edgar Degas",
+        "Henri de Toulouse-Lautrec",
+        "Mary Cassatt",
+        "Berthe Morisot"
+      ],
+      "corretta": 0,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20-%20The%20Star%20-%20Google%20Art%20Project.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto La visione del sermone?",
+      "testo_en": "Who painted Vision of the Sermon?",
+      "risposte": [
+        "Vincent van Gogh",
+        "Paul Gauguin",
+        "Émile Bernard",
+        "Paul Sérusier"
+      ],
+      "risposte_en": [
+        "Vincent van Gogh",
+        "Paul Gauguin",
+        "Émile Bernard",
+        "Paul Sérusier"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gauguin%20137.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto La Temeraria che rimorchia al suo ultimo ormeggio?",
+      "testo_en": "Who painted The Fighting Temeraire?",
+      "risposte": [
+        "John Constable",
+        "J.M.W. Turner",
+        "Caspar David Friedrich",
+        "Ivan Aivazovsky"
+      ],
+      "risposte_en": [
+        "John Constable",
+        "J.M.W. Turner",
+        "Caspar David Friedrich",
+        "Ivan Aivazovsky"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Fighting%20Temeraire%2C%20JMW%20Turner%2C%20National%20Gallery.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto Saturno che divora i suoi figli?",
+      "testo_en": "Who painted Saturn Devouring His Son?",
+      "risposte": [
+        "Diego Velázquez",
+        "Francisco Goya",
+        "El Greco",
+        "Bartolomé Murillo"
+      ],
+      "risposte_en": [
+        "Diego Velázquez",
+        "Francisco Goya",
+        "El Greco",
+        "Bartolomé Murillo"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Goya%2C%20Saturno%20devorando%20a%20su%20hijo%20%281819-1823%29.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto Giuditta che decapita Oloferne in questa versione?",
+      "testo_en": "Who painted this version of Judith Slaying Holofernes?",
+      "risposte": [
+        "Caravaggio",
+        "Artemisia Gentileschi",
+        "Guido Reni",
+        "Elisabetta Sirani"
+      ],
+      "risposte_en": [
+        "Caravaggio",
+        "Artemisia Gentileschi",
+        "Guido Reni",
+        "Elisabetta Sirani"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Judith%20Slaying%20Holofernes%20by%20Artemisia%20Gentileschi.jpg?width=900"
     }
   ]
 }
