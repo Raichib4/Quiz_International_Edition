@@ -83,15 +83,25 @@ function classificaCompleta(s, en) {
   const squadre = s.squadre?.length ? el('div', { style: 'display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px' },
     s.squadre.map(sq => el('span', { style: 'background:#252B5C;padding:5px 9px;border-radius:999px;font-size:0.9em' },
       `${ICONE_SQUADRE[sq.nome] || ''} ${sq.nome}: ${sq.punti} avg`))) : null;
-  return el('section', { style: 'margin-top:auto;padding-top:8px' },
-    el('h2', { style: 'font-size:1.05em;margin:0 0 8px' }, en ? 'Leaderboard' : 'Classifica'),
+  const aperta = !['domanda', 'pausa'].includes(s.fase);
+  return el('details', { open: aperta, style: 'margin-top:auto;padding-top:8px' },
+    el('summary', { style: 'font-size:1.05em;font-weight:700;margin:0 0 8px;cursor:pointer' }, en ? 'Leaderboard' : 'Classifica'),
     squadre,
     el('div', { style: 'display:flex;flex-direction:column;gap:5px' }, righe)
   );
 }
 
+let wakeLock = null;
+async function tieniSchermoAcceso() {
+  try { if ('wakeLock' in navigator && !wakeLock) { wakeLock = await navigator.wakeLock.request('screen'); wakeLock.addEventListener('release', () => wakeLock = null); } } catch {}
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden) tieniSchermoAcceso(); });
+let ultimaFase = '';
 socket.on('stato', s => {
   clearInterval(orologio);
+  tieniSchermoAcceso();
+  if (s.fase === 'soluzione' && ultimaFase === 'domanda' && navigator.vibrate) navigator.vibrate(80);
+  ultimaFase = s.fase;
   form.hidden = true;
   const io_ = s.io;
   const en = io_.lingua === 'en';
@@ -111,7 +121,7 @@ socket.on('stato', s => {
     const avviso = el('p', { class: 'errore', role: 'alert' });
     const badgeDoppia = s.doppia ? el('div', { style: 'background:#FFD66B;color:#111;padding:6px 12px;border-radius:10px;text-align:center;font-weight:800' }, en ? '⭐ DOUBLE POINTS ⭐' : '⭐ PUNTI DOPPI ⭐') : null;
     const imgTel = s.domanda.immagine
-      ? el('img', { src: s.domanda.immagine, alt: '', style: 'max-height:110px;max-width:65%;align-self:center;border-radius:8px;border:2px solid rgba(255,255,255,0.2)' })
+      ? el('img', { src: s.domanda.immagine, alt: '', title: en ? 'Tap to enlarge' : 'Tocca per ingrandire', style: 'max-height:34vh;max-width:100%;align-self:center;border-radius:12px;border:2px solid rgba(255,255,255,0.2);cursor:zoom-in', onclick: e => { const img=e.currentTarget; if (document.fullscreenElement) document.exitFullscreen(); else if (img.requestFullscreen) img.requestFullscreen(); } })
       : null;
     const eliminate = io_.opzioniEliminate || [];
     const bottoni = risposteD.map((r, i) => {
@@ -137,13 +147,13 @@ socket.on('stato', s => {
         }, en ? '🪄 50/50 (½ points if used)' : '🪄 50/50 (punti dimezzati)')
       : null;
     v = [
-      el('div', { class: 'barra' }, el('span', {}, `Q ${s.numero}/${s.totale}`), el('span', {}, tempo, ' s')),
+      el('div', { class: 'barra' }, el('span', {}, `Q ${s.numero}/${s.totale}`), el('span', { class: 'muto' }, `${s.risposto}/${s.collegati} ${en ? 'answered' : 'risposte'}`), el('span', {}, tempo, ' s')),
       badgeDoppia, imgTel, el('h2', { style: imgTel ? 'font-size:1.15em' : '' }, testoD), ...bottoni, btn5050, avviso
     ];
     contoAllaRovescia(tempo, s);
   } else if (s.fase === 'domanda') {
     const i = io_.scelta;
-    v = [centro(el('h1', {}, en ? 'Answer sent!' : 'Risposta inviata!'), el('div', { class: `opzione c${i}`, style: 'padding:28px;font-size:26px;width:100%' }, `${LETTERE[i]} · ${risposteD[i]}`), el('p', { class: 'muto' }, en ? 'Waiting for others…' : 'In attesa degli altri…'))];
+    v = [centro(el('h1', {}, en ? 'Answer sent!' : 'Risposta inviata!'), el('div', { class: `opzione c${i}`, style: 'padding:28px;font-size:26px;width:100%' }, `${LETTERE[i]} · ${risposteD[i]}`), el('p', { class: 'muto' }, `${en ? 'Waiting for others' : 'In attesa degli altri'} · ${s.risposto}/${s.collegati} ${en ? 'answered' : 'hanno risposto'}`))];
   } else if (s.fase === 'soluzione' || s.fase === 'classifica') {
     const c = s.domanda.corretta;
     const esito = s.annullata ? (en ? 'Question cancelled' : 'Domanda annullata') : io_.ultimi > 0 ? (en ? 'Correct! 🎉' : 'Esatto! 🎉') : io_.scelta === null ? (en ? 'Time up!' : 'Tempo scaduto!') : (en ? 'Wrong!' : 'Sbagliato!');
