@@ -25,6 +25,7 @@ Demo Render: https://quiz-international-edition.onrender.com
   * **Bonus Streak** (+100 punti dalla 3ª risposta corretta consecutiva; +200 sull'ultima domanda).
   * **Ultima domanda a punti doppi** (quando la partita ha almeno 2 domande).
   * **Avanzamento automatico** opzionale tra soluzione, classifica e domanda successiva.
+  * **Lunghezza manche** a scelta da admin: Sprint 5 domande, oppure 10/15/20/30 o tutte.
   * **Premi speciali** a fine partita (*Cecchino / Sharpshooter* e *Il più veloce / Fastest*) e **Hall of Fame** cumulativa della serata.
 
 ---
