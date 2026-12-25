@@ -1,0 +1,505 @@
+{
+  "titolo": "Capitali medio-difficili / Medium-Hard Capitals",
+  "domande": [
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale del Kazakistan?",
+      "testo_en": "What is the capital of Kazakhstan?",
+      "risposte": [
+        "Almaty",
+        "Astana",
+        "Shymkent",
+        "Aktobe"
+      ],
+      "risposte_en": [
+        "Almaty",
+        "Astana",
+        "Shymkent",
+        "Aktobe"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale del Myanmar?",
+      "testo_en": "What is the capital of Myanmar?",
+      "risposte": [
+        "Yangon",
+        "Mandalay",
+        "Naypyidaw",
+        "Bagan"
+      ],
+      "risposte_en": [
+        "Yangon",
+        "Mandalay",
+        "Naypyidaw",
+        "Bagan"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale della Bolivia, sede del governo?",
+      "testo_en": "What is Bolivia’s seat of government capital?",
+      "risposte": [
+        "Sucre",
+        "La Paz",
+        "Santa Cruz",
+        "Cochabamba"
+      ],
+      "risposte_en": [
+        "Sucre",
+        "La Paz",
+        "Santa Cruz",
+        "Cochabamba"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale della Tanzania, sede del governo?",
+      "testo_en": "What is Tanzania’s seat of government capital?",
+      "risposte": [
+        "Dar es Salaam",
+        "Dodoma",
+        "Arusha",
+        "Mwanza"
+      ],
+      "risposte_en": [
+        "Dar es Salaam",
+        "Dodoma",
+        "Arusha",
+        "Mwanza"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale della Costa d’Avorio, sede del governo?",
+      "testo_en": "What is Ivory Coast’s seat of government capital?",
+      "risposte": [
+        "Abidjan",
+        "Yamoussoukro",
+        "Bouaké",
+        "San-Pédro"
+      ],
+      "risposte_en": [
+        "Abidjan",
+        "Yamoussoukro",
+        "Bouaké",
+        "San-Pédro"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale del Bhutan?",
+      "testo_en": "What is the capital of Bhutan?",
+      "risposte": [
+        "Paro",
+        "Thimphu",
+        "Punakha",
+        "Gelephu"
+      ],
+      "risposte_en": [
+        "Paro",
+        "Thimphu",
+        "Punakha",
+        "Gelephu"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale del Kirghizistan?",
+      "testo_en": "What is the capital of Kyrgyzstan?",
+      "risposte": [
+        "Osh",
+        "Bishkek",
+        "Karakol",
+        "Naryn"
+      ],
+      "risposte_en": [
+        "Osh",
+        "Bishkek",
+        "Karakol",
+        "Naryn"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale del Tagikistan?",
+      "testo_en": "What is the capital of Tajikistan?",
+      "risposte": [
+        "Khujand",
+        "Dushanbe",
+        "Kulob",
+        "Bokhtar"
+      ],
+      "risposte_en": [
+        "Khujand",
+        "Dushanbe",
+        "Kulob",
+        "Bokhtar"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale della Moldavia?",
+      "testo_en": "What is the capital of Moldova?",
+      "risposte": [
+        "Tiraspol",
+        "Bălți",
+        "Chișinău",
+        "Cahul"
+      ],
+      "risposte_en": [
+        "Tiraspol",
+        "Bălți",
+        "Chișinău",
+        "Cahul"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale della Macedonia del Nord?",
+      "testo_en": "What is the capital of North Macedonia?",
+      "risposte": [
+        "Bitola",
+        "Skopje",
+        "Ohrid",
+        "Tetovo"
+      ],
+      "risposte_en": [
+        "Bitola",
+        "Skopje",
+        "Ohrid",
+        "Tetovo"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale del Montenegro?",
+      "testo_en": "What is the capital of Montenegro?",
+      "risposte": [
+        "Cetinje",
+        "Budva",
+        "Podgorica",
+        "Kotor"
+      ],
+      "risposte_en": [
+        "Cetinje",
+        "Budva",
+        "Podgorica",
+        "Kotor"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale della Lettonia?",
+      "testo_en": "What is the capital of Latvia?",
+      "risposte": [
+        "Tallinn",
+        "Vilnius",
+        "Riga",
+        "Daugavpils"
+      ],
+      "risposte_en": [
+        "Tallinn",
+        "Vilnius",
+        "Riga",
+        "Daugavpils"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale dell’Estonia?",
+      "testo_en": "What is the capital of Estonia?",
+      "risposte": [
+        "Riga",
+        "Tallinn",
+        "Tartu",
+        "Narva"
+      ],
+      "risposte_en": [
+        "Riga",
+        "Tallinn",
+        "Tartu",
+        "Narva"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale della Slovenia?",
+      "testo_en": "What is the capital of Slovenia?",
+      "risposte": [
+        "Maribor",
+        "Celje",
+        "Lubiana",
+        "Koper"
+      ],
+      "risposte_en": [
+        "Maribor",
+        "Celje",
+        "Lubiana",
+        "Koper"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale della Slovacchia?",
+      "testo_en": "What is the capital of Slovakia?",
+      "risposte": [
+        "Košice",
+        "Bratislava",
+        "Žilina",
+        "Nitra"
+      ],
+      "risposte_en": [
+        "Košice",
+        "Bratislava",
+        "Žilina",
+        "Nitra"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale del Senegal?",
+      "testo_en": "What is the capital of Senegal?",
+      "risposte": [
+        "Dakar",
+        "Saint-Louis",
+        "Thiès",
+        "Ziguinchor"
+      ],
+      "risposte_en": [
+        "Dakar",
+        "Saint-Louis",
+        "Thiès",
+        "Ziguinchor"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale del Ghana?",
+      "testo_en": "What is the capital of Ghana?",
+      "risposte": [
+        "Kumasi",
+        "Accra",
+        "Tamale",
+        "Cape Coast"
+      ],
+      "risposte_en": [
+        "Kumasi",
+        "Accra",
+        "Tamale",
+        "Cape Coast"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale dell’Etiopia?",
+      "testo_en": "What is the capital of Ethiopia?",
+      "risposte": [
+        "Mekelle",
+        "Gondar",
+        "Addis Abeba",
+        "Hawassa"
+      ],
+      "risposte_en": [
+        "Mekelle",
+        "Gondar",
+        "Addis Abeba",
+        "Hawassa"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale del Madagascar?",
+      "testo_en": "What is the capital of Madagascar?",
+      "risposte": [
+        "Toamasina",
+        "Antananarivo",
+        "Antsirabe",
+        "Mahajanga"
+      ],
+      "risposte_en": [
+        "Toamasina",
+        "Antananarivo",
+        "Antsirabe",
+        "Mahajanga"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale del Mozambico?",
+      "testo_en": "What is the capital of Mozambique?",
+      "risposte": [
+        "Beira",
+        "Nampula",
+        "Maputo",
+        "Matola"
+      ],
+      "risposte_en": [
+        "Beira",
+        "Nampula",
+        "Maputo",
+        "Matola"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale dell’Uruguay?",
+      "testo_en": "What is the capital of Uruguay?",
+      "risposte": [
+        "Punta del Este",
+        "Montevideo",
+        "Salto",
+        "Colonia"
+      ],
+      "risposte_en": [
+        "Punta del Este",
+        "Montevideo",
+        "Salto",
+        "Colonia"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale del Paraguay?",
+      "testo_en": "What is the capital of Paraguay?",
+      "risposte": [
+        "Ciudad del Este",
+        "Encarnación",
+        "Asunción",
+        "Luque"
+      ],
+      "risposte_en": [
+        "Ciudad del Este",
+        "Encarnación",
+        "Asunción",
+        "Luque"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale dell’Ecuador?",
+      "testo_en": "What is the capital of Ecuador?",
+      "risposte": [
+        "Guayaquil",
+        "Quito",
+        "Cuenca",
+        "Ambato"
+      ],
+      "risposte_en": [
+        "Guayaquil",
+        "Quito",
+        "Cuenca",
+        "Ambato"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale del Guatemala?",
+      "testo_en": "What is the capital of Guatemala?",
+      "risposte": [
+        "Antigua",
+        "Quetzaltenango",
+        "Città del Guatemala",
+        "Flores"
+      ],
+      "risposte_en": [
+        "Antigua",
+        "Quetzaltenango",
+        "Città del Guatemala",
+        "Flores"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Capitali medio-difficili",
+      "argomento_en": "Medium-hard capitals",
+      "testo": "Qual è la capitale del Laos?",
+      "testo_en": "What is the capital of Laos?",
+      "risposte": [
+        "Luang Prabang",
+        "Vientiane",
+        "Savannakhet",
+        "Pakse"
+      ],
+      "risposte_en": [
+        "Luang Prabang",
+        "Vientiane",
+        "Savannakhet",
+        "Pakse"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    }
+  ]
+}
