@@ -10,7 +10,7 @@
     <label>Avatar</label>
     <div id="scelta-avatar" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px"></div>
     <label for="squadra">Team / Squadra</label>
-    <select id="squadra"><option value="Rossa">🔴 Team Red / Rossa</option><option value="Verde">🟢 Team Green / Verde</option></select>
+    <select id="squadra"><option value="Rossa">🔴 Team Red / Rossa</option><option value="Verde">🟢 Team Green / Verde</option><option value="Blu">🔵 Team Blue / Blu</option><option value="Gialla">🟡 Team Yellow / Gialla</option></select>
     <label for="lingua">Language / Lingua</label>
     <select id="lingua">
       <option value="it">🇮🇹 Italiano</option>
@@ -71,6 +71,24 @@ form.addEventListener('submit', e => {
 });
 
 const centro = (...f) => el('div', { class: 'centro' }, f);
+const ICONE_SQUADRE = { Rossa: '🔴', Verde: '🟢', Blu: '🔵', Gialla: '🟡' };
+function classificaCompleta(s, en) {
+  if (!s.classifica?.length) return null;
+  const righe = s.classifica.map(r => el('div', {
+    style: `display:flex;justify-content:space-between;gap:10px;padding:7px 10px;border-radius:9px;background:${r.nome === s.io.nome ? '#2E3570' : '#1E234A'}`
+  },
+    el('span', {}, `${r.pos}° ${r.avatar || ''} ${r.nome}${s.modalitaSquadre ? ' ' + (ICONE_SQUADRE[r.squadra] || '') : ''}${r.streak >= 3 ? ' 🔥' + r.streak : ''}`),
+    el('strong', {}, `${r.punti} pts`)
+  ));
+  const squadre = s.squadre?.length ? el('div', { style: 'display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px' },
+    s.squadre.map(sq => el('span', { style: 'background:#252B5C;padding:5px 9px;border-radius:999px;font-size:0.9em' },
+      `${ICONE_SQUADRE[sq.nome] || ''} ${sq.nome}: ${sq.punti} avg`))) : null;
+  return el('section', { style: 'margin-top:auto;padding-top:8px' },
+    el('h2', { style: 'font-size:1.05em;margin:0 0 8px' }, en ? 'Leaderboard' : 'Classifica'),
+    squadre,
+    el('div', { style: 'display:flex;flex-direction:column;gap:5px' }, righe)
+  );
+}
 
 socket.on('stato', s => {
   clearInterval(orologio);
@@ -137,9 +155,9 @@ socket.on('stato', s => {
     v = [centro(el('h1', {}, esito), el('div', { class: 'grande' }, `+${io_.ultimi}`), rigaBonus, rigaSoluzione,
       el('p', {}, `${en ? 'Total' : 'Totale'}: ${io_.punti} pts`), el('p', {}, `${en ? 'Rank' : 'Posizione'}: ${io_.pos}°${mov}`))];
   } else {
-    v = [centro(el('div', { style: 'font-size:60px' }, io_.avatar || '🏆'), el('h1', {}, en ? 'Game Over' : 'Fine partita'), el('div', { class: 'grande' }, `${io_.pos}°`), el('p', {}, `${io_.punti} pts`), el('p', { class: 'muto' }, en ? 'Look at the TV for the podium!' : 'Guarda la TV per il podio!'))];
+    v = [centro(el('div', { style: 'font-size:60px' }, io_.avatar || '🏆'), el('h1', {}, en ? 'Game Over' : 'Fine partita'), el('div', { class: 'grande' }, `${io_.pos}°`), el('p', {}, `${io_.punti} pts`), el('p', { class: 'muto' }, en ? 'Final leaderboard below' : 'Classifica finale qui sotto'))];
   }
-  app.replaceChildren(...v.filter(Boolean));
+  app.replaceChildren(...[...v, classificaCompleta(s, en)].filter(Boolean));
 });
 </script>
 </body>

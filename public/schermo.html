@@ -183,8 +183,8 @@ socket.on('stato', s => {
     if (s.annullata) v.push(el('p', { class: 'muto', style: 'text-align:center' }, 'Question cancelled'));
     if (s.squadre?.length) {
       v.push(el('div', { style: 'display:flex;justify-content:center;gap:2vw;margin-bottom:1vh' },
-        s.squadre.map(sq => el('div', { style: `background:${sq.nome === 'Verde' ? '#1E5631' : '#7A2021'};padding:1vh 2vw;border-radius:12px;font-weight:700` },
-          `${sq.nome === 'Verde' ? '🟢' : '🔴'} ${sq.nome}: ${sq.punti} avg pts`))));
+        s.squadre.map(sq => el('div', { style: `background:${({ Rossa: '#7A2021', Verde: '#1E5631', Blu: '#1D4E89', Gialla: '#8A6D00' }[sq.nome] || '#252B5C')};padding:1vh 2vw;border-radius:12px;font-weight:700` },
+          `${({ Rossa: '🔴', Verde: '🟢', Blu: '🔵', Gialla: '🟡' }[sq.nome] || '')} ${sq.nome}: ${sq.punti} avg pts`))));
     }
     v.push(el('div', { class: 'righe' }, s.classifica.map(r => el('div', { class: 'riga' },
       el('span', {}, r.pos + '°'),
@@ -208,8 +208,8 @@ socket.on('stato', s => {
     }
     if (s.squadre?.length) {
       v.push(el('div', { style: 'display:flex;justify-content:center;gap:2vw' },
-        s.squadre.map(sq => el('div', { style: `background:${sq.nome === 'Verde' ? '#1E5631' : '#7A2021'};padding:0.8vh 1.8vw;border-radius:12px;font-size:0.8em` },
-          `${sq.nome === 'Verde' ? '🟢' : '🔴'} Team ${sq.nome}: ${sq.punti} avg pts`))));
+        s.squadre.map(sq => el('div', { style: `background:${({ Rossa: '#7A2021', Verde: '#1E5631', Blu: '#1D4E89', Gialla: '#8A6D00' }[sq.nome] || '#252B5C')};padding:0.8vh 1.8vw;border-radius:12px;font-size:0.8em` },
+          `${({ Rossa: '🔴', Verde: '🟢', Blu: '🔵', Gialla: '🟡' }[sq.nome] || '')} Team ${sq.nome}: ${sq.punti} avg pts`))));
     }
     v.push(el('div', { class: 'centro' }, el('div', { class: 'podio' }, podio)));
   }

@@ -126,7 +126,7 @@ socket.on('stato', s => {
   }
   principale.append(
     opzioneCheck('chk-auto', 'Modalità mani libere', '(avanza in automatico dopo 5 s)', s.autoAvanza, attivo => socket.emit('impostaAuto', { attivo }, esito)),
-    opzioneCheck('chk-sq', 'Modalità Squadre', '(Rossa vs Verde)', s.modalitaSquadre, attivo => socket.emit('impostaSquadre', { attivo }, esito)),
+    opzioneCheck('chk-sq', 'Modalità Squadre', '(Rossa, Verde, Blu, Gialla)', s.modalitaSquadre, attivo => socket.emit('impostaSquadre', { attivo }, esito)),
     el('div', { class: 'comandi' }, azioni)
   );
   if (s.fase !== 'lobby' && s.fase !== 'finale') principale.append(el('div', { class: 'comandi' },
@@ -136,7 +136,7 @@ socket.on('stato', s => {
     s.giocatori.map(g => {
       const riga = s.classifica.find(r => r.id === g.id);
       const streak = riga.streak >= 3 ? ` 🔥${riga.streak}` : '';
-      const sqTag = s.modalitaSquadre ? (g.squadra === 'Verde' ? ' 🟢' : ' 🔴') : '';
+      const sqTag = s.modalitaSquadre ? ' ' + ({ Rossa: '🔴', Verde: '🟢', Blu: '🔵', Gialla: '🟡' }[g.squadra] || '') : '';
       const stato = !g.online ? 'Disconnesso' : s.fase === 'domanda' || s.fase === 'pausa' ? (g.risposto ? 'Ha risposto' : 'In attesa') : s.fase === 'lobby' ? 'Collegato' : `${riga.punti} pt${streak}`;
       return el('div', { class: 'voce' }, el('strong', {}, `${g.avatar || ''} ${g.nome}${sqTag}`), el('span', {}, stato),
         s.fase === 'lobby' ? el('button', { type: 'button', class: 'pericolo', 'aria-label': `Rimuovi ${g.nome}`, onclick: () => socket.emit('rimuovi', { id: g.id }, esito) }, 'Rimuovi') : null);

@@ -2,7 +2,8 @@
 // Regole del gioco: nessuna dipendenza dalla rete.
 const crypto = require('crypto');
 
-const MAX_GIOCATORI = 12;
+const MAX_GIOCATORI = 15;
+const SQUADRE = ['Rossa', 'Verde', 'Blu', 'Gialla'];
 const AVATAR_DISPONIBILI = ['🎅', '🦌', '🎄', '⛄', '🎁', '🧝', '❄️', '⭐', '🔔', '🍪'];
 
 function validaQuiz(quiz) {
@@ -178,7 +179,7 @@ class Partita {
     if (this.giocatori.size >= MAX_GIOCATORI) throw new Error('La stanza è al completo');
     if ([...this.giocatori.values()].some(g => g.nome.toLowerCase() === nome.toLowerCase())) throw new Error('Nome già usato: scegline un altro');
     const av = AVATAR_DISPONIBILI.includes(avatar) ? avatar : AVATAR_DISPONIBILI[crypto.randomInt(0, AVATAR_DISPONIBILI.length)];
-    const sq = squadra === 'Verde' ? 'Verde' : 'Rossa';
+    const sq = SQUADRE.includes(squadra) ? squadra : 'Rossa';
     const lang = lingua === 'en' ? 'en' : 'it';
     const token = crypto.randomUUID();
     const id = crypto.randomUUID();
@@ -221,7 +222,7 @@ class Partita {
 
   classificaSquadre() {
     if (!this.modalitaSquadre) return [];
-    const gruppi = ['Rossa', 'Verde'].map(nome => {
+    const gruppi = SQUADRE.map(nome => {
       const membri = [...this.giocatori.values()].filter(g => g.squadra === nome);
       const tot = membri.reduce((a, g) => a + g.punti, 0);
       const media = membri.length ? Math.round(tot / membri.length) : 0;
@@ -440,6 +441,8 @@ class Partita {
       if (['soluzione', 'classifica', 'finale'].includes(f)) {
         Object.assign(base.io, { punti: g.punti, ultimi: g.ultimi, bonus: g.bonus, streak: g.streak, pos: riga.pos, mov: g.mov });
       }
+      base.classifica = this.classifica();
+      if (this.modalitaSquadre) base.squadre = this.classificaSquadre();
       return base;
     }
     base.codice = this.codice;
@@ -457,4 +460,4 @@ class Partita {
   }
 }
 
-module.exports = { Partita, validaQuiz, punti, MAX_GIOCATORI, AVATAR_DISPONIBILI };
+module.exports = { Partita, validaQuiz, punti, MAX_GIOCATORI, AVATAR_DISPONIBILI, SQUADRE };

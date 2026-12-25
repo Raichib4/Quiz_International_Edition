@@ -6,7 +6,7 @@ Applicazione web multiplayer in tempo reale per serate quiz in famiglia e con am
 
 ## Funzionalità principali
 
-* **Multiplayer in tempo reale:** fino a **12 giocatori** collegati contemporaneamente (configurabile in `game.js` tramite `MAX_GIOCATORI`).
+* **Multiplayer in tempo reale:** fino a **15 giocatori** collegati contemporaneamente (configurabile in `game.js` tramite `MAX_GIOCATORI`).
 * **Bilingue (Italiano / Inglese):** ogni giocatore sceglie la propria lingua all'ingresso e vede domande e risposte tradotte sul proprio schermo.
 * **Accesso rapido con QR Code:** la schermata principale genera automaticamente un QR code (`/qr.svg`) con il codice stanza già compilato.
 * **Tre viste dedicate:**
@@ -16,7 +16,7 @@ Applicazione web multiplayer in tempo reale per serate quiz in famiglia e con am
 * **Estrazione senza ripetizioni:** `game.js` tiene in memoria le domande già uscite per ciascun mazzo (incluso il *Misto Totale*) e fa un reshuffle automatico solo dopo che tutte le domande sono uscite almeno una volta.
 * **Caricamento automatico dei mazzi:** qualsiasi file `.json` valido inserito nella cartella `domande/` compare automaticamente nel menu admin e viene aggregato nel mazzo **Misto Totale (Tutte le categorie)**.
 * **Modalità di gioco avanzate:**
-  * Modalità **Squadre** (Rossa vs Verde) con classifica a media punti.
+  * Modalità **Squadre** (Rossa, Verde, Blu, Gialla) con classifica a media punti.
   * Aiuto **50/50** (uno per partita per giocatore, elimina due risposte errate dimezzando i punti della domanda).
   * **Bonus Streak** (+100 punti dalla 3ª risposta corretta consecutiva; +200 sull'ultima domanda).
   * **Ultima domanda a punti doppi** (quando la partita ha almeno 2 domande).
