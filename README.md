@@ -43,7 +43,8 @@ Demo Render: https://quiz-international-edition.onrender.com
 │   ├── admin.html     # Console conduttore
 │   ├── comune.js      # Logica client condivisa
 │   └── stile.css      # Stili dell'applicazione
-├── domande/           # Mazzi di domande in formato JSON (caricati automaticamente)
+├── domande/           # Mazzi Quiz Night in formato JSON (caricati automaticamente)
+├── domande-scuola/    # Mazzi School Quiz in formato JSON (caricati automaticamente)
 ├── scripts/
 │   └── validate.js    # Controllo naming convention, schema e duplicati dei mazzi
 └── test/

@@ -68,7 +68,14 @@ function selettoreQuiz(s) {
     socket.emit('impostaLimite', { limite: Number(selectLimite.value) }, esito);
   });
 
+  const selectModalita = el('select', { id: 'scelta-modalita' }, [
+    el('option', { value: 'night', selected: s.modalita !== 'school' }, 'Quiz Night'),
+    el('option', { value: 'school', selected: s.modalita === 'school' }, 'School Quiz')
+  ]);
+  selectModalita.addEventListener('change', () => socket.emit('impostaModalita', { modalita: selectModalita.value }, esito));
   return el('div', { style: 'display:flex;flex-direction:column;gap:10px;margin-top:4px' },
+    el('label', { for: 'scelta-modalita' }, el('strong', {}, 'Modalità')),
+    selectModalita,
     el('label', { for: 'scelta-quiz' }, el('strong', {}, 'Categoria / Mazzo domande')),
     selectQuiz,
     el('label', { for: 'scelta-limite' }, el('strong', {}, 'Lunghezza manche')),

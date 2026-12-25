@@ -11,6 +11,9 @@ const { Partita, validaQuiz } = require('./game');
 const PORT = Number(process.env.PORT) || 3000;
 const PIN = process.env.ADMIN_PIN || String(crypto.randomInt(100000, 1000000));
 const DIR_DOMANDE = path.join(__dirname, 'domande');
+const DIR_DOMANDE_SCUOLA = path.join(__dirname, 'domande-scuola');
+const MODALITA = { night: DIR_DOMANDE, school: DIR_DOMANDE_SCUOLA };
+let modalitaCorrente = 'night';
 const FILE_QUIZ = process.argv[2] || path.join(DIR_DOMANDE, 'cultura__generale__base__it-en.json');
 const PUBLIC_URL = (process.env.PUBLIC_URL || process.env.RENDER_EXTERNAL_URL || '').replace(/\/$/, '');
 
@@ -30,16 +33,17 @@ function metadatiFile(file) {
   const [categoria = '', argomento = '', livello = ''] = file.replace(/\.json$/i, '').split('__');
   return { categoria, argomento, livello, ordineLivello: LIVELLI[livello] ?? 99 };
 }
-let cacheQuiz = null;
-function caricaTuttiQuiz() {
-  if (cacheQuiz) return cacheQuiz;
-  if (!fs.existsSync(DIR_DOMANDE)) return [];
-  cacheQuiz = fs.readdirSync(DIR_DOMANDE)
+const cacheQuiz = {};
+function caricaTuttiQuiz(modalita = modalitaCorrente) {
+  if (cacheQuiz[modalita]) return cacheQuiz[modalita];
+  const dir = MODALITA[modalita] || DIR_DOMANDE;
+  if (!fs.existsSync(dir)) return [];
+  cacheQuiz[modalita] = fs.readdirSync(dir)
     .filter(f => f.toLowerCase().endsWith('.json'))
     .sort((a, b) => a.localeCompare(b, 'it'))
     .map(file => {
       try {
-        const q = leggiQuiz(path.join(DIR_DOMANDE, file));
+        const q = leggiQuiz(path.join(dir, file));
         return { file, titolo: q.titolo, totale: q.domande.length, domande: q.domande, ...metadatiFile(file) };
       } catch (e) {
         console.error(`Quiz ignorato ${file}: ${e.message}`);
@@ -52,7 +56,7 @@ function caricaTuttiQuiz() {
       a.argomento.localeCompare(b.argomento, 'it') ||
       a.ordineLivello - b.ordineLivello ||
       a.titolo.localeCompare(b.titolo, 'it'));
-  return cacheQuiz;
+  return cacheQuiz[modalita];
 }
 
 function creaMazzoMisto(tutti) {
@@ -70,7 +74,7 @@ function creaMazzoMisto(tutti) {
 }
 
 function elencaQuiz() {
-  const singoli = caricaTuttiQuiz().map(({ file, titolo, totale, categoria, argomento, livello }) => ({ file, titolo, totale, categoria, argomento, livello }));
+  const singoli = caricaTuttiQuiz(modalitaCorrente).map(({ file, titolo, totale, categoria, argomento, livello }) => ({ file, titolo, totale, categoria, argomento, livello }));
   const totMisto = singoli.reduce((acc, q) => acc + q.totale, 0);
   if (singoli.length > 1) {
     return [{ file: '__misto__', titolo: 'Misto Totale (Tutte le categorie)', totale: totMisto }, ...singoli];
@@ -112,7 +116,7 @@ function invia(s) {
   if (!ruolo) return;
   const stato = partita.stato(ruolo, token);
   if (stato) {
-    const extra = ruolo === 'conduttore' ? { quizDisponibili: elencaQuiz(), quizCorrente: fileCorrente } : {};
+    const extra = ruolo === 'conduttore' ? { quizDisponibili: elencaQuiz(), quizCorrente: fileCorrente, modalita: modalitaCorrente } : {};
     s.emit('stato', { ...stato, ...extra, indirizzo: `${base}/gioca` });
   } else {
     s.data = {};
@@ -184,9 +188,23 @@ io.on('connection', socket => {
     }
     const nomeSicuro = path.basename(String(file || ''));
     if (!nomeSicuro.toLowerCase().endsWith('.json')) throw new Error('File non valido');
-    const nuovoQuiz = leggiQuiz(path.join(DIR_DOMANDE, nomeSicuro));
+    const nuovoQuiz = leggiQuiz(path.join(MODALITA[modalitaCorrente] || DIR_DOMANDE, nomeSicuro));
     fileCorrente = nomeSicuro;
     partita.cambiaQuiz(nuovoQuiz, limite);
+  });
+  on('impostaModalita', ({ modalita }) => {
+    soloAdmin();
+    if (!MODALITA[modalita]) throw new Error('Modalità non valida');
+    modalitaCorrente = modalita;
+    const disponibili = caricaTuttiQuiz(modalitaCorrente);
+    if (disponibili.length) {
+      fileCorrente = disponibili[0].file;
+      partita.cambiaQuiz({ titolo: disponibili[0].titolo, domande: disponibili[0].domande }, 0);
+    } else {
+      fileCorrente = '';
+      partita.cambiaQuiz({ titolo: modalita === 'school' ? 'School Quiz (nessun mazzo ancora)' : 'Quiz Night', domande: [{ argomento: 'Scuola', argomento_en: 'School', testo: 'Nessun mazzo scuola ancora: aggiungi domande in domande-scuola/', testo_en: 'No school deck yet: add questions in domande-scuola/', risposte: ['Ok', 'Ok', 'Ok', 'Ok'], risposte_en: ['Ok', 'Ok', 'Ok', 'Ok'], corretta: 0, secondi: 20 }] }, 0);
+    }
+    diffondi();
   });
   on('impostaLimite', ({ limite }) => {
     soloAdmin();
