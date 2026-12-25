@@ -150,13 +150,13 @@ socket.on('stato', s => {
 
     v.push(el('div', { class: 'lobby' },
       el('div', { class: 'ingresso' }, el('strong', {}, 'Scan to join / Inquadra'), qr, el('span', {}, s.indirizzo), el('span', {}, 'Room Code'), el('div', { class: 'codice' }, s.codice)),
-      el('div', { class: 'centro' }, btnAudio, el('h1', {}, s.titolo), el('p', { class: 'muto' }, `${s.collegati}/${s.max} players · ${s.totale} questions`), el('div', { class: 'nomi', style: 'width:100%' }, posti))));
+      el('div', { class: 'centro' }, btnAudio, el('h1', {}, s.titolo), el('p', { class: 'muto' }, `${s.collegati}/${s.max} players · ${s.totale} questions`), s.modalitaSquadre ? el('p', {}, ['Rossa','Verde','Blu','Gialla'].map(nome => `${({Rossa:'🔴',Verde:'🟢',Blu:'🔵',Gialla:'🟡'})[nome]} ${nome}: ${s.giocatori.filter(g => g.squadra === nome).length}`).join(' · ')) : null, el('div', { class: 'nomi', style: 'width:100%' }, posti))));
   } else if (s.domanda && s.fase !== 'classifica') {
     const soluzione = s.fase === 'soluzione';
     const tempo = el('span', { class: 'orologio' });
     const badgeDoppia = s.doppia ? el('span', { style: 'background:#FFD66B;color:#111;padding:4px 12px;border-radius:10px;font-weight:800;font-size:0.7em' }, '⭐ DOUBLE POINTS') : null;
     const imgDomanda = s.domanda.immagine
-      ? el('img', { src: s.domanda.immagine, alt: '', style: 'max-height:24vh;max-width:45vw;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,0.45);border:3px solid rgba(255,255,255,0.2)' })
+      ? el('img', { src: s.domanda.immagine, alt: '', style: 'max-height:38vh;max-width:62vw;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,0.45);border:3px solid rgba(255,255,255,0.2)' })
       : null;
 
     v.push(el('div', { class: 'barra' }, el('span', {}, `Q ${s.numero}/${s.totale} · ${s.domanda.argomento}`),

@@ -10,13 +10,13 @@ Demo Render: https://quiz-international-edition.onrender.com
 
 * **Multiplayer in tempo reale:** fino a **15 giocatori** collegati contemporaneamente (configurabile in `game.js` tramite `MAX_GIOCATORI`).
 * **Bilingue (Italiano / Inglese):** ogni giocatore sceglie la propria lingua all'ingresso e vede domande e risposte tradotte sul proprio schermo.
-* **Avatar:** 26 icone a scelta, natalizie e non.
+* **Avatar:** 28 icone a scelta, natalizie e non.
 * **Accesso rapido con QR Code:** la schermata principale genera automaticamente un QR code (`/qr.svg`) con il codice stanza già compilato.
 * **Tre viste dedicate:**
   * `/gioca` (e `/`) — interfaccia smartphone per i giocatori, con classifica completa in fondo per chi gioca da remoto e non vede lo schermo condiviso.
   * `/schermo` — schermata condivisa per TV o proiettore (QR code, domanda, timer, grafico risposte, classifica, podio e classifica finale completa).
   * `/admin` — console conduttore protetta da PIN per scegliere il mazzo, impostare il numero di domande, gestire pausa/avanzamento e visualizzare la Hall of Fame.
-* **40 mazzi, 1.485 domande:** caricati automaticamente dalla cartella `domande/`, ordinati e raggruppati per categoria nella dropdown admin.
+* **41 mazzi, 1.500 domande:** caricati automaticamente dalla cartella `domande/`, ordinati e raggruppati per categoria nella dropdown admin.
 * **Misto Totale:** aggrega tutte le categorie, deduplicando le domande ripetute tra mazzi.
 * **Estrazione senza ripetizioni:** `game.js` tiene in memoria le domande già uscite per ciascun mazzo (incluso il *Misto Totale*) e fa un reshuffle automatico solo dopo che tutte le domande sono uscite almeno una volta.
 * **Modalità di gioco avanzate:**

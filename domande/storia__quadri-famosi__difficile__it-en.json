@@ -1,0 +1,320 @@
+{
+  "titolo": "Quadri famosi (Difficile) / Famous Paintings (Hard)",
+  "domande": [
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "In quale museo è conservata la Gioconda?",
+      "testo_en": "Which museum houses the Mona Lisa?",
+      "risposte": [
+        "Uffizi",
+        "Louvre",
+        "Prado",
+        "British Museum"
+      ],
+      "risposte_en": [
+        "Uffizi",
+        "Louvre",
+        "Prado",
+        "British Museum"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona%20Lisa.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "In quale anno Van Gogh dipinse La notte stellata?",
+      "testo_en": "In which year did Van Gogh paint The Starry Night?",
+      "risposte": [
+        "1885",
+        "1889",
+        "1893",
+        "1901"
+      ],
+      "risposte_en": [
+        "1885",
+        "1889",
+        "1893",
+        "1901"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20Starry%20Night%20-%20Google%20Art%20Project.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Di quale nazionalità era Edvard Munch?",
+      "testo_en": "What nationality was Edvard Munch?",
+      "risposte": [
+        "Danese",
+        "Svedese",
+        "Norvegese",
+        "Finlandese"
+      ],
+      "risposte_en": [
+        "Danish",
+        "Swedish",
+        "Norwegian",
+        "Finnish"
+      ],
+      "corretta": 2,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Scream.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi è la bambina al centro di Las Meninas?",
+      "testo_en": "Who is the girl at the centre of Las Meninas?",
+      "risposte": [
+        "Infanta Margherita",
+        "Maria Teresa",
+        "Isabella Clara Eugenia",
+        "Anna d’Austria"
+      ],
+      "risposte_en": [
+        "Infanta Margarita",
+        "Maria Theresa",
+        "Isabella Clara Eugenia",
+        "Anne of Austria"
+      ],
+      "corretta": 0,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Meninas%2C%20by%20Diego%20Vel%C3%A1zquez%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "In quale museo si trova La nascita di Venere?",
+      "testo_en": "Which museum houses The Birth of Venus?",
+      "risposte": [
+        "Pinacoteca di Brera",
+        "Uffizi",
+        "Galleria Borghese",
+        "Museo di Capodimonte"
+      ],
+      "risposte_en": [
+        "Pinacoteca di Brera",
+        "Uffizi",
+        "Galleria Borghese",
+        "Capodimonte Museum"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro%20Botticelli%20-%20La%20nascita%20di%20Venere%20-%20Google%20Art%20Project%20-%20edited.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "In quale città olandese è conservata Ragazza con l’orecchino di perla?",
+      "testo_en": "In which Dutch city is Girl with a Pearl Earring housed?",
+      "risposte": [
+        "Amsterdam",
+        "Rotterdam",
+        "L’Aia",
+        "Utrecht"
+      ],
+      "risposte_en": [
+        "Amsterdam",
+        "Rotterdam",
+        "The Hague",
+        "Utrecht"
+      ],
+      "corretta": 2,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl%20with%20a%20Pearl%20Earring.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "La grande onda di Kanagawa fa parte di quale serie?",
+      "testo_en": "The Great Wave off Kanagawa belongs to which series?",
+      "risposte": [
+        "Trentasei vedute del Monte Fuji",
+        "Cento vedute di Edo",
+        "Stazioni del Tōkaidō",
+        "Fiori e uccelli"
+      ],
+      "risposte_en": [
+        "Thirty-six Views of Mount Fuji",
+        "One Hundred Famous Views of Edo",
+        "Stations of the Tōkaidō",
+        "Flowers and Birds"
+      ],
+      "corretta": 0,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Great%20Wave%20off%20Kanagawa.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "In quale porto Monet ambientò Impression, soleil levant?",
+      "testo_en": "In which harbour did Monet set Impression, Sunrise?",
+      "risposte": [
+        "Marsiglia",
+        "Bordeaux",
+        "Le Havre",
+        "Nantes"
+      ],
+      "risposte_en": [
+        "Marseille",
+        "Bordeaux",
+        "Le Havre",
+        "Nantes"
+      ],
+      "corretta": 2,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%2C%20Impression%2C%20soleil%20levant.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Il bacio di Klimt è conservato in quale città?",
+      "testo_en": "In which city is Klimt’s The Kiss housed?",
+      "risposte": [
+        "Berlino",
+        "Vienna",
+        "Praga",
+        "Budapest"
+      ],
+      "risposte_en": [
+        "Berlin",
+        "Vienna",
+        "Prague",
+        "Budapest"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Klimt%20016.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "In quale museo romano si trova il Davide con la testa di Golia di Caravaggio?",
+      "testo_en": "Which Roman museum houses Caravaggio’s David with the Head of Goliath?",
+      "risposte": [
+        "Musei Vaticani",
+        "Galleria Borghese",
+        "Palazzo Barberini",
+        "Capitoline"
+      ],
+      "risposte_en": [
+        "Vatican Museums",
+        "Galleria Borghese",
+        "Palazzo Barberini",
+        "Capitoline Museums"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20with%20the%20Head%20of%20Goliath-Caravaggio%20%281610%29.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Quale oggetto sullo sfondo dei Coniugi Arnolfini riflette la scena?",
+      "testo_en": "Which background object in the Arnolfini Portrait reflects the scene?",
+      "risposte": [
+        "Una finestra",
+        "Uno specchio convesso",
+        "Un candelabro",
+        "Un orologio"
+      ],
+      "risposte_en": [
+        "A window",
+        "A convex mirror",
+        "A candelabrum",
+        "A clock"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Eyck%20-%20Arnolfini%20Portrait.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Seurat morì a quale età, poco dopo aver completato la Grande Jatte?",
+      "testo_en": "At what age did Seurat die, shortly after completing La Grande Jatte?",
+      "risposte": [
+        "31 anni",
+        "41 anni",
+        "51 anni",
+        "61 anni"
+      ],
+      "risposte_en": [
+        "31",
+        "41",
+        "51",
+        "61"
+      ],
+      "corretta": 0,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Sunday%20on%20La%20Grande%20Jatte%2C%20Georges%20Seurat%2C%201884.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Nighthawks è conservato in quale museo?",
+      "testo_en": "Which museum houses Nighthawks?",
+      "risposte": [
+        "MoMA",
+        "Art Institute of Chicago",
+        "Met",
+        "Whitney"
+      ],
+      "risposte_en": [
+        "MoMA",
+        "Art Institute of Chicago",
+        "Met",
+        "Whitney"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Nighthawks%20by%20Edward%20Hopper%201942.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Il bacio di Hayez fu commissionato da quale famiglia?",
+      "testo_en": "Which family commissioned Hayez’s The Kiss?",
+      "risposte": [
+        "Litta",
+        "Borromeo",
+        "Visconti",
+        "Sforza"
+      ],
+      "risposte_en": [
+        "Litta",
+        "Borromeo",
+        "Visconti",
+        "Sforza"
+      ],
+      "corretta": 0,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Francesco%20Hayez%20001.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Viandante sul mare di nebbia è conservato in quale città?",
+      "testo_en": "In which city is Wanderer above the Sea of Fog housed?",
+      "risposte": [
+        "Berlino",
+        "Monaco",
+        "Amburgo",
+        "Dresda"
+      ],
+      "risposte_en": [
+        "Berlin",
+        "Munich",
+        "Hamburg",
+        "Dresden"
+      ],
+      "corretta": 2,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar%20David%20Friedrich%20-%20Wanderer%20above%20the%20sea%20of%20fog.jpg?width=900"
+    }
+  ]
+}

@@ -95,7 +95,7 @@ socket.on('stato', s => {
     pausa: () => [bottone('Riprendi', 'riprendi'), bottone('Chiudi risposte e mostra soluzione', 'chiudi', 'secondario'), annulla()],
     soluzione: () => [bottone('Mostra leaderboard', 'classifica'), annulla()],
     classifica: () => [bottone(s.numero >= s.totale ? 'Mostra il podio' : 'Prossima domanda', 'prossima'), annulla()],
-    finale: () => [bottone('Nuova manche (riestrai domande)', 'nuova', 'secondario', 'Azzerare i punti e preparare una nuova manche?')],
+    finale: () => [bottone('Rivincita stesso mazzo', 'nuova', null, 'Azzerare i punti e preparare la rivincita con lo stesso mazzo?'), bottone('Nuovo mazzo', 'nuova', 'secondario', 'Azzerare i punti e tornare alla scelta del mazzo?')],
   }[s.fase]();
 
   const principale = el('section', { class: 'scheda principale' });
@@ -127,12 +127,14 @@ socket.on('stato', s => {
   principale.append(
     opzioneCheck('chk-auto', 'Modalità mani libere', '(avanza in automatico dopo 5 s)', s.autoAvanza, attivo => socket.emit('impostaAuto', { attivo }, esito)),
     opzioneCheck('chk-sq', 'Modalità Squadre', '(Rossa, Verde, Blu, Gialla)', s.modalitaSquadre, attivo => socket.emit('impostaSquadre', { attivo }, esito)),
-    el('div', { class: 'comandi' }, azioni)
+    el('div', { class: 'comandi', style: 'position:sticky;bottom:0;background:#fff;padding:12px 0;z-index:5' }, azioni)
   );
   if (s.fase !== 'lobby' && s.fase !== 'finale') principale.append(el('div', { class: 'comandi' },
     bottone('Interrompi partita', 'nuova', 'pericolo', 'Interrompere la partita? I punti verranno azzerati.')));
 
+  const conteggiSquadre = ['Rossa','Verde','Blu','Gialla'].map(nome => `${({Rossa:'🔴',Verde:'🟢',Blu:'🔵',Gialla:'🟡'})[nome]} ${nome}: ${s.giocatori.filter(g => g.squadra === nome).length}`).join(' · ');
   const elenco = el('aside', { class: 'scheda laterale' }, el('h2', {}, s.domanda ? `Hanno risposto ${s.risposto} su ${s.collegati}` : `Giocatori: ${s.collegati} su ${s.max}`),
+    s.modalitaSquadre ? el('p', { style: 'font-weight:700' }, conteggiSquadre) : null,
     s.giocatori.map(g => {
       const riga = s.classifica.find(r => r.id === g.id);
       const streak = riga.streak >= 3 ? ` 🔥${riga.streak}` : '';
