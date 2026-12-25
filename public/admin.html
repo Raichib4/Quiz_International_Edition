@@ -47,10 +47,10 @@ function selettoreQuiz(s) {
       el('option', { value: q.file, selected: q.file === s.quizCorrente }, `${q.titolo} (${q.totale} domande)`)
     ))
   ));
-  const opzioniLimite = [0, 10, 15, 20, 30].filter(n => n === 0 || n < s.totaleMazzo);
+  const opzioniLimite = [0, 5, 10, 15, 20, 30].filter(n => n === 0 || n < s.totaleMazzo);
   const selectLimite = el('select', { id: 'scelta-limite' }, opzioniLimite.map(n =>
     el('option', { value: n, selected: n === (s.limiteDomande || 0) },
-      n === 0 ? `Tutte le domande (${s.totaleMazzo})` : `${n} domande casuali (su ${s.totaleMazzo})`)
+      n === 0 ? `Tutte le domande (${s.totaleMazzo})` : n === 5 ? `Sprint: 5 domande casuali (su ${s.totaleMazzo})` : `${n} domande casuali (su ${s.totaleMazzo})`)
   ));
 
   selectQuiz.addEventListener('change', () => {
