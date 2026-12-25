@@ -1,0 +1,404 @@
+{
+  "titolo": "Quadri famosi / Famous Paintings",
+  "domande": [
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto questo quadro?",
+      "testo_en": "Who painted this artwork?",
+      "risposte": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Raffaello",
+        "Tiziano"
+      ],
+      "risposte_en": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Raphael",
+        "Titian"
+      ],
+      "corretta": 0,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona%20Lisa.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto La notte stellata?",
+      "testo_en": "Who painted The Starry Night?",
+      "risposte": [
+        "Claude Monet",
+        "Vincent van Gogh",
+        "Paul Cézanne",
+        "Edvard Munch"
+      ],
+      "risposte_en": [
+        "Claude Monet",
+        "Vincent van Gogh",
+        "Paul Cézanne",
+        "Edvard Munch"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20Starry%20Night%20-%20Google%20Art%20Project.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Come si intitola questo quadro di Edvard Munch?",
+      "testo_en": "What is the title of this Edvard Munch painting?",
+      "risposte": [
+        "Ansia",
+        "Melanconia",
+        "L’urlo",
+        "Il vampiro"
+      ],
+      "risposte_en": [
+        "Anxiety",
+        "Melancholy",
+        "The Scream",
+        "The Vampire"
+      ],
+      "corretta": 2,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Scream.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "In quale museo si trova Las Meninas di Velázquez?",
+      "testo_en": "Which museum houses Velázquez’s Las Meninas?",
+      "risposte": [
+        "Louvre",
+        "Uffizi",
+        "Prado",
+        "National Gallery"
+      ],
+      "risposte_en": [
+        "Louvre",
+        "Uffizi",
+        "Prado",
+        "National Gallery"
+      ],
+      "corretta": 2,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Meninas%2C%20by%20Diego%20Vel%C3%A1zquez%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto La nascita di Venere?",
+      "testo_en": "Who painted The Birth of Venus?",
+      "risposte": [
+        "Sandro Botticelli",
+        "Piero della Francesca",
+        "Andrea Mantegna",
+        "Giovanni Bellini"
+      ],
+      "risposte_en": [
+        "Sandro Botticelli",
+        "Piero della Francesca",
+        "Andrea Mantegna",
+        "Giovanni Bellini"
+      ],
+      "corretta": 0,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro%20Botticelli%20-%20La%20nascita%20di%20Venere%20-%20Google%20Art%20Project%20-%20edited.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto Ragazza con l’orecchino di perla?",
+      "testo_en": "Who painted Girl with a Pearl Earring?",
+      "risposte": [
+        "Rembrandt",
+        "Johannes Vermeer",
+        "Frans Hals",
+        "Pieter de Hooch"
+      ],
+      "risposte_en": [
+        "Rembrandt",
+        "Johannes Vermeer",
+        "Frans Hals",
+        "Pieter de Hooch"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl%20with%20a%20Pearl%20Earring.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Di quale artista giapponese è La grande onda di Kanagawa?",
+      "testo_en": "Which Japanese artist created The Great Wave off Kanagawa?",
+      "risposte": [
+        "Hiroshige",
+        "Utamaro",
+        "Hokusai",
+        "Kuniyoshi"
+      ],
+      "risposte_en": [
+        "Hiroshige",
+        "Utamaro",
+        "Hokusai",
+        "Kuniyoshi"
+      ],
+      "corretta": 2,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Great%20Wave%20off%20Kanagawa.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Questo quadro ha dato il nome a quale movimento?",
+      "testo_en": "This painting gave its name to which movement?",
+      "risposte": [
+        "Cubismo",
+        "Impressionismo",
+        "Surrealismo",
+        "Espressionismo"
+      ],
+      "risposte_en": [
+        "Cubism",
+        "Impressionism",
+        "Surrealism",
+        "Expressionism"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%2C%20Impression%2C%20soleil%20levant.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto Il bacio?",
+      "testo_en": "Who painted The Kiss?",
+      "risposte": [
+        "Egon Schiele",
+        "Gustav Klimt",
+        "Alphonse Mucha",
+        "Oskar Kokoschka"
+      ],
+      "risposte_en": [
+        "Egon Schiele",
+        "Gustav Klimt",
+        "Alphonse Mucha",
+        "Oskar Kokoschka"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Klimt%20016.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto questo Davide con la testa di Golia?",
+      "testo_en": "Who painted this David with the Head of Goliath?",
+      "risposte": [
+        "Artemisia Gentileschi",
+        "Guido Reni",
+        "Caravaggio",
+        "Annibale Carracci"
+      ],
+      "risposte_en": [
+        "Artemisia Gentileschi",
+        "Guido Reni",
+        "Caravaggio",
+        "Annibale Carracci"
+      ],
+      "corretta": 2,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20with%20the%20Head%20of%20Goliath-Caravaggio%20%281610%29.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto I coniugi Arnolfini?",
+      "testo_en": "Who painted The Arnolfini Portrait?",
+      "risposte": [
+        "Hans Memling",
+        "Jan van Eyck",
+        "Rogier van der Weyden",
+        "Robert Campin"
+      ],
+      "risposte_en": [
+        "Hans Memling",
+        "Jan van Eyck",
+        "Rogier van der Weyden",
+        "Robert Campin"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Eyck%20-%20Arnolfini%20Portrait.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Quale tecnica usa Seurat in Una domenica pomeriggio sull’isola della Grande Jatte?",
+      "testo_en": "Which technique did Seurat use in A Sunday Afternoon on the Island of La Grande Jatte?",
+      "risposte": [
+        "Puntinismo",
+        "Dripping",
+        "Collage",
+        "Sfumato"
+      ],
+      "risposte_en": [
+        "Pointillism",
+        "Dripping",
+        "Collage",
+        "Sfumato"
+      ],
+      "corretta": 0,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Sunday%20on%20La%20Grande%20Jatte%2C%20Georges%20Seurat%2C%201884.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto Nighthawks?",
+      "testo_en": "Who painted Nighthawks?",
+      "risposte": [
+        "Edward Hopper",
+        "Norman Rockwell",
+        "Grant Wood",
+        "Mark Rothko"
+      ],
+      "risposte_en": [
+        "Edward Hopper",
+        "Norman Rockwell",
+        "Grant Wood",
+        "Mark Rothko"
+      ],
+      "corretta": 0,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Nighthawks%20by%20Edward%20Hopper%201942.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto Il bacio, simbolo del Risorgimento italiano?",
+      "testo_en": "Who painted The Kiss, a symbol of the Italian Risorgimento?",
+      "risposte": [
+        "Giovanni Fattori",
+        "Francesco Hayez",
+        "Silvestro Lega",
+        "Telemaco Signorini"
+      ],
+      "risposte_en": [
+        "Giovanni Fattori",
+        "Francesco Hayez",
+        "Silvestro Lega",
+        "Telemaco Signorini"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Francesco%20Hayez%20001.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto Viandante sul mare di nebbia?",
+      "testo_en": "Who painted Wanderer above the Sea of Fog?",
+      "risposte": [
+        "Caspar David Friedrich",
+        "J.M.W. Turner",
+        "John Constable",
+        "Théodore Géricault"
+      ],
+      "risposte_en": [
+        "Caspar David Friedrich",
+        "J.M.W. Turner",
+        "John Constable",
+        "Théodore Géricault"
+      ],
+      "corretta": 0,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar%20David%20Friedrich%20-%20Wanderer%20above%20the%20sea%20of%20fog.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Quale evento celebra La Libertà che guida il popolo di Delacroix?",
+      "testo_en": "Which event does Delacroix’s Liberty Leading the People celebrate?",
+      "risposte": [
+        "Rivoluzione francese del 1789",
+        "Rivoluzione di Luglio 1830",
+        "Comune di Parigi 1871",
+        "Caduta della Bastiglia"
+      ],
+      "risposte_en": [
+        "French Revolution of 1789",
+        "July Revolution of 1830",
+        "Paris Commune of 1871",
+        "Storming of the Bastille"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Delacroix%20-%20La%20libert%C3%A9%20guidant%20le%20peuple.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto La ronda di notte?",
+      "testo_en": "Who painted The Night Watch?",
+      "risposte": [
+        "Vermeer",
+        "Rembrandt",
+        "Rubens",
+        "Van Dyck"
+      ],
+      "risposte_en": [
+        "Vermeer",
+        "Rembrandt",
+        "Rubens",
+        "Van Dyck"
+      ],
+      "corretta": 1,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Night%20Watch%20-%20HD.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Dove si trova La creazione di Adamo di Michelangelo?",
+      "testo_en": "Where is Michelangelo’s Creation of Adam?",
+      "risposte": [
+        "Cappella Sistina",
+        "Stanze di Raffaello",
+        "Duomo di Firenze",
+        "Basilica di San Marco"
+      ],
+      "risposte_en": [
+        "Sistine Chapel",
+        "Raphael Rooms",
+        "Florence Cathedral",
+        "St Mark’s Basilica"
+      ],
+      "corretta": 0,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%20-%20Creation%20of%20Adam%20%28cropped%29.jpg?width=900"
+    },
+    {
+      "argomento": "Quadri famosi",
+      "argomento_en": "Famous paintings",
+      "testo": "Chi ha dipinto La scuola di Atene?",
+      "testo_en": "Who painted The School of Athens?",
+      "risposte": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Raffaello",
+        "Bramante"
+      ],
+      "risposte_en": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Raphael",
+        "Bramante"
+      ],
+      "corretta": 2,
+      "secondi": 25,
+      "immagine": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20School%20of%20Athens.jpg?width=900"
+    }
+  ]
+}
