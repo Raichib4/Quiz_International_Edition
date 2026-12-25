@@ -1,0 +1,905 @@
+{
+  "domande": [
+    {
+      "argomento": "Calcio",
+      "argomento_en": "Football / Soccer",
+      "corretta": 1,
+      "risposte": [
+        "Argentina",
+        "Uruguay",
+        "Italia",
+        "Brasile"
+      ],
+      "risposte_en": [
+        "Argentina",
+        "Uruguay",
+        "Italy",
+        "Brazil"
+      ],
+      "secondi": 15,
+      "testo": "Quale nazionale vinse la prima edizione della Coppa del Mondo FIFA nel 1930?",
+      "testo_en": "Which national team won the inaugural 1930 FIFA World Cup?"
+    },
+    {
+      "argomento": "Calcio",
+      "argomento_en": "Football / Soccer",
+      "corretta": 3,
+      "risposte": [
+        "Ronaldo Nazário",
+        "Lionel Messi",
+        "Gerd Müller",
+        "Miroslav Klose"
+      ],
+      "risposte_en": [
+        "Ronaldo Nazário",
+        "Lionel Messi",
+        "Gerd Müller",
+        "Miroslav Klose"
+      ],
+      "secondi": 20,
+      "testo": "Quale calciatore detiene il record assoluto di gol segnati nella fase finale dei Mondiali FIFA (16 reti)?",
+      "testo_en": "Which player holds the all-time record for goals scored in FIFA World Cup finals (16 goals)?"
+    },
+    {
+      "argomento": "Calcio",
+      "argomento_en": "Football / Soccer",
+      "corretta": 0,
+      "risposte": [
+        "Nottingham Forest",
+        "Liverpool",
+        "Aston Villa",
+        "Leeds United"
+      ],
+      "risposte_en": [
+        "Nottingham Forest",
+        "Liverpool",
+        "Aston Villa",
+        "Leeds United"
+      ],
+      "secondi": 25,
+      "testo": "Quale club inglese vinse due Coppe dei Campioni consecutive nel 1979 e nel 1980 sotto la guida di Brian Clough?",
+      "testo_en": "Which English club won back-to-back European Cups in 1979 and 1980 under manager Brian Clough?"
+    },
+    {
+      "argomento": "Calcio",
+      "argomento_en": "Football / Soccer",
+      "corretta": 3,
+      "risposte": [
+        "Gianluigi Buffon",
+        "Manuel Neuer",
+        "Dino Zoff",
+        "Lev Jašin"
+      ],
+      "risposte_en": [
+        "Gianluigi Buffon",
+        "Manuel Neuer",
+        "Dino Zoff",
+        "Lev Yashin"
+      ],
+      "secondi": 20,
+      "testo": "Chi è l'unico portiere nella storia ad aver vinto il Pallone d'Oro (1963)?",
+      "testo_en": "Who is the only goalkeeper in history to have won the Ballon d'Or (1963)?"
+    },
+    {
+      "argomento": "Calcio",
+      "argomento_en": "Football / Soccer",
+      "corretta": 2,
+      "risposte": [
+        "Svezia",
+        "Repubblica Ceca",
+        "Danimarca",
+        "Grecia"
+      ],
+      "risposte_en": [
+        "Sweden",
+        "Czech Republic",
+        "Denmark",
+        "Greece"
+      ],
+      "secondi": 20,
+      "testo": "Quale nazionale europea vinse a sorpresa gli Europei del 1992 dopo essere stata ripescata all'ultimo momento al posto della Jugoslavia?",
+      "testo_en": "Which European nation famously won Euro 1992 after being called up late to replace Yugoslavia?"
+    },
+    {
+      "argomento": "Calcio",
+      "argomento_en": "Football / Soccer",
+      "corretta": 3,
+      "risposte": [
+        "Pep Guardiola",
+        "Zinedine Zidane",
+        "Bob Paisley",
+        "Carlo Ancelotti"
+      ],
+      "risposte_en": [
+        "Pep Guardiola",
+        "Zinedine Zidane",
+        "Bob Paisley",
+        "Carlo Ancelotti"
+      ],
+      "secondi": 20,
+      "testo": "Quale allenatore detiene il record assoluto di vittorie in UEFA Champions League da capo allenatore (5 titoli)?",
+      "testo_en": "Which manager holds the all-time record for UEFA Champions League titles as a head coach (5 titles)?"
+    },
+    {
+      "argomento": "Calcio",
+      "argomento_en": "Football / Soccer",
+      "corretta": 0,
+      "risposte": [
+        "Milan",
+        "Torino",
+        "Juventus",
+        "Inter"
+      ],
+      "risposte_en": [
+        "AC Milan",
+        "Torino",
+        "Juventus",
+        "Inter Milan"
+      ],
+      "secondi": 20,
+      "testo": "Quale squadra italiana fu la prima a vincere la Coppa dei Campioni nel 1963?",
+      "testo_en": "Which Italian club was the first to win the European Cup in 1963?"
+    },
+    {
+      "argomento": "Calcio",
+      "argomento_en": "Football / Soccer",
+      "corretta": 0,
+      "risposte": [
+        "Maracanã (Rio de Janeiro)",
+        "La Bombonera",
+        "Morumbi",
+        "Estadio Centenario"
+      ],
+      "risposte_en": [
+        "Maracanã (Rio de Janeiro)",
+        "La Bombonera",
+        "Morumbi",
+        "Estadio Centenario"
+      ],
+      "secondi": 15,
+      "testo": "In quale stadio si disputò il celebre 'Maracanazo' del 1950 tra Brasile e Uruguay?",
+      "testo_en": "In which stadium was the famous 1950 'Maracanazo' match between Brazil and Uruguay played?"
+    },
+    {
+      "argomento": "Olimpiadi",
+      "argomento_en": "Olympics",
+      "corretta": 2,
+      "risposte": [
+        "Larisa Latynina",
+        "Paavo Nurmi",
+        "Michael Phelps",
+        "Carl Lewis"
+      ],
+      "risposte_en": [
+        "Larisa Latynina",
+        "Paavo Nurmi",
+        "Michael Phelps",
+        "Carl Lewis"
+      ],
+      "secondi": 15,
+      "testo": "Quale atleta olimpico detiene il record assoluto di medaglie d'oro vinte ai Giochi Olimpici (23 ori)?",
+      "testo_en": "Which Olympian holds the all-time record for Olympic gold medals (23 golds)?"
+    },
+    {
+      "argomento": "Olimpiadi",
+      "argomento_en": "Olympics",
+      "corretta": 3,
+      "risposte": [
+        "Eliud Kipchoge",
+        "Kenenisa Bekele",
+        "Haile Gebrselassie",
+        "Abebe Bikila"
+      ],
+      "risposte_en": [
+        "Eliud Kipchoge",
+        "Kenenisa Bekele",
+        "Haile Gebrselassie",
+        "Abebe Bikila"
+      ],
+      "secondi": 20,
+      "testo": "Quale maratoneta etiope vinse la maratona olimpica di Roma 1960 correndo completamente a piedi nudi?",
+      "testo_en": "Which Ethiopian marathoner won the 1960 Rome Olympic marathon running barefoot?"
+    },
+    {
+      "argomento": "Olimpiadi",
+      "argomento_en": "Olympics",
+      "corretta": 0,
+      "risposte": [
+        "Nadia Comăneci",
+        "Svetlana Khorkina",
+        "Olga Korbut",
+        "Simone Biles"
+      ],
+      "risposte_en": [
+        "Nadia Comăneci",
+        "Svetlana Khorkina",
+        "Olga Korbut",
+        "Simone Biles"
+      ],
+      "secondi": 15,
+      "testo": "Quale ginnasta rumena ottenne il primo storico punteggio perfetto di '10' alle Olimpiadi di Montreal 1976?",
+      "testo_en": "Which Romanian gymnast scored the first-ever perfect 10 at the 1976 Montreal Olympics?"
+    },
+    {
+      "argomento": "Olimpiadi",
+      "argomento_en": "Olympics",
+      "corretta": 0,
+      "risposte": [
+        "Chamonix",
+        "Sankt Moritz",
+        "Cortina d'Ampezzo",
+        "Innsbruck"
+      ],
+      "risposte_en": [
+        "Chamonix",
+        "St. Moritz",
+        "Cortina d'Ampezzo",
+        "Innsbruck"
+      ],
+      "secondi": 25,
+      "testo": "In quale città si disputarono i primi Giochi Olimpici invernali della storia nel 1924?",
+      "testo_en": "Which town hosted the very first Winter Olympic Games in 1924?"
+    },
+    {
+      "argomento": "Olimpiadi",
+      "argomento_en": "Olympics",
+      "corretta": 0,
+      "risposte": [
+        "Dick Fosbury",
+        "Mutaz Essa Barshim",
+        "Bob Beamon",
+        "Javier Sotomayor"
+      ],
+      "risposte_en": [
+        "Dick Fosbury",
+        "Mutaz Essa Barshim",
+        "Bob Beamon",
+        "Javier Sotomayor"
+      ],
+      "secondi": 20,
+      "testo": "Quale saltatore in alto rivoluzionò la disciplina alle Olimpiadi di Città del Messico 1968 introducendo il salto dorsale?",
+      "testo_en": "Which high jumper revolutionized the event at the 1968 Mexico City Olympics with his backward flop technique?"
+    },
+    {
+      "argomento": "Tennis",
+      "argomento_en": "Tennis",
+      "corretta": 0,
+      "risposte": [
+        "Rod Laver",
+        "Roy Emerson",
+        "Pete Sampras",
+        "Björn Borg"
+      ],
+      "risposte_en": [
+        "Rod Laver",
+        "Roy Emerson",
+        "Pete Sampras",
+        "Björn Borg"
+      ],
+      "secondi": 25,
+      "testo": "Quale tennista maschile è stato l'ultimo a completare il 'Calendar Grand Slam' (vincere tutti e 4 gli Slam nello stesso anno) nel 1969?",
+      "testo_en": "Who was the last male tennis player to win a Calendar-Year Grand Slam in 1969?"
+    },
+    {
+      "argomento": "Tennis",
+      "argomento_en": "Tennis",
+      "corretta": 3,
+      "risposte": [
+        "Monica Seles",
+        "Chris Evert",
+        "Martina Navratilova",
+        "Steffi Graf"
+      ],
+      "risposte_en": [
+        "Monica Seles",
+        "Chris Evert",
+        "Martina Navratilova",
+        "Steffi Graf"
+      ],
+      "secondi": 20,
+      "testo": "Quale tennista tedesca completò il 'Golden Slam' nel 1988 vincendo tutti e quattro gli Slam e l'oro olimpico di Seul?",
+      "testo_en": "Which German tennis player achieved the 'Golden Slam' in 1988 by winning all four majors plus Olympic gold?"
+    },
+    {
+      "argomento": "Tennis",
+      "argomento_en": "Tennis",
+      "corretta": 0,
+      "risposte": [
+        "14",
+        "11",
+        "16",
+        "12"
+      ],
+      "risposte_en": [
+        "14",
+        "11",
+        "16",
+        "12"
+      ],
+      "secondi": 20,
+      "testo": "Quante volte Rafael Nadal ha vinto il torneo del Roland Garros in singolare maschile?",
+      "testo_en": "How many times did Rafael Nadal win the French Open (Roland Garros) men's singles title?"
+    },
+    {
+      "argomento": "Tennis",
+      "argomento_en": "Tennis",
+      "corretta": 3,
+      "risposte": [
+        "Lorenzo Musetti",
+        "Adriano Panatta",
+        "Matteo Berrettini",
+        "Jannik Sinner"
+      ],
+      "risposte_en": [
+        "Lorenzo Musetti",
+        "Adriano Panatta",
+        "Matteo Berrettini",
+        "Jannik Sinner"
+      ],
+      "secondi": 15,
+      "testo": "Quale tennista italiano ha vinto gli Australian Open e gli US Open nel 2024 diventando il primo italiano numero 1 al mondo ATP?",
+      "testo_en": "Which Italian tennis player won both the 2024 Australian Open and US Open and became Italy's first ATP World No. 1?"
+    },
+    {
+      "argomento": "Tennis",
+      "argomento_en": "Tennis",
+      "corretta": 3,
+      "risposte": [
+        "Terra battuta",
+        "Sintetico indoor",
+        "Cemento",
+        "Erba"
+      ],
+      "risposte_en": [
+        "Clay",
+        "Indoor carpet",
+        "Hard court",
+        "Grass"
+      ],
+      "secondi": 15,
+      "testo": "Su quale superficie si gioca ufficialmente il torneo di Wimbledon?",
+      "testo_en": "On which surface is the Wimbledon Championships officially played?"
+    },
+    {
+      "argomento": "Formula 1",
+      "argomento_en": "Formula 1",
+      "corretta": 1,
+      "risposte": [
+        "Jack Brabham",
+        "Juan Manuel Fangio",
+        "Alberto Ascari",
+        "Stirling Moss"
+      ],
+      "risposte_en": [
+        "Jack Brabham",
+        "Juan Manuel Fangio",
+        "Alberto Ascari",
+        "Stirling Moss"
+      ],
+      "secondi": 20,
+      "testo": "Quale pilota argentino vinse 5 titoli mondiali di Formula 1 negli anni Cinquanta con quattro scuderie diverse?",
+      "testo_en": "Which Argentine driver won 5 Formula 1 World Championships in the 1950s with four different teams?"
+    },
+    {
+      "argomento": "Formula 1",
+      "argomento_en": "Formula 1",
+      "corretta": 3,
+      "risposte": [
+        "Nürburgring",
+        "Zolder",
+        "Zandvoort",
+        "Spa-Francorchamps"
+      ],
+      "risposte_en": [
+        "Nürburgring",
+        "Zolder",
+        "Zandvoort",
+        "Spa-Francorchamps"
+      ],
+      "secondi": 20,
+      "testo": "In quale circuito belga si trova la celebre sequenza di curve in salita 'Eau Rouge – Raidillon'?",
+      "testo_en": "At which Belgian circuit is the famous uphill 'Eau Rouge – Raidillon' corner sequence located?"
+    },
+    {
+      "argomento": "Formula 1",
+      "argomento_en": "Formula 1",
+      "corretta": 2,
+      "risposte": [
+        "Rubens Barrichello",
+        "Nelson Piquet",
+        "Ayrton Senna",
+        "Emerson Fittipaldi"
+      ],
+      "risposte_en": [
+        "Rubens Barrichello",
+        "Nelson Piquet",
+        "Ayrton Senna",
+        "Emerson Fittipaldi"
+      ],
+      "secondi": 15,
+      "testo": "Quale pilota brasiliano vinse tre titoli mondiali di Formula 1 tutti con la McLaren (1988, 1990, 1991)?",
+      "testo_en": "Which Brazilian driver won three Formula 1 World Championships, all with McLaren (1988, 1990, 1991)?"
+    },
+    {
+      "argomento": "Formula 1",
+      "argomento_en": "Formula 1",
+      "corretta": 0,
+      "risposte": [
+        "Brawn GP",
+        "Renault",
+        "Red Bull Racing",
+        "Lotus"
+      ],
+      "risposte_en": [
+        "Brawn GP",
+        "Renault",
+        "Red Bull Racing",
+        "Lotus"
+      ],
+      "secondi": 25,
+      "testo": "Quale scuderia vinse il campionato costruttori di Formula 1 nel 2009 al suo unico anno di partecipazione con Jenson Button?",
+      "testo_en": "Which team won the 2009 Formula 1 Constructors' Championship in its sole season with Jenson Button?"
+    },
+    {
+      "argomento": "Rugby",
+      "argomento_en": "Rugby",
+      "corretta": 1,
+      "risposte": [
+        "Nuova Zelanda (All Blacks)",
+        "Sudafrica (Springboks)",
+        "Inghilterra",
+        "Australia (Wallabies)"
+      ],
+      "risposte_en": [
+        "New Zealand (All Blacks)",
+        "South Africa (Springboks)",
+        "England",
+        "Australia (Wallabies)"
+      ],
+      "secondi": 20,
+      "testo": "Quale nazionale di rugby ha vinto per prima 4 Coppe del Mondo (1995, 2007, 2019, 2023)?",
+      "testo_en": "Which national rugby union team was the first to win four Rugby World Cups (1995, 2007, 2019, 2023)?"
+    },
+    {
+      "argomento": "Rugby",
+      "argomento_en": "Rugby",
+      "corretta": 1,
+      "risposte": [
+        "Champions Cup",
+        "Sei Nazioni (Six Nations)",
+        "Top 14",
+        "Rugby Championship"
+      ],
+      "risposte_en": [
+        "Champions Cup",
+        "Six Nations Championship",
+        "Top 14",
+        "The Rugby Championship"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama la storica competizione europea per nazionali di rugby a cui l'Italia partecipa dal 2000?",
+      "testo_en": "What is the annual European international rugby union championship that Italy joined in 2000?"
+    },
+    {
+      "argomento": "Rugby",
+      "argomento_en": "Rugby",
+      "corretta": 0,
+      "risposte": [
+        "5 punti",
+        "4 punti",
+        "3 punti",
+        "6 punti"
+      ],
+      "risposte_en": [
+        "5 points",
+        "4 points",
+        "3 points",
+        "6 points"
+      ],
+      "secondi": 15,
+      "testo": "Nel rugby a 15, quanti punti vale una meta (try) senza la trasformazione?",
+      "testo_en": "In rugby union, how many points is a try worth (before the conversion)?"
+    },
+    {
+      "argomento": "Rugby",
+      "argomento_en": "Rugby",
+      "corretta": 3,
+      "risposte": [
+        "Calcutta Cup",
+        "Triple Crown",
+        "Bledisloe Cup",
+        "Cucchiaio di legno (Wooden Spoon)"
+      ],
+      "risposte_en": [
+        "Calcutta Cup",
+        "Triple Crown",
+        "Bledisloe Cup",
+        "Wooden Spoon"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il trofeo simbolico che si assegna in modo ironico alla squadra che arriva ultima senza vittorie (o ultima in classifica) nel Sei Nazioni?",
+      "testo_en": "What is the colloquial name of the 'prize' given to the team finishing last in the Six Nations?"
+    },
+    {
+      "argomento": "Basket",
+      "argomento_en": "Basketball",
+      "corretta": 1,
+      "risposte": [
+        "San Antonio Spurs",
+        "Boston Celtics",
+        "Golden State Warriors",
+        "Chicago Bulls"
+      ],
+      "risposte_en": [
+        "San Antonio Spurs",
+        "Boston Celtics",
+        "Golden State Warriors",
+        "Chicago Bulls"
+      ],
+      "secondi": 20,
+      "testo": "Quale franchigia NBA ha vinto il record di 18 titoli NBA (superando i Lakers nel 2024)?",
+      "testo_en": "Which NBA franchise holds the record with 18 championships (surpassing the Lakers in 2024)?"
+    },
+    {
+      "argomento": "Basket",
+      "argomento_en": "Basketball",
+      "corretta": 1,
+      "risposte": [
+        "Kareem Abdul-Jabbar",
+        "Wilt Chamberlain",
+        "Michael Jordan",
+        "Kobe Bryant"
+      ],
+      "risposte_en": [
+        "Kareem Abdul-Jabbar",
+        "Wilt Chamberlain",
+        "Michael Jordan",
+        "Kobe Bryant"
+      ],
+      "secondi": 20,
+      "testo": "Quale giocatore NBA segnò il record storico di 100 punti in una singola partita nel 1962?",
+      "testo_en": "Which NBA player scored a single-game record 100 points in 1962?"
+    },
+    {
+      "argomento": "Basket",
+      "argomento_en": "Basketball",
+      "corretta": 3,
+      "risposte": [
+        "Michael Jordan",
+        "Kareem Abdul-Jabbar",
+        "Karl Malone",
+        "LeBron James"
+      ],
+      "risposte_en": [
+        "Michael Jordan",
+        "Kareem Abdul-Jabbar",
+        "Karl Malone",
+        "LeBron James"
+      ],
+      "secondi": 15,
+      "testo": "Chi è il miglior marcatore di tutti i tempi nella regular season NBA (superati i 40.000 punti nel 2024)?",
+      "testo_en": "Who is the NBA's all-time regular season scoring leader (passing 40,000 points in 2024)?"
+    },
+    {
+      "argomento": "Ciclismo",
+      "argomento_en": "Cycling",
+      "corretta": 3,
+      "risposte": [
+        "Miguel Indurain",
+        "Fausto Coppi",
+        "Bernard Hinault",
+        "Eddy Merckx"
+      ],
+      "risposte_en": [
+        "Miguel Indurain",
+        "Fausto Coppi",
+        "Bernard Hinault",
+        "Eddy Merckx"
+      ],
+      "secondi": 20,
+      "testo": "Quale ciclista belga, soprannominato 'Il Cannibale', vinse 5 Tour de France, 5 Giri d'Italia e 1 Vuelta?",
+      "testo_en": "Which Belgian cyclist nicknamed 'The Cannibal' won 5 Tours de France, 5 Giri d'Italia, and 1 Vuelta?"
+    },
+    {
+      "argomento": "Ciclismo",
+      "argomento_en": "Cycling",
+      "corretta": 2,
+      "risposte": [
+        "Milano-Sanremo",
+        "Giro di Lombardia",
+        "Parigi-Roubaix",
+        "Liegi-Bastogne-Liegi"
+      ],
+      "risposte_en": [
+        "Milan-San Remo",
+        "Il Lombardia",
+        "Paris-Roubaix",
+        "Liège-Bastogne-Liège"
+      ],
+      "secondi": 20,
+      "testo": "Quale delle cinque 'Classiche Monumento' del ciclismo è famosa per i suoi lunghi settori in pavé nel nord della Francia?",
+      "testo_en": "Which of cycling's five 'Monuments' is famous for its brutal cobblestone sectors in northern France?"
+    },
+    {
+      "argomento": "Ciclismo",
+      "argomento_en": "Cycling",
+      "corretta": 3,
+      "risposte": [
+        "Remco Evenepoel",
+        "Jonas Vingegaard",
+        "Primož Roglič",
+        "Tadej Pogačar"
+      ],
+      "risposte_en": [
+        "Remco Evenepoel",
+        "Jonas Vingegaard",
+        "Primož Roglič",
+        "Tadej Pogačar"
+      ],
+      "secondi": 20,
+      "testo": "Quale ciclista sloveno ha realizzato nel 2024 la storica tripletta Giro d'Italia, Tour de France e Mondiale su strada nello stesso anno?",
+      "testo_en": "Which Slovenian cyclist completed the rare Triple Crown of Giro d'Italia, Tour de France, and World Championship in 2024?"
+    },
+    {
+      "argomento": "Sci Alpino",
+      "argomento_en": "Alpine Skiing",
+      "corretta": 1,
+      "risposte": [
+        "Hermann Maier",
+        "Ingemar Stenmark",
+        "Marcel Hirscher",
+        "Alberto Tomba"
+      ],
+      "risposte_en": [
+        "Hermann Maier",
+        "Ingemar Stenmark",
+        "Marcel Hirscher",
+        "Alberto Tomba"
+      ],
+      "secondi": 20,
+      "testo": "Quale sciatore svedese ha vinto il record maschile di 86 gare di Coppa del Mondo di sci alpino (tra slalom e gigante)?",
+      "testo_en": "Which Swedish skier holds the men's record with 86 Alpine Ski World Cup race victories?"
+    },
+    {
+      "argomento": "Sci Alpino",
+      "argomento_en": "Alpine Skiing",
+      "corretta": 0,
+      "risposte": [
+        "Streif",
+        "Saslong",
+        "Stelvio",
+        "Lauberhorn"
+      ],
+      "risposte_en": [
+        "Streif",
+        "Saslong",
+        "Stelvio",
+        "Lauberhorn"
+      ],
+      "secondi": 25,
+      "testo": "Come si chiama la celebre e temuta pista di discesa libera maschile di Kitzbühel, in Austria?",
+      "testo_en": "What is the name of the famously steep downhill ski race course in Kitzbühel, Austria?"
+    },
+    {
+      "argomento": "Atletica",
+      "argomento_en": "Track & Field",
+      "corretta": 2,
+      "risposte": [
+        "9,69 secondi",
+        "9,48 secondi",
+        "9,58 secondi",
+        "9,63 secondi"
+      ],
+      "risposte_en": [
+        "9.69 seconds",
+        "9.48 seconds",
+        "9.58 seconds",
+        "9.63 seconds"
+      ],
+      "secondi": 20,
+      "testo": "Qual è il record del mondo maschile dei 100 metri piani stabilito da Usain Bolt a Berlino nel 2009?",
+      "testo_en": "What is Usain Bolt's men's 100-meter world record set in Berlin in 2009?"
+    },
+    {
+      "argomento": "Atletica",
+      "argomento_en": "Track & Field",
+      "corretta": 1,
+      "risposte": [
+        "Serhij Bubka",
+        "Armand Duplantis",
+        "Sam Kendricks",
+        "Renaud Lavillenie"
+      ],
+      "risposte_en": [
+        "Sergey Bubka",
+        "Armand Duplantis",
+        "Sam Kendricks",
+        "Renaud Lavillenie"
+      ],
+      "secondi": 20,
+      "testo": "Quale astista svedese ha infranto più volte il record del mondo di salto con l'asta superando i 6,25 metri?",
+      "testo_en": "Which Swedish pole vaulter has broken the world record numerous times, clearing over 6.25 meters?"
+    },
+    {
+      "argomento": "Boxe",
+      "argomento_en": "Boxing",
+      "corretta": 1,
+      "risposte": [
+        "Lagos",
+        "Kinshasa",
+        "Manila",
+        "Nairobi"
+      ],
+      "risposte_en": [
+        "Lagos",
+        "Kinshasa",
+        "Manila",
+        "Nairobi"
+      ],
+      "secondi": 25,
+      "testo": "In quale città dello Zaire (oggi RD Congo) si svolse nel 1974 lo storico incontro 'Rumble in the Jungle' tra Muhammad Ali e George Foreman?",
+      "testo_en": "In which city did the iconic 1974 'Rumble in the Jungle' fight between Muhammad Ali and George Foreman take place?"
+    },
+    {
+      "argomento": "Golf",
+      "argomento_en": "Golf",
+      "corretta": 1,
+      "risposte": [
+        "US Open",
+        "The Masters",
+        "PGA Championship",
+        "The Open Championship"
+      ],
+      "risposte_en": [
+        "US Open",
+        "The Masters",
+        "PGA Championship",
+        "The Open Championship"
+      ],
+      "secondi": 20,
+      "testo": "Quale dei quattro tornei Major di golf si gioca ogni anno sempre nello stesso campo (Augusta National, Georgia)?",
+      "testo_en": "Which of golf's four men's major championships is played at the same course every year (Augusta National)?"
+    },
+    {
+      "argomento": "Vela",
+      "argomento_en": "Sailing",
+      "corretta": 3,
+      "risposte": [
+        "Barcolana",
+        "Vendée Globe",
+        "Volvo Ocean Race",
+        "America's Cup"
+      ],
+      "risposte_en": [
+        "Barcolana",
+        "Vendée Globe",
+        "The Ocean Race",
+        "America's Cup"
+      ],
+      "secondi": 20,
+      "testo": "Quale trofeo sportivo internazionale, disputato per la prima volta nel 1851 intorno all'Isola di Wight, è il più antico trofeo ancora in palio nello sport?",
+      "testo_en": "Which international sailing trophy, first contested in 1851 around the Isle of Wight, is the oldest trophy in international sport?"
+    },
+    {
+      "argomento": "MotoGP",
+      "argomento_en": "MotoGP",
+      "corretta": 0,
+      "risposte": [
+        "Giacomo Agostini",
+        "Marc Márquez",
+        "Ángel Nieto",
+        "Valentino Rossi"
+      ],
+      "risposte_en": [
+        "Giacomo Agostini",
+        "Marc Márquez",
+        "Ángel Nieto",
+        "Valentino Rossi"
+      ],
+      "secondi": 20,
+      "testo": "Quale pilota italiano detiene il record assoluto di titoli mondiali nel Motomondiale (15 titoli tra 350cc e 500cc)?",
+      "testo_en": "Which Italian rider holds the all-time record for Grand Prix motorcycle world championships (15 titles)?"
+    },
+    {
+      "argomento": "Sport Americani",
+      "argomento_en": "American Sports",
+      "corretta": 0,
+      "risposte": [
+        "Tom Brady",
+        "Peyton Manning",
+        "Joe Montana",
+        "Patrick Mahomes"
+      ],
+      "risposte_en": [
+        "Tom Brady",
+        "Peyton Manning",
+        "Joe Montana",
+        "Patrick Mahomes"
+      ],
+      "secondi": 15,
+      "testo": "Quale quarterback detiene il record assoluto di vittorie al Super Bowl (7 anelli)?",
+      "testo_en": "Which quarterback holds the all-time record with 7 Super Bowl victories?"
+    },
+    {
+      "argomento": "Sport Americani",
+      "argomento_en": "American Sports",
+      "corretta": 0,
+      "risposte": [
+        "Stanley Cup",
+        "Commissioner's Trophy",
+        "Vince Lombardi Trophy",
+        "Larry O'Brien Trophy"
+      ],
+      "risposte_en": [
+        "Stanley Cup",
+        "Commissioner's Trophy",
+        "Vince Lombardi Trophy",
+        "Larry O'Brien Trophy"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama lo storico trofeo assegnato ogni anno alla squadra vincitrice della NHL di hockey su ghiaccio?",
+      "testo_en": "What is the name of the trophy awarded annually to the NHL ice hockey champions?"
+    },
+    {
+      "argomento": "Scacchi",
+      "argomento_en": "Chess",
+      "corretta": 3,
+      "risposte": [
+        "Viswanathan Anand",
+        "Bobby Fischer",
+        "Garry Kasparov",
+        "Magnus Carlsen"
+      ],
+      "risposte_en": [
+        "Viswanathan Anand",
+        "Bobby Fischer",
+        "Garry Kasparov",
+        "Magnus Carlsen"
+      ],
+      "secondi": 15,
+      "testo": "Quale campione norvegese ha detenuto il titolo di campione del mondo di scacchi dal 2013 al 2023 raggiungendo il punteggio Elo record di 2882?",
+      "testo_en": "Which Norwegian grandmaster held the World Chess Championship from 2013 to 2023 and reached a peak Elo rating of 2882?"
+    },
+    {
+      "argomento": "Nuoto",
+      "argomento_en": "Swimming",
+      "corretta": 1,
+      "risposte": [
+        "Novella Calligaris",
+        "Federica Pellegrini",
+        "Simona Quadarella",
+        "Benedetta Pilato"
+      ],
+      "risposte_en": [
+        "Novella Calligaris",
+        "Federica Pellegrini",
+        "Simona Quadarella",
+        "Benedetta Pilato"
+      ],
+      "secondi": 15,
+      "testo": "Quale nuotatrice italiana ha vinto l'oro olimpico nei 200 metri stile libero a Pechino 2008 e sei ori mondiali?",
+      "testo_en": "Which Italian swimmer won Olympic gold in the 200m freestyle at Beijing 2008 and six World Championship golds?"
+    },
+    {
+      "argomento": "Scherma",
+      "argomento_en": "Fencing",
+      "corretta": 0,
+      "risposte": [
+        "Fioretto, spada e sciabola",
+        "Spada, sciabola e stocco",
+        "Fioretto, lancia e sciabola",
+        "Fioretto, daghetta e spada"
+      ],
+      "risposte_en": [
+        "Foil, épée, and sabre",
+        "Épée, sabre, and rapier",
+        "Foil, lance, and sabre",
+        "Foil, dagger, and épée"
+      ],
+      "secondi": 15,
+      "testo": "Quali sono le tre armi ufficiali della scherma olimpica?",
+      "testo_en": "What are the three official weapons used in Olympic fencing?"
+    }
+  ],
+  "titolo": "Sport (Difficile) / Sports (Hard)"
+}

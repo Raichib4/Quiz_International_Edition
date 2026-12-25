@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "Continenti",
+      "argomento_en": "Continents",
+      "corretta": 1,
+      "risposte": [
+        "Africa",
+        "Asia",
+        "America del Nord",
+        "Antartide"
+      ],
+      "risposte_en": [
+        "Africa",
+        "Asia",
+        "North America",
+        "Antarctica"
+      ],
+      "secondi": 15,
+      "testo": "Qual è il continente più vasto della Terra per superficie?",
+      "testo_en": "Which is the largest continent on Earth by land area?"
+    },
+    {
+      "argomento": "Continenti",
+      "argomento_en": "Continents",
+      "corretta": 2,
+      "risposte": [
+        "Asia",
+        "Europa",
+        "Africa",
+        "America del Sud"
+      ],
+      "risposte_en": [
+        "Asia",
+        "Europe",
+        "Africa",
+        "South America"
+      ],
+      "secondi": 15,
+      "testo": "Quale continente ha il maggior numero di Stati sovrani?",
+      "testo_en": "Which continent has the largest number of sovereign countries?"
+    },
+    {
+      "argomento": "Continenti",
+      "argomento_en": "Continents",
+      "corretta": 1,
+      "risposte": [
+        "Oceania",
+        "Antartide",
+        "Europa",
+        "America del Nord"
+      ],
+      "risposte_en": [
+        "Oceania",
+        "Antarctica",
+        "Europe",
+        "North America"
+      ],
+      "secondi": 15,
+      "testo": "Quale continente è l'unico privo di popolazione civile permanente?",
+      "testo_en": "Which continent has no permanent civilian population?"
+    },
+    {
+      "argomento": "Europa",
+      "argomento_en": "Europe",
+      "corretta": 2,
+      "risposte": [
+        "Monaco",
+        "San Marino",
+        "Città del Vaticano",
+        "Liechtenstein"
+      ],
+      "risposte_en": [
+        "Monaco",
+        "San Marino",
+        "Vatican City",
+        "Liechtenstein"
+      ],
+      "secondi": 15,
+      "testo": "Qual è lo Stato più piccolo al mondo per superficie, situato in Europa?",
+      "testo_en": "Which is the smallest country in the world by land area, located in Europe?"
+    },
+    {
+      "argomento": "Europa",
+      "argomento_en": "Europe",
+      "corretta": 0,
+      "risposte": [
+        "Norvegia",
+        "Svezia",
+        "Finlandia",
+        "Danimarca"
+      ],
+      "risposte_en": [
+        "Norway",
+        "Sweden",
+        "Finland",
+        "Denmark"
+      ],
+      "secondi": 15,
+      "testo": "Quale Stato europeo non fa parte dell'Unione Europea?",
+      "testo_en": "Which of these European countries is NOT a member of the European Union?"
+    },
+    {
+      "argomento": "Europa",
+      "argomento_en": "Europe",
+      "corretta": 1,
+      "risposte": [
+        "Oslo",
+        "Reykjavík",
+        "Helsinki",
+        "Tórshavn"
+      ],
+      "risposte_en": [
+        "Oslo",
+        "Reykjavík",
+        "Helsinki",
+        "Tórshavn"
+      ],
+      "secondi": 15,
+      "testo": "Qual è la capitale dell'Islanda?",
+      "testo_en": "What is the capital of Iceland?"
+    },
+    {
+      "argomento": "Europa",
+      "argomento_en": "Europe",
+      "corretta": 1,
+      "risposte": [
+        "Europa",
+        "Asia",
+        "Africa",
+        "America del Nord"
+      ],
+      "risposte_en": [
+        "Europe",
+        "Asia",
+        "Africa",
+        "North America"
+      ],
+      "secondi": 15,
+      "testo": "In quale continente si trova la maggior parte del territorio della Russia?",
+      "testo_en": "In which continent is most of Russia's land area located?"
+    },
+    {
+      "argomento": "Europa",
+      "argomento_en": "Europe",
+      "corretta": 1,
+      "risposte": [
+        "Austria",
+        "Svizzera",
+        "Belgio",
+        "Germania"
+      ],
+      "risposte_en": [
+        "Austria",
+        "Switzerland",
+        "Belgium",
+        "Germany"
+      ],
+      "secondi": 20,
+      "testo": "Quale nazione europea è famosa per essere composta da 26 cantoni?",
+      "testo_en": "Which European country is organized into 26 cantons?"
+    },
+    {
+      "argomento": "Asia",
+      "argomento_en": "Asia",
+      "corretta": 1,
+      "risposte": [
+        "Cina",
+        "India",
+        "Indonesia",
+        "Giappone"
+      ],
+      "risposte_en": [
+        "China",
+        "India",
+        "Indonesia",
+        "Japan"
+      ],
+      "secondi": 15,
+      "testo": "Quale nazione asiatica ha il maggior numero di abitanti al mondo?",
+      "testo_en": "Which Asian country has the largest population in the world?"
+    },
+    {
+      "argomento": "Asia",
+      "argomento_en": "Asia",
+      "corretta": 1,
+      "risposte": [
+        "Tokyo",
+        "Seul",
+        "Pyongyang",
+        "Pechino"
+      ],
+      "risposte_en": [
+        "Tokyo",
+        "Seoul",
+        "Pyongyang",
+        "Beijing"
+      ],
+      "secondi": 15,
+      "testo": "Qual è la capitale della Corea del Sud?",
+      "testo_en": "What is the capital of South Korea?"
+    },
+    {
+      "argomento": "Asia",
+      "argomento_en": "Asia",
+      "corretta": 1,
+      "risposte": [
+        "Filippine",
+        "Indonesia",
+        "Malesia",
+        "Giappone"
+      ],
+      "risposte_en": [
+        "Philippines",
+        "Indonesia",
+        "Malaysia",
+        "Japan"
+      ],
+      "secondi": 20,
+      "testo": "Quale nazione del Sud-est asiatico è formata da oltre 17.000 isole?",
+      "testo_en": "Which Southeast Asian country is made up of more than 17,000 islands?"
+    },
+    {
+      "argomento": "Asia",
+      "argomento_en": "Asia",
+      "corretta": 1,
+      "risposte": [
+        "Europa",
+        "Asia",
+        "Africa",
+        "Oceania"
+      ],
+      "risposte_en": [
+        "Europe",
+        "Asia",
+        "Africa",
+        "Oceania"
+      ],
+      "secondi": 15,
+      "testo": "In quale continente si trova la Turchia (a parte la piccola porzione della Tracia orientale)?",
+      "testo_en": "In which continent is most of Turkey located?"
+    },
+    {
+      "argomento": "Asia",
+      "argomento_en": "Asia",
+      "corretta": 1,
+      "risposte": [
+        "Hanoi",
+        "Bangkok",
+        "Manila",
+        "Giacarta"
+      ],
+      "risposte_en": [
+        "Hanoi",
+        "Bangkok",
+        "Manila",
+        "Jakarta"
+      ],
+      "secondi": 15,
+      "testo": "Qual è la capitale della Thailandia?",
+      "testo_en": "What is the capital of Thailand?"
+    },
+    {
+      "argomento": "Africa",
+      "argomento_en": "Africa",
+      "corretta": 1,
+      "risposte": [
+        "Egitto",
+        "Nigeria",
+        "Sudafrica",
+        "Etiopia"
+      ],
+      "risposte_en": [
+        "Egypt",
+        "Nigeria",
+        "South Africa",
+        "Ethiopia"
+      ],
+      "secondi": 20,
+      "testo": "Qual è lo Stato africano più popoloso?",
+      "testo_en": "Which is the most populous country in Africa?"
+    },
+    {
+      "argomento": "Africa",
+      "argomento_en": "Africa",
+      "corretta": 0,
+      "risposte": [
+        "Nairobi",
+        "Addis Abeba",
+        "Kampala",
+        "Dar es Salaam"
+      ],
+      "risposte_en": [
+        "Nairobi",
+        "Addis Ababa",
+        "Kampala",
+        "Dar es Salaam"
+      ],
+      "secondi": 15,
+      "testo": "Qual è la capitale del Kenya?",
+      "testo_en": "What is the capital of Kenya?"
+    },
+    {
+      "argomento": "Africa",
+      "argomento_en": "Africa",
+      "corretta": 1,
+      "risposte": [
+        "Zanzibar",
+        "Madagascar",
+        "Mauritius",
+        "Capo Verde"
+      ],
+      "risposte_en": [
+        "Zanzibar",
+        "Madagascar",
+        "Mauritius",
+        "Cape Verde"
+      ],
+      "secondi": 15,
+      "testo": "Quale isola africana è la quarta isola più grande del mondo?",
+      "testo_en": "Which African island nation is the fourth-largest island in the world?"
+    },
+    {
+      "argomento": "Africa",
+      "argomento_en": "Africa",
+      "corretta": 1,
+      "risposte": [
+        "Marocco",
+        "Sudafrica",
+        "Kenya",
+        "Egitto"
+      ],
+      "risposte_en": [
+        "Morocco",
+        "South Africa",
+        "Kenya",
+        "Egypt"
+      ],
+      "secondi": 20,
+      "testo": "Quale nazione africana ha ben tre capitali ufficiali (Pretoria, Città del Capo e Bloemfontein)?",
+      "testo_en": "Which African country has three official capital cities?"
+    },
+    {
+      "argomento": "America del Nord",
+      "argomento_en": "North America",
+      "corretta": 1,
+      "risposte": [
+        "Stati Uniti",
+        "Canada",
+        "Messico",
+        "Groenlandia"
+      ],
+      "risposte_en": [
+        "United States",
+        "Canada",
+        "Mexico",
+        "Greenland"
+      ],
+      "secondi": 15,
+      "testo": "Qual è la nazione più grande del Nord America per superficie?",
+      "testo_en": "Which is the largest country in North America by land area?"
+    },
+    {
+      "argomento": "America del Nord",
+      "argomento_en": "North America",
+      "corretta": 1,
+      "risposte": [
+        "Toronto",
+        "Ottawa",
+        "Vancouver",
+        "Montréal"
+      ],
+      "risposte_en": [
+        "Toronto",
+        "Ottawa",
+        "Vancouver",
+        "Montreal"
+      ],
+      "secondi": 15,
+      "testo": "Qual è la capitale del Canada?",
+      "testo_en": "What is the capital of Canada?"
+    },
+    {
+      "argomento": "America del Sud",
+      "argomento_en": "South America",
+      "corretta": 1,
+      "risposte": [
+        "Argentina",
+        "Brasile",
+        "Colombia",
+        "Uruguay"
+      ],
+      "risposte_en": [
+        "Argentina",
+        "Brazil",
+        "Colombia",
+        "Uruguay"
+      ],
+      "secondi": 15,
+      "testo": "Quale Stato sudamericano è l'unico in cui il portoghese è la lingua ufficiale?",
+      "testo_en": "Which South American country is the only one where Portuguese is the official language?"
+    },
+    {
+      "argomento": "America del Sud",
+      "argomento_en": "South America",
+      "corretta": 1,
+      "risposte": [
+        "Santiago",
+        "Buenos Aires",
+        "Montevideo",
+        "Lima"
+      ],
+      "risposte_en": [
+        "Santiago",
+        "Buenos Aires",
+        "Montevideo",
+        "Lima"
+      ],
+      "secondi": 15,
+      "testo": "Qual è la capitale dell'Argentina?",
+      "testo_en": "What is the capital of Argentina?"
+    },
+    {
+      "argomento": "America del Sud",
+      "argomento_en": "South America",
+      "corretta": 1,
+      "risposte": [
+        "Perù",
+        "Cile",
+        "Ecuador",
+        "Bolivia"
+      ],
+      "risposte_en": [
+        "Peru",
+        "Chile",
+        "Ecuador",
+        "Bolivia"
+      ],
+      "secondi": 15,
+      "testo": "Quale Stato sudamericano è famoso per la forma lunga e stretta tra le Ande e l'Oceano Pacifico?",
+      "testo_en": "Which South American country is known for its long, narrow shape between the Andes and the Pacific?"
+    },
+    {
+      "argomento": "Oceania",
+      "argomento_en": "Oceania",
+      "corretta": 2,
+      "risposte": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "risposte_en": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "secondi": 15,
+      "testo": "Qual è la capitale dell'Australia?",
+      "testo_en": "What is the capital of Australia?"
+    },
+    {
+      "argomento": "Oceania",
+      "argomento_en": "Oceania",
+      "corretta": 1,
+      "risposte": [
+        "Auckland",
+        "Wellington",
+        "Christchurch",
+        "Queenstown"
+      ],
+      "risposte_en": [
+        "Auckland",
+        "Wellington",
+        "Christchurch",
+        "Queenstown"
+      ],
+      "secondi": 20,
+      "testo": "Qual è la capitale della Nuova Zelanda?",
+      "testo_en": "What is the capital of New Zealand?"
+    },
+    {
+      "argomento": "Continenti",
+      "argomento_en": "Continents",
+      "corretta": 1,
+      "risposte": [
+        "Canale di Panama",
+        "Canale di Suez",
+        "Stretto di Gibilterra",
+        "Stretto di Bering"
+      ],
+      "risposte_en": [
+        "Panama Canal",
+        "Suez Canal",
+        "Strait of Gibraltar",
+        "Bering Strait"
+      ],
+      "secondi": 15,
+      "testo": "Quale canale artificiale separa tradizionalmente il continente africano da quello asiatico?",
+      "testo_en": "Which artificial canal traditionally separates Africa from Asia?"
+    }
+  ],
+  "titolo": "Nazioni e Continenti / Countries & Continents"
+}

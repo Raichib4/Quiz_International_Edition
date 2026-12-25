@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "Aperitivi Italiani",
+      "argomento_en": "Italian Aperitivos",
+      "corretta": 0,
+      "risposte": [
+        "Gin, Campari e Vermouth rosso",
+        "Vodka, Campari e Prosecco",
+        "Gin, Aperol e Vermouth dry",
+        "Whisky, Campari e Vermouth bianco"
+      ],
+      "risposte_en": [
+        "Gin, Campari, and sweet red vermouth",
+        "Vodka, Campari, and Prosecco",
+        "Gin, Aperol, and dry vermouth",
+        "Whiskey, Campari, and white vermouth"
+      ],
+      "secondi": 15,
+      "testo": "Quali sono i tre ingredienti alcolici classici di un Negroni tradizionale?",
+      "testo_en": "What are the three classic alcoholic ingredients in a traditional Negroni?"
+    },
+    {
+      "argomento": "Aperitivi Italiani",
+      "argomento_en": "Italian Aperitivos",
+      "corretta": 0,
+      "risposte": [
+        "Prosecco / Spumante brut",
+        "Vodka",
+        "Tequila",
+        "Succo d'arancia"
+      ],
+      "risposte_en": [
+        "Prosecco / sparkling wine",
+        "Vodka",
+        "Tequila",
+        "Orange juice"
+      ],
+      "secondi": 15,
+      "testo": "Quale ingrediente distingue lo 'Sbagliato' dal Negroni classico?",
+      "testo_en": "Which ingredient replaces gin in a Negroni Sbagliato?"
+    },
+    {
+      "argomento": "Aperitivi Italiani",
+      "argomento_en": "Italian Aperitivos",
+      "corretta": 0,
+      "risposte": [
+        "3 parti Prosecco, 2 parti Aperol, 1 spruzzo di soda",
+        "3 parti Aperol, 2 parti Prosecco, 1 spruzzo di soda",
+        "3 parti soda, 2 parti Prosecco, 1 parte Aperol",
+        "3 parti gin, 2 parti Aperol, 1 parte tonica"
+      ],
+      "risposte_en": [
+        "3 parts Prosecco, 2 parts Aperol, 1 splash soda",
+        "3 parts Aperol, 2 parts Prosecco, 1 splash soda",
+        "3 parts soda, 2 parts Prosecco, 1 part Aperol",
+        "3 parts gin, 2 parts Aperol, 1 part tonic"
+      ],
+      "secondi": 15,
+      "testo": "Qual è la proporzione classica ufficiale dell'Aperol Spritz secondo la ricetta IBA (3-2-1)?",
+      "testo_en": "What is the classic IBA ratio for an Aperol Spritz (3-2-1)?"
+    },
+    {
+      "argomento": "Aperitivi Italiani",
+      "argomento_en": "Italian Aperitivos",
+      "corretta": 1,
+      "risposte": [
+        "Milano-Torino",
+        "Americano",
+        "Boulevardier",
+        "Garibaldi"
+      ],
+      "risposte_en": [
+        "Milano-Torino",
+        "Americano",
+        "Boulevardier",
+        "Garibaldi"
+      ],
+      "secondi": 20,
+      "testo": "Quale cocktail storico italiano è composto da Campari, Vermouth rosso e uno spruzzo di soda (senza gin)?",
+      "testo_en": "Which classic Italian cocktail combines Campari, sweet vermouth, and a splash of soda (with no gin)?"
+    },
+    {
+      "argomento": "Aperitivi Italiani",
+      "argomento_en": "Italian Aperitivos",
+      "corretta": 2,
+      "risposte": [
+        "Bellini",
+        "Mimosa",
+        "Garibaldi",
+        "Rossini"
+      ],
+      "risposte_en": [
+        "Bellini",
+        "Mimosa",
+        "Garibaldi",
+        "Rossini"
+      ],
+      "secondi": 15,
+      "testo": "Quale cocktail semplicissimo unisce Campari e succo d'arancia fresco?",
+      "testo_en": "Which simple two-ingredient cocktail combines Campari and fresh orange juice?"
+    },
+    {
+      "argomento": "Aperitivi Italiani",
+      "argomento_en": "Italian Aperitivos",
+      "corretta": 0,
+      "risposte": [
+        "Campari (Milano) e Vermouth rosso (Torino)",
+        "Aperol e Franciacorta",
+        "Gin e Cynar",
+        "Grappa e Martini dry"
+      ],
+      "risposte_en": [
+        "Campari (Milan) and sweet vermouth (Turin)",
+        "Aperol and Franciacorta",
+        "Gin and Cynar",
+        "Grappa and dry vermouth"
+      ],
+      "secondi": 20,
+      "testo": "Che cos'è il cocktail 'Milano-Torino'?",
+      "testo_en": "What are the two main ingredients of a Milano-Torino cocktail?"
+    },
+    {
+      "argomento": "A base di Bollicine",
+      "argomento_en": "Sparkling Cocktails",
+      "corretta": 1,
+      "risposte": [
+        "Fragola",
+        "Pesca bianca",
+        "Mandarino",
+        "Melagrana"
+      ],
+      "risposte_en": [
+        "Strawberry",
+        "White peach",
+        "Tangerine",
+        "Pomegranate"
+      ],
+      "secondi": 15,
+      "testo": "Quale frutto frullato o in purea si unisce al Prosecco per fare un vero Bellini (inventato all'Harry's Bar di Venezia)?",
+      "testo_en": "Which fruit purée is mixed with Prosecco to make a classic Bellini?"
+    },
+    {
+      "argomento": "A base di Bollicine",
+      "argomento_en": "Sparkling Cocktails",
+      "corretta": 1,
+      "risposte": [
+        "Mimosa",
+        "Rossini",
+        "Tintoretto",
+        "Puccini"
+      ],
+      "risposte_en": [
+        "Mimosa",
+        "Rossini",
+        "Tintoretto",
+        "Puccini"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama il cocktail che sostituisce la pesca del Bellini con purea di fragole?",
+      "testo_en": "What is the sparkling cocktail that replaces peach purée with strawberry purée?"
+    },
+    {
+      "argomento": "A base di Bollicine",
+      "argomento_en": "Sparkling Cocktails",
+      "corretta": 2,
+      "risposte": [
+        "Kir Royale",
+        "French 75",
+        "Mimosa",
+        "Hugo"
+      ],
+      "risposte_en": [
+        "Kir Royale",
+        "French 75",
+        "Mimosa",
+        "Hugo"
+      ],
+      "secondi": 15,
+      "testo": "Quale cocktail unisce Champagne (o Prosecco) e succo d'arancia fresco, tipico di brunch e aperitivi?",
+      "testo_en": "Which classic cocktail mixes Champagne (or Prosecco) with fresh orange juice?"
+    },
+    {
+      "argomento": "A base di Bollicine",
+      "argomento_en": "Sparkling Cocktails",
+      "corretta": 1,
+      "risposte": [
+        "Sciroppo di lampone",
+        "Sciroppo di fiori di sambuco",
+        "Sciroppo di menta",
+        "Sciroppo di rose"
+      ],
+      "risposte_en": [
+        "Raspberry syrup",
+        "Elderflower syrup",
+        "Mint syrup",
+        "Rose syrup"
+      ],
+      "secondi": 15,
+      "testo": "Quale sciroppo caratterizza l'Hugo Spritz, nato in Alto Adige?",
+      "testo_en": "Which syrup gives the Hugo Spritz its signature floral flavor?"
+    },
+    {
+      "argomento": "A base di Bollicine",
+      "argomento_en": "Sparkling Cocktails",
+      "corretta": 0,
+      "risposte": [
+        "Crème de cassis (ribes nero)",
+        "Liquore al caffè",
+        "Triple sec",
+        "Amaretto"
+      ],
+      "risposte_en": [
+        "Crème de cassis (blackcurrant liqueur)",
+        "Coffee liqueur",
+        "Triple sec",
+        "Amaretto"
+      ],
+      "secondi": 20,
+      "testo": "Nel 'Kir Royale', cosa si aggiunge allo Champagne?",
+      "testo_en": "In a 'Kir Royale', what liqueur is topped with Champagne?"
+    },
+    {
+      "argomento": "A base di Bollicine",
+      "argomento_en": "Sparkling Cocktails",
+      "corretta": 0,
+      "risposte": [
+        "Gin",
+        "Rum scuro",
+        "Tequila",
+        "Bourbon"
+      ],
+      "risposte_en": [
+        "Gin",
+        "Dark rum",
+        "Tequila",
+        "Bourbon"
+      ],
+      "secondi": 20,
+      "testo": "Quale distillato si unisce a succo di limone, zucchero e Champagne in un 'French 75'?",
+      "testo_en": "Which base spirit is combined with lemon juice, sugar, and Champagne in a French 75?"
+    },
+    {
+      "argomento": "Grandi Classici",
+      "argomento_en": "Classic Cocktails",
+      "corretta": 0,
+      "risposte": [
+        "Vodka, ginger beer e succo di lime",
+        "Gin, ginger ale e limone",
+        "Rum, cola e lime",
+        "Vodka, acqua tonica e pompelmo"
+      ],
+      "risposte_en": [
+        "Vodka, ginger beer, and lime juice",
+        "Gin, ginger ale, and lemon",
+        "Rum, cola, and lime",
+        "Vodka, tonic water, and grapefruit"
+      ],
+      "secondi": 15,
+      "testo": "Quali sono gli ingredienti di un Moscow Mule tradizionale?",
+      "testo_en": "What are the three classic ingredients of a Moscow Mule?"
+    },
+    {
+      "argomento": "Grandi Classici",
+      "argomento_en": "Classic Cocktails",
+      "corretta": 2,
+      "risposte": [
+        "Basilico",
+        "Rosmarino",
+        "Menta (yerba buena)",
+        "Salvia"
+      ],
+      "risposte_en": [
+        "Basil",
+        "Rosemary",
+        "Mint (yerba buena)",
+        "Sage"
+      ],
+      "secondi": 15,
+      "testo": "In un Mojito classico, quale erba aromatica viene pestata delicatamente con lime e zucchero?",
+      "testo_en": "Which fresh herb is gently muddled with lime and sugar in a classic Mojito?"
+    },
+    {
+      "argomento": "Grandi Classici",
+      "argomento_en": "Classic Cocktails",
+      "corretta": 1,
+      "risposte": [
+        "Vodka",
+        "Tequila",
+        "Rum bianco",
+        "Gin"
+      ],
+      "risposte_en": [
+        "Vodka",
+        "Tequila",
+        "White rum",
+        "Gin"
+      ],
+      "secondi": 15,
+      "testo": "Quale distillato è la base del Margarita classico (con triple sec e succo di lime)?",
+      "testo_en": "Which spirit is the base of a classic Margarita (with triple sec and lime juice)?"
+    },
+    {
+      "argomento": "Grandi Classici",
+      "argomento_en": "Classic Cocktails",
+      "corretta": 0,
+      "risposte": [
+        "Bourbon o rye whiskey",
+        "Rum invecchiato",
+        "Tequila reposado",
+        "Brandy"
+      ],
+      "risposte_en": [
+        "Bourbon or rye whiskey",
+        "Aged rum",
+        "Reposado tequila",
+        "Brandy"
+      ],
+      "secondi": 20,
+      "testo": "Che cosa si sostituisce al gin in un Negroni per ottenere un 'Boulevardier'?",
+      "testo_en": "In a Boulevardier, which spirit replaces gin from a Negroni?"
+    },
+    {
+      "argomento": "Grandi Classici",
+      "argomento_en": "Classic Cocktails",
+      "corretta": 0,
+      "risposte": [
+        "Succo di pomodoro",
+        "Succo di mirtillo",
+        "Succo di ananas",
+        "Succo di pompelmo"
+      ],
+      "risposte_en": [
+        "Tomato juice",
+        "Cranberry juice",
+        "Pineapple juice",
+        "Grapefruit juice"
+      ],
+      "secondi": 15,
+      "testo": "Quale ingrediente salato o speziato NON manca in un Bloody Mary classico?",
+      "testo_en": "Which savory base ingredient defines a classic Bloody Mary?"
+    },
+    {
+      "argomento": "Grandi Classici",
+      "argomento_en": "Classic Cocktails",
+      "corretta": 0,
+      "risposte": [
+        "Gin e Vermouth dry",
+        "Vodka e limone",
+        "Gin e acqua tonica",
+        "Vermouth rosso e soda"
+      ],
+      "risposte_en": [
+        "Gin and dry vermouth",
+        "Vodka and lemon",
+        "Gin and tonic water",
+        "Sweet vermouth and soda"
+      ],
+      "secondi": 15,
+      "testo": "Quali ingredienti compongono un 'Dry Martini' classico?",
+      "testo_en": "What are the two main liquid ingredients in a classic Dry Martini?"
+    },
+    {
+      "argomento": "Grandi Classici",
+      "argomento_en": "Classic Cocktails",
+      "corretta": 1,
+      "risposte": [
+        "Manhattan",
+        "Old Fashioned",
+        "Whiskey Sour",
+        "Mint Julep"
+      ],
+      "risposte_en": [
+        "Manhattan",
+        "Old Fashioned",
+        "Whiskey Sour",
+        "Mint Julep"
+      ],
+      "secondi": 20,
+      "testo": "Quale cocktail a base di whisky si prepara con zolletta di zucchero (o sciroppo), gocce di Angostura bitters e scorza d'arancia?",
+      "testo_en": "Which whiskey cocktail is made with sugar, Angostura bitters, and an orange twist?"
+    },
+    {
+      "argomento": "Grandi Classici",
+      "argomento_en": "Classic Cocktails",
+      "corretta": 0,
+      "risposte": [
+        "Rum bianco, succo di lime e sciroppo di zucchero",
+        "Vodka, limone e fragola",
+        "Tequila, arancia e granatina",
+        "Gin, lime e acqua tonica"
+      ],
+      "risposte_en": [
+        "White rum, lime juice, and simple syrup",
+        "Vodka, lemon, and strawberry",
+        "Tequila, orange, and grenadine",
+        "Gin, lime, and tonic water"
+      ],
+      "secondi": 20,
+      "testo": "Nel 'Daiquiri' classico (non frozen), quali tre ingredienti si shakerano?",
+      "testo_en": "Which three ingredients are shaken in a classic Daiquiri?"
+    },
+    {
+      "argomento": "Aromi e Liquori",
+      "argomento_en": "Spirits & Liqueurs",
+      "corretta": 0,
+      "risposte": [
+        "Ginepro",
+        "Anice stellato",
+        "Cardamomo",
+        "Pepe rosa"
+      ],
+      "risposte_en": [
+        "Juniper",
+        "Star anise",
+        "Cardamom",
+        "Pink peppercorn"
+      ],
+      "secondi": 15,
+      "testo": "Quale spezia o bacca conferisce al gin il suo aroma principale e inconfondibile?",
+      "testo_en": "Which botanical berry gives gin its signature dominant flavor?"
+    },
+    {
+      "argomento": "Aromi e Liquori",
+      "argomento_en": "Spirits & Liqueurs",
+      "corretta": 1,
+      "risposte": [
+        "Finocchio",
+        "Carciofo",
+        "Sedano",
+        "Radicchio"
+      ],
+      "risposte_en": [
+        "Fennel",
+        "Artichoke",
+        "Celery",
+        "Radicchio"
+      ],
+      "secondi": 15,
+      "testo": "Quale verdura è la base dell'amaro italiano Cynar?",
+      "testo_en": "Which vegetable is the signature ingredient of the Italian amaro Cynar?"
+    },
+    {
+      "argomento": "Aromi e Liquori",
+      "argomento_en": "Spirits & Liqueurs",
+      "corretta": 0,
+      "risposte": [
+        "Liquore al caffè (es. Kahlúa)",
+        "Amaretto",
+        "Limoncello",
+        "Sambuca"
+      ],
+      "risposte_en": [
+        "Coffee liqueur (e.g., Kahlúa)",
+        "Amaretto",
+        "Limoncello",
+        "Sambuca"
+      ],
+      "secondi": 15,
+      "testo": "In un 'Espresso Martini', oltre a vodka e caffè espresso, quale liquore completa il drink?",
+      "testo_en": "In an Espresso Martini, alongside vodka and espresso, which liqueur is traditionally used?"
+    },
+    {
+      "argomento": "Tecnica e Servizio",
+      "argomento_en": "Bartending & Service",
+      "corretta": 0,
+      "risposte": [
+        "Con ghiaccio",
+        "Senza ghiaccio, in coppa fredda",
+        "Con sale sul bordo del bicchiere",
+        "Flambato"
+      ],
+      "risposte_en": [
+        "Over ice",
+        "No ice, chilled coupe",
+        "With a salted rim",
+        "Flambéed"
+      ],
+      "secondi": 15,
+      "testo": "Che cosa significa servire un cocktail 'on the rocks'?",
+      "testo_en": "What does it mean to serve a drink 'on the rocks'?"
+    },
+    {
+      "argomento": "Analcolici",
+      "argomento_en": "Mocktails",
+      "corretta": 1,
+      "risposte": [
+        "Crodino",
+        "Bitter (es. Sanbittèr / Campari Soda analcolico)",
+        "Chinotto",
+        "Cedrata"
+      ],
+      "risposte_en": [
+        "Crodino",
+        "Italian red bitter (e.g., Sanbittèr)",
+        "Chinotto",
+        "Cedrata"
+      ],
+      "secondi": 15,
+      "testo": "Qual è il celebre cocktail analcolico italiano, rosso e leggermente amaro, servito in bottiglietta monodose?",
+      "testo_en": "Which classic Italian non-alcoholic aperitivo is bright red, bittersweet, and served in single-serve bottles?"
+    }
+  ],
+  "titolo": "Cocktail e Aperitivi / Cocktails & Aperitivos"
+}

@@ -1,0 +1,205 @@
+{
+  "domande": [
+    {
+      "argomento": "Tradizioni",
+      "argomento_en": "Traditions",
+      "corretta": 1,
+      "risposte": [
+        "Francia",
+        "Germania",
+        "Norvegia",
+        "Austria"
+      ],
+      "risposte_en": [
+        "France",
+        "Germany",
+        "Norway",
+        "Austria"
+      ],
+      "secondi": 20,
+      "testo": "Da quale Paese nasce la tradizione dell'albero di Natale decorato?",
+      "testo_en": "Which country started the tradition of the decorated Christmas tree?"
+    },
+    {
+      "argomento": "Dolci",
+      "argomento_en": "Sweets",
+      "corretta": 1,
+      "risposte": [
+        "Spagna",
+        "Italia",
+        "Portogallo",
+        "Grecia"
+      ],
+      "risposte_en": [
+        "Spain",
+        "Italy",
+        "Portugal",
+        "Greece"
+      ],
+      "secondi": 20,
+      "testo": "In quale Paese è tradizione mangiare il dolce 'Panettone' a Natale?",
+      "testo_en": "In which country is it traditional to eat 'Panettone' at Christmas?"
+    },
+    {
+      "argomento": "Babbo Natale",
+      "argomento_en": "Santa Claus",
+      "corretta": 2,
+      "risposte": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "risposte_en": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "secondi": 20,
+      "testo": "Quante renne trainano la slitta di Babbo Natale nella storia classica (incluso Rudolph)?",
+      "testo_en": "How many reindeer pull Santa's sleigh in the classic story (including Rudolph)?"
+    },
+    {
+      "argomento": "Canzoni",
+      "argomento_en": "Songs",
+      "corretta": 1,
+      "risposte": [
+        "Silent Night",
+        "Jingle Bells",
+        "Last Christmas",
+        "White Christmas"
+      ],
+      "risposte_en": [
+        "Silent Night",
+        "Jingle Bells",
+        "Last Christmas",
+        "White Christmas"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre canzone natalizia è stata scritta per celebrare il Giorno del Ringraziamento?",
+      "testo_en": "Which famous Christmas song was originally written for Thanksgiving?"
+    },
+    {
+      "argomento": "Film",
+      "argomento_en": "Movies",
+      "corretta": 1,
+      "risposte": [
+        "New York",
+        "Chicago",
+        "Boston",
+        "Seattle"
+      ],
+      "risposte_en": [
+        "New York",
+        "Chicago",
+        "Boston",
+        "Seattle"
+      ],
+      "secondi": 20,
+      "testo": "In quale città dimenticano Kevin nel film 'Mamma, ho perso l'aereo'?",
+      "testo_en": "In which city is Kevin left behind in 'Home Alone'?"
+    },
+    {
+      "argomento": "Mondo",
+      "argomento_en": "World",
+      "corretta": 1,
+      "risposte": [
+        "Canada",
+        "Australia",
+        "Svezia",
+        "Islanda"
+      ],
+      "risposte_en": [
+        "Canada",
+        "Australia",
+        "Sweden",
+        "Iceland"
+      ],
+      "secondi": 20,
+      "testo": "In quale Paese del mondo si festeggia spesso il Natale andando in spiaggia sotto il sole estivo?",
+      "testo_en": "In which country do people often celebrate Christmas on the beach in summer?"
+    },
+    {
+      "argomento": "Tradizioni",
+      "argomento_en": "Traditions",
+      "corretta": 1,
+      "risposte": [
+        "Holy Night",
+        "Silent Night",
+        "White Night",
+        "Starry Night"
+      ],
+      "risposte_en": [
+        "Holy Night",
+        "Silent Night",
+        "White Night",
+        "Starry Night"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama la tradizionale canzone natalizia austriaca 'Stille Nacht' in inglese?",
+      "testo_en": "What is the Austrian Christmas carol 'Stille Nacht' called in English?"
+    },
+    {
+      "argomento": "Curiosità",
+      "argomento_en": "Fun Facts",
+      "corretta": 1,
+      "risposte": [
+        "Pepsi",
+        "Coca-Cola",
+        "Fanta",
+        "Sprite"
+      ],
+      "risposte_en": [
+        "Pepsi",
+        "Coca-Cola",
+        "Fanta",
+        "Sprite"
+      ],
+      "secondi": 20,
+      "testo": "Quale bevanda famosa ha contribuito a rendere popolare l'immagine moderna di Babbo Natale vestito di rosso negli anni '30?",
+      "testo_en": "Which famous drink helped popularize the modern image of Santa Claus in red in the 1930s?"
+    },
+    {
+      "argomento": "Tradizioni",
+      "argomento_en": "Traditions",
+      "corretta": 1,
+      "risposte": [
+        "Noci",
+        "Carbone",
+        "Mele",
+        "Cipolle"
+      ],
+      "risposte_en": [
+        "Walnuts",
+        "Coal",
+        "Apples",
+        "Onions"
+      ],
+      "secondi": 20,
+      "testo": "Secondo la tradizione, cosa porta la Befana ai bambini che sono stati cattivi il 6 gennaio?",
+      "testo_en": "According to Italian tradition, what does La Befana bring to naughty children on January 6?"
+    },
+    {
+      "argomento": "Geografia",
+      "argomento_en": "Geography",
+      "corretta": 1,
+      "risposte": [
+        "Carelia",
+        "Lapponia",
+        "Ostrobotnia",
+        "Savonia"
+      ],
+      "risposte_en": [
+        "Karelia",
+        "Lapland",
+        "Ostrobothnia",
+        "Savonia"
+      ],
+      "secondi": 20,
+      "testo": "In quale regione della Finlandia si trova il celebre villaggio ufficiale di Babbo Natale?",
+      "testo_en": "In which region of Finland is the official Santa Claus Village located?"
+    }
+  ],
+  "titolo": "Natale nel Mondo / Christmas Around the World"
+}

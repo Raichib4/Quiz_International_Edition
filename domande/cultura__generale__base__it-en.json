@@ -1,0 +1,1005 @@
+{
+  "domande": [
+    {
+      "argomento": "Scienza",
+      "argomento_en": "Science",
+      "corretta": 1,
+      "risposte": [
+        "Ag",
+        "Au",
+        "Fe",
+        "Gd"
+      ],
+      "risposte_en": [
+        "Ag",
+        "Au",
+        "Fe",
+        "Gd"
+      ],
+      "secondi": 20,
+      "testo": "Qual è il simbolo chimico dell'oro nella tavola periodica?",
+      "testo_en": "What is the chemical symbol for gold on the periodic table?"
+    },
+    {
+      "argomento": "Astronomia",
+      "argomento_en": "Astronomy",
+      "corretta": 2,
+      "risposte": [
+        "Saturno",
+        "Marte",
+        "Giove",
+        "Nettuno"
+      ],
+      "risposte_en": [
+        "Saturn",
+        "Mars",
+        "Jupiter",
+        "Neptune"
+      ],
+      "secondi": 20,
+      "testo": "Qual è il pianeta più grande del nostro Sistema Solare?",
+      "testo_en": "What is the largest planet in our Solar System?"
+    },
+    {
+      "argomento": "Arte",
+      "argomento_en": "Art",
+      "corretta": 1,
+      "risposte": [
+        "Museo d'Orsay",
+        "Louvre",
+        "Centre Pompidou",
+        "Palazzo di Versailles"
+      ],
+      "risposte_en": [
+        "Musée d'Orsay",
+        "Louvre",
+        "Centre Pompidou",
+        "Palace of Versailles"
+      ],
+      "secondi": 20,
+      "testo": "In quale museo di Parigi è esposta la Gioconda di Leonardo da Vinci?",
+      "testo_en": "In which Paris museum is Leonardo da Vinci's Mona Lisa displayed?"
+    },
+    {
+      "argomento": "Storia",
+      "argomento_en": "History",
+      "corretta": 2,
+      "risposte": [
+        "1979",
+        "1985",
+        "1989",
+        "1991"
+      ],
+      "risposte_en": [
+        "1979",
+        "1985",
+        "1989",
+        "1991"
+      ],
+      "secondi": 20,
+      "testo": "In che anno è caduto il Muro di Berlino?",
+      "testo_en": "In what year did the Berlin Wall fall?"
+    },
+    {
+      "argomento": "Cucina",
+      "argomento_en": "Food & Drink",
+      "corretta": 1,
+      "risposte": [
+        "Pomodoro",
+        "Avocado",
+        "Peperone verde",
+        "Cetriolo"
+      ],
+      "risposte_en": [
+        "Tomato",
+        "Avocado",
+        "Green pepper",
+        "Cucumber"
+      ],
+      "secondi": 20,
+      "testo": "Qual è l'ingrediente principale della tradizionale salsa messicana guacamole?",
+      "testo_en": "What is the main ingredient in traditional Mexican guacamole?"
+    },
+    {
+      "argomento": "Natura",
+      "argomento_en": "Nature",
+      "corretta": 1,
+      "risposte": [
+        "Leone",
+        "Ghepardo",
+        "Antilope",
+        "Giaguaro"
+      ],
+      "risposte_en": [
+        "Lion",
+        "Cheetah",
+        "Antelope",
+        "Jaguar"
+      ],
+      "secondi": 20,
+      "testo": "Qual è il mammifero terrestre più veloce del mondo?",
+      "testo_en": "What is the fastest land mammal in the world?"
+    },
+    {
+      "argomento": "Letteratura",
+      "argomento_en": "Literature",
+      "corretta": 1,
+      "risposte": [
+        "Jules Verne",
+        "Antoine de Saint-Exupéry",
+        "Roald Dahl",
+        "Lewis Carroll"
+      ],
+      "risposte_en": [
+        "Jules Verne",
+        "Antoine de Saint-Exupéry",
+        "Roald Dahl",
+        "Lewis Carroll"
+      ],
+      "secondi": 20,
+      "testo": "Chi ha scritto il celebre romanzo per ragazzi 'Il Piccolo Principe'?",
+      "testo_en": "Who wrote the famous novella 'The Little Prince'?"
+    },
+    {
+      "argomento": "Scienza",
+      "argomento_en": "Science",
+      "corretta": 1,
+      "risposte": [
+        "90 °C",
+        "100 °C",
+        "110 °C",
+        "120 °C"
+      ],
+      "risposte_en": [
+        "90 °C (194 °F)",
+        "100 °C (212 °F)",
+        "110 °C (230 °F)",
+        "120 °C (248 °F)"
+      ],
+      "secondi": 20,
+      "testo": "A quale temperatura l'acqua bolle a livello del mare?",
+      "testo_en": "At what temperature does water boil at sea level?"
+    },
+    {
+      "argomento": "Lingue",
+      "argomento_en": "Languages",
+      "corretta": 1,
+      "risposte": [
+        "Spagnolo",
+        "Portoghese",
+        "Inglese",
+        "Francese"
+      ],
+      "risposte_en": [
+        "Spanish",
+        "Portuguese",
+        "English",
+        "French"
+      ],
+      "secondi": 20,
+      "testo": "Qual è la lingua ufficiale del Brasile?",
+      "testo_en": "What is the official language of Brazil?"
+    },
+    {
+      "argomento": "Corpo umano",
+      "argomento_en": "Human Body",
+      "corretta": 2,
+      "risposte": [
+        "106",
+        "156",
+        "206",
+        "306"
+      ],
+      "risposte_en": [
+        "106",
+        "156",
+        "206",
+        "306"
+      ],
+      "secondi": 20,
+      "testo": "Quante ossa ci sono approssimativamente nello scheletro di un essere umano adulto?",
+      "testo_en": "Approximately how many bones are in the adult human body?"
+    },
+    {
+      "argomento": "Scienza",
+      "argomento_en": "Science",
+      "corretta": 1,
+      "risposte": [
+        "Ossigeno",
+        "Azoto",
+        "Anidride carbonica",
+        "Elio"
+      ],
+      "risposte_en": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Helium"
+      ],
+      "secondi": 20,
+      "testo": "Quale gas è il più abbondante nell'atmosfera terrestre?",
+      "testo_en": "Which gas makes up the largest percentage of Earth's atmosphere?"
+    },
+    {
+      "argomento": "Storia",
+      "argomento_en": "History",
+      "corretta": 1,
+      "risposte": [
+        "Lusitania",
+        "Titanic",
+        "Queen Mary",
+        "Bismarck"
+      ],
+      "risposte_en": [
+        "Lusitania",
+        "Titanic",
+        "Queen Mary",
+        "Bismarck"
+      ],
+      "secondi": 20,
+      "testo": "Quale nave affondò nel 1912 durante il suo viaggio inaugurale nell'Oceano Atlantico?",
+      "testo_en": "Which ship sank in 1912 on its maiden voyage across the Atlantic Ocean?"
+    },
+    {
+      "argomento": "Astronomia",
+      "argomento_en": "Astronomy",
+      "corretta": 1,
+      "risposte": [
+        "Venere",
+        "Marte",
+        "Mercurio",
+        "Giove"
+      ],
+      "risposte_en": [
+        "Venus",
+        "Mars",
+        "Mercury",
+        "Jupiter"
+      ],
+      "secondi": 20,
+      "testo": "Quale pianeta è noto come il 'Pianeta Rosso'?",
+      "testo_en": "Which planet is known as the 'Red Planet'?"
+    },
+    {
+      "argomento": "Arte",
+      "argomento_en": "Art",
+      "corretta": 1,
+      "risposte": [
+        "Claude Monet",
+        "Vincent van Gogh",
+        "Pablo Picasso",
+        "Salvador Dalí"
+      ],
+      "risposte_en": [
+        "Claude Monet",
+        "Vincent van Gogh",
+        "Pablo Picasso",
+        "Salvador Dalí"
+      ],
+      "secondi": 20,
+      "testo": "Chi dipinse il celebre quadro 'La notte stellata'?",
+      "testo_en": "Who painted 'The Starry Night'?"
+    },
+    {
+      "argomento": "Invenzioni",
+      "argomento_en": "Inventions",
+      "corretta": 1,
+      "risposte": [
+        "Galileo Galilei",
+        "Johannes Gutenberg",
+        "Thomas Edison",
+        "Nikola Tesla"
+      ],
+      "risposte_en": [
+        "Galileo Galilei",
+        "Johannes Gutenberg",
+        "Thomas Edison",
+        "Nikola Tesla"
+      ],
+      "secondi": 20,
+      "testo": "A chi è generalmente attribuita l'invenzione della stampa a caratteri mobili in Europa nel XV secolo?",
+      "testo_en": "Who is credited with inventing the movable-type printing press in Europe in the 15th century?"
+    },
+    {
+      "argomento": "Letteratura",
+      "argomento_en": "Literature",
+      "corretta": 1,
+      "risposte": [
+        "Charles Dickens",
+        "William Shakespeare",
+        "Dante Alighieri",
+        "Victor Hugo"
+      ],
+      "risposte_en": [
+        "Charles Dickens",
+        "William Shakespeare",
+        "Dante Alighieri",
+        "Victor Hugo"
+      ],
+      "secondi": 20,
+      "testo": "Chi ha scritto 'Romeo e Giulietta'?",
+      "testo_en": "Who wrote 'Romeo and Juliet'?"
+    },
+    {
+      "argomento": "Natura",
+      "argomento_en": "Nature",
+      "corretta": 1,
+      "risposte": [
+        "Elefante africano",
+        "Balenottera azzurra",
+        "Tirannosauro",
+        "Squalo balena"
+      ],
+      "risposte_en": [
+        "African elephant",
+        "Blue whale",
+        "Tyrannosaurus rex",
+        "Whale shark"
+      ],
+      "secondi": 20,
+      "testo": "Qual è il più grande animale mai vissuto sulla Terra?",
+      "testo_en": "What is the largest animal ever known to have lived on Earth?"
+    },
+    {
+      "argomento": "Cucina",
+      "argomento_en": "Food & Drink",
+      "corretta": 0,
+      "risposte": [
+        "Canna da zucchero",
+        "Mais",
+        "Grano",
+        "Soia"
+      ],
+      "risposte_en": [
+        "Sugarcane",
+        "Corn",
+        "Wheat",
+        "Soybean"
+      ],
+      "secondi": 20,
+      "testo": "Da quale pianta si ricava lo zucchero più comune insieme alla barbabietola da zucchero?",
+      "testo_en": "Besides sugar beet, what is the main plant used to make table sugar?"
+    },
+    {
+      "argomento": "Scienza",
+      "argomento_en": "Science",
+      "corretta": 1,
+      "risposte": [
+        "Piombo",
+        "Mercurio",
+        "Zinco",
+        "Alluminio"
+      ],
+      "risposte_en": [
+        "Lead",
+        "Mercury",
+        "Zinc",
+        "Aluminum"
+      ],
+      "secondi": 20,
+      "testo": "Qual è il metallo liquido a temperatura ambiente?",
+      "testo_en": "Which metal is liquid at room temperature?"
+    },
+    {
+      "argomento": "Corpo umano",
+      "argomento_en": "Human Body",
+      "corretta": 1,
+      "risposte": [
+        "Fegato",
+        "Cuore",
+        "Polmone",
+        "Rene"
+      ],
+      "risposte_en": [
+        "Liver",
+        "Heart",
+        "Lung",
+        "Kidney"
+      ],
+      "secondi": 20,
+      "testo": "Quale organo del corpo umano pompa il sangue attraverso i vasi sanguigni?",
+      "testo_en": "Which organ in the human body pumps blood through the blood vessels?"
+    },
+    {
+      "argomento": "Storia",
+      "argomento_en": "History",
+      "corretta": 1,
+      "risposte": [
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "Yuri Gagarin",
+        "Michael Collins"
+      ],
+      "risposte_en": [
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "Yuri Gagarin",
+        "Michael Collins"
+      ],
+      "secondi": 20,
+      "testo": "Chi fu il primo uomo a camminare sulla Luna nel 1969?",
+      "testo_en": "Who was the first person to walk on the Moon in 1969?"
+    },
+    {
+      "argomento": "Mitologia",
+      "argomento_en": "Mythology",
+      "corretta": 1,
+      "risposte": [
+        "Poseidone",
+        "Zeus",
+        "Ade",
+        "Apollo"
+      ],
+      "risposte_en": [
+        "Poseidon",
+        "Zeus",
+        "Hades",
+        "Apollo"
+      ],
+      "secondi": 20,
+      "testo": "Nella mitologia greca, chi era il re degli dèi dell'Olimpo?",
+      "testo_en": "In Greek mythology, who was the king of the Olympian gods?"
+    },
+    {
+      "argomento": "Tecnologia",
+      "argomento_en": "Technology",
+      "corretta": 1,
+      "risposte": [
+        "Bill Gates",
+        "Tim Berners-Lee",
+        "Steve Jobs",
+        "Mark Zuckerberg"
+      ],
+      "risposte_en": [
+        "Bill Gates",
+        "Tim Berners-Lee",
+        "Steve Jobs",
+        "Mark Zuckerberg"
+      ],
+      "secondi": 20,
+      "testo": "Chi ha inventato il World Wide Web nel 1989 al CERN?",
+      "testo_en": "Who invented the World Wide Web in 1989 at CERN?"
+    },
+    {
+      "argomento": "Scienza",
+      "argomento_en": "Science",
+      "corretta": 2,
+      "risposte": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "risposte_en": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "secondi": 20,
+      "testo": "Quanti colori compongono tradizionalmente l'arcobaleno?",
+      "testo_en": "How many colors are traditionally in a rainbow?"
+    },
+    {
+      "argomento": "Cultura",
+      "argomento_en": "Culture",
+      "corretta": 1,
+      "risposte": [
+        "Sterlina",
+        "Euro",
+        "Franco",
+        "Corona"
+      ],
+      "risposte_en": [
+        "Pound",
+        "Euro",
+        "Franc",
+        "Krona"
+      ],
+      "secondi": 20,
+      "testo": "Quale valuta si usa ufficialmente nella maggior parte dei Paesi dell'Unione Europea?",
+      "testo_en": "Which currency is officially used in most European Union countries?"
+    },
+    {
+      "argomento": "Arte",
+      "argomento_en": "Art",
+      "corretta": 1,
+      "risposte": [
+        "Donatello",
+        "Michelangelo",
+        "Bernini",
+        "Canova"
+      ],
+      "risposte_en": [
+        "Donatello",
+        "Michelangelo",
+        "Bernini",
+        "Canova"
+      ],
+      "secondi": 20,
+      "testo": "Chi scolpì la celebre statua del 'David' conservata a Firenze?",
+      "testo_en": "Who sculpted the famous marble statue of 'David' in Florence?"
+    },
+    {
+      "argomento": "Natura",
+      "argomento_en": "Nature",
+      "corretta": 0,
+      "risposte": [
+        "Rame",
+        "Ferro",
+        "Stagno",
+        "Nichel"
+      ],
+      "risposte_en": [
+        "Copper",
+        "Iron",
+        "Tin",
+        "Nickel"
+      ],
+      "secondi": 20,
+      "testo": "Qual è il metallo più prezioso e comune per i fili elettrici domestici grazie alla sua alta conducibilità?",
+      "testo_en": "Which reddish metal is commonly used for electrical wiring due to its high conductivity?"
+    },
+    {
+      "argomento": "Astronomia",
+      "argomento_en": "Astronomy",
+      "corretta": 2,
+      "risposte": [
+        "300",
+        "350",
+        "365",
+        "380"
+      ],
+      "risposte_en": [
+        "300",
+        "350",
+        "365",
+        "380"
+      ],
+      "secondi": 20,
+      "testo": "Quanti giorni impiega circa la Terra per compiere un'orbita completa intorno al Sole?",
+      "testo_en": "Roughly how many days does it take Earth to complete one orbit around the Sun?"
+    },
+    {
+      "argomento": "Cucina",
+      "argomento_en": "Food & Drink",
+      "corretta": 1,
+      "risposte": [
+        "Cina",
+        "Giappone",
+        "Corea del Sud",
+        "Thailandia"
+      ],
+      "risposte_en": [
+        "China",
+        "Japan",
+        "South Korea",
+        "Thailand"
+      ],
+      "secondi": 20,
+      "testo": "Quale Paese è famoso per aver dato origine al sushi?",
+      "testo_en": "Which country is famous for originating sushi?"
+    },
+    {
+      "argomento": "Letteratura",
+      "argomento_en": "Literature",
+      "corretta": 1,
+      "risposte": [
+        "Hercule Poirot",
+        "Sherlock Holmes",
+        "Miss Marple",
+        "Arsène Lupin"
+      ],
+      "risposte_en": [
+        "Hercule Poirot",
+        "Sherlock Holmes",
+        "Miss Marple",
+        "Arsène Lupin"
+      ],
+      "secondi": 20,
+      "testo": "Chi è il celebre detective privato creato da Sir Arthur Conan Doyle?",
+      "testo_en": "Who is the famous fictional detective created by Sir Arthur Conan Doyle?"
+    },
+    {
+      "argomento": "Scienza",
+      "argomento_en": "Science",
+      "corretta": 1,
+      "risposte": [
+        "CO2",
+        "H2O",
+        "O2",
+        "NaCl"
+      ],
+      "risposte_en": [
+        "CO2",
+        "H2O",
+        "O2",
+        "NaCl"
+      ],
+      "secondi": 20,
+      "testo": "Qual è il simbolo chimico dell'acqua?",
+      "testo_en": "What is the chemical formula for water?"
+    },
+    {
+      "argomento": "Storia",
+      "argomento_en": "History",
+      "corretta": 1,
+      "risposte": [
+        "Romani",
+        "Egizi",
+        "Babilonesi",
+        "Maya"
+      ],
+      "risposte_en": [
+        "Romans",
+        "Egyptians",
+        "Babylonians",
+        "Maya"
+      ],
+      "secondi": 20,
+      "testo": "Quale impero costruì le celebri Piramidi di Giza?",
+      "testo_en": "Which ancient civilization built the Pyramids of Giza?"
+    },
+    {
+      "argomento": "Corpo umano",
+      "argomento_en": "Human Body",
+      "corretta": 1,
+      "risposte": [
+        "Fegato",
+        "Pelle",
+        "Cervello",
+        "Intestino"
+      ],
+      "risposte_en": [
+        "Liver",
+        "Skin",
+        "Brain",
+        "Intestine"
+      ],
+      "secondi": 20,
+      "testo": "Qual è l'organo più esteso del corpo umano?",
+      "testo_en": "What is the largest organ of the human body?"
+    },
+    {
+      "argomento": "Natura",
+      "argomento_en": "Nature",
+      "corretta": 1,
+      "risposte": [
+        "Vespa",
+        "Ape",
+        "Formica",
+        "Farfalla"
+      ],
+      "risposte_en": [
+        "Wasp",
+        "Bee",
+        "Ant",
+        "Butterfly"
+      ],
+      "secondi": 20,
+      "testo": "Quale insetto produce il miele?",
+      "testo_en": "Which insect produces honey?"
+    },
+    {
+      "argomento": "Matematica",
+      "argomento_en": "Math",
+      "corretta": 2,
+      "risposte": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "risposte_en": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "secondi": 20,
+      "testo": "Quanti lati ha un ettagono?",
+      "testo_en": "How many sides does a heptagon have?"
+    },
+    {
+      "argomento": "Storia",
+      "argomento_en": "History",
+      "corretta": 1,
+      "risposte": [
+        "Vasco da Gama",
+        "Cristoforo Colombo",
+        "Ferdinando Magellano",
+        "James Cook"
+      ],
+      "risposte_en": [
+        "Vasco da Gama",
+        "Christopher Columbus",
+        "Ferdinand Magellan",
+        "James Cook"
+      ],
+      "secondi": 20,
+      "testo": "Quale famoso navigatore raggiunse le Americhe nel 1492?",
+      "testo_en": "Which famous explorer sailed across the Atlantic and reached the Americas in 1492?"
+    },
+    {
+      "argomento": "Arte",
+      "argomento_en": "Art",
+      "corretta": 2,
+      "risposte": [
+        "Italiana",
+        "Francese",
+        "Spagnola",
+        "Portoghese"
+      ],
+      "risposte_en": [
+        "Italian",
+        "French",
+        "Spanish",
+        "Portuguese"
+      ],
+      "secondi": 20,
+      "testo": "Di quale nazionalità era il pittore Pablo Picasso?",
+      "testo_en": "What nationality was the painter Pablo Picasso?"
+    },
+    {
+      "argomento": "Cucina",
+      "argomento_en": "Food & Drink",
+      "corretta": 1,
+      "risposte": [
+        "Uva",
+        "Mela",
+        "Arancia",
+        "Limone"
+      ],
+      "risposte_en": [
+        "Grape",
+        "Apple",
+        "Orange",
+        "Lemon"
+      ],
+      "secondi": 20,
+      "testo": "Da quale frutto si ottiene tradizionalmente il sidro?",
+      "testo_en": "Which fruit is traditionally used to make cider?"
+    },
+    {
+      "argomento": "Lingue",
+      "argomento_en": "Languages",
+      "corretta": 2,
+      "risposte": [
+        "21",
+        "24",
+        "26",
+        "28"
+      ],
+      "risposte_en": [
+        "21",
+        "24",
+        "26",
+        "28"
+      ],
+      "secondi": 20,
+      "testo": "Quante lettere ci sono nell'alfabeto inglese standard?",
+      "testo_en": "How many letters are in the standard English alphabet?"
+    },
+    {
+      "argomento": "Astronomia",
+      "argomento_en": "Astronomy",
+      "corretta": 2,
+      "risposte": [
+        "Marte",
+        "Giove",
+        "Saturno",
+        "Venere"
+      ],
+      "risposte_en": [
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Venus"
+      ],
+      "secondi": 20,
+      "testo": "Qual è il pianeta del Sistema Solare famoso per i suoi spettacolari anelli visibili?",
+      "testo_en": "Which planet in our Solar System is most famous for its prominent ring system?"
+    },
+    {
+      "argomento": "Scienza",
+      "argomento_en": "Science",
+      "corretta": 1,
+      "risposte": [
+        "Attrito",
+        "Gravità",
+        "Magnetismo",
+        "Inerzia"
+      ],
+      "risposte_en": [
+        "Friction",
+        "Gravity",
+        "Magnetism",
+        "Inertia"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama la forza che attira i corpi verso il centro della Terra?",
+      "testo_en": "What is the force that pulls objects toward the center of the Earth?"
+    },
+    {
+      "argomento": "Natura",
+      "argomento_en": "Nature",
+      "corretta": 1,
+      "risposte": [
+        "Tigre",
+        "Leone",
+        "Leopardo",
+        "Giaguaro"
+      ],
+      "risposte_en": [
+        "Tiger",
+        "Lion",
+        "Leopard",
+        "Jaguar"
+      ],
+      "secondi": 20,
+      "testo": "Quale grande felino è famoso per la criniera presente nei maschi?",
+      "testo_en": "Which big cat is famous for the mane found on males?"
+    },
+    {
+      "argomento": "Cultura",
+      "argomento_en": "Culture",
+      "corretta": 1,
+      "risposte": [
+        "Francia",
+        "Stati Uniti",
+        "Regno Unito",
+        "Canada"
+      ],
+      "risposte_en": [
+        "France",
+        "United States",
+        "United Kingdom",
+        "Canada"
+      ],
+      "secondi": 20,
+      "testo": "In quale Paese si trova la celebre Statua della Libertà?",
+      "testo_en": "In which country is the Statue of Liberty located?"
+    },
+    {
+      "argomento": "Storia",
+      "argomento_en": "History",
+      "corretta": 1,
+      "risposte": [
+        "Atene",
+        "Roma",
+        "Napoli",
+        "Milano"
+      ],
+      "risposte_en": [
+        "Athens",
+        "Rome",
+        "Naples",
+        "Milan"
+      ],
+      "secondi": 20,
+      "testo": "In quale città si trova il Colosseo?",
+      "testo_en": "In which city is the Colosseum located?"
+    },
+    {
+      "argomento": "Tecnologia",
+      "argomento_en": "Technology",
+      "corretta": 1,
+      "risposte": [
+        "Personal Data File",
+        "Portable Document Format",
+        "Public Digital Form",
+        "Printed Data Folder"
+      ],
+      "risposte_en": [
+        "Personal Data File",
+        "Portable Document Format",
+        "Public Digital Form",
+        "Printed Data Folder"
+      ],
+      "secondi": 20,
+      "testo": "Cosa significa l'acronimo 'PDF'?",
+      "testo_en": "What does the acronym 'PDF' stand for?"
+    },
+    {
+      "argomento": "Letteratura",
+      "argomento_en": "Literature",
+      "corretta": 2,
+      "risposte": [
+        "Francesco Petrarca",
+        "Giovanni Boccaccio",
+        "Dante Alighieri",
+        "Alessandro Manzoni"
+      ],
+      "risposte_en": [
+        "Petrarch",
+        "Boccaccio",
+        "Dante Alighieri",
+        "Alessandro Manzoni"
+      ],
+      "secondi": 20,
+      "testo": "Chi ha scritto la 'Divina Commedia'?",
+      "testo_en": "Who wrote 'The Divine Comedy'?"
+    },
+    {
+      "argomento": "Scienza",
+      "argomento_en": "Science",
+      "corretta": 1,
+      "risposte": [
+        "Quarzo",
+        "Diamante",
+        "Acciaio",
+        "Titanio"
+      ],
+      "risposte_en": [
+        "Quartz",
+        "Diamond",
+        "Steel",
+        "Titanium"
+      ],
+      "secondi": 20,
+      "testo": "Qual è l'elemento chimico più duro presente in natura (sotto forma di diamante)?",
+      "testo_en": "Which naturally occurring substance is the hardest known material on Earth?"
+    },
+    {
+      "argomento": "Cucina",
+      "argomento_en": "Food & Drink",
+      "corretta": 1,
+      "risposte": [
+        "Sale",
+        "Lievito",
+        "Olio",
+        "Zucchero"
+      ],
+      "risposte_en": [
+        "Salt",
+        "Yeast",
+        "Oil",
+        "Sugar"
+      ],
+      "secondi": 20,
+      "testo": "Quale ingrediente è fondamentale per far lievitare il pane tradizionale?",
+      "testo_en": "Which ingredient is essential for making traditional bread rise?"
+    },
+    {
+      "argomento": "Matematica",
+      "argomento_en": "Math",
+      "corretta": 1,
+      "risposte": [
+        "2,14",
+        "3,14",
+        "4,14",
+        "5,14"
+      ],
+      "risposte_en": [
+        "2.14",
+        "3.14",
+        "4.14",
+        "5.14"
+      ],
+      "secondi": 20,
+      "testo": "Quanto vale approssimativamente il numero Pi greco (π)?",
+      "testo_en": "What is the approximate value of Pi (π)?"
+    },
+    {
+      "argomento": "Natura",
+      "argomento_en": "Nature",
+      "corretta": 1,
+      "risposte": [
+        "Struzzo",
+        "Pinguino",
+        "Aquila",
+        "Fenicottero"
+      ],
+      "risposte_en": [
+        "Ostrich",
+        "Penguin",
+        "Eagle",
+        "Flamingo"
+      ],
+      "secondi": 20,
+      "testo": "Quale uccello è noto per essere incapace di volare ma essere un eccellente nuotatore nell'emisfero australe?",
+      "testo_en": "Which flightless bird is an excellent swimmer native mainly to the Southern Hemisphere?"
+    }
+  ],
+  "titolo": "Cultura Generale / General Knowledge"
+}

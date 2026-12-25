@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "Rock",
+      "argomento_en": "Rock",
+      "corretta": 1,
+      "risposte": [
+        "Wish You Were Here",
+        "The Dark Side of the Moon",
+        "Animals",
+        "The Wall"
+      ],
+      "risposte_en": [
+        "Wish You Were Here",
+        "The Dark Side of the Moon",
+        "Animals",
+        "The Wall"
+      ],
+      "secondi": 20,
+      "testo": "Quale album dei Pink Floyd del 1973 rimase in classifica nella Billboard 200 per un numero record di settimane?",
+      "testo_en": "Which 1973 Pink Floyd album stayed on the Billboard 200 chart for a record-breaking run?"
+    },
+    {
+      "argomento": "Rock",
+      "argomento_en": "Rock",
+      "corretta": 1,
+      "risposte": [
+        "Keith Moon",
+        "John Bonham",
+        "Ginger Baker",
+        "Mitch Mitchell"
+      ],
+      "risposte_en": [
+        "Keith Moon",
+        "John Bonham",
+        "Ginger Baker",
+        "Mitch Mitchell"
+      ],
+      "secondi": 20,
+      "testo": "Chi era il batterista dei Led Zeppelin?",
+      "testo_en": "Who was the drummer of Led Zeppelin?"
+    },
+    {
+      "argomento": "Rock",
+      "argomento_en": "Rock",
+      "corretta": 1,
+      "risposte": [
+        "The Who",
+        "Queen",
+        "Deep Purple",
+        "The Rolling Stones"
+      ],
+      "risposte_en": [
+        "The Who",
+        "Queen",
+        "Deep Purple",
+        "The Rolling Stones"
+      ],
+      "secondi": 20,
+      "testo": "Quale gruppo rock britannico pubblicò l'album 'A Night at the Opera' nel 1975?",
+      "testo_en": "Which British rock band released the album 'A Night at the Opera' in 1975?"
+    },
+    {
+      "argomento": "Rock",
+      "argomento_en": "Rock",
+      "corretta": 1,
+      "risposte": [
+        "Portland",
+        "Seattle",
+        "Chicago",
+        "San Francisco"
+      ],
+      "risposte_en": [
+        "Portland",
+        "Seattle",
+        "Chicago",
+        "San Francisco"
+      ],
+      "secondi": 15,
+      "testo": "In quale città statunitense è nato il movimento grunge all'inizio degli anni '90?",
+      "testo_en": "In which US city did the grunge movement emerge in the early 1990s?"
+    },
+    {
+      "argomento": "Rock",
+      "argomento_en": "Rock",
+      "corretta": 1,
+      "risposte": [
+        "Eric Clapton",
+        "Jimi Hendrix",
+        "Jimmy Page",
+        "Carlos Santana"
+      ],
+      "risposte_en": [
+        "Eric Clapton",
+        "Jimi Hendrix",
+        "Jimmy Page",
+        "Carlos Santana"
+      ],
+      "secondi": 20,
+      "testo": "Quale chitarrista eseguì una celebre versione dell'inno americano a Woodstock nel 1969?",
+      "testo_en": "Which guitarist performed a famous rendition of 'The Star-Spangled Banner' at Woodstock in 1969?"
+    },
+    {
+      "argomento": "Rock",
+      "argomento_en": "Rock",
+      "corretta": 1,
+      "risposte": [
+        "Pearl Jam",
+        "Nirvana",
+        "Soundgarden",
+        "Alice in Chains"
+      ],
+      "risposte_en": [
+        "Pearl Jam",
+        "Nirvana",
+        "Soundgarden",
+        "Alice in Chains"
+      ],
+      "secondi": 15,
+      "testo": "Quale band pubblicò nel 1991 l'album 'Nevermind'?",
+      "testo_en": "Which band released the 1991 album 'Nevermind'?"
+    },
+    {
+      "argomento": "Pop",
+      "argomento_en": "Pop",
+      "corretta": 1,
+      "risposte": [
+        "Bad",
+        "Thriller",
+        "Off the Wall",
+        "Dangerous"
+      ],
+      "risposte_en": [
+        "Bad",
+        "Thriller",
+        "Off the Wall",
+        "Dangerous"
+      ],
+      "secondi": 15,
+      "testo": "Quale album di Michael Jackson del 1982 è uno degli album più venduti di sempre?",
+      "testo_en": "Which 1982 Michael Jackson album is one of the best-selling albums of all time?"
+    },
+    {
+      "argomento": "Pop",
+      "argomento_en": "Pop",
+      "corretta": 1,
+      "risposte": [
+        "Stevie Wonder",
+        "Prince",
+        "Lionel Richie",
+        "George Michael"
+      ],
+      "risposte_en": [
+        "Stevie Wonder",
+        "Prince",
+        "Lionel Richie",
+        "George Michael"
+      ],
+      "secondi": 15,
+      "testo": "Quale cantante è l'autore del singolo 'Purple Rain'?",
+      "testo_en": "Which artist is famous for the song and album 'Purple Rain'?"
+    },
+    {
+      "argomento": "Pop",
+      "argomento_en": "Pop",
+      "corretta": 1,
+      "risposte": [
+        "19",
+        "21",
+        "25",
+        "30"
+      ],
+      "risposte_en": [
+        "19",
+        "21",
+        "25",
+        "30"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama l'album del 2011 di Adele che include 'Rolling in the Deep' e 'Someone Like You'?",
+      "testo_en": "What is the title of Adele's 2011 album featuring 'Rolling in the Deep' and 'Someone Like You'?"
+    },
+    {
+      "argomento": "Pop",
+      "argomento_en": "Pop",
+      "corretta": 1,
+      "risposte": [
+        "Roxette",
+        "ABBA",
+        "Ace of Base",
+        "Europe"
+      ],
+      "risposte_en": [
+        "Roxette",
+        "ABBA",
+        "Ace of Base",
+        "Europe"
+      ],
+      "secondi": 15,
+      "testo": "Quale duo pop svedese (in realtà quartetto) vinse l'Eurovision 1974 con 'Waterloo'?",
+      "testo_en": "Which Swedish pop group won Eurovision 1974 with 'Waterloo'?"
+    },
+    {
+      "argomento": "Musica Italiana",
+      "argomento_en": "Italian Music",
+      "corretta": 1,
+      "risposte": [
+        "Mina",
+        "Domenico Modugno",
+        "Lucio Battisti",
+        "Claudio Villa"
+      ],
+      "risposte_en": [
+        "Mina",
+        "Domenico Modugno",
+        "Lucio Battisti",
+        "Claudio Villa"
+      ],
+      "secondi": 20,
+      "testo": "Chi ha scritto il testo e la musica di 'Nel blu, dipinto di blu' (Volare)?",
+      "testo_en": "Who co-wrote and famously performed 'Nel blu, dipinto di blu' (Volare)?"
+    },
+    {
+      "argomento": "Musica Italiana",
+      "argomento_en": "Italian Music",
+      "corretta": 0,
+      "risposte": [
+        "Mogol",
+        "Fabrizio De André",
+        "Franco Battiato",
+        "Francesco Guccini"
+      ],
+      "risposte_en": [
+        "Mogol",
+        "Fabrizio De André",
+        "Franco Battiato",
+        "Francesco Guccini"
+      ],
+      "secondi": 15,
+      "testo": "Con quale celebre paroliere Lucio Battisti firmò gran parte dei suoi capolavori?",
+      "testo_en": "Which famous lyricist collaborated with Lucio Battisti on most of his classic hits?"
+    },
+    {
+      "argomento": "Musica Italiana",
+      "argomento_en": "Italian Music",
+      "corretta": 1,
+      "risposte": [
+        "Rimini",
+        "Sanremo",
+        "Viareggio",
+        "Taormina"
+      ],
+      "risposte_en": [
+        "Rimini",
+        "Sanremo",
+        "Viareggio",
+        "Taormina"
+      ],
+      "secondi": 15,
+      "testo": "In quale città si svolge ogni anno dal 1951 il Festival della Canzone Italiana?",
+      "testo_en": "In which city is the Italian Song Festival held every year since 1951?"
+    },
+    {
+      "argomento": "Musica Italiana",
+      "argomento_en": "Italian Music",
+      "corretta": 1,
+      "risposte": [
+        "Luigi Tenco",
+        "Fabrizio De André",
+        "Gino Paoli",
+        "Ivano Fossati"
+      ],
+      "risposte_en": [
+        "Luigi Tenco",
+        "Fabrizio De André",
+        "Gino Paoli",
+        "Ivano Fossati"
+      ],
+      "secondi": 20,
+      "testo": "Quale cantautore genovese compose 'La guerra di Piero' e 'Creuza de mä'?",
+      "testo_en": "Which Genoese singer-songwriter composed 'La guerra di Piero' and 'Creuza de mä'?"
+    },
+    {
+      "argomento": "Musica Italiana",
+      "argomento_en": "Italian Music",
+      "corretta": 1,
+      "risposte": [
+        "Pinguini Tattici Nucleari",
+        "Måneskin",
+        "Subsonica",
+        "Afterhours"
+      ],
+      "risposte_en": [
+        "Pinguini Tattici Nucleari",
+        "Måneskin",
+        "Subsonica",
+        "Afterhours"
+      ],
+      "secondi": 15,
+      "testo": "Quale gruppo italiano ha vinto l'Eurovision Song Contest 2021 con 'Zitti e buoni'?",
+      "testo_en": "Which Italian band won the 2021 Eurovision Song Contest with 'Zitti e buoni'?"
+    },
+    {
+      "argomento": "Musica Classica",
+      "argomento_en": "Classical Music",
+      "corretta": 1,
+      "risposte": [
+        "Johann Sebastian Bach",
+        "Ludwig van Beethoven",
+        "Johannes Brahms",
+        "Richard Wagner"
+      ],
+      "risposte_en": [
+        "Johann Sebastian Bach",
+        "Ludwig van Beethoven",
+        "Johannes Brahms",
+        "Richard Wagner"
+      ],
+      "secondi": 15,
+      "testo": "Quale compositore tedesco è noto per la Nona Sinfonia con l'Inno alla Gioia?",
+      "testo_en": "Which German composer wrote the Ninth Symphony featuring the 'Ode to Joy'?"
+    },
+    {
+      "argomento": "Musica Classica",
+      "argomento_en": "Classical Music",
+      "corretta": 0,
+      "risposte": [
+        "Antonio Vivaldi",
+        "Tomaso Albinoni",
+        "Arcangelo Corelli",
+        "Domenico Scarlatti"
+      ],
+      "risposte_en": [
+        "Antonio Vivaldi",
+        "Tomaso Albinoni",
+        "Arcangelo Corelli",
+        "Domenico Scarlatti"
+      ],
+      "secondi": 15,
+      "testo": "Chi ha composto i quattro concerti per violino noti come 'Le quattro stagioni'?",
+      "testo_en": "Who composed the four violin concertos known as 'The Four Seasons'?"
+    },
+    {
+      "argomento": "Musica Classica",
+      "argomento_en": "Classical Music",
+      "corretta": 1,
+      "risposte": [
+        "Giacomo Puccini",
+        "Giuseppe Verdi",
+        "Gioachino Rossini",
+        "Gaetano Donizetti"
+      ],
+      "risposte_en": [
+        "Giacomo Puccini",
+        "Giuseppe Verdi",
+        "Gioachino Rossini",
+        "Gaetano Donizetti"
+      ],
+      "secondi": 20,
+      "testo": "Quale compositore italiano scrisse l'opera 'La traviata' e il 'Nabucco'?",
+      "testo_en": "Which Italian composer wrote the operas 'La traviata' and 'Nabucco'?"
+    },
+    {
+      "argomento": "Musica Classica",
+      "argomento_en": "Classical Music",
+      "corretta": 2,
+      "risposte": [
+        "La bohème",
+        "Tosca",
+        "Turandot",
+        "Madama Butterfly"
+      ],
+      "risposte_en": [
+        "La bohème",
+        "Tosca",
+        "Turandot",
+        "Madama Butterfly"
+      ],
+      "secondi": 20,
+      "testo": "Quale opera di Giacomo Puccini include la celebre aria 'Nessun dorma'?",
+      "testo_en": "Which Giacomo Puccini opera features the famous aria 'Nessun dorma'?"
+    },
+    {
+      "argomento": "Jazz & Blues",
+      "argomento_en": "Jazz & Blues",
+      "corretta": 1,
+      "risposte": [
+        "Louis Armstrong",
+        "Miles Davis",
+        "Dizzy Gillespie",
+        "Chet Baker"
+      ],
+      "risposte_en": [
+        "Louis Armstrong",
+        "Miles Davis",
+        "Dizzy Gillespie",
+        "Chet Baker"
+      ],
+      "secondi": 20,
+      "testo": "Quale trombettista jazz è celebre per l'album 'Kind of Blue' (1959)?",
+      "testo_en": "Which jazz trumpeter led the landmark 1959 album 'Kind of Blue'?"
+    },
+    {
+      "argomento": "Jazz & Blues",
+      "argomento_en": "Jazz & Blues",
+      "corretta": 1,
+      "risposte": [
+        "Tina Turner",
+        "Aretha Franklin",
+        "Diana Ross",
+        "Etta James"
+      ],
+      "risposte_en": [
+        "Tina Turner",
+        "Aretha Franklin",
+        "Diana Ross",
+        "Etta James"
+      ],
+      "secondi": 15,
+      "testo": "Quale cantante soul fu soprannominata 'The Queen of Soul'?",
+      "testo_en": "Which singer was nicknamed 'The Queen of Soul'?"
+    },
+    {
+      "argomento": "Hip-Hop & Elettronica",
+      "argomento_en": "Hip-Hop & Electronic",
+      "corretta": 1,
+      "risposte": [
+        "Justice",
+        "Daft Punk",
+        "Air",
+        "The Chemical Brothers"
+      ],
+      "risposte_en": [
+        "Justice",
+        "Daft Punk",
+        "Air",
+        "The Chemical Brothers"
+      ],
+      "secondi": 15,
+      "testo": "Quale duo francese di musica elettronica ha pubblicato l'album 'Random Access Memories' (2013)?",
+      "testo_en": "Which French electronic music duo released the album 'Random Access Memories' (2013)?"
+    },
+    {
+      "argomento": "Cantautorato",
+      "argomento_en": "Singer-Songwriters",
+      "corretta": 1,
+      "risposte": [
+        "Bruce Springsteen",
+        "Bob Dylan",
+        "Neil Young",
+        "Leonard Cohen"
+      ],
+      "risposte_en": [
+        "Bruce Springsteen",
+        "Bob Dylan",
+        "Neil Young",
+        "Leonard Cohen"
+      ],
+      "secondi": 15,
+      "testo": "Quale cantautore statunitense vinse il Premio Nobel per la Letteratura nel 2016?",
+      "testo_en": "Which American singer-songwriter won the 2016 Nobel Prize in Literature?"
+    },
+    {
+      "argomento": "Rock",
+      "argomento_en": "Rock",
+      "corretta": 0,
+      "risposte": [
+        "Mark Knopfler",
+        "David Gilmour",
+        "Pete Townshend",
+        "Roger Waters"
+      ],
+      "risposte_en": [
+        "Mark Knopfler",
+        "David Gilmour",
+        "Pete Townshend",
+        "Roger Waters"
+      ],
+      "secondi": 20,
+      "testo": "Quale chitarrista e cantante è il leader dei Dire Straits?",
+      "testo_en": "Who was the lead guitarist, vocalist, and main songwriter of Dire Straits?"
+    },
+    {
+      "argomento": "Teoria Musicale",
+      "argomento_en": "Music Theory",
+      "corretta": 3,
+      "risposte": [
+        "7",
+        "8",
+        "10",
+        "12"
+      ],
+      "risposte_en": [
+        "7",
+        "8",
+        "10",
+        "12"
+      ],
+      "secondi": 20,
+      "testo": "Quante note compongono un'ottava nella scala cromatica occidentale?",
+      "testo_en": "How many distinct semitone pitches make up an octave in the Western chromatic scale?"
+    }
+  ],
+  "titolo": "Musica (Verticale) / Music"
+}

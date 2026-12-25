@@ -1,0 +1,1005 @@
+{
+  "domande": [
+    {
+      "argomento": "Fisica",
+      "argomento_en": "Physics",
+      "corretta": 0,
+      "risposte": [
+        "Bosone di Higgs",
+        "Gravitone",
+        "Quark top",
+        "Neutrino tauonico"
+      ],
+      "risposte_en": [
+        "Higgs boson",
+        "Graviton",
+        "Top quark",
+        "Tau neutrino"
+      ],
+      "secondi": 20,
+      "testo": "Quale particella subatomica, prevista teoricamente nel 1964, è stata scoperta sperimentalmente al CERN nel 2012?",
+      "testo_en": "Which subatomic particle, theorized in 1964, was experimentally discovered at CERN in 2012?"
+    },
+    {
+      "argomento": "Fisica",
+      "argomento_en": "Physics",
+      "corretta": 1,
+      "risposte": [
+        "Principio di sovrapposizione",
+        "Principio di indeterminazione",
+        "Principio di corrispondenza",
+        "Principio di esclusione"
+      ],
+      "risposte_en": [
+        "Superposition principle",
+        "Uncertainty principle",
+        "Correspondence principle",
+        "Exclusion principle"
+      ],
+      "secondi": 20,
+      "testo": "Quale principio della meccanica quantistica, formulato da Werner Heisenberg nel 1927, impedisce di conoscere simultaneamente con precisione arbitraria posizione e quantità di moto?",
+      "testo_en": "Which principle of quantum mechanics, formulated by Werner Heisenberg in 1927, limits simultaneous precision in measuring position and momentum?"
+    },
+    {
+      "argomento": "Fisica",
+      "argomento_en": "Physics",
+      "corretta": 0,
+      "risposte": [
+        "L'effetto fotoelettrico",
+        "La relatività ristretta",
+        "La relatività generale",
+        "L'equivalenza massa-energia"
+      ],
+      "risposte_en": [
+        "The photoelectric effect",
+        "Special relativity",
+        "General relativity",
+        "Mass-energy equivalence"
+      ],
+      "secondi": 20,
+      "testo": "Per quale scoperta Albert Einstein vinse effettivamente il Premio Nobel per la Fisica nel 1921?",
+      "testo_en": "For which discovery was Albert Einstein actually awarded the 1921 Nobel Prize in Physics?"
+    },
+    {
+      "argomento": "Fisica",
+      "argomento_en": "Physics",
+      "corretta": 3,
+      "risposte": [
+        "Primo principio",
+        "Principio zero",
+        "Terzo principio",
+        "Secondo principio"
+      ],
+      "risposte_en": [
+        "First law",
+        "Zeroth law",
+        "Third law",
+        "Second law"
+      ],
+      "secondi": 20,
+      "testo": "Quale legge della termodinamica afferma che l'entropia di un sistema isolato non può mai diminuire spontaneamente?",
+      "testo_en": "Which law of thermodynamics states that the entropy of an isolated system never spontaneously decreases?"
+    },
+    {
+      "argomento": "Fisica",
+      "argomento_en": "Physics",
+      "corretta": 1,
+      "risposte": [
+        "Piezoelettricità",
+        "Superconduttività",
+        "Semiconduttività",
+        "Ferromagnetismo"
+      ],
+      "risposte_en": [
+        "Piezoelectricity",
+        "Superconductivity",
+        "Semiconductivity",
+        "Ferromagnetism"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il fenomeno per cui un materiale, raffreddato sotto una temperatura critica, conduce corrente elettrica con resistenza nulla?",
+      "testo_en": "What is the phenomenon where a material conducts electricity with zero resistance below a critical temperature?"
+    },
+    {
+      "argomento": "Fisica",
+      "argomento_en": "Physics",
+      "corretta": 2,
+      "risposte": [
+        "André-Marie Ampère",
+        "Heinrich Hertz",
+        "James Clerk Maxwell",
+        "Michael Faraday"
+      ],
+      "risposte_en": [
+        "André-Marie Ampère",
+        "Heinrich Hertz",
+        "James Clerk Maxwell",
+        "Michael Faraday"
+      ],
+      "secondi": 20,
+      "testo": "Chi formulò nel 1865 le quattro equazioni fondamentali che unificano elettricità e magnetismo?",
+      "testo_en": "Who formulated the four fundamental equations unifying electricity and magnetism in 1865?"
+    },
+    {
+      "argomento": "Fisica",
+      "argomento_en": "Physics",
+      "corretta": 0,
+      "risposte": [
+        "300.000 km/s",
+        "1.000.000 km/s",
+        "30.000 km/s",
+        "150.000 km/s"
+      ],
+      "risposte_en": [
+        "300,000 km/s",
+        "1,000,000 km/s",
+        "30,000 km/s",
+        "150,000 km/s"
+      ],
+      "secondi": 15,
+      "testo": "Qual è la velocità approssimativa della luce nel vuoto?",
+      "testo_en": "What is the approximate speed of light in a vacuum?"
+    },
+    {
+      "argomento": "Fisica",
+      "argomento_en": "Physics",
+      "corretta": 1,
+      "risposte": [
+        "Ettore Majorana",
+        "Enrico Fermi",
+        "Carlo Rubbia",
+        "Emilio Segrè"
+      ],
+      "risposte_en": [
+        "Ettore Majorana",
+        "Enrico Fermi",
+        "Carlo Rubbia",
+        "Emilio Segrè"
+      ],
+      "secondi": 20,
+      "testo": "Quale fisico italiano vinse il Nobel nel 1938 per le ricerche sulle reazioni nucleari prodotte da neutroni lenti e guidò la prima pila atomica a Chicago?",
+      "testo_en": "Which Italian physicist won the 1938 Nobel Prize for work on slow-neutron reactions and built the first nuclear reactor in Chicago?"
+    },
+    {
+      "argomento": "Chimica",
+      "argomento_en": "Chemistry",
+      "corretta": 0,
+      "risposte": [
+        "W",
+        "Tu",
+        "Tg",
+        "Tn"
+      ],
+      "risposte_en": [
+        "W",
+        "Tu",
+        "Tg",
+        "Tn"
+      ],
+      "secondi": 20,
+      "testo": "Qual è il simbolo chimico del tungsteno, derivato dal minerale 'wolframite'?",
+      "testo_en": "What is the chemical symbol for tungsten, derived from the mineral 'wolframite'?"
+    },
+    {
+      "argomento": "Chimica",
+      "argomento_en": "Chemistry",
+      "corretta": 1,
+      "risposte": [
+        "Gallio",
+        "Mercurio",
+        "Cesio",
+        "Bromo"
+      ],
+      "risposte_en": [
+        "Gallium",
+        "Mercury",
+        "Cesium",
+        "Bromine"
+      ],
+      "secondi": 15,
+      "testo": "Qual è l'unico metallo che si trova allo stato liquido a temperatura ambiente (circa 20 °C)?",
+      "testo_en": "Which is the only metal that is liquid at standard room temperature (around 20 °C)?"
+    },
+    {
+      "argomento": "Chimica",
+      "argomento_en": "Chemistry",
+      "corretta": 1,
+      "risposte": [
+        "Numero di Reynolds",
+        "Numero di Avogadro",
+        "Costante di Boltzmann",
+        "Costante di Planck"
+      ],
+      "risposte_en": [
+        "Reynolds number",
+        "Avogadro's number",
+        "Boltzmann constant",
+        "Planck's constant"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il numero (6,022 × 10²³) che indica quante particelle sono contenute in una mole di sostanza?",
+      "testo_en": "What is the name of the constant (6.022 × 10²³) representing the number of particles in one mole?"
+    },
+    {
+      "argomento": "Chimica",
+      "argomento_en": "Chemistry",
+      "corretta": 1,
+      "risposte": [
+        "Kripton",
+        "Argon",
+        "Neon",
+        "Elio"
+      ],
+      "risposte_en": [
+        "Krypton",
+        "Argon",
+        "Neon",
+        "Helium"
+      ],
+      "secondi": 25,
+      "testo": "Quale gas nobile costituisce circa lo 0,93% dell'atmosfera terrestre, risultando il terzo gas più abbondante dopo azoto e ossigeno?",
+      "testo_en": "Which noble gas makes up about 0.93% of Earth's atmosphere, making it the third most abundant gas?"
+    },
+    {
+      "argomento": "Chimica",
+      "argomento_en": "Chemistry",
+      "corretta": 0,
+      "risposte": [
+        "Grafene",
+        "Fullerene",
+        "Diamante",
+        "Carbone attivo"
+      ],
+      "risposte_en": [
+        "Graphene",
+        "Fullerene",
+        "Diamond",
+        "Activated carbon"
+      ],
+      "secondi": 20,
+      "testo": "Quale forma allotropica del carbonio è costituita da un singolo strato bidimensionale di atomi disposti a nido d'ape?",
+      "testo_en": "Which allotrope of carbon consists of a single two-dimensional honeycomb sheet of atoms?"
+    },
+    {
+      "argomento": "Chimica",
+      "argomento_en": "Chemistry",
+      "corretta": 2,
+      "risposte": [
+        "Antoine Lavoisier",
+        "John Dalton",
+        "Dmitrij Mendeleev",
+        "Jöns Jacob Berzelius"
+      ],
+      "risposte_en": [
+        "Antoine Lavoisier",
+        "John Dalton",
+        "Dmitri Mendeleev",
+        "Jöns Jacob Berzelius"
+      ],
+      "secondi": 15,
+      "testo": "Quale scienziato russo elaborò nel 1869 la prima tavola periodica moderna prevedendo l'esistenza di elementi ancora sconosciuti?",
+      "testo_en": "Which Russian chemist published the first modern periodic table in 1869 and predicted undiscovered elements?"
+    },
+    {
+      "argomento": "Chimica",
+      "argomento_en": "Chemistry",
+      "corretta": 2,
+      "risposte": [
+        "2 volte più acido",
+        "1.000 volte più acido",
+        "100 volte più acido",
+        "10 volte più acido"
+      ],
+      "risposte_en": [
+        "2 times more acidic",
+        "1,000 times more acidic",
+        "100 times more acidic",
+        "10 times more acidic"
+      ],
+      "secondi": 25,
+      "testo": "Che cosa indica un valore di pH pari a 2 rispetto a un pH pari a 4 in termini di acidità?",
+      "testo_en": "How much more acidic is a solution with a pH of 2 compared to a solution with a pH of 4?"
+    },
+    {
+      "argomento": "Biologia",
+      "argomento_en": "Biology",
+      "corretta": 0,
+      "risposte": [
+        "Mitocondrio",
+        "Lisosoma",
+        "Apparato di Golgi",
+        "Ribosoma"
+      ],
+      "risposte_en": [
+        "Mitochondrion",
+        "Lysosome",
+        "Golgi apparatus",
+        "Ribosome"
+      ],
+      "secondi": 20,
+      "testo": "Quale organello cellulare è dotato di un proprio DNA circolare ed è la centrale energetica della cellula eucariotica?",
+      "testo_en": "Which cellular organelle has its own circular DNA and serves as the powerhouse of eukaryotic cells?"
+    },
+    {
+      "argomento": "Biologia",
+      "argomento_en": "Biology",
+      "corretta": 2,
+      "risposte": [
+        "Dorothy Hodgkin",
+        "Barbara McClintock",
+        "Rosalind Franklin",
+        "Jennifer Doudna"
+      ],
+      "risposte_en": [
+        "Dorothy Hodgkin",
+        "Barbara McClintock",
+        "Rosalind Franklin",
+        "Jennifer Doudna"
+      ],
+      "secondi": 20,
+      "testo": "Quale scienziata britannica ottenne nel 1952 la celebre 'Fotografia 51' a raggi X, cruciale per scoprire la doppia elica del DNA?",
+      "testo_en": "Which British scientist captured the famous 1952 X-ray 'Photo 51', crucial to discovering DNA's double helix?"
+    },
+    {
+      "argomento": "Biologia",
+      "argomento_en": "Biology",
+      "corretta": 0,
+      "risposte": [
+        "Uracile",
+        "Adenina",
+        "Citosina",
+        "Guanina"
+      ],
+      "risposte_en": [
+        "Uracil",
+        "Adenine",
+        "Cytosine",
+        "Guanine"
+      ],
+      "secondi": 20,
+      "testo": "Quale base azotata è presente nell'RNA al posto della timina del DNA?",
+      "testo_en": "Which nitrogenous base replaces thymine in RNA?"
+    },
+    {
+      "argomento": "Biologia",
+      "argomento_en": "Biology",
+      "corretta": 1,
+      "risposte": [
+        "PCR",
+        "CRISPR-Cas9",
+        "Sanger sequencing",
+        "Clonazione somatica"
+      ],
+      "risposte_en": [
+        "PCR",
+        "CRISPR-Cas9",
+        "Sanger sequencing",
+        "Somatic cloning"
+      ],
+      "secondi": 20,
+      "testo": "Quale tecnica di editing genomico di precisione, sviluppata da Emmanuelle Charpentier e Jennifer Doudna, ha vinto il Nobel per la Chimica nel 2020?",
+      "testo_en": "Which precision gene-editing technology earned Emmanuelle Charpentier and Jennifer Doudna the 2020 Nobel Prize in Chemistry?"
+    },
+    {
+      "argomento": "Biologia",
+      "argomento_en": "Biology",
+      "corretta": 2,
+      "risposte": [
+        "Mitosi",
+        "Scissione binaria",
+        "Meiosi",
+        "Apoptosi"
+      ],
+      "risposte_en": [
+        "Mitosis",
+        "Binary fission",
+        "Meiosis",
+        "Apoptosis"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il processo di divisione cellulare che dimezza il numero di cromosomi per produrre i gameti?",
+      "testo_en": "What is the type of cell division that halves the chromosome number to produce gametes?"
+    },
+    {
+      "argomento": "Medicina",
+      "argomento_en": "Medicine",
+      "corretta": 0,
+      "risposte": [
+        "Dopamina",
+        "GABA",
+        "Acetilcolina",
+        "Serotonina"
+      ],
+      "risposte_en": [
+        "Dopamine",
+        "GABA",
+        "Acetylcholine",
+        "Serotonin"
+      ],
+      "secondi": 20,
+      "testo": "Quale neurotrasmettitore è strettamente legato al sistema di ricompensa e la cui carenza nella substantia nigra è tipica del morbo di Parkinson?",
+      "testo_en": "Which neurotransmitter is key to the brain's reward system and depleted in Parkinson's disease?"
+    },
+    {
+      "argomento": "Medicina",
+      "argomento_en": "Medicine",
+      "corretta": 3,
+      "risposte": [
+        "Robert Koch",
+        "Edward Jenner",
+        "Louis Pasteur",
+        "Alexander Fleming"
+      ],
+      "risposte_en": [
+        "Robert Koch",
+        "Edward Jenner",
+        "Louis Pasteur",
+        "Alexander Fleming"
+      ],
+      "secondi": 15,
+      "testo": "Quale medico scozzese scoprì accidentalmente la penicillina nel 1928 osservando una muffa del genere Penicillium?",
+      "testo_en": "Which Scottish physician accidentally discovered penicillin in 1928?"
+    },
+    {
+      "argomento": "Medicina",
+      "argomento_en": "Medicine",
+      "corretta": 2,
+      "risposte": [
+        "Amigdala",
+        "Area di Wernicke",
+        "Area di Broca",
+        "Ippocampo"
+      ],
+      "risposte_en": [
+        "Amygdala",
+        "Wernicke's area",
+        "Broca's area",
+        "Hippocampus"
+      ],
+      "secondi": 25,
+      "testo": "Quale area della corteccia cerebrale, situata nel lobo frontale sinistro, è principalmente responsabile della produzione del linguaggio articolato?",
+      "testo_en": "Which region of the left frontal lobe is primarily responsible for speech production?"
+    },
+    {
+      "argomento": "Medicina",
+      "argomento_en": "Medicine",
+      "corretta": 3,
+      "risposte": [
+        "Elena Cattaneo",
+        "Margherita Hack",
+        "Fabiola Gianotti",
+        "Rita Levi-Montalcini"
+      ],
+      "risposte_en": [
+        "Elena Cattaneo",
+        "Margherita Hack",
+        "Fabiola Gianotti",
+        "Rita Levi-Montalcini"
+      ],
+      "secondi": 20,
+      "testo": "Quale neuroscienziata italiana vinse il Premio Nobel per la Medicina nel 1986 per la scoperta del fattore di crescita nervoso (NGF)?",
+      "testo_en": "Which Italian neurobiologist won the 1986 Nobel Prize in Medicine for discovering Nerve Growth Factor (NGF)?"
+    },
+    {
+      "argomento": "Medicina",
+      "argomento_en": "Medicine",
+      "corretta": 1,
+      "risposte": [
+        "Adrenalina",
+        "Insulina",
+        "Glucagone",
+        "Cortisolo"
+      ],
+      "risposte_en": [
+        "Adrenaline",
+        "Insulin",
+        "Glucagon",
+        "Cortisol"
+      ],
+      "secondi": 15,
+      "testo": "Quale proteina prodotta nel pancreas abbassa la glicemia favorendo l'ingresso del glucosio nelle cellule?",
+      "testo_en": "Which hormone produced in the pancreas lowers blood sugar by helping cells absorb glucose?"
+    },
+    {
+      "argomento": "Medicina",
+      "argomento_en": "Medicine",
+      "corretta": 0,
+      "risposte": [
+        "Vaiolo",
+        "Morbillo",
+        "Tifo",
+        "Poliomielite"
+      ],
+      "risposte_en": [
+        "Smallpox",
+        "Measles",
+        "Typhus",
+        "Polio"
+      ],
+      "secondi": 20,
+      "testo": "Quale malattia infettiva è l'unica malattia umana finora ufficialmente dichiarata del tutto eradicata a livello globale dall'OMS (1980)?",
+      "testo_en": "Which human infectious disease is the only one officially declared completely eradicated worldwide by the WHO (1980)?"
+    },
+    {
+      "argomento": "Medicina",
+      "argomento_en": "Medicine",
+      "corretta": 1,
+      "risposte": [
+        "Corpo calloso",
+        "Ippocampo",
+        "Ponte di Varolio",
+        "Talamo"
+      ],
+      "risposte_en": [
+        "Corpus callosum",
+        "Hippocampus",
+        "Pons",
+        "Thalamus"
+      ],
+      "secondi": 20,
+      "testo": "Quale struttura del cervello nel sistema limbico svolge un ruolo centrale nel consolidamento dei ricordi dalla memoria a breve termine a quella a lungo termine?",
+      "testo_en": "Which seahorse-shaped brain structure plays a central role in consolidating short-term memories into long-term memory?"
+    },
+    {
+      "argomento": "Medicina",
+      "argomento_en": "Medicine",
+      "corretta": 0,
+      "risposte": [
+        "Mielina",
+        "Fibrina",
+        "Collagene",
+        "Cheratina"
+      ],
+      "risposte_en": [
+        "Myelin",
+        "Fibrin",
+        "Collagen",
+        "Keratin"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama la guaina isolante ricca di lipidi che avvolge gli assoni di molti neuroni accelerando la trasmissione degli impulsi?",
+      "testo_en": "What is the lipid-rich insulating sheath around many nerve axons that speeds up electrical impulses?"
+    },
+    {
+      "argomento": "Astronomia",
+      "argomento_en": "Astronomy",
+      "corretta": 2,
+      "risposte": [
+        "Vega",
+        "Betelgeuse",
+        "Proxima Centauri",
+        "Sirio"
+      ],
+      "risposte_en": [
+        "Vega",
+        "Betelgeuse",
+        "Proxima Centauri",
+        "Sirius"
+      ],
+      "secondi": 20,
+      "testo": "Qual è la stella più vicina al Sistema Solare (escluso il Sole)?",
+      "testo_en": "Which star is the closest to our Solar System (other than the Sun)?"
+    },
+    {
+      "argomento": "Astronomia",
+      "argomento_en": "Astronomy",
+      "corretta": 2,
+      "risposte": [
+        "Sfera di Dyson",
+        "Limite di Roche",
+        "Orizzonte degli eventi",
+        "Singolarità nuda"
+      ],
+      "risposte_en": [
+        "Dyson sphere",
+        "Roche limit",
+        "Event horizon",
+        "Naked singularity"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il confine attorno a un buco nero oltre il quale nulla, nemmeno la luce, può sfuggire alla sua attrazione gravitazionale?",
+      "testo_en": "What is the boundary around a black hole beyond which nothing, not even light, can escape?"
+    },
+    {
+      "argomento": "Astronomia",
+      "argomento_en": "Astronomy",
+      "corretta": 0,
+      "risposte": [
+        "Venere",
+        "Marte",
+        "Urano",
+        "Mercurio"
+      ],
+      "risposte_en": [
+        "Venus",
+        "Mars",
+        "Uranus",
+        "Mercury"
+      ],
+      "secondi": 25,
+      "testo": "Quale pianeta del Sistema Solare ha il giorno (periodo di rotazione su sé stesso) più lungo del proprio anno (rivoluzione intorno al Sole)?",
+      "testo_en": "Which planet in our Solar System has a sidereal day longer than its year?"
+    },
+    {
+      "argomento": "Astronomia",
+      "argomento_en": "Astronomy",
+      "corretta": 2,
+      "risposte": [
+        "Ganimede",
+        "Encelado",
+        "Titano",
+        "Europa"
+      ],
+      "risposte_en": [
+        "Ganymede",
+        "Enceladus",
+        "Titan",
+        "Europa"
+      ],
+      "secondi": 25,
+      "testo": "Quale luna di Saturno possiede una densa atmosfera e laghi liquidi di metano ed etano in superficie?",
+      "testo_en": "Which moon of Saturn has a thick atmosphere and surface lakes of liquid methane and ethane?"
+    },
+    {
+      "argomento": "Astronomia",
+      "argomento_en": "Astronomy",
+      "corretta": 2,
+      "risposte": [
+        "New Horizons",
+        "Cassini",
+        "Voyager 1",
+        "Pioneer 10"
+      ],
+      "risposte_en": [
+        "New Horizons",
+        "Cassini",
+        "Voyager 1",
+        "Pioneer 10"
+      ],
+      "secondi": 20,
+      "testo": "Quale sonda spaziale della NASA, lanciata nel 1977, è l'oggetto umano più distante dalla Terra e ha raggiunto lo spazio interstellare nel 2012?",
+      "testo_en": "Which NASA spacecraft launched in 1977 is the farthest human-made object from Earth, entering interstellar space in 2012?"
+    },
+    {
+      "argomento": "Astronomia",
+      "argomento_en": "Astronomy",
+      "corretta": 0,
+      "risposte": [
+        "Il residuo termico luminoso lasciato dalle prime fasi dopo il Big Bang",
+        "Il campo magnetico della Terra",
+        "La radiazione emessa dalle macchie solari",
+        "L'energia prodotta dalle supernove nella Via Lattea"
+      ],
+      "risposte_en": [
+        "Thermal remnant radiation left over from the early universe after the Big Bang",
+        "Earth's magnetic field",
+        "Radiation emitted by sunspots",
+        "Energy from supernovae in the Milky Way"
+      ],
+      "secondi": 25,
+      "testo": "Che cos'è la radiazione cosmica di fondo a microonde (CMB)?",
+      "testo_en": "What is the Cosmic Microwave Background (CMB)?"
+    },
+    {
+      "argomento": "Informatica",
+      "argomento_en": "Computer Science",
+      "corretta": 1,
+      "risposte": [
+        "Linus Torvalds",
+        "Tim Berners-Lee",
+        "Vint Cerf",
+        "Dennis Ritchie"
+      ],
+      "risposte_en": [
+        "Linus Torvalds",
+        "Tim Berners-Lee",
+        "Vint Cerf",
+        "Dennis Ritchie"
+      ],
+      "secondi": 15,
+      "testo": "Chi ha inventato il World Wide Web (HTTP, HTML e il primo browser) al CERN nel 1989?",
+      "testo_en": "Who invented the World Wide Web (HTTP, HTML, and the first browser) at CERN in 1989?"
+    },
+    {
+      "argomento": "Informatica",
+      "argomento_en": "Computer Science",
+      "corretta": 2,
+      "risposte": [
+        "Autoencoder",
+        "Perceptron",
+        "Transformer",
+        "LSTM"
+      ],
+      "risposte_en": [
+        "Autoencoder",
+        "Perceptron",
+        "Transformer",
+        "LSTM"
+      ],
+      "secondi": 20,
+      "testo": "Quale architettura di rete neurale introdotta da ricercatori Google nel 2017 ('Attention Is All You Need') è alla base dei moderni LLM?",
+      "testo_en": "Which neural network architecture introduced by Google researchers in 2017 ('Attention Is All You Need') powers modern LLMs?"
+    },
+    {
+      "argomento": "Informatica",
+      "argomento_en": "Computer Science",
+      "corretta": 2,
+      "risposte": [
+        "Legge di Amdahl",
+        "Legge di Conway",
+        "Legge di Moore",
+        "Legge di Metcalfe"
+      ],
+      "risposte_en": [
+        "Amdahl's Law",
+        "Conway's Law",
+        "Moore's Law",
+        "Metcalfe's Law"
+      ],
+      "secondi": 15,
+      "testo": "Quale legge empirica del 1965 prevedeva il raddoppio del numero di transistor nei circuiti integrati ogni circa 18–24 mesi?",
+      "testo_en": "Which 1965 empirical observation predicted that the number of transistors on a microchip doubles roughly every two years?"
+    },
+    {
+      "argomento": "Informatica",
+      "argomento_en": "Computer Science",
+      "corretta": 1,
+      "risposte": [
+        "Nibble",
+        "Qubit",
+        "Voxel",
+        "Byte"
+      ],
+      "risposte_en": [
+        "Nibble",
+        "Qubit",
+        "Voxel",
+        "Byte"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama l'unità fondamentale di informazione nei computer quantistici, capace di trovarsi in sovrapposizione di 0 e 1?",
+      "testo_en": "What is the basic unit of quantum information capable of existing in a superposition of 0 and 1?"
+    },
+    {
+      "argomento": "Informatica",
+      "argomento_en": "Computer Science",
+      "corretta": 1,
+      "risposte": [
+        "Margaret Hamilton",
+        "Ada Lovelace",
+        "Hedy Lamarr",
+        "Grace Hopper"
+      ],
+      "risposte_en": [
+        "Margaret Hamilton",
+        "Ada Lovelace",
+        "Hedy Lamarr",
+        "Grace Hopper"
+      ],
+      "secondi": 20,
+      "testo": "Chi è considerata la prima programmatrice della storia per aver scritto un algoritmo per la Macchina Analitica di Charles Babbage nel 1843?",
+      "testo_en": "Who is widely regarded as the first computer programmer for writing an algorithm for Babbage's Analytical Engine in 1843?"
+    },
+    {
+      "argomento": "Informatica",
+      "argomento_en": "Computer Science",
+      "corretta": 0,
+      "risposte": [
+        "C",
+        "Fortran",
+        "Java",
+        "Python"
+      ],
+      "risposte_en": [
+        "C",
+        "Fortran",
+        "Java",
+        "Python"
+      ],
+      "secondi": 20,
+      "testo": "Quale linguaggio di programmazione di sistema fu creato da Dennis Ritchie ai Bell Labs agli inizi degli anni Settanta?",
+      "testo_en": "Which foundational programming language was created by Dennis Ritchie at Bell Labs in the early 1970s?"
+    },
+    {
+      "argomento": "Matematica",
+      "argomento_en": "Mathematics",
+      "corretta": 2,
+      "risposte": [
+        "Grigori Perelman",
+        "Terence Tao",
+        "Andrew Wiles",
+        "John Nash"
+      ],
+      "risposte_en": [
+        "Grigori Perelman",
+        "Terence Tao",
+        "Andrew Wiles",
+        "John Nash"
+      ],
+      "secondi": 25,
+      "testo": "Quale matematico britannico dimostrò nel 1994 l'Ultimo Teorema di Fermat, rimasto irrisolto per oltre 350 anni?",
+      "testo_en": "Which British mathematician proved Fermat's Last Theorem in 1994 after more than 350 years?"
+    },
+    {
+      "argomento": "Matematica",
+      "argomento_en": "Mathematics",
+      "corretta": 0,
+      "risposte": [
+        "Medaglia Fields",
+        "Premio Pritzker",
+        "Premio Turing",
+        "Premio Wolf"
+      ],
+      "risposte_en": [
+        "Fields Medal",
+        "Pritzker Prize",
+        "Turing Award",
+        "Wolf Prize"
+      ],
+      "secondi": 20,
+      "testo": "Quale premio quadriennale è spesso considerato l'equivalente del Premio Nobel per la matematica (riservato a studiosi sotto i 40 anni)?",
+      "testo_en": "Which quadrennial award for mathematicians under 40 is often called the Nobel Prize of mathematics?"
+    },
+    {
+      "argomento": "Matematica",
+      "argomento_en": "Mathematics",
+      "corretta": 2,
+      "risposte": [
+        "-1",
+        "π",
+        "0",
+        "1"
+      ],
+      "risposte_en": [
+        "-1",
+        "π",
+        "0",
+        "1"
+      ],
+      "secondi": 25,
+      "testo": "Qual è il risultato della celebre identità matematica di Eulero: e^(iπ) + 1?",
+      "testo_en": "What is the value of Euler's famous identity: e^(iπ) + 1?"
+    },
+    {
+      "argomento": "Ingegneria e Tecnologia",
+      "argomento_en": "Engineering & Tech",
+      "corretta": 1,
+      "risposte": [
+        "Induttore",
+        "Transistor",
+        "Resistore",
+        "Condensatore"
+      ],
+      "risposte_en": [
+        "Inductor",
+        "Transistor",
+        "Resistor",
+        "Capacitor"
+      ],
+      "secondi": 20,
+      "testo": "Quale componente elettronico a semiconduttore, inventato ai Bell Labs nel 1947, ha sostituito le valvole termoioniche rendendo possibile l'elettronica moderna?",
+      "testo_en": "Which semiconductor device invented at Bell Labs in 1947 replaced vacuum tubes and enabled modern electronics?"
+    },
+    {
+      "argomento": "Ingegneria e Tecnologia",
+      "argomento_en": "Engineering & Tech",
+      "corretta": 3,
+      "risposte": [
+        "Wi-Fi",
+        "NFC",
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "risposte_en": [
+        "Wi-Fi",
+        "NFC",
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "secondi": 15,
+      "testo": "Quale tecnologia di comunicazione a corto raggio senza fili prende il nome dal re vichingo danese Harald Blåtand?",
+      "testo_en": "Which short-range wireless standard is named after the Danish Viking king Harald Blåtand?"
+    },
+    {
+      "argomento": "Ingegneria e Tecnologia",
+      "argomento_en": "Engineering & Tech",
+      "corretta": 2,
+      "risposte": [
+        "Fissione nucleare",
+        "Decadimento alfa",
+        "Fusione nucleare",
+        "Cattura elettronica"
+      ],
+      "risposte_en": [
+        "Nuclear fission",
+        "Alpha decay",
+        "Nuclear fusion",
+        "Electron capture"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama il processo nucleare che alimenta il Sole e che la ricerca mondiale (come il progetto ITER) cerca di replicare per produrre energia pulita?",
+      "testo_en": "Which nuclear process powers the Sun and is being pursued by projects like ITER for clean energy?"
+    },
+    {
+      "argomento": "Scienze della Terra",
+      "argomento_en": "Earth Sciences",
+      "corretta": 1,
+      "risposte": [
+        "Scala Mercalli",
+        "Scala di magnitudo momento (Mw)",
+        "Scala Mohs",
+        "Scala Beaufort"
+      ],
+      "risposte_en": [
+        "Mercalli scale",
+        "Moment magnitude scale (Mw)",
+        "Mohs scale",
+        "Beaufort scale"
+      ],
+      "secondi": 25,
+      "testo": "Quale scala logaritmica, sviluppata negli anni Settanta, è oggi usata dai sismologi per misurare l'energia effettiva dei grandi terremoti al posto della scala Richter?",
+      "testo_en": "Which logarithmic scale replaced the Richter scale among seismologists for measuring the total energy of large earthquakes?"
+    },
+    {
+      "argomento": "Scienze della Terra",
+      "argomento_en": "Earth Sciences",
+      "corretta": 2,
+      "risposte": [
+        "Milutin Milanković",
+        "Alexander von Humboldt",
+        "Alfred Wegener",
+        "Charles Lyell"
+      ],
+      "risposte_en": [
+        "Milutin Milanković",
+        "Alexander von Humboldt",
+        "Alfred Wegener",
+        "Charles Lyell"
+      ],
+      "secondi": 20,
+      "testo": "Quale geofisico tedesco propose nel 1912 la teoria della deriva dei continenti e l'esistenza del supercontinente Pangea?",
+      "testo_en": "Which German geophysicist proposed the theory of continental drift and Pangaea in 1912?"
+    },
+    {
+      "argomento": "Scienze della Terra",
+      "argomento_en": "Earth Sciences",
+      "corretta": 2,
+      "risposte": [
+        "Quarzo",
+        "Topazio",
+        "Diamante",
+        "Corindone"
+      ],
+      "risposte_en": [
+        "Quartz",
+        "Topaz",
+        "Diamond",
+        "Corundum"
+      ],
+      "secondi": 15,
+      "testo": "Qual è il minerale più duro nella scala di Mohs (valore 10)?",
+      "testo_en": "Which mineral sits at the top of the Mohs hardness scale with a value of 10?"
+    },
+    {
+      "argomento": "Storia della Scienza",
+      "argomento_en": "History of Science",
+      "corretta": 1,
+      "risposte": [
+        "Guglielmo Marconi",
+        "Alessandro Volta",
+        "Luigi Galvani",
+        "Antonio Meucci"
+      ],
+      "risposte_en": [
+        "Guglielmo Marconi",
+        "Alessandro Volta",
+        "Luigi Galvani",
+        "Antonio Meucci"
+      ],
+      "secondi": 15,
+      "testo": "Quale scienziato italiano costruì nel 1800 la prima pila elettrica, fonte continua di corrente?",
+      "testo_en": "Which Italian physicist invented the first electric battery (voltaic pile) in 1800?"
+    }
+  ],
+  "titolo": "Scienza, Medicina e Tecnologia (Difficile) / Science & Tech (Hard)"
+}

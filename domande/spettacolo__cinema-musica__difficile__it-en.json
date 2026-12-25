@@ -1,0 +1,1005 @@
+{
+  "domande": [
+    {
+      "argomento": "Cinema d'Autore",
+      "argomento_en": "Auteur Cinema",
+      "corretta": 3,
+      "risposte": [
+        "Yasujirō Ozu",
+        "Kenji Mizoguchi",
+        "Hayao Miyazaki",
+        "Akira Kurosawa"
+      ],
+      "risposte_en": [
+        "Yasujirō Ozu",
+        "Kenji Mizoguchi",
+        "Hayao Miyazaki",
+        "Akira Kurosawa"
+      ],
+      "secondi": 20,
+      "testo": "Quale regista giapponese ha diretto capolavori come 'Rashomon', 'I sette samurai' e 'Ran'?",
+      "testo_en": "Which Japanese director made classics such as 'Rashomon', 'Seven Samurai', and 'Ran'?"
+    },
+    {
+      "argomento": "Cinema d'Autore",
+      "argomento_en": "Auteur Cinema",
+      "corretta": 1,
+      "risposte": [
+        "Persona",
+        "Il settimo sigillo",
+        "Il posto delle fragole",
+        "Fanny e Alexander"
+      ],
+      "risposte_en": [
+        "Persona",
+        "The Seventh Seal",
+        "Wild Strawberries",
+        "Fanny and Alexander"
+      ],
+      "secondi": 20,
+      "testo": "In quale film di Ingmar Bergman del 1957 un cavaliere di ritorno dalle Crociate gioca una partita a scacchi contro la Morte?",
+      "testo_en": "In which 1957 Ingmar Bergman film does a returning Crusader play chess against Death?"
+    },
+    {
+      "argomento": "Cinema d'Autore",
+      "argomento_en": "Auteur Cinema",
+      "corretta": 2,
+      "risposte": [
+        "Michelangelo Antonioni",
+        "Luchino Visconti",
+        "Federico Fellini",
+        "Vittorio De Sica"
+      ],
+      "risposte_en": [
+        "Michelangelo Antonioni",
+        "Luchino Visconti",
+        "Federico Fellini",
+        "Vittorio De Sica"
+      ],
+      "secondi": 20,
+      "testo": "Quale regista italiano vinse quattro Premi Oscar al miglior film straniero con 'La strada', 'Le notti di Cabiria', '8½' e 'Amarcord'?",
+      "testo_en": "Which Italian director won four Academy Awards for Best Foreign Language Film, including '8½' and 'Amarcord'?"
+    },
+    {
+      "argomento": "Cinema d'Autore",
+      "argomento_en": "Auteur Cinema",
+      "corretta": 3,
+      "risposte": [
+        "Oldboy",
+        "Memorie di un assassino",
+        "Minari",
+        "Parasite"
+      ],
+      "risposte_en": [
+        "Oldboy",
+        "Memories of Murder",
+        "Minari",
+        "Parasite"
+      ],
+      "secondi": 15,
+      "testo": "Quale film sudcoreano diretto da Bong Joon-ho è stato il primo film non in lingua inglese a vincere l'Oscar come Miglior Film (2020)?",
+      "testo_en": "Which South Korean film directed by Bong Joon-ho became the first non-English language film to win Best Picture at the Oscars (2020)?"
+    },
+    {
+      "argomento": "Cinema d'Autore",
+      "argomento_en": "Auteur Cinema",
+      "corretta": 3,
+      "risposte": [
+        "Steven Spielberg",
+        "Ridley Scott",
+        "Andrej Tarkovskij",
+        "Stanley Kubrick"
+      ],
+      "risposte_en": [
+        "Steven Spielberg",
+        "Ridley Scott",
+        "Andrei Tarkovsky",
+        "Stanley Kubrick"
+      ],
+      "secondi": 15,
+      "testo": "Chi ha diretto il film di fantascienza del 1968 '2001: Odissea nello spazio', scritto insieme ad Arthur C. Clarke?",
+      "testo_en": "Who directed the 1968 sci-fi landmark '2001: A Space Odyssey', co-written with Arthur C. Clarke?"
+    },
+    {
+      "argomento": "Cinema d'Autore",
+      "argomento_en": "Auteur Cinema",
+      "corretta": 1,
+      "risposte": [
+        "L'infernale Quinlan",
+        "Quarto potere (Citizen Kane)",
+        "Casablanca",
+        "La signora di Shanghai"
+      ],
+      "risposte_en": [
+        "Touch of Evil",
+        "Citizen Kane",
+        "Casablanca",
+        "The Lady from Shanghai"
+      ],
+      "secondi": 15,
+      "testo": "Quale film del 1941, diretto e interpretato da Orson Welles a soli 25 anni, inizia con la parola enigmatica 'Rosebud'?",
+      "testo_en": "Which 1941 film directed by and starring a 25-year-old Orson Welles opens with the enigmatic word 'Rosebud'?"
+    },
+    {
+      "argomento": "Cinema d'Autore",
+      "argomento_en": "Auteur Cinema",
+      "corretta": 0,
+      "risposte": [
+        "Wes Anderson",
+        "Spike Jonze",
+        "Noah Baumbach",
+        "Paul Thomas Anderson"
+      ],
+      "risposte_en": [
+        "Wes Anderson",
+        "Spike Jonze",
+        "Noah Baumbach",
+        "Paul Thomas Anderson"
+      ],
+      "secondi": 15,
+      "testo": "Quale regista statunitense è celebre per il montaggio simmetrico e i colori pastello di film come 'Grand Budapest Hotel' e 'I Tenenbaum'?",
+      "testo_en": "Which American director is famous for symmetrical framing and pastel palettes in 'The Grand Budapest Hotel' and 'The Royal Tenenbaums'?"
+    },
+    {
+      "argomento": "Cinema d'Autore",
+      "argomento_en": "Auteur Cinema",
+      "corretta": 1,
+      "risposte": [
+        "Dogma 95",
+        "Nouvelle Vague",
+        "Neorealismo",
+        "Nuovo Cinema Tedesco"
+      ],
+      "risposte_en": [
+        "Dogme 95",
+        "French New Wave (Nouvelle Vague)",
+        "Neorealism",
+        "New German Cinema"
+      ],
+      "secondi": 20,
+      "testo": "Quale movimento cinematografico francese della fine degli anni Cinquanta annoverava registi come François Truffaut e Jean-Luc Godard?",
+      "testo_en": "Which late-1950s French film movement included directors like François Truffaut and Jean-Luc Godard?"
+    },
+    {
+      "argomento": "Cinema d'Autore",
+      "argomento_en": "Auteur Cinema",
+      "corretta": 1,
+      "risposte": [
+        "Krzysztof Kieślowski",
+        "Andrej Tarkovskij",
+        "Sergej Ėjzenštejn",
+        "Nikita Michalkov"
+      ],
+      "risposte_en": [
+        "Krzysztof Kieślowski",
+        "Andrei Tarkovsky",
+        "Sergei Eisenstein",
+        "Nikita Mikhalkov"
+      ],
+      "secondi": 25,
+      "testo": "Quale regista russo diresse i film filosofici 'Solaris' (1972) e 'Stalker' (1979)?",
+      "testo_en": "Which Soviet director made the philosophical sci-fi classics 'Solaris' (1972) and 'Stalker' (1979)?"
+    },
+    {
+      "argomento": "Cinema",
+      "argomento_en": "Cinema",
+      "corretta": 1,
+      "risposte": [
+        "Titanic (1997)",
+        "Via col vento",
+        "Ben-Hur (1959)",
+        "Il Signore degli Anelli: Il ritorno del re"
+      ],
+      "risposte_en": [
+        "Titanic (1997)",
+        "Gone with the Wind",
+        "Ben-Hur (1959)",
+        "The Lord of the Rings: The Return of the King"
+      ],
+      "secondi": 25,
+      "testo": "Quale dei seguenti film NON fa parte dei tre film a pari merito con il record di 11 Premi Oscar vinti?",
+      "testo_en": "Which of the following films is NOT one of the three tied for the all-time record of 11 Academy Awards?"
+    },
+    {
+      "argomento": "Cinema",
+      "argomento_en": "Cinema",
+      "corretta": 2,
+      "risposte": [
+        "Katharine Hepburn",
+        "Cate Blanchett",
+        "Meryl Streep",
+        "Bette Davis"
+      ],
+      "risposte_en": [
+        "Katharine Hepburn",
+        "Cate Blanchett",
+        "Meryl Streep",
+        "Bette Davis"
+      ],
+      "secondi": 20,
+      "testo": "Quale attrice detiene il record di candidature agli Oscar nella recitazione (21 nomination)?",
+      "testo_en": "Which actress holds the all-time record for the most Academy Award acting nominations (21)?"
+    },
+    {
+      "argomento": "Cinema",
+      "argomento_en": "Cinema",
+      "corretta": 3,
+      "risposte": [
+        "Palma d'Oro",
+        "Orso d'Oro",
+        "Pardo d'Oro",
+        "Leone d'Oro"
+      ],
+      "risposte_en": [
+        "Palme d'Or",
+        "Golden Bear",
+        "Golden Leopard",
+        "Golden Lion"
+      ],
+      "secondi": 15,
+      "testo": "Quale premio viene assegnato al miglior film in concorso al Festival del Cinema di Venezia?",
+      "testo_en": "What is the top prize awarded to the best film at the Venice Film Festival?"
+    },
+    {
+      "argomento": "Cinema",
+      "argomento_en": "Cinema",
+      "corretta": 0,
+      "risposte": [
+        "Apocalypse Now",
+        "Il Padrino - Parte II",
+        "Full Metal Jacket",
+        "La conversazione"
+      ],
+      "risposte_en": [
+        "Apocalypse Now",
+        "The Godfather Part II",
+        "Full Metal Jacket",
+        "The Conversation"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre film di Francis Ford Coppola del 1979 è liberamente ispirato al romanzo 'Cuore di tenebra' di Joseph Conrad?",
+      "testo_en": "Which 1979 Francis Ford Coppola film is loosely adapted from Joseph Conrad's novella 'Heart of Darkness'?"
+    },
+    {
+      "argomento": "Cinema",
+      "argomento_en": "Cinema",
+      "corretta": 2,
+      "risposte": [
+        "Christopher Nolan",
+        "Martin Scorsese",
+        "Steven Spielberg",
+        "Clint Eastwood"
+      ],
+      "risposte_en": [
+        "Christopher Nolan",
+        "Martin Scorsese",
+        "Steven Spielberg",
+        "Clint Eastwood"
+      ],
+      "secondi": 15,
+      "testo": "Quale regista ha vinto l'Oscar alla miglior regia sia per 'Schindler's List' sia per 'Salvate il soldato Ryan'?",
+      "testo_en": "Which director won Best Director Oscars for both 'Schindler's List' and 'Saving Private Ryan'?"
+    },
+    {
+      "argomento": "Cinema",
+      "argomento_en": "Cinema",
+      "corretta": 2,
+      "risposte": [
+        "C'era una volta il West",
+        "Per qualche dollaro in più",
+        "Il buono, il brutto, il cattivo",
+        "Per un pugno di dollari"
+      ],
+      "risposte_en": [
+        "Once Upon a Time in the West",
+        "For a Few Dollars More",
+        "The Good, the Bad and the Ugly",
+        "A Fistful of Dollars"
+      ],
+      "secondi": 15,
+      "testo": "Quale film del 1966 diretto da Sergio Leone conclude la celebre 'Trilogia del dollaro'?",
+      "testo_en": "Which 1966 Sergio Leone film concludes his famous 'Dollars Trilogy'?"
+    },
+    {
+      "argomento": "Cinema",
+      "argomento_en": "Cinema",
+      "corretta": 0,
+      "risposte": [
+        "Pedro Almodóvar",
+        "Luis Buñuel",
+        "Alejandro Amenábar",
+        "Carlos Saura"
+      ],
+      "risposte_en": [
+        "Pedro Almodóvar",
+        "Luis Buñuel",
+        "Alejandro Amenábar",
+        "Carlos Saura"
+      ],
+      "secondi": 20,
+      "testo": "Chi è il regista spagnolo vincitore di due Oscar (per 'Tutto su mia madre' e 'Parla con lei')?",
+      "testo_en": "Which Spanish director won Oscars for 'All About My Mother' and 'Talk to Her'?"
+    },
+    {
+      "argomento": "Cinema",
+      "argomento_en": "Cinema",
+      "corretta": 2,
+      "risposte": [
+        "David Fincher",
+        "James Cameron",
+        "Ridley Scott",
+        "Denis Villeneuve"
+      ],
+      "risposte_en": [
+        "David Fincher",
+        "James Cameron",
+        "Ridley Scott",
+        "Denis Villeneuve"
+      ],
+      "secondi": 15,
+      "testo": "Quale regista di 'Blade Runner' (1982) ha diretto anche 'Alien' (1979) e 'Il gladiatore' (2000)?",
+      "testo_en": "Which director of 'Blade Runner' (1982) also directed 'Alien' (1979) and 'Gladiator' (2000)?"
+    },
+    {
+      "argomento": "Cinema",
+      "argomento_en": "Cinema",
+      "corretta": 1,
+      "risposte": [
+        "Bastardi senza gloria",
+        "Pulp Fiction",
+        "Jackie Brown",
+        "Le iene (Reservoir Dogs)"
+      ],
+      "risposte_en": [
+        "Inglourious Basterds",
+        "Pulp Fiction",
+        "Jackie Brown",
+        "Reservoir Dogs"
+      ],
+      "secondi": 15,
+      "testo": "In quale film del 1994 Quentin Tarantino vinse la Palma d'Oro a Cannes?",
+      "testo_en": "For which 1994 film did Quentin Tarantino win the Palme d'Or at Cannes?"
+    },
+    {
+      "argomento": "Cinema",
+      "argomento_en": "Cinema",
+      "corretta": 3,
+      "risposte": [
+        "Il mio vicino Totoro",
+        "La principessa Mononoke",
+        "Il castello errante di Howl",
+        "La città incantata"
+      ],
+      "risposte_en": [
+        "My Neighbor Totoro",
+        "Princess Mononoke",
+        "Howl's Moving Castle",
+        "Spirited Away"
+      ],
+      "secondi": 15,
+      "testo": "Quale film d'animazione dello Studio Ghibli del 2001 vinse l'Oscar e l'Orso d'Oro a Berlino?",
+      "testo_en": "Which 2001 Studio Ghibli animated film won both the Academy Award and the Golden Bear in Berlin?"
+    },
+    {
+      "argomento": "Colonne Sonore",
+      "argomento_en": "Film Scores",
+      "corretta": 3,
+      "risposte": [
+        "Nicola Piovani",
+        "Nino Rota",
+        "Piero Umiliani",
+        "Ennio Morricone"
+      ],
+      "risposte_en": [
+        "Nicola Piovani",
+        "Nino Rota",
+        "Piero Umiliani",
+        "Ennio Morricone"
+      ],
+      "secondi": 15,
+      "testo": "Quale compositore italiano ha firmato le colonne sonore di 'C'era una volta in America', 'Mission' e 'Nuovo Cinema Paradiso'?",
+      "testo_en": "Which Italian composer wrote the scores for 'Once Upon a Time in America', 'The Mission', and 'Cinema Paradiso'?"
+    },
+    {
+      "argomento": "Colonne Sonore",
+      "argomento_en": "Film Scores",
+      "corretta": 2,
+      "risposte": [
+        "Armando Trovajoli",
+        "Piero Piccioni",
+        "Nino Rota",
+        "Ennio Morricone"
+      ],
+      "risposte_en": [
+        "Armando Trovajoli",
+        "Piero Piccioni",
+        "Nino Rota",
+        "Ennio Morricone"
+      ],
+      "secondi": 20,
+      "testo": "Quale compositore italiano scrisse le celebri colonne sonore de 'Il Padrino' e di quasi tutti i capolavori di Federico Fellini?",
+      "testo_en": "Which Italian composer wrote the iconic scores for 'The Godfather' and most of Federico Fellini's films?"
+    },
+    {
+      "argomento": "Colonne Sonore",
+      "argomento_en": "Film Scores",
+      "corretta": 3,
+      "risposte": [
+        "John Williams",
+        "Howard Shore",
+        "Alexandre Desplat",
+        "Hans Zimmer"
+      ],
+      "risposte_en": [
+        "John Williams",
+        "Howard Shore",
+        "Alexandre Desplat",
+        "Hans Zimmer"
+      ],
+      "secondi": 15,
+      "testo": "Quale compositore tedesco ha vinto gli Oscar per le colonne sonore de 'Il re leone' (1994) e 'Dune' (2021)?",
+      "testo_en": "Which German composer won Academy Awards for scoring 'The Lion King' (1994) and 'Dune' (2021)?"
+    },
+    {
+      "argomento": "Colonne Sonore",
+      "argomento_en": "Film Scores",
+      "corretta": 3,
+      "risposte": [
+        "Danny Elfman",
+        "Jerry Goldsmith",
+        "James Horner",
+        "John Williams"
+      ],
+      "risposte_en": [
+        "Danny Elfman",
+        "Jerry Goldsmith",
+        "James Horner",
+        "John Williams"
+      ],
+      "secondi": 15,
+      "testo": "Quale compositore statunitense ha ricevuto il record di oltre 50 candidature agli Oscar, firmando 'Star Wars', 'Lo squalo' e 'Indiana Jones'?",
+      "testo_en": "Which American composer holds over 50 Oscar nominations for scores like 'Star Wars', 'Jaws', and 'Indiana Jones'?"
+    },
+    {
+      "argomento": "Colonne Sonore",
+      "argomento_en": "Film Scores",
+      "corretta": 2,
+      "risposte": [
+        "Yoko Kanno",
+        "Toru Takemitsu",
+        "Joe Hisaishi",
+        "Ryūichi Sakamoto"
+      ],
+      "risposte_en": [
+        "Yoko Kanno",
+        "Toru Takemitsu",
+        "Joe Hisaishi",
+        "Ryuichi Sakamoto"
+      ],
+      "secondi": 25,
+      "testo": "Quale compositore giapponese ha firmato quasi tutte le colonne sonore dei film di Hayao Miyazaki?",
+      "testo_en": "Which Japanese composer wrote the scores for nearly all of Hayao Miyazaki's films?"
+    },
+    {
+      "argomento": "Musica Classica",
+      "argomento_en": "Classical Music",
+      "corretta": 0,
+      "risposte": [
+        "Antonio Vivaldi",
+        "Tomaso Albinoni",
+        "Arcangelo Corelli",
+        "Claudio Monteverdi"
+      ],
+      "risposte_en": [
+        "Antonio Vivaldi",
+        "Tomaso Albinoni",
+        "Arcangelo Corelli",
+        "Claudio Monteverdi"
+      ],
+      "secondi": 15,
+      "testo": "Quale compositore barocco veneziano scrisse i quattro concerti per violino noti come 'Le quattro stagioni'?",
+      "testo_en": "Which Venetian Baroque composer wrote the four violin concertos known as 'The Four Seasons'?"
+    },
+    {
+      "argomento": "Musica Classica",
+      "argomento_en": "Classical Music",
+      "corretta": 1,
+      "risposte": [
+        "Quinta Sinfonia",
+        "Nona Sinfonia",
+        "Sesta Sinfonia (Pastorale)",
+        "Terza Sinfonia (Eroica)"
+      ],
+      "risposte_en": [
+        "Symphony No. 5",
+        "Symphony No. 9",
+        "Symphony No. 6 (Pastoral)",
+        "Symphony No. 3 (Eroica)"
+      ],
+      "secondi": 15,
+      "testo": "Quale sinfonia di Ludwig van Beethoven include nel quarto movimento il celebre 'Inno alla gioia' su testo di Friedrich Schiller?",
+      "testo_en": "Which Ludwig van Beethoven symphony features the famous 'Ode to Joy' chorus in its final movement?"
+    },
+    {
+      "argomento": "Musica Classica",
+      "argomento_en": "Classical Music",
+      "corretta": 1,
+      "risposte": [
+        "Sergej Prokof'ev",
+        "Igor Stravinskij",
+        "Pëtr Il'ič Čajkovskij",
+        "Dmitrij Šostakovič"
+      ],
+      "risposte_en": [
+        "Sergei Prokofiev",
+        "Igor Stravinsky",
+        "Pyotr Ilyich Tchaikovsky",
+        "Dmitri Shostakovich"
+      ],
+      "secondi": 20,
+      "testo": "Quale compositore russo scrisse il balletto 'La sagra della primavera', la cui prima parigina nel 1913 causò uno scandalo celebre?",
+      "testo_en": "Which Russian composer wrote 'The Rite of Spring', whose 1913 Paris premiere sparked a famous uproar?"
+    },
+    {
+      "argomento": "Musica Classica",
+      "argomento_en": "Classical Music",
+      "corretta": 3,
+      "risposte": [
+        "Gaetano Donizetti",
+        "Giuseppe Verdi",
+        "Gioachino Rossini",
+        "Giacomo Puccini"
+      ],
+      "risposte_en": [
+        "Gaetano Donizetti",
+        "Giuseppe Verdi",
+        "Gioachino Rossini",
+        "Giacomo Puccini"
+      ],
+      "secondi": 20,
+      "testo": "Chi ha composto l'opera lirica 'Turandot', rimasta incompiuta alla sua morte nel 1924 e completata da Franco Alfano?",
+      "testo_en": "Who composed the opera 'Turandot', left unfinished at his death in 1924 and completed by Franco Alfano?"
+    },
+    {
+      "argomento": "Musica Classica",
+      "argomento_en": "Classical Music",
+      "corretta": 3,
+      "risposte": [
+        "Georg Friedrich Händel",
+        "Johannes Brahms",
+        "Georg Philipp Telemann",
+        "Johann Sebastian Bach"
+      ],
+      "risposte_en": [
+        "George Frideric Handel",
+        "Johannes Brahms",
+        "Georg Philipp Telemann",
+        "Johann Sebastian Bach"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre compositore tedesco del Barocco fu 'Kantor' della chiesa di San Tommaso a Lipsia per 27 anni?",
+      "testo_en": "Which Baroque German composer served as Kantor at St. Thomas Church in Leipzig for 27 years?"
+    },
+    {
+      "argomento": "Musica Classica",
+      "argomento_en": "Classical Music",
+      "corretta": 2,
+      "risposte": [
+        "Maurice Ravel",
+        "Hector Berlioz",
+        "Claude Debussy",
+        "Erik Satie"
+      ],
+      "risposte_en": [
+        "Maurice Ravel",
+        "Hector Berlioz",
+        "Claude Debussy",
+        "Erik Satie"
+      ],
+      "secondi": 20,
+      "testo": "Quale compositore francese dell'Impressionismo musicale scrisse 'Clair de lune' e 'La Mer'?",
+      "testo_en": "Which French Impressionist composer wrote 'Clair de lune' and 'La Mer'?"
+    },
+    {
+      "argomento": "Jazz",
+      "argomento_en": "Jazz",
+      "corretta": 1,
+      "risposte": [
+        "Dizzy Gillespie",
+        "Miles Davis",
+        "Chet Baker",
+        "Louis Armstrong"
+      ],
+      "risposte_en": [
+        "Dizzy Gillespie",
+        "Miles Davis",
+        "Chet Baker",
+        "Louis Armstrong"
+      ],
+      "secondi": 20,
+      "testo": "Quale trombettista jazz pubblicò nel 1959 l'album 'Kind of Blue', il disco jazz più venduto di sempre?",
+      "testo_en": "Which jazz trumpeter released 'Kind of Blue' in 1959, the best-selling jazz album of all time?"
+    },
+    {
+      "argomento": "Jazz",
+      "argomento_en": "Jazz",
+      "corretta": 3,
+      "risposte": [
+        "Charlie Parker",
+        "Sonny Rollins",
+        "Stan Getz",
+        "John Coltrane"
+      ],
+      "risposte_en": [
+        "Charlie Parker",
+        "Sonny Rollins",
+        "Stan Getz",
+        "John Coltrane"
+      ],
+      "secondi": 20,
+      "testo": "Quale sassofonista tenore pubblicò nel 1965 la suite spirituale 'A Love Supreme'?",
+      "testo_en": "Which tenor saxophonist released the spiritual jazz masterpiece 'A Love Supreme' in 1965?"
+    },
+    {
+      "argomento": "Jazz",
+      "argomento_en": "Jazz",
+      "corretta": 3,
+      "risposte": [
+        "Thelonious Monk",
+        "Dave Brubeck",
+        "Bill Evans",
+        "Paul Desmond"
+      ],
+      "risposte_en": [
+        "Thelonious Monk",
+        "Dave Brubeck",
+        "Bill Evans",
+        "Paul Desmond"
+      ],
+      "secondi": 25,
+      "testo": "Quale sassofonista contralto compose lo standard jazz 'Take Five' (in tempo 5/4), eseguito dal Dave Brubeck Quartet?",
+      "testo_en": "Which alto saxophonist composed the famous 5/4 jazz standard 'Take Five', performed by the Dave Brubeck Quartet?"
+    },
+    {
+      "argomento": "Rock & Pop",
+      "argomento_en": "Rock & Pop",
+      "corretta": 3,
+      "risposte": [
+        "Wish You Were Here",
+        "Animals",
+        "The Wall",
+        "The Dark Side of the Moon"
+      ],
+      "risposte_en": [
+        "Wish You Were Here",
+        "Animals",
+        "The Wall",
+        "The Dark Side of the Moon"
+      ],
+      "secondi": 15,
+      "testo": "Quale album dei Pink Floyd del 1973 ha in copertina un prisma che scompone un raggio di luce bianca?",
+      "testo_en": "Which 1973 Pink Floyd album features a prism refracting a beam of light on its cover?"
+    },
+    {
+      "argomento": "Rock & Pop",
+      "argomento_en": "Rock & Pop",
+      "corretta": 3,
+      "risposte": [
+        "Abbey Road",
+        "Rubber Soul",
+        "Revolver",
+        "Sgt. Pepper's Lonely Hearts Club Band"
+      ],
+      "risposte_en": [
+        "Abbey Road",
+        "Rubber Soul",
+        "Revolver",
+        "Sgt. Pepper's Lonely Hearts Club Band"
+      ],
+      "secondi": 15,
+      "testo": "Quale album dei Beatles del 1967 è considerato uno dei primi grandi concept album della storia del rock?",
+      "testo_en": "Which 1967 Beatles album is widely considered one of rock history's landmark concept albums?"
+    },
+    {
+      "argomento": "Rock & Pop",
+      "argomento_en": "Rock & Pop",
+      "corretta": 1,
+      "risposte": [
+        "Elton John",
+        "David Bowie",
+        "Marc Bolan",
+        "Freddie Mercury"
+      ],
+      "risposte_en": [
+        "Elton John",
+        "David Bowie",
+        "Marc Bolan",
+        "Freddie Mercury"
+      ],
+      "secondi": 15,
+      "testo": "Quale artista britannico creò nel 1972 l'alter ego glam rock 'Ziggy Stardust'?",
+      "testo_en": "Which British musician created the 1972 glam rock alter ego 'Ziggy Stardust'?"
+    },
+    {
+      "argomento": "Rock & Pop",
+      "argomento_en": "Rock & Pop",
+      "corretta": 0,
+      "risposte": [
+        "Nirvana",
+        "Soundgarden",
+        "Alice in Chains",
+        "Pearl Jam"
+      ],
+      "risposte_en": [
+        "Nirvana",
+        "Soundgarden",
+        "Alice in Chains",
+        "Pearl Jam"
+      ],
+      "secondi": 15,
+      "testo": "Quale band di Seattle pubblicò nel 1991 l'album 'Nevermind', portando il grunge al successo planetario?",
+      "testo_en": "Which Seattle band released the 1991 album 'Nevermind', bringing grunge into the global mainstream?"
+    },
+    {
+      "argomento": "Rock & Pop",
+      "argomento_en": "Rock & Pop",
+      "corretta": 2,
+      "risposte": [
+        "In Rainbows",
+        "The Bends",
+        "OK Computer",
+        "Kid A"
+      ],
+      "risposte_en": [
+        "In Rainbows",
+        "The Bends",
+        "OK Computer",
+        "Kid A"
+      ],
+      "secondi": 20,
+      "testo": "Quale album del 1997 dei Radiohead include brani come 'Paranoid Android', 'Karma Police' e 'No Surprises'?",
+      "testo_en": "Which 1997 Radiohead album features 'Paranoid Android', 'Karma Police', and 'No Surprises'?"
+    },
+    {
+      "argomento": "Rock & Pop",
+      "argomento_en": "Rock & Pop",
+      "corretta": 2,
+      "risposte": [
+        "Paul Simon",
+        "Bruce Springsteen",
+        "Bob Dylan",
+        "Leonard Cohen"
+      ],
+      "risposte_en": [
+        "Paul Simon",
+        "Bruce Springsteen",
+        "Bob Dylan",
+        "Leonard Cohen"
+      ],
+      "secondi": 15,
+      "testo": "Quale cantautore statunitense ha vinto il Premio Nobel per la Letteratura nel 2016?",
+      "testo_en": "Which American singer-songwriter won the 2016 Nobel Prize in Literature?"
+    },
+    {
+      "argomento": "Rock & Pop",
+      "argomento_en": "Rock & Pop",
+      "corretta": 1,
+      "risposte": [
+        "Tango in the Night",
+        "Rumours",
+        "Mirage",
+        "Tusk"
+      ],
+      "risposte_en": [
+        "Tango in the Night",
+        "Rumours",
+        "Mirage",
+        "Tusk"
+      ],
+      "secondi": 20,
+      "testo": "Quale album dei Fleetwood Mac del 1977, registrato durante la crisi sentimentale interna alla band, include 'Go Your Own Way' e 'Dreams'?",
+      "testo_en": "Which 1977 Fleetwood Mac album, recorded amid internal breakups, features 'Go Your Own Way' and 'Dreams'?"
+    },
+    {
+      "argomento": "Musica Italiana",
+      "argomento_en": "Italian Music",
+      "corretta": 1,
+      "risposte": [
+        "Ivano Fossati",
+        "Fabrizio De André",
+        "Gino Paoli",
+        "Luigi Tenco"
+      ],
+      "risposte_en": [
+        "Ivano Fossati",
+        "Fabrizio De André",
+        "Gino Paoli",
+        "Luigi Tenco"
+      ],
+      "secondi": 20,
+      "testo": "Quale cantautore genovese pubblicò nel 1971 'Non al denaro non all'amore né al cielo', ispirato all'Antologia di Spoon River?",
+      "testo_en": "Which Genoese singer-songwriter released the 1971 concept album inspired by Edgar Lee Masters's 'Spoon River Anthology'?"
+    },
+    {
+      "argomento": "Musica Italiana",
+      "argomento_en": "Italian Music",
+      "corretta": 1,
+      "risposte": [
+        "L'era del cinghiale bianco",
+        "La voce del padrone",
+        "Patriots",
+        "Fisiognomica"
+      ],
+      "risposte_en": [
+        "L'era del cinghiale bianco",
+        "La voce del padrone",
+        "Patriots",
+        "Fisiognomica"
+      ],
+      "secondi": 20,
+      "testo": "Quale album di Franco Battiato del 1981 fu il primo disco italiano a superare il milione di copie vendute, includendo 'Centro di gravità permanente'?",
+      "testo_en": "Which 1981 Franco Battiato album became the first Italian LP to sell over one million copies?"
+    },
+    {
+      "argomento": "Musica Italiana",
+      "argomento_en": "Italian Music",
+      "corretta": 1,
+      "risposte": [
+        "Sergio Bardotti",
+        "Mogol (Giulio Rapetti)",
+        "Vito Pallavicini",
+        "Pasquale Panella"
+      ],
+      "risposte_en": [
+        "Sergio Bardotti",
+        "Mogol (Giulio Rapetti)",
+        "Vito Pallavicini",
+        "Pasquale Panella"
+      ],
+      "secondi": 15,
+      "testo": "Chi scrisse i testi della maggior parte dei grandi successi di Lucio Battisti fino al 1980?",
+      "testo_en": "Who wrote the lyrics for most of Lucio Battisti's iconic hits up until 1980?"
+    },
+    {
+      "argomento": "Musica Elettronica",
+      "argomento_en": "Electronic Music",
+      "corretta": 2,
+      "risposte": [
+        "Tangerine Dream",
+        "Can",
+        "Kraftwerk",
+        "Depeche Mode"
+      ],
+      "risposte_en": [
+        "Tangerine Dream",
+        "Can",
+        "Kraftwerk",
+        "Depeche Mode"
+      ],
+      "secondi": 20,
+      "testo": "Quale gruppo tedesco di Düsseldorf è considerato tra i massimi pionieri della musica elettronica con album come 'Autobahn' e 'Trans-Europe Express'?",
+      "testo_en": "Which Düsseldorf band is widely regarded as a pioneer of electronic music with albums like 'Autobahn' and 'Trans-Europe Express'?"
+    },
+    {
+      "argomento": "Musica Elettronica",
+      "argomento_en": "Electronic Music",
+      "corretta": 1,
+      "risposte": [
+        "Justice",
+        "Daft Punk",
+        "Phoenix",
+        "Air"
+      ],
+      "risposte_en": [
+        "Justice",
+        "Daft Punk",
+        "Phoenix",
+        "Air"
+      ],
+      "secondi": 15,
+      "testo": "Quale duo elettronico francese si è sciolto nel 2021 dopo aver vinto l'Album of the Year ai Grammy 2014 con 'Random Access Memories'?",
+      "testo_en": "Which French electronic duo split in 2021 after winning Album of the Year at the 2014 Grammys for 'Random Access Memories'?"
+    },
+    {
+      "argomento": "Soul & R&B",
+      "argomento_en": "Soul & R&B",
+      "corretta": 2,
+      "risposte": [
+        "Stax",
+        "Atlantic",
+        "Motown",
+        "Chess"
+      ],
+      "risposte_en": [
+        "Stax",
+        "Atlantic",
+        "Motown",
+        "Chess"
+      ],
+      "secondi": 20,
+      "testo": "Quale etichetta discografica fondata da Berry Gordy a Detroit nel 1959 lanciò Stevie Wonder, Marvin Gaye e le Supremes?",
+      "testo_en": "Which Detroit record label founded by Berry Gordy in 1959 launched Stevie Wonder, Marvin Gaye, and The Supremes?"
+    },
+    {
+      "argomento": "Soul & R&B",
+      "argomento_en": "Soul & R&B",
+      "corretta": 3,
+      "risposte": [
+        "Songs in the Key of Life",
+        "Superfly",
+        "Let's Get It On",
+        "What's Going On"
+      ],
+      "risposte_en": [
+        "Songs in the Key of Life",
+        "Superfly",
+        "Let's Get It On",
+        "What's Going On"
+      ],
+      "secondi": 20,
+      "testo": "Quale album del 1971 di Marvin Gaye è considerato una pietra miliare del soul impegnato sui temi sociali e ambientali?",
+      "testo_en": "Which 1971 Marvin Gaye album is hailed as a landmark of socially conscious soul music?"
+    },
+    {
+      "argomento": "Teoria Musicale",
+      "argomento_en": "Music Theory",
+      "corretta": 2,
+      "risposte": [
+        "7",
+        "8",
+        "12",
+        "10"
+      ],
+      "risposte_en": [
+        "7",
+        "8",
+        "12",
+        "10"
+      ],
+      "secondi": 20,
+      "testo": "Quanti semitoni separano una nota dalla sua ottava superiore nel sistema temperato occidentale?",
+      "testo_en": "How many semitones separate a note from the same note one octave higher in Western equal temperament?"
+    },
+    {
+      "argomento": "Teoria Musicale",
+      "argomento_en": "Music Theory",
+      "corretta": 1,
+      "risposte": [
+        "Nicola Amati",
+        "Antonio Stradivari",
+        "Giuseppe Guarneri",
+        "Bartolomeo Cristofori"
+      ],
+      "risposte_en": [
+        "Nicola Amati",
+        "Antonio Stradivari",
+        "Giuseppe Guarneri",
+        "Bartolomeo Cristofori"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama il celebre liutaio cremonese vissuto tra il 1644 e il 1737 i cui violini sono tra gli strumenti più preziosi al mondo?",
+      "testo_en": "Who was the famous Cremonese luthier (1644–1737) whose violins are among the most prized instruments in the world?"
+    },
+    {
+      "argomento": "Teoria Musicale",
+      "argomento_en": "Music Theory",
+      "corretta": 0,
+      "risposte": [
+        "Bartolomeo Cristofori",
+        "Adolphe Sax",
+        "Guido d'Arezzo",
+        "Antonio Stradivari"
+      ],
+      "risposte_en": [
+        "Bartolomeo Cristofori",
+        "Adolphe Sax",
+        "Guido of Arezzo",
+        "Antonio Stradivari"
+      ],
+      "secondi": 25,
+      "testo": "Quale artigiano italiano inventò il pianoforte (originariamente 'gravicembalo col piano e forte') a Firenze intorno al 1700?",
+      "testo_en": "Which Italian instrument maker invented the piano around 1700 in Florence?"
+    }
+  ],
+  "titolo": "Cinema e Musica (Difficile) / Cinema & Music (Hard)"
+}

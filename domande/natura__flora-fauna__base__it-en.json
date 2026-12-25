@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "Flora",
+      "argomento_en": "Flora",
+      "corretta": 1,
+      "risposte": [
+        "Respirazione cellulare",
+        "Fotosintesi clorofilliana",
+        "Traspirazione",
+        "Impollinazione"
+      ],
+      "risposte_en": [
+        "Cellular respiration",
+        "Photosynthesis",
+        "Transpiration",
+        "Pollination"
+      ],
+      "secondi": 15,
+      "testo": "Quale processo permette alle piante di trasformare luce solare, acqua e anidride carbonica in zuccheri e ossigeno?",
+      "testo_en": "Which process allows plants to convert sunlight, water, and carbon dioxide into sugars and oxygen?"
+    },
+    {
+      "argomento": "Fauna",
+      "argomento_en": "Fauna",
+      "corretta": 1,
+      "risposte": [
+        "Elefante africano",
+        "Balenottera azzurra",
+        "Capodoglio",
+        "Megaterio"
+      ],
+      "risposte_en": [
+        "African elephant",
+        "Blue whale",
+        "Sperm whale",
+        "Megatherium"
+      ],
+      "secondi": 15,
+      "testo": "Qual è il mammifero più grande mai esistito sulla Terra?",
+      "testo_en": "What is the largest mammal known to have ever lived on Earth?"
+    },
+    {
+      "argomento": "Flora",
+      "argomento_en": "Flora",
+      "corretta": 1,
+      "risposte": [
+        "Hyperion",
+        "General Sherman",
+        "Methuselah",
+        "Presidente"
+      ],
+      "risposte_en": [
+        "Hyperion",
+        "General Sherman",
+        "Methuselah",
+        "President"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il più grande albero vivente per volume al mondo, una sequoia gigante in California?",
+      "testo_en": "What is the name of the world's largest living tree by volume, a giant sequoia in California?"
+    },
+    {
+      "argomento": "Fauna",
+      "argomento_en": "Fauna",
+      "corretta": 1,
+      "risposte": [
+        "Leone",
+        "Ghepardo",
+        "Antilocapra",
+        "Leopardo"
+      ],
+      "risposte_en": [
+        "Lion",
+        "Cheetah",
+        "Pronghorn",
+        "Leopard"
+      ],
+      "secondi": 15,
+      "testo": "Quale animale terrestre detiene il record di velocità massima sullo sprint?",
+      "testo_en": "Which land animal holds the record for the fastest top sprint speed?"
+    },
+    {
+      "argomento": "Flora",
+      "argomento_en": "Flora",
+      "corretta": 1,
+      "risposte": [
+        "Pistillo",
+        "Antera (dello stame)",
+        "Sepalo",
+        "Ovario"
+      ],
+      "risposte_en": [
+        "Pistil",
+        "Anther (of the stamen)",
+        "Sepal",
+        "Ovary"
+      ],
+      "secondi": 20,
+      "testo": "Quale parte del fiore produce il polline?",
+      "testo_en": "Which part of a flower produces pollen?"
+    },
+    {
+      "argomento": "Fauna",
+      "argomento_en": "Fauna",
+      "corretta": 1,
+      "risposte": [
+        "Canguro",
+        "Ornitorinco",
+        "Koala",
+        "Wombat"
+      ],
+      "risposte_en": [
+        "Kangaroo",
+        "Platypus",
+        "Koala",
+        "Wombat"
+      ],
+      "secondi": 20,
+      "testo": "Quale di questi animali è un mammifero oviparo (monotremo)?",
+      "testo_en": "Which of these animals is an egg-laying mammal (monotreme)?"
+    },
+    {
+      "argomento": "Flora",
+      "argomento_en": "Flora",
+      "corretta": 1,
+      "risposte": [
+        "Tulipano",
+        "Crocus sativus (zafferano)",
+        "Giglio",
+        "Calendula"
+      ],
+      "risposte_en": [
+        "Tulip",
+        "Crocus sativus",
+        "Lily",
+        "Marigold"
+      ],
+      "secondi": 20,
+      "testo": "Da quale fiore si ricava la spezia dello zafferano?",
+      "testo_en": "From which flower is the spice saffron harvested?"
+    },
+    {
+      "argomento": "Fauna",
+      "argomento_en": "Fauna",
+      "corretta": 2,
+      "risposte": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "risposte_en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "secondi": 15,
+      "testo": "Quanti cuori ha un polpo?",
+      "testo_en": "How many hearts does an octopus have?"
+    },
+    {
+      "argomento": "Flora",
+      "argomento_en": "Flora",
+      "corretta": 0,
+      "risposte": [
+        "Pino domestico",
+        "Abete rosso",
+        "Betulla",
+        "Acero"
+      ],
+      "risposte_en": [
+        "Stone pine (umbrella pine)",
+        "Norway spruce",
+        "Birch",
+        "Maple"
+      ],
+      "secondi": 20,
+      "testo": "Quale tipo di albero è tipico della macchia mediterranea e noto per la sua chioma ad ombrello?",
+      "testo_en": "Which tree is iconic in the Mediterranean landscape and known for its umbrella-shaped canopy?"
+    },
+    {
+      "argomento": "Fauna",
+      "argomento_en": "Fauna",
+      "corretta": 1,
+      "risposte": [
+        "Rondine",
+        "Colibrì",
+        "Martin pescatore",
+        "Falco pellegrino"
+      ],
+      "risposte_en": [
+        "Swallow",
+        "Hummingbird",
+        "Kingfisher",
+        "Peregrine falcon"
+      ],
+      "secondi": 15,
+      "testo": "Quale uccello è noto per essere l'unico in grado di volare stabilmente anche all'indietro?",
+      "testo_en": "Which bird is famously capable of sustained backward flight?"
+    },
+    {
+      "argomento": "Flora",
+      "argomento_en": "Flora",
+      "corretta": 1,
+      "risposte": [
+        "Nepenthes",
+        "Venere acchiappamosche (Dionaea muscipula)",
+        "Drosera",
+        "Sarracenia"
+      ],
+      "risposte_en": [
+        "Nepenthes",
+        "Venus flytrap",
+        "Sundew",
+        "Pitcher plant"
+      ],
+      "secondi": 20,
+      "testo": "Quale pianta carnivora statunitense usa foglie a 'tagliola' con peli sensibili per catturare gli insetti?",
+      "testo_en": "Which North American carnivorous plant uses hinged 'snap-trap' leaves with trigger hairs?"
+    },
+    {
+      "argomento": "Fauna",
+      "argomento_en": "Fauna",
+      "corretta": 1,
+      "risposte": [
+        "Spugne di mare",
+        "Polipi del corallo",
+        "Anemoni",
+        "Meduse"
+      ],
+      "risposte_en": [
+        "Sea sponges",
+        "Coral polyps",
+        "Sea anemones",
+        "Jellyfish"
+      ],
+      "secondi": 20,
+      "testo": "Quale animale marino è responsabile della costruzione delle grandi barriere coralline?",
+      "testo_en": "Which tiny marine animals build coral reefs?"
+    },
+    {
+      "argomento": "Flora",
+      "argomento_en": "Flora",
+      "corretta": 1,
+      "risposte": [
+        "Ciliegio giapponese",
+        "Ginkgo biloba",
+        "Acero rosso",
+        "Bonsai"
+      ],
+      "risposte_en": [
+        "Japanese cherry",
+        "Ginkgo biloba",
+        "Red maple",
+        "Bonsai"
+      ],
+      "secondi": 20,
+      "testo": "Quale albero giapponese è considerato un 'fossile vivente' ed è l'unica specie sopravvissuta della sua divisione?",
+      "testo_en": "Which tree is considered a living fossil and is the sole surviving species of its division?"
+    },
+    {
+      "argomento": "Fauna",
+      "argomento_en": "Fauna",
+      "corretta": 1,
+      "risposte": [
+        "Bioluminescenza",
+        "Ecolocalizzazione",
+        "Mimetismo",
+        "Ibernazione"
+      ],
+      "risposte_en": [
+        "Bioluminescence",
+        "Echolocation",
+        "Mimicry",
+        "Hibernation"
+      ],
+      "secondi": 15,
+      "testo": "Qual è il nome del fenomeno con cui pipistrelli e delfini si orientano emettendo ultrasuoni e ascoltandone l'eco?",
+      "testo_en": "What is the ability of bats and dolphins to navigate using reflected sound waves called?"
+    },
+    {
+      "argomento": "Flora",
+      "argomento_en": "Flora",
+      "corretta": 0,
+      "risposte": [
+        "Le angiosperme producono fiori e frutti con semi racchiusi",
+        "Le gimnosperme non hanno radici",
+        "Le angiosperme non fanno fotosintesi",
+        "Le gimnosperme vivono solo in acqua"
+      ],
+      "risposte_en": [
+        "Angiosperms produce flowers and fruits enclosing seeds",
+        "Gymnosperms lack roots",
+        "Angiosperms do not photosynthesize",
+        "Gymnosperms live only in water"
+      ],
+      "secondi": 25,
+      "testo": "In botanica, qual è la differenza principale tra gimnosperme (es. pini) e angiosperme?",
+      "testo_en": "In botany, what is the main difference between gymnosperms (like pines) and angiosperms?"
+    },
+    {
+      "argomento": "Fauna",
+      "argomento_en": "Fauna",
+      "corretta": 1,
+      "risposte": [
+        "Ghepardo",
+        "Leopardo",
+        "Tigre",
+        "Puma"
+      ],
+      "risposte_en": [
+        "Cheetah",
+        "Leopard",
+        "Tiger",
+        "Cougar"
+      ],
+      "secondi": 20,
+      "testo": "Quale felino è noto per la sua straordinaria capacità di arrampicarsi e trascinare prede pesanti sugli alberi?",
+      "testo_en": "Which big cat is famous for hauling heavy prey up into trees?"
+    },
+    {
+      "argomento": "Flora",
+      "argomento_en": "Flora",
+      "corretta": 1,
+      "risposte": [
+        "Clorofilla",
+        "Cuticola",
+        "Lignina",
+        "Cellulosa"
+      ],
+      "risposte_en": [
+        "Chlorophyll",
+        "Cuticle",
+        "Lignin",
+        "Cellulose"
+      ],
+      "secondi": 25,
+      "testo": "Come si chiama la sostanza cerosa che riveste spesso le foglie per ridurre la perdita d'acqua?",
+      "testo_en": "What is the waxy outer layer on leaves that reduces water loss called?"
+    },
+    {
+      "argomento": "Fauna",
+      "argomento_en": "Fauna",
+      "corretta": 1,
+      "risposte": [
+        "Coccodrillo",
+        "Lucertola (e geco)",
+        "Tartaruga",
+        "Serpente"
+      ],
+      "risposte_en": [
+        "Crocodile",
+        "Lizard (and gecko)",
+        "Turtle",
+        "Snake"
+      ],
+      "secondi": 15,
+      "testo": "Quale rettile è celebre per la capacità di rigenerare la coda se la perde per sfuggire ai predatori?",
+      "testo_en": "Which type of reptile is well known for shedding and regrowing its tail to escape predators?"
+    },
+    {
+      "argomento": "Flora",
+      "argomento_en": "Flora",
+      "corretta": 1,
+      "risposte": [
+        "Noce moscata",
+        "Cannella",
+        "Chiodi di garofano",
+        "Cardamomo"
+      ],
+      "risposte_en": [
+        "Nutmeg",
+        "Cinnamon",
+        "Cloves",
+        "Cardamom"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre spezia si ottiene dalla corteccia interna di un albero tropicale originario dello Sri Lanka?",
+      "testo_en": "Which popular spice comes from the inner bark of a tropical tree native to Sri Lanka?"
+    },
+    {
+      "argomento": "Fauna",
+      "argomento_en": "Fauna",
+      "corretta": 1,
+      "risposte": [
+        "Zebra",
+        "Okapi",
+        "Tapir",
+        "Antilope"
+      ],
+      "risposte_en": [
+        "Zebra",
+        "Okapi",
+        "Tapir",
+        "Antelope"
+      ],
+      "secondi": 20,
+      "testo": "Quale animale africano è strettamente imparentato con la giraffa ma ha un collo corto e zampe striate?",
+      "testo_en": "Which African forest mammal is the giraffe's closest living relative?"
+    },
+    {
+      "argomento": "Flora",
+      "argomento_en": "Flora",
+      "corretta": 1,
+      "risposte": [
+        "Porcino",
+        "Tartufo",
+        "Chiodino",
+        "Finferlo"
+      ],
+      "risposte_en": [
+        "Porcini",
+        "Truffle",
+        "Honey fungus",
+        "Chanterelle"
+      ],
+      "secondi": 15,
+      "testo": "Qual è il nome del fungo pregiato ipogeo (sotterraneo) molto ricercato in cucina in Italia e Francia?",
+      "testo_en": "What is the prized underground fungus highly sought after in Italian and French cuisine?"
+    },
+    {
+      "argomento": "Fauna",
+      "argomento_en": "Fauna",
+      "corretta": 1,
+      "risposte": [
+        "Pinguino di Adelia",
+        "Pinguino imperatore",
+        "Pinguino reale",
+        "Pinguino di Humboldt"
+      ],
+      "risposte_en": [
+        "Adélie penguin",
+        "Emperor penguin",
+        "King penguin",
+        "Humboldt penguin"
+      ],
+      "secondi": 15,
+      "testo": "Quale specie di pinguino è la più alta e pesante tra tutte le specie viventi?",
+      "testo_en": "Which penguin species is the tallest and heaviest of all living penguins?"
+    },
+    {
+      "argomento": "Flora",
+      "argomento_en": "Flora",
+      "corretta": 0,
+      "risposte": [
+        "Un'orchidea",
+        "Una felce",
+        "Un cactus",
+        "Un arbusto di caffè"
+      ],
+      "risposte_en": [
+        "An orchid",
+        "A fern",
+        "A cactus",
+        "A coffee shrub"
+      ],
+      "secondi": 20,
+      "testo": "Quale pianta rampicante è la fonte naturale della vaniglia?",
+      "testo_en": "From which type of plant is natural vanilla flavoring derived?"
+    },
+    {
+      "argomento": "Fauna",
+      "argomento_en": "Fauna",
+      "corretta": 1,
+      "risposte": [
+        "Leone",
+        "Tigre (in particolare la tigre siberiana)",
+        "Giaguaro",
+        "Leopardo delle nevi"
+      ],
+      "risposte_en": [
+        "Lion",
+        "Tiger (especially the Siberian tiger)",
+        "Jaguar",
+        "Snow leopard"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama il più grande felino vivente per dimensioni e peso?",
+      "testo_en": "Which is the largest living species of wild cat?"
+    },
+    {
+      "argomento": "Flora",
+      "argomento_en": "Flora",
+      "corretta": 1,
+      "risposte": [
+        "Floema",
+        "Xilema",
+        "Stoma",
+        "Midollo"
+      ],
+      "risposte_en": [
+        "Phloem",
+        "Xylem",
+        "Stoma",
+        "Pith"
+      ],
+      "secondi": 25,
+      "testo": "Quale parte della pianta trasporta l'acqua e i sali minerali dalle radici verso le foglie?",
+      "testo_en": "Which vascular tissue in plants transports water and minerals from the roots to the leaves?"
+    }
+  ],
+  "titolo": "Flora e Fauna / Flora & Fauna"
+}

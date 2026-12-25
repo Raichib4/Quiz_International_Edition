@@ -1,0 +1,1005 @@
+{
+  "domande": [
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 1,
+      "risposte": [
+        "Diocleziano",
+        "Costantino I",
+        "Teodosio I",
+        "Giustiniano"
+      ],
+      "risposte_en": [
+        "Diocletian",
+        "Constantine I",
+        "Theodosius I",
+        "Justinian"
+      ],
+      "secondi": 20,
+      "testo": "Quale imperatore romano trasferì ufficialmente la capitale dell'Impero a Bisanzio, ribattezzandola Costantinopoli, nel 330 d.C.?",
+      "testo_en": "Which Roman emperor officially moved the empire's capital to Byzantium, renaming it Constantinople, in 330 AD?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 1,
+      "risposte": [
+        "Biblioteca di Pergamo",
+        "Biblioteca di Alessandria",
+        "Biblioteca di Celso",
+        "Biblioteca di Ninive"
+      ],
+      "risposte_en": [
+        "Library of Pergamum",
+        "Library of Alexandria",
+        "Library of Celsus",
+        "Library of Nineveh"
+      ],
+      "secondi": 15,
+      "testo": "Quale antica biblioteca egizia, fondata sotto i Tolomei, era il più celebre centro culturale del mondo ellenistico?",
+      "testo_en": "Which ancient library in Egypt, founded under the Ptolemies, was the greatest center of learning in the Hellenistic world?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 1,
+      "risposte": [
+        "Zama",
+        "Canne",
+        "Trasimeno",
+        "Trebbia"
+      ],
+      "risposte_en": [
+        "Zama",
+        "Cannae",
+        "Lake Trasimene",
+        "Trebia"
+      ],
+      "secondi": 20,
+      "testo": "In quale battaglia del 216 a.C. Annibale inflisse una celebre sconfitta all'esercito romano con una manovra a tenaglia?",
+      "testo_en": "In which 216 BC battle did Hannibal famously encircle and defeat a much larger Roman army?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 1,
+      "risposte": [
+        "Nabucodonosor II",
+        "Hammurabi",
+        "Ciro il Grande",
+        "Sargon"
+      ],
+      "risposte_en": [
+        "Nebuchadnezzar II",
+        "Hammurabi",
+        "Cyrus the Great",
+        "Sargon"
+      ],
+      "secondi": 15,
+      "testo": "Quale re babilonese promulgò una delle più antiche raccolte di leggi scritte della storia intorno al 1750 a.C.?",
+      "testo_en": "Which Babylonian king enacted one of the oldest deciphered collections of written laws around 1750 BC?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 1,
+      "risposte": [
+        "Dario I",
+        "Ciro il Grande",
+        "Serse I",
+        "Cambise II"
+      ],
+      "risposte_en": [
+        "Darius I",
+        "Cyrus the Great",
+        "Xerxes I",
+        "Cambyses II"
+      ],
+      "secondi": 20,
+      "testo": "Quale sovrano persiano fondò l'Impero Achemenide nel VI secolo a.C. ed è ricordato per l'editto che permise agli ebrei di tornare a Gerusalemme?",
+      "testo_en": "Which Persian ruler founded the Achaemenid Empire in the 6th century BC and allowed the Jews to return to Jerusalem?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 1,
+      "risposte": [
+        "Isso",
+        "Gaugamela",
+        "Granico",
+        "Idaspe"
+      ],
+      "risposte_en": [
+        "Issus",
+        "Gaugamela",
+        "Granicus",
+        "Hydaspes"
+      ],
+      "secondi": 25,
+      "testo": "Quale battaglia del 331 a.C. segnò la sconfitta definitiva dell'Impero persiano di Dario III contro Alessandro Magno?",
+      "testo_en": "Which 331 BC battle marked the decisive defeat of Darius III's Persian Empire by Alexander the Great?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 1,
+      "risposte": [
+        "Han Wudi",
+        "Qin Shi Huang",
+        "Kublai Khan",
+        "Tang Taizong"
+      ],
+      "risposte_en": [
+        "Emperor Wu of Han",
+        "Qin Shi Huang",
+        "Kublai Khan",
+        "Emperor Taizong"
+      ],
+      "secondi": 20,
+      "testo": "Quale imperatore cinese della dinastia Qin è celebre per l'Esercito di terracotta sepolto vicino alla sua tomba?",
+      "testo_en": "Which first emperor of unified China is famous for the Terracotta Army buried near his tomb?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 1,
+      "risposte": [
+        "Guerre macedoniche",
+        "Guerre puniche",
+        "Guerre persiane",
+        "Guerre del Peloponneso"
+      ],
+      "risposte_en": [
+        "Macedonian Wars",
+        "Punic Wars",
+        "Persian Wars",
+        "Peloponnesian Wars"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiamava la serie di conflitti combattuti tra Roma e Cartagine dal III al II secolo a.C.?",
+      "testo_en": "What were the three wars fought between Rome and Carthage from the 3rd to the 2nd century BC called?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Trattato di Tordesillas",
+        "Trattato di Verdun",
+        "Pace di Vestfalia",
+        "Trattato di Mersen"
+      ],
+      "risposte_en": [
+        "Treaty of Tordesillas",
+        "Treaty of Verdun",
+        "Peace of Westphalia",
+        "Treaty of Meerssen"
+      ],
+      "secondi": 25,
+      "testo": "Quale trattato dell'843 d.C. divise l'Impero carolingio tra i tre nipoti di Carlo Magno?",
+      "testo_en": "Which 843 AD treaty divided the Carolingian Empire among Charlemagne's three grandsons?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "1054",
+        "1066",
+        "1099",
+        "1215"
+      ],
+      "risposte_en": [
+        "1054",
+        "1066",
+        "1099",
+        "1215"
+      ],
+      "secondi": 15,
+      "testo": "In quale anno i normanni guidati da Guglielmo il Conquistatore vinsero la battaglia di Hastings?",
+      "testo_en": "In what year did William the Conqueror's Normans win the Battle of Hastings?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Bill of Rights",
+        "Magna Carta",
+        "Habeas Corpus",
+        "Domesday Book"
+      ],
+      "risposte_en": [
+        "Bill of Rights",
+        "Magna Carta",
+        "Habeas Corpus",
+        "Domesday Book"
+      ],
+      "secondi": 15,
+      "testo": "Quale documento del 1215 limitò per la prima volta i poteri del re d'Inghilterra Giovanni Senzaterra?",
+      "testo_en": "Which 1215 charter first limited the absolute power of King John of England?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Impero Songhai",
+        "Impero del Mali",
+        "Regno del Ghana",
+        "Impero d'Etiopia"
+      ],
+      "risposte_en": [
+        "Songhai Empire",
+        "Mali Empire",
+        "Ghana Empire",
+        "Ethiopian Empire"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre impero dell'Africa occidentale del XIV secolo era governato dal ricchissimo sovrano Mansa Musa?",
+      "testo_en": "Which wealthy 14th-century West African empire was ruled by Mansa Musa?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Solimano il Magnifico",
+        "Maometto II (Mehmed II)",
+        "Selim I",
+        "Osman I"
+      ],
+      "risposte_en": [
+        "Suleiman the Magnificent",
+        "Mehmed II",
+        "Selim I",
+        "Osman I"
+      ],
+      "secondi": 20,
+      "testo": "Quale sultano ottomano conquistò Costantinopoli nel 1453, ponendo fine all'Impero bizantino?",
+      "testo_en": "Which Ottoman sultan captured Constantinople in 1453, ending the Byzantine Empire?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Scisma d'Occidente",
+        "Grande Scisma d'Oriente",
+        "Concilio di Nicea",
+        "Diet of Worms"
+      ],
+      "risposte_en": [
+        "Western Schism",
+        "Great Schism (East–West Schism)",
+        "Council of Nicaea",
+        "Diet of Worms"
+      ],
+      "secondi": 20,
+      "testo": "Quale evento del 1054 sancì la separazione formale tra la Chiesa cattolica romana e la Chiesa ortodossa orientale?",
+      "testo_en": "Which 1054 event formally divided Christianity into the Roman Catholic and Eastern Orthodox Churches?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Lega Lombarda",
+        "Lega Anseatica",
+        "Lega Delio-Attica",
+        "Compagnia delle Indie"
+      ],
+      "risposte_en": [
+        "Lombard League",
+        "Hanseatic League",
+        "Delian League",
+        "East India Company"
+      ],
+      "secondi": 25,
+      "testo": "Come si chiamava la confederazione commerciale di città mercantili del Nord Europa (come Lubecca e Amburgo) attiva nel Medioevo?",
+      "testo_en": "What was the medieval commercial league of merchant guilds and market towns in Northern Europe called?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Dinastia Song",
+        "Dinastia Ming",
+        "Dinastia Qing",
+        "Dinastia Tang"
+      ],
+      "risposte_en": [
+        "Song Dynasty",
+        "Ming Dynasty",
+        "Qing Dynasty",
+        "Tang Dynasty"
+      ],
+      "secondi": 20,
+      "testo": "Quale dinastia cinese rovesciò la dinastia mongola Yuan nel 1368 e costruì gran parte dell'attuale Grande Muraglia e la Città Proibita?",
+      "testo_en": "Which Chinese dynasty overthrew the Mongol-led Yuan dynasty in 1368 and built the Forbidden City?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern",
+      "corretta": 1,
+      "risposte": [
+        "Trattato di Utrecht",
+        "Trattato di Tordesillas",
+        "Pace di Lodi",
+        "Trattato di Parigi"
+      ],
+      "risposte_en": [
+        "Treaty of Utrecht",
+        "Treaty of Tordesillas",
+        "Peace of Lodi",
+        "Treaty of Paris"
+      ],
+      "secondi": 20,
+      "testo": "Quale trattato del 1494 divise le nuove terre extraeuropee scoperte tra Spagna e Portogallo?",
+      "testo_en": "Which 1494 treaty divided newly discovered lands outside Europe between Spain and Portugal?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern",
+      "corretta": 1,
+      "risposte": [
+        "Francisco Pizarro",
+        "Hernán Cortés",
+        "Vasco Núñez de Balboa",
+        "Ferdinando Magellano"
+      ],
+      "risposte_en": [
+        "Francisco Pizarro",
+        "Hernán Cortés",
+        "Vasco Núñez de Balboa",
+        "Ferdinand Magellan"
+      ],
+      "secondi": 15,
+      "testo": "Quale conquistador spagnolo guidò la spedizione che portò alla caduta dell'Impero azteco nel 1521?",
+      "testo_en": "Which Spanish conquistador led the expedition that caused the fall of the Aztec Empire in 1521?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern",
+      "corretta": 1,
+      "risposte": [
+        "Dinastia Gupta",
+        "Impero Moghul",
+        "Impero Maurya",
+        "Sultanato di Delhi"
+      ],
+      "risposte_en": [
+        "Gupta Dynasty",
+        "Mughal Empire",
+        "Maurya Empire",
+        "Delhi Sultanate"
+      ],
+      "secondi": 20,
+      "testo": "Quale dinastia fondata da Babur nel 1526 governò gran parte dell'India costruendo poi il Taj Mahal?",
+      "testo_en": "Which dynasty founded by Babur in 1526 ruled much of India and later built the Taj Mahal?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern",
+      "corretta": 0,
+      "risposte": [
+        "Pace di Vestfalia",
+        "Pace di Augusta",
+        "Trattato di Utrecht",
+        "Congresso di Vienna"
+      ],
+      "risposte_en": [
+        "Peace of Westphalia",
+        "Peace of Augsburg",
+        "Treaty of Utrecht",
+        "Congress of Vienna"
+      ],
+      "secondi": 20,
+      "testo": "Quale pace del 1648 pose fine alla Guerra dei Trent'anni e ridisegnò l'equilibrio politico europeo?",
+      "testo_en": "Which 1648 series of treaties ended the Thirty Years' War in Europe?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern",
+      "corretta": 1,
+      "risposte": [
+        "Ivan il Terribile",
+        "Pietro il Grande",
+        "Caterina la Grande",
+        "Alessandro I"
+      ],
+      "risposte_en": [
+        "Ivan the Terrible",
+        "Peter the Great",
+        "Catherine the Great",
+        "Alexander I"
+      ],
+      "secondi": 15,
+      "testo": "Chi era lo zar russo che fondò San Pietroburgo nel 1703 come nuova 'finestra sull'Occidente'?",
+      "testo_en": "Which Russian tsar founded St. Petersburg in 1703 as Russia's 'window to the West'?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern",
+      "corretta": 1,
+      "risposte": [
+        "Periodo Meiji",
+        "Periodo Edo",
+        "Periodo Heian",
+        "Periodo Sengoku"
+      ],
+      "risposte_en": [
+        "Meiji period",
+        "Edo period",
+        "Heian period",
+        "Sengoku period"
+      ],
+      "secondi": 25,
+      "testo": "Quale periodo della storia giapponese (1603–1868) fu caratterizzato da stabilità interna e chiusura verso l'esterno (sakoku)?",
+      "testo_en": "Which period of Japanese history (1603–1868) was marked by the Tokugawa shogunate and national isolation?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern",
+      "corretta": 1,
+      "risposte": [
+        "James Cook",
+        "Francis Drake",
+        "Walter Raleigh",
+        "Henry Hudson"
+      ],
+      "risposte_en": [
+        "James Cook",
+        "Francis Drake",
+        "Walter Raleigh",
+        "Henry Hudson"
+      ],
+      "secondi": 25,
+      "testo": "Quale navigatore inglese completò la prima circumnavigazione inglese del globo tra il 1577 e il 1580?",
+      "testo_en": "Which English sea captain completed the second circumnavigation of the world (and first by an Englishman) in 1580?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern",
+      "corretta": 1,
+      "risposte": [
+        "Giacomo I",
+        "Carlo I",
+        "Carlo II",
+        "Enrico VIII"
+      ],
+      "risposte_en": [
+        "James I",
+        "Charles I",
+        "Charles II",
+        "Henry VIII"
+      ],
+      "secondi": 25,
+      "testo": "Quale monarca inglese fu giustiziato nel 1649 al termine della Guerra civile inglese?",
+      "testo_en": "Which English king was executed in 1649 following the English Civil War?"
+    },
+    {
+      "argomento": "Età Contemporanea - 1700/1800",
+      "argomento_en": "18th & 19th Centuries",
+      "corretta": 1,
+      "risposte": [
+        "Saratoga",
+        "Yorktown",
+        "Bunker Hill",
+        "Gettysburg"
+      ],
+      "risposte_en": [
+        "Saratoga",
+        "Yorktown",
+        "Bunker Hill",
+        "Gettysburg"
+      ],
+      "secondi": 20,
+      "testo": "Quale battaglia del 1781 segnò la resa definitiva delle truppe britanniche di Cornwallis nella Rivoluzione americana?",
+      "testo_en": "Which 1781 siege ended with General Cornwallis's surrender in the American Revolutionary War?"
+    },
+    {
+      "argomento": "Età Contemporanea - 1700/1800",
+      "argomento_en": "18th & 19th Centuries",
+      "corretta": 1,
+      "risposte": [
+        "Giamaica",
+        "Haiti",
+        "Cuba",
+        "Repubblica Dominicana"
+      ],
+      "risposte_en": [
+        "Jamaica",
+        "Haiti",
+        "Cuba",
+        "Dominican Republic"
+      ],
+      "secondi": 20,
+      "testo": "Quale ex colonia francese ottenne l'indipendenza nel 1804 diventando la prima repubblica guidata da ex schiavi neri?",
+      "testo_en": "Which former French colony gained independence in 1804 as the first Black-led republic?"
+    },
+    {
+      "argomento": "Età Contemporanea - 1700/1800",
+      "argomento_en": "18th & 19th Centuries",
+      "corretta": 1,
+      "risposte": [
+        "Congresso di Berlino",
+        "Congresso di Vienna",
+        "Conferenza di Yalta",
+        "Pace di Parigi"
+      ],
+      "risposte_en": [
+        "Congress of Berlin",
+        "Congress of Vienna",
+        "Yalta Conference",
+        "Peace of Paris"
+      ],
+      "secondi": 15,
+      "testo": "In quale congresso del 1814–1815 le potenze europee ridisegnarono i confini dopo la sconfitta di Napoleone?",
+      "testo_en": "At which 1814–1815 conference did European powers redraw the continent's borders after Napoleon's defeat?"
+    },
+    {
+      "argomento": "Età Contemporanea - 1700/1800",
+      "argomento_en": "18th & 19th Centuries",
+      "corretta": 1,
+      "risposte": [
+        "Rivoluzione dei Samurai",
+        "Restaurazione Meiji",
+        "Guerra Boshin",
+        "Rivolta dei Boxer"
+      ],
+      "risposte_en": [
+        "Samurai Revolution",
+        "Meiji Restoration",
+        "Boshin War",
+        "Boxer Rebellion"
+      ],
+      "secondi": 20,
+      "testo": "Chi guidò la 'Restaurazione Meiji' a partire dal 1868, modernizzando rapidamente il Giappone?",
+      "testo_en": "What was the 1868 political revolution that ended the shogunate and rapidly modernized Japan called?"
+    },
+    {
+      "argomento": "Età Contemporanea - 1700/1800",
+      "argomento_en": "18th & 19th Centuries",
+      "corretta": 1,
+      "risposte": [
+        "Conferenza di Vienna",
+        "Conferenza di Berlino",
+        "Conferenza di Ginevra",
+        "Conferenza di Londra"
+      ],
+      "risposte_en": [
+        "Congress of Vienna",
+        "Berlin Conference",
+        "Geneva Conference",
+        "London Conference"
+      ],
+      "secondi": 20,
+      "testo": "Quale conferenza del 1884–1885 stabilì le regole per la spartizione coloniale dell'Africa tra le potenze europee?",
+      "testo_en": "Which 1884–1885 conference regulated European colonization and trade in Africa?"
+    },
+    {
+      "argomento": "Età Contemporanea - 1700/1800",
+      "argomento_en": "18th & 19th Centuries",
+      "corretta": 1,
+      "risposte": [
+        "Klemens von Metternich",
+        "Otto von Bismarck",
+        "Guglielmo II",
+        "Federico il Grande"
+      ],
+      "risposte_en": [
+        "Klemens von Metternich",
+        "Otto von Bismarck",
+        "Wilhelm II",
+        "Frederick the Great"
+      ],
+      "secondi": 15,
+      "testo": "Quale cancelliere prussiano fu il principale artefice dell'unificazione tedesca nel 1871?",
+      "testo_en": "Which Prussian statesman was the main architect of German unification in 1871?"
+    },
+    {
+      "argomento": "Età Contemporanea - 1700/1800",
+      "argomento_en": "18th & 19th Centuries",
+      "corretta": 1,
+      "risposte": [
+        "Guerra dei Boxer",
+        "Prima guerra dell'oppio",
+        "Guerra sino-giapponese",
+        "Rivolta dei Taiping"
+      ],
+      "risposte_en": [
+        "Boxer Rebellion",
+        "First Opium War",
+        "Sino-Japanese War",
+        "Taiping Rebellion"
+      ],
+      "secondi": 20,
+      "testo": "Quale guerra (1839–1842) tra Regno Unito e Cina portò alla cessione di Hong Kong ai britannici?",
+      "testo_en": "Which 1839–1842 conflict between Britain and China resulted in Hong Kong being ceded to Britain?"
+    },
+    {
+      "argomento": "Età Contemporanea - 1700/1800",
+      "argomento_en": "18th & 19th Centuries",
+      "corretta": 1,
+      "risposte": [
+        "José de San Martín",
+        "Simón Bolívar",
+        "Miguel Hidalgo",
+        "Toussaint Louverture"
+      ],
+      "risposte_en": [
+        "José de San Martín",
+        "Simón Bolívar",
+        "Miguel Hidalgo",
+        "Toussaint Louverture"
+      ],
+      "secondi": 15,
+      "testo": "Chi era il leader sudamericano soprannominato 'El Libertador' che contribuì all'indipendenza di Venezuela, Colombia, Ecuador, Perù e Bolivia?",
+      "testo_en": "Which South American leader known as 'El Libertador' helped liberate several nations from Spanish rule?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Trattato di Versailles",
+        "Trattato di Brest-Litovsk",
+        "Trattato di Saint-Germain",
+        "Trattato di Sèvres"
+      ],
+      "risposte_en": [
+        "Treaty of Versailles",
+        "Treaty of Brest-Litovsk",
+        "Treaty of Saint-Germain",
+        "Treaty of Sèvres"
+      ],
+      "secondi": 25,
+      "testo": "Quale trattato del 1918 segnò l'uscita della Russia bolscevica dalla Prima guerra mondiale?",
+      "testo_en": "Which 1918 treaty ended Bolshevik Russia's participation in World War I?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Enver Pasha",
+        "Mustafa Kemal Atatürk",
+        "İsmet İnönü",
+        "Reza Shah"
+      ],
+      "risposte_en": [
+        "Enver Pasha",
+        "Mustafa Kemal Atatürk",
+        "İsmet İnönü",
+        "Reza Shah"
+      ],
+      "secondi": 20,
+      "testo": "Chi fu il fondatore e primo presidente della Repubblica di Turchia nel 1923 dopo la caduta dell'Impero ottomano?",
+      "testo_en": "Who founded and became the first president of the Republic of Turkey in 1923?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "New Deal",
+        "Piano Marshall",
+        "Dottrina Monroe",
+        "Piano Dawes"
+      ],
+      "risposte_en": [
+        "New Deal",
+        "Marshall Plan",
+        "Monroe Doctrine",
+        "Dawes Plan"
+      ],
+      "secondi": 15,
+      "testo": "Quale piano economico statunitense del 1948 fornì aiuti finanziari per la ricostruzione dell'Europa occidentale dopo la Seconda guerra mondiale?",
+      "testo_en": "Which 1948 US initiative provided financial aid to help rebuild Western Europe after WWII?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Conferenza di Monaco",
+        "Conferenza di Yalta",
+        "Conferenza di Ginevra",
+        "Conferenza di Bandung"
+      ],
+      "risposte_en": [
+        "Munich Conference",
+        "Yalta Conference",
+        "Geneva Conference",
+        "Bandung Conference"
+      ],
+      "secondi": 15,
+      "testo": "Quale conferenza del febbraio 1945 vide riunirsi Roosevelt, Churchill e Stalin per pianificare l'assetto postbellico?",
+      "testo_en": "At which February 1945 conference did Roosevelt, Churchill, and Stalin meet to plan post-WWII Europe?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Pol Pot",
+        "Ho Chi Minh",
+        "Mao Zedong",
+        "Sukarno"
+      ],
+      "risposte_en": [
+        "Pol Pot",
+        "Ho Chi Minh",
+        "Mao Zedong",
+        "Sukarno"
+      ],
+      "secondi": 20,
+      "testo": "Quale leader politico e militare vietnamita guidò la vittoria contro i francesi a Điện Biên Phủ nel 1954?",
+      "testo_en": "Which Vietnamese communist revolutionary leader fought against French colonial rule and led North Vietnam?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "1948",
+        "1956",
+        "1967",
+        "1973"
+      ],
+      "risposte_en": [
+        "1948",
+        "1956",
+        "1967",
+        "1973"
+      ],
+      "secondi": 20,
+      "testo": "In quale anno la crisi del Canale di Suez vide Egitto opposto a Regno Unito, Francia e Israele?",
+      "testo_en": "In which year did the Suez Crisis take place?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Leonid Brežnev",
+        "Michail Gorbačëv",
+        "Nikita Chruščëv",
+        "Boris El'cin"
+      ],
+      "risposte_en": [
+        "Leonid Brezhnev",
+        "Mikhail Gorbachev",
+        "Nikita Khrushchev",
+        "Boris Yeltsin"
+      ],
+      "secondi": 15,
+      "testo": "Chi era il leader dell'Unione Sovietica che avviò le riforme di 'glasnost' e 'perestrojka' negli anni Ottanta?",
+      "testo_en": "Which Soviet leader introduced the reforms known as 'glasnost' and 'perestroika' in the 1980s?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "1975",
+        "1979",
+        "1982",
+        "1989"
+      ],
+      "risposte_en": [
+        "1975",
+        "1979",
+        "1982",
+        "1989"
+      ],
+      "secondi": 20,
+      "testo": "In quale anno avvenne la rivoluzione iraniana che portò alla caduta dello Scià Mohammad Reza Pahlavi?",
+      "testo_en": "In what year did the Iranian Revolution overthrow the Shah?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 0,
+      "risposte": [
+        "Solidarność",
+        "Praga Primavera",
+        "Stasi",
+        "Comecon"
+      ],
+      "risposte_en": [
+        "Solidarity (Solidarność)",
+        "Prague Spring",
+        "Stasi",
+        "Comecon"
+      ],
+      "secondi": 20,
+      "testo": "Quale organizzazione di sindacati indipendenti polacca, guidata da Lech Wałęsa, sfidò il regime comunista negli anni Ottanta?",
+      "testo_en": "Which independent Polish trade union led by Lech Wałęsa challenged communist rule in the 1980s?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Guerra dello Yom Kippur",
+        "Guerra dei sei giorni",
+        "Prima guerra arabo-israeliana",
+        "Guerra del Libano"
+      ],
+      "risposte_en": [
+        "Yom Kippur War",
+        "Six-Day War",
+        "First Arab–Israeli War",
+        "Lebanon War"
+      ],
+      "secondi": 15,
+      "testo": "Quale guerra del 1967 in Medio Oriente durò meno di una settimana e vide Israele occupare il Sinai, la Cisgiordania e le alture del Golan?",
+      "testo_en": "Which 1967 Middle East war lasted less than a week?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "P.W. Botha",
+        "F.W. de Klerk",
+        "Desmond Tutu",
+        "Thabo Mbeki"
+      ],
+      "risposte_en": [
+        "P.W. Botha",
+        "F.W. de Klerk",
+        "Desmond Tutu",
+        "Thabo Mbeki"
+      ],
+      "secondi": 20,
+      "testo": "Quale presidente sudafricano collaborò con Nelson Mandela per smantellare l'apartheid agli inizi degli anni Novanta?",
+      "testo_en": "Which South African president worked with Nelson Mandela to dismantle apartheid in the early 1990s?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "1945",
+        "1947",
+        "1950",
+        "1952"
+      ],
+      "risposte_en": [
+        "1945",
+        "1947",
+        "1950",
+        "1952"
+      ],
+      "secondi": 15,
+      "testo": "In quale anno l'India ottenne l'indipendenza dal Regno Unito con la contestuale partizione del Pakistan?",
+      "testo_en": "In what year did India gain independence from British rule and undergo Partition?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Trattato di Maastricht",
+        "Accordo del Venerdì Santo",
+        "Trattato di Lisbona",
+        "Accordo di Oslo"
+      ],
+      "risposte_en": [
+        "Maastricht Treaty",
+        "Good Friday Agreement",
+        "Lisbon Treaty",
+        "Oslo Accords"
+      ],
+      "secondi": 20,
+      "testo": "Quale accordo del 1998 pose fine alla maggior parte delle violenze legate ai 'Troubles' in Irlanda del Nord?",
+      "testo_en": "Which 1998 agreement helped end decades of conflict in Northern Ireland?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Laos",
+        "Cambogia",
+        "Birmania (Myanmar)",
+        "Vietnam"
+      ],
+      "risposte_en": [
+        "Laos",
+        "Cambodia",
+        "Myanmar",
+        "Vietnam"
+      ],
+      "secondi": 15,
+      "testo": "Quale Paese asiatico subì la tragedia del regime dei Khmer Rossi guidati da Pol Pot negli anni Settanta?",
+      "testo_en": "Which Southeast Asian country suffered under Pol Pot's Khmer Rouge regime in the 1970s?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Blocco di Berlino",
+        "Crisi dei missili di Cuba",
+        "Incidente dell'U-2",
+        "Guerra di Corea"
+      ],
+      "risposte_en": [
+        "Berlin Blockade",
+        "Cuban Missile Crisis",
+        "U-2 Incident",
+        "Korean War"
+      ],
+      "secondi": 15,
+      "testo": "Quale crisi dell'ottobre 1962 portò Stati Uniti e Unione Sovietica molto vicini a una guerra nucleare?",
+      "testo_en": "Which October 1962 confrontation brought the US and the Soviet Union to the brink of nuclear war?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Giacarta",
+        "Bandung",
+        "Bali",
+        "Surabaya"
+      ],
+      "risposte_en": [
+        "Jakarta",
+        "Bandung",
+        "Bali",
+        "Surabaya"
+      ],
+      "secondi": 25,
+      "testo": "In quale città del 1955 si riunirono 29 Paesi asiatici e africani per porre le basi del Movimento dei Paesi non allineati?",
+      "testo_en": "In which Indonesian city did 29 Asian and African nations meet in 1955, paving the way for the Non-Aligned Movement?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Menelik II",
+        "Hailé Selassié",
+        "Mansa Musa",
+        "Shaka Zulu"
+      ],
+      "risposte_en": [
+        "Menelik II",
+        "Haile Selassie",
+        "Mansa Musa",
+        "Shaka Zulu"
+      ],
+      "secondi": 25,
+      "testo": "Quale imperatore etiope divenne un simbolo internazionale della resistenza contro il fascismo e dell'unità africana?",
+      "testo_en": "Which Ethiopian emperor became an international symbol of anti-colonialism and African unity?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "1989",
+        "1990",
+        "1991",
+        "1992"
+      ],
+      "risposte_en": [
+        "1989",
+        "1990",
+        "1991",
+        "1992"
+      ],
+      "secondi": 20,
+      "testo": "In quale anno la Germania dell'Est e la Germania dell'Ovest si riunificarono ufficialmente?",
+      "testo_en": "In what year did East and West Germany officially reunify?"
+    }
+  ],
+  "titolo": "Storia del Mondo (Medio-Difficile) / World History (Hard)"
+}

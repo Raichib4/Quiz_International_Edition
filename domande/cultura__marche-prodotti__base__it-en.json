@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "Tech",
+      "argomento_en": "Tech",
+      "corretta": 1,
+      "risposte": [
+        "Samsung",
+        "Apple",
+        "Microsoft",
+        "Sony"
+      ],
+      "risposte_en": [
+        "Samsung",
+        "Apple",
+        "Microsoft",
+        "Sony"
+      ],
+      "secondi": 15,
+      "testo": "Quale azienda tecnologica è celebre per il logo di una mela morsa?",
+      "testo_en": "Which technology company is famous for its bitten apple logo?"
+    },
+    {
+      "argomento": "Sport",
+      "argomento_en": "Sports",
+      "corretta": 2,
+      "risposte": [
+        "Adidas",
+        "Puma",
+        "Nike",
+        "Reebok"
+      ],
+      "risposte_en": [
+        "Adidas",
+        "Puma",
+        "Nike",
+        "Reebok"
+      ],
+      "secondi": 15,
+      "testo": "Quale famoso marchio sportivo usa lo slogan 'Just Do It'?",
+      "testo_en": "Which famous sportswear brand uses the slogan 'Just Do It'?"
+    },
+    {
+      "argomento": "Sport",
+      "argomento_en": "Sports",
+      "corretta": 1,
+      "risposte": [
+        "Nike",
+        "Adidas",
+        "Under Armour",
+        "New Balance"
+      ],
+      "risposte_en": [
+        "Nike",
+        "Adidas",
+        "Under Armour",
+        "New Balance"
+      ],
+      "secondi": 15,
+      "testo": "Quale marchio tedesco di abbigliamento sportivo è celebre per le sue tre strisce parallele?",
+      "testo_en": "Which German sportswear brand is famous for its three parallel stripes?"
+    },
+    {
+      "argomento": "Auto",
+      "argomento_en": "Cars",
+      "corretta": 2,
+      "risposte": [
+        "Lamborghini",
+        "Maserati",
+        "Ferrari",
+        "Alfa Romeo"
+      ],
+      "risposte_en": [
+        "Lamborghini",
+        "Maserati",
+        "Ferrari",
+        "Alfa Romeo"
+      ],
+      "secondi": 15,
+      "testo": "Quale casa automobilistica italiana ha un cavallino rampante su sfondo giallo come logo?",
+      "testo_en": "Which Italian car manufacturer features a prancing horse on a yellow shield?"
+    },
+    {
+      "argomento": "Auto",
+      "argomento_en": "Cars",
+      "corretta": 2,
+      "risposte": [
+        "BMW",
+        "Mercedes-Benz",
+        "Audi",
+        "Volkswagen"
+      ],
+      "risposte_en": [
+        "BMW",
+        "Mercedes-Benz",
+        "Audi",
+        "Volkswagen"
+      ],
+      "secondi": 15,
+      "testo": "Quale casa automobilistica tedesca ha un logo formato da quattro anelli intrecciati?",
+      "testo_en": "Which German automaker has a logo made of four interlocking rings?"
+    },
+    {
+      "argomento": "Auto",
+      "argomento_en": "Cars",
+      "corretta": 1,
+      "risposte": [
+        "Corea del Sud",
+        "Giappone",
+        "Cina",
+        "Stati Uniti"
+      ],
+      "risposte_en": [
+        "South Korea",
+        "Japan",
+        "China",
+        "United States"
+      ],
+      "secondi": 15,
+      "testo": "In quale Paese è stata fondata la casa automobilistica Toyota?",
+      "testo_en": "In which country was the automaker Toyota founded?"
+    },
+    {
+      "argomento": "Food & Beverage",
+      "argomento_en": "Food & Beverage",
+      "corretta": 1,
+      "risposte": [
+        "Pepsi",
+        "Coca-Cola",
+        "Fanta",
+        "Dr Pepper"
+      ],
+      "risposte_en": [
+        "Pepsi",
+        "Coca-Cola",
+        "Fanta",
+        "Dr Pepper"
+      ],
+      "secondi": 15,
+      "testo": "Quale marchio di bevande gassate usa lo slogan storico 'Open Happiness' e i colori rosso e bianco?",
+      "testo_en": "Which soft drink brand is famous for its red-and-white branding and classic contour bottle?"
+    },
+    {
+      "argomento": "Food & Beverage",
+      "argomento_en": "Food & Beverage",
+      "corretta": 1,
+      "risposte": [
+        "Barilla",
+        "Ferrero",
+        "Lavazza",
+        "Perfetti"
+      ],
+      "risposte_en": [
+        "Barilla",
+        "Ferrero",
+        "Lavazza",
+        "Perfetti"
+      ],
+      "secondi": 15,
+      "testo": "Quale azienda italiana di Alba produce la Nutella e i Ferrero Rocher?",
+      "testo_en": "Which Italian company based in Alba produces Nutella and Ferrero Rocher?"
+    },
+    {
+      "argomento": "Food & Beverage",
+      "argomento_en": "Food & Beverage",
+      "corretta": 1,
+      "risposte": [
+        "Costa Coffee",
+        "Starbucks",
+        "Lavazza",
+        "Dunkin'"
+      ],
+      "risposte_en": [
+        "Costa Coffee",
+        "Starbucks",
+        "Lavazza",
+        "Dunkin'"
+      ],
+      "secondi": 15,
+      "testo": "Quale catena di caffetterie di Seattle ha una sirena verde a due code come logo?",
+      "testo_en": "Which Seattle-based coffeehouse chain features a green twin-tailed siren in its logo?"
+    },
+    {
+      "argomento": "Food & Beverage",
+      "argomento_en": "Food & Beverage",
+      "corretta": 2,
+      "risposte": [
+        "Lindt",
+        "Milka",
+        "Toblerone",
+        "Nestlé"
+      ],
+      "risposte_en": [
+        "Lindt",
+        "Milka",
+        "Toblerone",
+        "Nestlé"
+      ],
+      "secondi": 15,
+      "testo": "Quale marchio svizzero di cioccolato è famoso per le sue barrette a forma di triangolo (isp. al Cervino)?",
+      "testo_en": "Which Swiss chocolate brand is famous for its triangular bars inspired by the Matterhorn?"
+    },
+    {
+      "argomento": "Food & Beverage",
+      "argomento_en": "Food & Beverage",
+      "corretta": 1,
+      "risposte": [
+        "De Cecco",
+        "Barilla",
+        "Voiello",
+        "Rummo"
+      ],
+      "risposte_en": [
+        "De Cecco",
+        "Barilla",
+        "Voiello",
+        "Rummo"
+      ],
+      "secondi": 15,
+      "testo": "Quale celebre marchio di pasta italiano è stato fondato a Parma nel 1877?",
+      "testo_en": "Which famous Italian pasta brand was founded in Parma in 1877?"
+    },
+    {
+      "argomento": "Moda & Lusso",
+      "argomento_en": "Fashion & Luxury",
+      "corretta": 2,
+      "risposte": [
+        "Gucci",
+        "Prada",
+        "Versace",
+        "Armani"
+      ],
+      "risposte_en": [
+        "Gucci",
+        "Prada",
+        "Versace",
+        "Armani"
+      ],
+      "secondi": 15,
+      "testo": "Quale maison di lusso italiana ha una testa di Medusa come logo?",
+      "testo_en": "Which Italian luxury fashion house uses the head of Medusa as its logo?"
+    },
+    {
+      "argomento": "Moda & Lusso",
+      "argomento_en": "Fashion & Luxury",
+      "corretta": 2,
+      "risposte": [
+        "Chanel",
+        "Dior",
+        "Louis Vuitton",
+        "Hermès"
+      ],
+      "risposte_en": [
+        "Chanel",
+        "Dior",
+        "Louis Vuitton",
+        "Hermès"
+      ],
+      "secondi": 15,
+      "testo": "Quale casa di moda francese è celebre per il monogramma 'LV' e i bauli da viaggio?",
+      "testo_en": "Which French luxury house is iconic for its 'LV' monogram and travel trunks?"
+    },
+    {
+      "argomento": "Moda & Lusso",
+      "argomento_en": "Fashion & Luxury",
+      "corretta": 1,
+      "risposte": [
+        "Cartier",
+        "Tiffany & Co.",
+        "Bulgari",
+        "Swarovski"
+      ],
+      "risposte_en": [
+        "Cartier",
+        "Tiffany & Co.",
+        "Bulgari",
+        "Swarovski"
+      ],
+      "secondi": 15,
+      "testo": "Quale marchio di gioielli statunitense è famoso per le sue scatole di colore azzurro-turchese ('Blue Box')?",
+      "testo_en": "Which American jewelry brand is famous for its signature robin's-egg blue boxes?"
+    },
+    {
+      "argomento": "Arredamento",
+      "argomento_en": "Furniture",
+      "corretta": 2,
+      "risposte": [
+        "Danimarca",
+        "Norvegia",
+        "Svezia",
+        "Finlandia"
+      ],
+      "risposte_en": [
+        "Denmark",
+        "Norway",
+        "Sweden",
+        "Finland"
+      ],
+      "secondi": 15,
+      "testo": "In quale Paese è nata la multinazionale dell'arredamento IKEA?",
+      "testo_en": "In which country was the furniture retailer IKEA founded?"
+    },
+    {
+      "argomento": "Giocattoli",
+      "argomento_en": "Toys",
+      "corretta": 1,
+      "risposte": [
+        "Germania",
+        "Danimarca",
+        "Paesi Bassi",
+        "Svezia"
+      ],
+      "risposte_en": [
+        "Germany",
+        "Denmark",
+        "Netherlands",
+        "Sweden"
+      ],
+      "secondi": 15,
+      "testo": "In quale Paese europeo è stata fondata l'azienda di mattoncini LEGO?",
+      "testo_en": "In which European country was the toy company LEGO founded?"
+    },
+    {
+      "argomento": "Elettronica",
+      "argomento_en": "Electronics",
+      "corretta": 2,
+      "risposte": [
+        "LG",
+        "Sony",
+        "Samsung",
+        "Xiaomi"
+      ],
+      "risposte_en": [
+        "LG",
+        "Sony",
+        "Samsung",
+        "Xiaomi"
+      ],
+      "secondi": 15,
+      "testo": "Quale azienda sudcoreana produce la serie di smartphone 'Galaxy'?",
+      "testo_en": "Which South Korean company makes the 'Galaxy' line of smartphones?"
+    },
+    {
+      "argomento": "Elettronica",
+      "argomento_en": "Electronics",
+      "corretta": 2,
+      "risposte": [
+        "Nintendo",
+        "Sega",
+        "Sony",
+        "Microsoft"
+      ],
+      "risposte_en": [
+        "Nintendo",
+        "Sega",
+        "Sony",
+        "Microsoft"
+      ],
+      "secondi": 15,
+      "testo": "Quale azienda giapponese ha creato le console da gioco PlayStation?",
+      "testo_en": "Which Japanese company created the PlayStation video game consoles?"
+    },
+    {
+      "argomento": "Fast Food",
+      "argomento_en": "Fast Food",
+      "corretta": 1,
+      "risposte": [
+        "Burger King",
+        "McDonald's",
+        "KFC",
+        "Wendy's"
+      ],
+      "risposte_en": [
+        "Burger King",
+        "McDonald's",
+        "KFC",
+        "Wendy's"
+      ],
+      "secondi": 15,
+      "testo": "Quale catena di fast food è riconoscibile dagli 'archi dorati' a forma di M gialla?",
+      "testo_en": "Which fast-food chain is recognizable by its yellow 'Golden Arches' M logo?"
+    },
+    {
+      "argomento": "Caffè",
+      "argomento_en": "Coffee",
+      "corretta": 2,
+      "risposte": [
+        "Illy",
+        "Segafredo",
+        "Lavazza",
+        "Kimbo"
+      ],
+      "risposte_en": [
+        "Illy",
+        "Segafredo",
+        "Lavazza",
+        "Kimbo"
+      ],
+      "secondi": 20,
+      "testo": "Quale storica azienda italiana di caffè è stata fondata a Torino nel 1895?",
+      "testo_en": "Which historic Italian coffee company was founded in Turin in 1895?"
+    },
+    {
+      "argomento": "Cosmetica",
+      "argomento_en": "Cosmetics",
+      "corretta": 1,
+      "risposte": [
+        "Estée Lauder",
+        "L'Oréal",
+        "Nivea",
+        "Lancôme"
+      ],
+      "risposte_en": [
+        "Estée Lauder",
+        "L'Oréal",
+        "Nivea",
+        "Lancôme"
+      ],
+      "secondi": 15,
+      "testo": "Quale azienda francese di cosmetica è celebre per lo slogan 'Perché io valgo' ('Because You're Worth It')?",
+      "testo_en": "Which French cosmetics company uses the slogan 'Because You're Worth It'?"
+    },
+    {
+      "argomento": "E-commerce",
+      "argomento_en": "E-commerce",
+      "corretta": 2,
+      "risposte": [
+        "eBay",
+        "Alibaba",
+        "Amazon",
+        "Zalando"
+      ],
+      "risposte_en": [
+        "eBay",
+        "Alibaba",
+        "Amazon",
+        "Zalando"
+      ],
+      "secondi": 15,
+      "testo": "Quale azienda di e-commerce ha un logo con una freccia gialla che collega la 'A' alla 'Z'?",
+      "testo_en": "Which e-commerce giant features a yellow arrow pointing from 'A' to 'Z' in its logo?"
+    },
+    {
+      "argomento": "Auto",
+      "argomento_en": "Cars",
+      "corretta": 1,
+      "risposte": [
+        "Saab",
+        "Volvo",
+        "Scania",
+        "Koenigsegg"
+      ],
+      "risposte_en": [
+        "Saab",
+        "Volvo",
+        "Scania",
+        "Koenigsegg"
+      ],
+      "secondi": 20,
+      "testo": "Quale marchio automobilistico svedese è storicamente famoso per la sicurezza e le cinture a tre punti?",
+      "testo_en": "Which Swedish automaker is historically famous for safety and inventing the three-point seatbelt?"
+    },
+    {
+      "argomento": "Occhialeria",
+      "argomento_en": "Eyewear",
+      "corretta": 2,
+      "risposte": [
+        "Oakley",
+        "Persol",
+        "Ray-Ban",
+        "Polaroid"
+      ],
+      "risposte_en": [
+        "Oakley",
+        "Persol",
+        "Ray-Ban",
+        "Polaroid"
+      ],
+      "secondi": 15,
+      "testo": "Quale storico marchio di occhiali da sole è celebre per i modelli 'Aviator' e 'Wayfarer'?",
+      "testo_en": "Which iconic eyewear brand is famous for the 'Aviator' and 'Wayfarer' models?"
+    },
+    {
+      "argomento": "Software",
+      "argomento_en": "Software",
+      "corretta": 2,
+      "risposte": [
+        "Apple",
+        "IBM",
+        "Microsoft",
+        "Oracle"
+      ],
+      "risposte_en": [
+        "Apple",
+        "IBM",
+        "Microsoft",
+        "Oracle"
+      ],
+      "secondi": 15,
+      "testo": "Quale azienda di Cupertino/Redmond ha creato il sistema operativo Windows? (Scegli l'azienda corretta)",
+      "testo_en": "Which technology company created the Windows operating system?"
+    }
+  ],
+  "titolo": "Marche dei Prodotti / Brands"
+}

@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "Mazzi Italiani",
+      "argomento_en": "Italian Decks",
+      "corretta": 1,
+      "risposte": [
+        "36",
+        "40",
+        "48",
+        "52"
+      ],
+      "risposte_en": [
+        "36",
+        "40",
+        "48",
+        "52"
+      ],
+      "secondi": 15,
+      "testo": "Quante carte compongono un mazzo tradizionale italiano (come quello napoletano o piacentino)?",
+      "testo_en": "How many cards are in a traditional Italian deck (such as Neapolitan or Piacentine)?"
+    },
+    {
+      "argomento": "Mazzi Italiani",
+      "argomento_en": "Italian Decks",
+      "corretta": 1,
+      "risposte": [
+        "Cuori, Quadri, Fiori, Picche",
+        "Coppe, Denari, Spade, Bastoni",
+        "Ori, Arghenti, Legni, Ferri",
+        "Sol, Luna, Stelle, Nuvole"
+      ],
+      "risposte_en": [
+        "Hearts, Diamonds, Clubs, Spades",
+        "Cups, Coins, Swords, Clubs (Batons)",
+        "Gold, Silver, Wood, Iron",
+        "Sun, Moon, Stars, Clouds"
+      ],
+      "secondi": 15,
+      "testo": "Quali sono i quattro semi delle carte regionali italiane tradizionali?",
+      "testo_en": "What are the four suits of a traditional Italian playing card deck?"
+    },
+    {
+      "argomento": "Scopa",
+      "argomento_en": "Scopa",
+      "corretta": 1,
+      "risposte": [
+        "Il Re di Denari",
+        "Il Sette di Denari",
+        "L'Asso di Spade",
+        "Il Sette di Coppe"
+      ],
+      "risposte_en": [
+        "King of Coins",
+        "Seven of Coins",
+        "Ace of Swords",
+        "Seven of Cups"
+      ],
+      "secondi": 15,
+      "testo": "Nel gioco della Scopa, quale carta ha il valore più alto nel punteggio del 'Settebello'?",
+      "testo_en": "In the Italian game Scopa, which card awards the 'Settebello' point?"
+    },
+    {
+      "argomento": "Scopa",
+      "argomento_en": "Scopa",
+      "corretta": 2,
+      "risposte": [
+        "16",
+        "18",
+        "21",
+        "15"
+      ],
+      "risposte_en": [
+        "16",
+        "18",
+        "21",
+        "15"
+      ],
+      "secondi": 20,
+      "testo": "Nella Scopa, quanti punti vale ciascuna carta del 'Sette' nel calcolo della Primiera?",
+      "testo_en": "In Scopa, how many points is a 'Seven' worth when calculating the Primiera?"
+    },
+    {
+      "argomento": "Briscola",
+      "argomento_en": "Briscola",
+      "corretta": 1,
+      "risposte": [
+        "Il Tre",
+        "L'Asso",
+        "Il Re",
+        "Il Cavallo"
+      ],
+      "risposte_en": [
+        "The Three",
+        "The Ace",
+        "The King",
+        "The Knight"
+      ],
+      "secondi": 15,
+      "testo": "Nella Briscola, qual è la carta con il valore di punti più alto (11 punti)?",
+      "testo_en": "In Briscola, which card has the highest point value (11 points)?"
+    },
+    {
+      "argomento": "Briscola",
+      "argomento_en": "Briscola",
+      "corretta": 2,
+      "risposte": [
+        "100",
+        "110",
+        "120",
+        "150"
+      ],
+      "risposte_en": [
+        "100",
+        "110",
+        "120",
+        "150"
+      ],
+      "secondi": 15,
+      "testo": "Quanti punti totali sono presenti in un intero mazzo di Briscola?",
+      "testo_en": "How many total points are there in a full deck of Briscola?"
+    },
+    {
+      "argomento": "Briscola",
+      "argomento_en": "Briscola",
+      "corretta": 2,
+      "risposte": [
+        "3",
+        "4",
+        "10",
+        "11"
+      ],
+      "risposte_en": [
+        "3",
+        "4",
+        "10",
+        "11"
+      ],
+      "secondi": 15,
+      "testo": "Nella Briscola, quanti punti vale il 'Tre'?",
+      "testo_en": "In Briscola, how many points is the 'Three' worth?"
+    },
+    {
+      "argomento": "Tressette",
+      "argomento_en": "Tressette",
+      "corretta": 2,
+      "risposte": [
+        "L'Asso",
+        "Il Due",
+        "Il Tre",
+        "Il Re"
+      ],
+      "risposte_en": [
+        "Ace",
+        "Two",
+        "Three",
+        "King"
+      ],
+      "secondi": 20,
+      "testo": "Nel Tressette, quale carta ha il valore di presa più alto (più forte)?",
+      "testo_en": "In Tressette, which card has the highest trick-taking rank?"
+    },
+    {
+      "argomento": "Poker",
+      "argomento_en": "Poker",
+      "corretta": 1,
+      "risposte": [
+        "Poker (Four of a Kind)",
+        "Scala Reale (Royal Flush)",
+        "Full House",
+        "Colore (Flush)"
+      ],
+      "risposte_en": [
+        "Four of a Kind",
+        "Royal Flush",
+        "Full House",
+        "Flush"
+      ],
+      "secondi": 15,
+      "testo": "Nel Texas Hold'em, qual è il punto più alto possibile in assoluto?",
+      "testo_en": "In Texas Hold'em poker, what is the highest possible hand?"
+    },
+    {
+      "argomento": "Poker",
+      "argomento_en": "Poker",
+      "corretta": 0,
+      "risposte": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "risposte_en": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "secondi": 15,
+      "testo": "Nel Texas Hold'em, quante carte coperte riceve ciascun giocatore all'inizio della mano?",
+      "testo_en": "In Texas Hold'em, how many hole cards is each player dealt at the start of a hand?"
+    },
+    {
+      "argomento": "Poker",
+      "argomento_en": "Poker",
+      "corretta": 2,
+      "risposte": [
+        "Colore (Flush)",
+        "Doppia Coppia",
+        "Full House",
+        "Scala (Straight)"
+      ],
+      "risposte_en": [
+        "Flush",
+        "Two Pair",
+        "Full House",
+        "Straight"
+      ],
+      "secondi": 15,
+      "testo": "Nel Poker, quale combinazione è composta da un tris e una coppia?",
+      "testo_en": "In Poker, which hand consists of three of a kind and a pair?"
+    },
+    {
+      "argomento": "Blackjack",
+      "argomento_en": "Blackjack",
+      "corretta": 1,
+      "risposte": [
+        "1 o 10",
+        "1 o 11",
+        "0 o 11",
+        "5 o 11"
+      ],
+      "risposte_en": [
+        "1 or 10",
+        "1 or 11",
+        "0 or 11",
+        "5 or 11"
+      ],
+      "secondi": 15,
+      "testo": "Nel Blackjack (21), quale valore può assumere l'Asso a scelta del giocatore?",
+      "testo_en": "In Blackjack (21), what two values can an Ace count as?"
+    },
+    {
+      "argomento": "Blackjack",
+      "argomento_en": "Blackjack",
+      "corretta": 1,
+      "risposte": [
+        "Pareggiare (Push)",
+        "Sballare (Bust)",
+        "Stare (Stand)",
+        "Raddoppiare (Double)"
+      ],
+      "risposte_en": [
+        "Push",
+        "Bust",
+        "Stand",
+        "Double"
+      ],
+      "secondi": 15,
+      "testo": "Nel Blackjack, se un giocatore supera il punteggio di 21, come si dice?",
+      "testo_en": "In Blackjack, what is it called when a player's hand exceeds 21?"
+    },
+    {
+      "argomento": "Mazzi Francesi",
+      "argomento_en": "French Decks",
+      "corretta": 2,
+      "risposte": [
+        "40",
+        "48",
+        "52",
+        "54"
+      ],
+      "risposte_en": [
+        "40",
+        "48",
+        "52",
+        "54"
+      ],
+      "secondi": 15,
+      "testo": "Quante carte compongono un mazzo standard francese (escludendo i Jolly)?",
+      "testo_en": "How many cards are in a standard French playing card deck (excluding Jokers)?"
+    },
+    {
+      "argomento": "Mazzi Francesi",
+      "argomento_en": "French Decks",
+      "corretta": 1,
+      "risposte": [
+        "8",
+        "12",
+        "16",
+        "20"
+      ],
+      "risposte_en": [
+        "8",
+        "12",
+        "16",
+        "20"
+      ],
+      "secondi": 15,
+      "testo": "In un mazzo francese standard da 52 carte, quante figure (J, Q, K) ci sono in totale?",
+      "testo_en": "In a standard 52-card deck, how many face cards (J, Q, K) are there in total?"
+    },
+    {
+      "argomento": "Mazzi Francesi",
+      "argomento_en": "French Decks",
+      "corretta": 2,
+      "risposte": [
+        "Cuori",
+        "Quadri",
+        "Fiori",
+        "Picche"
+      ],
+      "risposte_en": [
+        "Hearts",
+        "Diamonds",
+        "Clubs",
+        "Spades"
+      ],
+      "secondi": 15,
+      "testo": "Quale seme francese è tradizionalmente chiamato 'Clubs' in inglese?",
+      "testo_en": "Which French suit is traditionally called 'Clubs' in English?"
+    },
+    {
+      "argomento": "Burraco",
+      "argomento_en": "Burraco",
+      "corretta": 1,
+      "risposte": [
+        "5",
+        "7",
+        "9",
+        "10"
+      ],
+      "risposte_en": [
+        "5",
+        "7",
+        "9",
+        "10"
+      ],
+      "secondi": 15,
+      "testo": "Nel gioco del Burraco, quante carte servono per formare un 'burraco' completo?",
+      "testo_en": "In Burraco, how many cards are needed to complete a 'burraco' meld?"
+    },
+    {
+      "argomento": "Burraco",
+      "argomento_en": "Burraco",
+      "corretta": 1,
+      "risposte": [
+        "Burraco sporco",
+        "Burraco pulito",
+        "Burraco semipulito",
+        "Burraco reale"
+      ],
+      "risposte_en": [
+        "Dirty burraco",
+        "Clean burraco",
+        "Half-clean burraco",
+        "Royal burraco"
+      ],
+      "secondi": 15,
+      "testo": "Nel Burraco, come viene chiamato un burraco formato senza l'uso di pinelle o jolly?",
+      "testo_en": "In Burraco, what is a meld of seven or more cards with no wild cards (pinelle or jokers) called?"
+    },
+    {
+      "argomento": "UNO",
+      "argomento_en": "UNO",
+      "corretta": 1,
+      "risposte": [
+        "5",
+        "7",
+        "9",
+        "10"
+      ],
+      "risposte_en": [
+        "5",
+        "7",
+        "9",
+        "10"
+      ],
+      "secondi": 15,
+      "testo": "Nel classico gioco di carte UNO, quante carte riceve ogni giocatore all'inizio della partita?",
+      "testo_en": "In the classic card game UNO, how many cards is each player dealt at the start?"
+    },
+    {
+      "argomento": "Bridge",
+      "argomento_en": "Bridge",
+      "corretta": 2,
+      "risposte": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "risposte_en": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "secondi": 15,
+      "testo": "Quanti giocatori servono per giocare una partita classica di Bridge?",
+      "testo_en": "How many players are required for a standard game of Bridge?"
+    },
+    {
+      "argomento": "Bridge",
+      "argomento_en": "Bridge",
+      "corretta": 3,
+      "risposte": [
+        "Cuori (Hearts)",
+        "Quadri (Diamonds)",
+        "Fiori (Clubs)",
+        "Picche (Spades)"
+      ],
+      "risposte_en": [
+        "Hearts",
+        "Diamonds",
+        "Clubs",
+        "Spades"
+      ],
+      "secondi": 20,
+      "testo": "Nel Bridge, in ordine gerarchico crescente, qual è il seme più alto durante la dichiarazione?",
+      "testo_en": "In Bridge bidding, which suit ranks highest among the four suits?"
+    },
+    {
+      "argomento": "Giochi di Ruolo / Collezionabili",
+      "argomento_en": "Trading Card Games",
+      "corretta": 1,
+      "risposte": [
+        "Yu-Gi-Oh!",
+        "Magic: The Gathering",
+        "Pokémon TCG",
+        "Hearthstone"
+      ],
+      "risposte_en": [
+        "Yu-Gi-Oh!",
+        "Magic: The Gathering",
+        "Pokémon TCG",
+        "Hearthstone"
+      ],
+      "secondi": 20,
+      "testo": "Quale gioco di carte collezionabili fantasy è stato creato da Richard Garfield nel 1993?",
+      "testo_en": "Which fantasy trading card game was created by Richard Garfield in 1993?"
+    },
+    {
+      "argomento": "Scala 40",
+      "argomento_en": "Scala 40",
+      "corretta": 1,
+      "risposte": [
+        "30",
+        "40",
+        "50",
+        "60"
+      ],
+      "risposte_en": [
+        "30",
+        "40",
+        "50",
+        "60"
+      ],
+      "secondi": 15,
+      "testo": "Nel gioco italiano della Scala 40, quanti punti minimi servono per effettuare la 'chiusura' iniziale (aprire)?",
+      "testo_en": "In the Italian game Scala 40, how many minimum points are needed for the initial meld (opening)?"
+    },
+    {
+      "argomento": "Scala 40",
+      "argomento_en": "Scala 40",
+      "corretta": 1,
+      "risposte": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "risposte_en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "secondi": 15,
+      "testo": "Nella Scala 40, quanti mazzi di carte francesi (con i Jolly) si usano tipicamente?",
+      "testo_en": "In Scala 40, how many French decks (including Jokers) are typically used?"
+    },
+    {
+      "argomento": "Storia delle Carte",
+      "argomento_en": "History of Cards",
+      "corretta": 1,
+      "risposte": [
+        "Giulio Cesare",
+        "Carlo Magno",
+        "Alessandro Magno",
+        "Re Davide"
+      ],
+      "risposte_en": [
+        "Julius Caesar",
+        "Charlemagne",
+        "Alexander the Great",
+        "King David"
+      ],
+      "secondi": 25,
+      "testo": "Quale figura storica è tradizionalmente associata in Francia al Re di Cuori (spesso chiamato 'Re suicida' per l'illustrazione)?",
+      "testo_en": "Which historical figure is traditionally associated with the King of Hearts in the French deck?"
+    }
+  ],
+  "titolo": "Giochi di Carte / Card Games"
+}

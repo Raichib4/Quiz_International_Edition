@@ -1,0 +1,1005 @@
+{
+  "domande": [
+    {
+      "argomento": "Dèi greci",
+      "argomento_en": "Greek Gods",
+      "corretta": 1,
+      "risposte": [
+        "Poseidone",
+        "Zeus",
+        "Ade",
+        "Apollo"
+      ],
+      "risposte_en": [
+        "Poseidon",
+        "Zeus",
+        "Hades",
+        "Apollo"
+      ],
+      "secondi": 20,
+      "testo": "Chi era il re degli dèi dell'Olimpo nella mitologia greca?",
+      "testo_en": "Who was the king of the Olympian gods in Greek mythology?"
+    },
+    {
+      "argomento": "Dèi romani",
+      "argomento_en": "Roman Gods",
+      "corretta": 1,
+      "risposte": [
+        "Marte",
+        "Giove",
+        "Nettuno",
+        "Saturno"
+      ],
+      "risposte_en": [
+        "Mars",
+        "Jupiter",
+        "Neptune",
+        "Saturn"
+      ],
+      "secondi": 20,
+      "testo": "Come chiamavano i Romani il dio greco Zeus?",
+      "testo_en": "What did the Romans call the Greek god Zeus?"
+    },
+    {
+      "argomento": "Dèi greci",
+      "argomento_en": "Greek Gods",
+      "corretta": 1,
+      "risposte": [
+        "Ade",
+        "Poseidone",
+        "Ermes",
+        "Ares"
+      ],
+      "risposte_en": [
+        "Hades",
+        "Poseidon",
+        "Hermes",
+        "Ares"
+      ],
+      "secondi": 20,
+      "testo": "Quale dio greco regnava sui mari e impugnava un tridente?",
+      "testo_en": "Which Greek god ruled the sea and carried a trident?"
+    },
+    {
+      "argomento": "Dèi romani",
+      "argomento_en": "Roman Gods",
+      "corretta": 1,
+      "risposte": [
+        "Plutone",
+        "Nettuno",
+        "Vulcano",
+        "Mercurio"
+      ],
+      "risposte_en": [
+        "Pluto",
+        "Neptune",
+        "Vulcan",
+        "Mercury"
+      ],
+      "secondi": 20,
+      "testo": "Qual era il nome romano del dio dei mari Poseidone?",
+      "testo_en": "What was the Roman name for the sea god Poseidon?"
+    },
+    {
+      "argomento": "Dèi greci",
+      "argomento_en": "Greek Gods",
+      "corretta": 0,
+      "risposte": [
+        "Ade",
+        "Ares",
+        "Efesto",
+        "Dioniso"
+      ],
+      "risposte_en": [
+        "Hades",
+        "Ares",
+        "Hephaestus",
+        "Dionysus"
+      ],
+      "secondi": 20,
+      "testo": "Chi era il dio greco dell'oltretomba e dei morti?",
+      "testo_en": "Who was the Greek god of the underworld and the dead?"
+    },
+    {
+      "argomento": "Dèi romani",
+      "argomento_en": "Roman Gods",
+      "corretta": 1,
+      "risposte": [
+        "Marte",
+        "Plutone",
+        "Giano",
+        "Bacco"
+      ],
+      "risposte_en": [
+        "Mars",
+        "Pluto",
+        "Janus",
+        "Bacchus"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiamava nella mitologia romana il dio dell'oltretomba Ade?",
+      "testo_en": "What was the Greek god Hades called in Roman mythology?"
+    },
+    {
+      "argomento": "Dèi greci",
+      "argomento_en": "Greek Gods",
+      "corretta": 1,
+      "risposte": [
+        "Era",
+        "Atena",
+        "Afrodite",
+        "Artemide"
+      ],
+      "risposte_en": [
+        "Hera",
+        "Athena",
+        "Aphrodite",
+        "Artemis"
+      ],
+      "secondi": 20,
+      "testo": "Quale dea greca era associata alla saggezza e aveva come simbolo la civetta?",
+      "testo_en": "Which Greek goddess of wisdom had the owl as her symbol?"
+    },
+    {
+      "argomento": "Dèi romani",
+      "argomento_en": "Roman Gods",
+      "corretta": 1,
+      "risposte": [
+        "Giunone",
+        "Minerva",
+        "Venere",
+        "Diana"
+      ],
+      "risposte_en": [
+        "Juno",
+        "Minerva",
+        "Venus",
+        "Diana"
+      ],
+      "secondi": 20,
+      "testo": "Qual era il nome romano della dea della saggezza Atena?",
+      "testo_en": "What was the Roman name for Athena, the goddess of wisdom?"
+    },
+    {
+      "argomento": "Dèi greci",
+      "argomento_en": "Greek Gods",
+      "corretta": 1,
+      "risposte": [
+        "Demetra",
+        "Afrodite",
+        "Estia",
+        "Era"
+      ],
+      "risposte_en": [
+        "Demeter",
+        "Aphrodite",
+        "Hestia",
+        "Hera"
+      ],
+      "secondi": 20,
+      "testo": "Chi era la dea greca dell'amore e della bellezza, nata dalla spuma del mare?",
+      "testo_en": "Who was the Greek goddess of love and beauty, born from sea foam?"
+    },
+    {
+      "argomento": "Dèi romani",
+      "argomento_en": "Roman Gods",
+      "corretta": 1,
+      "risposte": [
+        "Cerere",
+        "Venere",
+        "Vesta",
+        "Diana"
+      ],
+      "risposte_en": [
+        "Ceres",
+        "Venus",
+        "Vesta",
+        "Diana"
+      ],
+      "secondi": 20,
+      "testo": "Come chiamavano i Romani la dea dell'amore Afrodite?",
+      "testo_en": "What did the Romans call Aphrodite, the goddess of love?"
+    },
+    {
+      "argomento": "Dèi greci",
+      "argomento_en": "Greek Gods",
+      "corretta": 0,
+      "risposte": [
+        "Ares",
+        "Apollo",
+        "Ermes",
+        "Efesto"
+      ],
+      "risposte_en": [
+        "Ares",
+        "Apollo",
+        "Hermes",
+        "Hephaestus"
+      ],
+      "secondi": 20,
+      "testo": "Quale dio greco della guerra era figlio di Zeus ed Era?",
+      "testo_en": "Which Greek god of war was the son of Zeus and Hera?"
+    },
+    {
+      "argomento": "Dèi romani",
+      "argomento_en": "Roman Gods",
+      "corretta": 1,
+      "risposte": [
+        "Giove",
+        "Marte",
+        "Mercurio",
+        "Vulcano"
+      ],
+      "risposte_en": [
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Vulcan"
+      ],
+      "secondi": 20,
+      "testo": "Chi era il dio romano della guerra, da cui prende il nome il mese di marzo?",
+      "testo_en": "Who was the Roman god of war after whom the month of March is named?"
+    },
+    {
+      "argomento": "Dèi greci",
+      "argomento_en": "Greek Gods",
+      "corretta": 1,
+      "risposte": [
+        "Apollo",
+        "Ermes",
+        "Dioniso",
+        "Efesto"
+      ],
+      "risposte_en": [
+        "Apollo",
+        "Hermes",
+        "Dionysus",
+        "Hephaestus"
+      ],
+      "secondi": 20,
+      "testo": "Chi era il messaggero degli dèi greci, con i sandali alati?",
+      "testo_en": "Who was the messenger of the Greek gods, wearing winged sandals?"
+    },
+    {
+      "argomento": "Dèi romani",
+      "argomento_en": "Roman Gods",
+      "corretta": 1,
+      "risposte": [
+        "Vulcano",
+        "Mercurio",
+        "Bacco",
+        "Nettuno"
+      ],
+      "risposte_en": [
+        "Vulcan",
+        "Mercury",
+        "Bacchus",
+        "Neptune"
+      ],
+      "secondi": 20,
+      "testo": "Qual era il nome romano del messaggero degli dèi Ermes?",
+      "testo_en": "What was the Roman name for Hermes, the messenger god?"
+    },
+    {
+      "argomento": "Dèi greci",
+      "argomento_en": "Greek Gods",
+      "corretta": 1,
+      "risposte": [
+        "Ares",
+        "Efesto",
+        "Apollo",
+        "Dioniso"
+      ],
+      "risposte_en": [
+        "Ares",
+        "Hephaestus",
+        "Apollo",
+        "Dionysus"
+      ],
+      "secondi": 20,
+      "testo": "Quale dio greco era il fabbro divino del fuoco e dei vulcani?",
+      "testo_en": "Which Greek god was the divine blacksmith of fire and volcanoes?"
+    },
+    {
+      "argomento": "Dèi romani",
+      "argomento_en": "Roman Gods",
+      "corretta": 1,
+      "risposte": [
+        "Saturno",
+        "Vulcano",
+        "Marte",
+        "Giano"
+      ],
+      "risposte_en": [
+        "Saturn",
+        "Vulcan",
+        "Mars",
+        "Janus"
+      ],
+      "secondi": 20,
+      "testo": "Come chiamavano i Romani il dio del fuoco e della metallurgia Efesto?",
+      "testo_en": "What did the Romans call Hephaestus, the god of fire and metalworking?"
+    },
+    {
+      "argomento": "Dèi greci",
+      "argomento_en": "Greek Gods",
+      "corretta": 1,
+      "risposte": [
+        "Era",
+        "Artemide",
+        "Demetra",
+        "Afrodite"
+      ],
+      "risposte_en": [
+        "Hera",
+        "Artemis",
+        "Demeter",
+        "Aphrodite"
+      ],
+      "secondi": 20,
+      "testo": "Quale dea greca della caccia era sorella gemella di Apollo?",
+      "testo_en": "Which Greek goddess of the hunt was the twin sister of Apollo?"
+    },
+    {
+      "argomento": "Dèi romani",
+      "argomento_en": "Roman Gods",
+      "corretta": 1,
+      "risposte": [
+        "Venere",
+        "Diana",
+        "Giunone",
+        "Cerere"
+      ],
+      "risposte_en": [
+        "Venus",
+        "Diana",
+        "Juno",
+        "Ceres"
+      ],
+      "secondi": 20,
+      "testo": "Qual era il nome romano della dea della caccia Artemide?",
+      "testo_en": "What was the Roman name for Artemis, the goddess of the hunt?"
+    },
+    {
+      "argomento": "Dèi greci",
+      "argomento_en": "Greek Gods",
+      "corretta": 1,
+      "risposte": [
+        "Apollo",
+        "Dioniso",
+        "Ermes",
+        "Pan"
+      ],
+      "risposte_en": [
+        "Apollo",
+        "Dionysus",
+        "Hermes",
+        "Pan"
+      ],
+      "secondi": 20,
+      "testo": "Chi era il dio greco del vino, del teatro e delle feste?",
+      "testo_en": "Who was the Greek god of wine, theater, and festivity?"
+    },
+    {
+      "argomento": "Dèi romani",
+      "argomento_en": "Roman Gods",
+      "corretta": 1,
+      "risposte": [
+        "Saturno",
+        "Bacco",
+        "Mercurio",
+        "Plutone"
+      ],
+      "risposte_en": [
+        "Saturn",
+        "Bacchus",
+        "Mercury",
+        "Pluto"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiamava a Roma il dio del vino Dioniso?",
+      "testo_en": "What was Dionysus, the god of wine, called in Rome?"
+    },
+    {
+      "argomento": "Dèi romani",
+      "argomento_en": "Roman Gods",
+      "corretta": 1,
+      "risposte": [
+        "Marte",
+        "Giano",
+        "Saturno",
+        "Apollo"
+      ],
+      "risposte_en": [
+        "Mars",
+        "Janus",
+        "Saturn",
+        "Apollo"
+      ],
+      "secondi": 20,
+      "testo": "Quale dio romano aveva due facce per guardare il passato e il futuro?",
+      "testo_en": "Which Roman god had two faces to look at both the past and the future?"
+    },
+    {
+      "argomento": "Eroi greci",
+      "argomento_en": "Greek Heroes",
+      "corretta": 2,
+      "risposte": [
+        "7",
+        "10",
+        "12",
+        "15"
+      ],
+      "risposte_en": [
+        "7",
+        "10",
+        "12",
+        "15"
+      ],
+      "secondi": 20,
+      "testo": "Quante fatiche dovette compiere l'eroe Eracle (Ercole)?",
+      "testo_en": "How many labors did the hero Heracles (Hercules) have to complete?"
+    },
+    {
+      "argomento": "Eroi greci",
+      "argomento_en": "Greek Heroes",
+      "corretta": 1,
+      "risposte": [
+        "La spalla",
+        "Il tallone",
+        "Il petto",
+        "Il collo"
+      ],
+      "risposte_en": [
+        "His shoulder",
+        "His heel",
+        "His chest",
+        "His neck"
+      ],
+      "secondi": 20,
+      "testo": "Qual era il solo punto debole dell'eroe greco Achille?",
+      "testo_en": "What was the only weak spot of the Greek hero Achilles?"
+    },
+    {
+      "argomento": "Eroi greci",
+      "argomento_en": "Greek Heroes",
+      "corretta": 1,
+      "risposte": [
+        "Teseo",
+        "Perseo",
+        "Giasone",
+        "Ulisse"
+      ],
+      "risposte_en": [
+        "Theseus",
+        "Perseus",
+        "Jason",
+        "Odysseus"
+      ],
+      "secondi": 20,
+      "testo": "Quale eroe greco usò uno scudo lucido come specchio per sconfiggere Medusa?",
+      "testo_en": "Which Greek hero used a shiny shield as a mirror to defeat Medusa?"
+    },
+    {
+      "argomento": "Eroi greci",
+      "argomento_en": "Greek Heroes",
+      "corretta": 1,
+      "risposte": [
+        "Perseo",
+        "Teseo",
+        "Eracle",
+        "Achille"
+      ],
+      "risposte_en": [
+        "Perseus",
+        "Theseus",
+        "Heracles",
+        "Achilles"
+      ],
+      "secondi": 20,
+      "testo": "Chi uccise il Minotauro nel labirinto di Creta?",
+      "testo_en": "Who killed the Minotaur in the labyrinth of Crete?"
+    },
+    {
+      "argomento": "Eroi greci",
+      "argomento_en": "Greek Heroes",
+      "corretta": 1,
+      "risposte": [
+        "Medea",
+        "Arianna",
+        "Elena",
+        "Penelope"
+      ],
+      "risposte_en": [
+        "Medea",
+        "Ariadne",
+        "Helen",
+        "Penelope"
+      ],
+      "secondi": 20,
+      "testo": "Chi diede a Teseo il filo per uscire dal labirinto?",
+      "testo_en": "Who gave Theseus the thread to find his way out of the labyrinth?"
+    },
+    {
+      "argomento": "Eroi greci",
+      "argomento_en": "Greek Heroes",
+      "corretta": 1,
+      "risposte": [
+        "Achille",
+        "Ulisse (Odisseo)",
+        "Enea",
+        "Teseo"
+      ],
+      "risposte_en": [
+        "Achilles",
+        "Odysseus (Ulysses)",
+        "Aeneas",
+        "Theseus"
+      ],
+      "secondi": 20,
+      "testo": "Quale eroe greco impiegò dieci anni per tornare a casa a Itaca dopo la guerra di Troia?",
+      "testo_en": "Which Greek hero took ten years to return home to Ithaca after the Trojan War?"
+    },
+    {
+      "argomento": "Eroi greci",
+      "argomento_en": "Greek Heroes",
+      "corretta": 1,
+      "risposte": [
+        "Elena",
+        "Penelope",
+        "Cassandra",
+        "Circe"
+      ],
+      "risposte_en": [
+        "Helen",
+        "Penelope",
+        "Cassandra",
+        "Circe"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiamava la moglie fedele che aspettò Ulisse a Itaca?",
+      "testo_en": "What was the name of the faithful wife who waited for Odysseus in Ithaca?"
+    },
+    {
+      "argomento": "Eroi greci",
+      "argomento_en": "Greek Heroes",
+      "corretta": 1,
+      "risposte": [
+        "Odissea",
+        "Argo",
+        "Dedalo",
+        "Tritone"
+      ],
+      "risposte_en": [
+        "Odyssey",
+        "Argo",
+        "Daedalus",
+        "Triton"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiamava la nave su cui Giasone e gli Argonauti cercarono il Vello d'Oro?",
+      "testo_en": "What was the name of the ship Jason and the Argonauts sailed to find the Golden Fleece?"
+    },
+    {
+      "argomento": "Miti greci",
+      "argomento_en": "Greek Myths",
+      "corretta": 1,
+      "risposte": [
+        "Dedalo",
+        "Icaro",
+        "Orfeo",
+        "Perseo"
+      ],
+      "risposte_en": [
+        "Daedalus",
+        "Icarus",
+        "Orpheus",
+        "Perseus"
+      ],
+      "secondi": 20,
+      "testo": "Chi volò troppo vicino al Sole facendo sciogliere la cera delle sue ali?",
+      "testo_en": "Who flew too close to the Sun, melting the wax on his wings?"
+    },
+    {
+      "argomento": "Miti greci",
+      "argomento_en": "Greek Myths",
+      "corretta": 1,
+      "risposte": [
+        "Atlante",
+        "Prometeo",
+        "Crono",
+        "Tifone"
+      ],
+      "risposte_en": [
+        "Atlas",
+        "Prometheus",
+        "Cronus",
+        "Typhon"
+      ],
+      "secondi": 20,
+      "testo": "Quale titano rubò il fuoco agli dèi per donarlo agli esseri umani?",
+      "testo_en": "Which Titan stole fire from the gods to give it to humanity?"
+    },
+    {
+      "argomento": "Miti greci",
+      "argomento_en": "Greek Myths",
+      "corretta": 1,
+      "risposte": [
+        "Prometeo",
+        "Atlante",
+        "Crono",
+        "Iperione"
+      ],
+      "risposte_en": [
+        "Prometheus",
+        "Atlas",
+        "Cronus",
+        "Hyperion"
+      ],
+      "secondi": 20,
+      "testo": "Quale titano fu condannato a reggere il cielo sulle proprie spalle?",
+      "testo_en": "Which Titan was condemned to hold up the sky on his shoulders?"
+    },
+    {
+      "argomento": "Miti greci",
+      "argomento_en": "Greek Myths",
+      "corretta": 1,
+      "risposte": [
+        "Un libro",
+        "Un vaso (o scrigno)",
+        "Una porta",
+        "Una lettera"
+      ],
+      "risposte_en": [
+        "A book",
+        "A jar (or box)",
+        "A door",
+        "A letter"
+      ],
+      "secondi": 20,
+      "testo": "Cosa aprì Pandora liberando tutti i mali del mondo?",
+      "testo_en": "What did Pandora open, releasing all the evils into the world?"
+    },
+    {
+      "argomento": "Miti greci",
+      "argomento_en": "Greek Myths",
+      "corretta": 1,
+      "risposte": [
+        "Diventava pietra",
+        "Diventava oro",
+        "Spariva",
+        "Prendeva fuoco"
+      ],
+      "risposte_en": [
+        "It turned to stone",
+        "It turned to gold",
+        "It vanished",
+        "It caught fire"
+      ],
+      "secondi": 20,
+      "testo": "Cosa succedeva a tutto ciò che toccava il re Mida?",
+      "testo_en": "What happened to everything King Midas touched?"
+    },
+    {
+      "argomento": "Miti greci",
+      "argomento_en": "Greek Myths",
+      "corretta": 1,
+      "risposte": [
+        "Della ninfa Eco",
+        "Di sé stesso",
+        "Di Afrodite",
+        "Di Euridice"
+      ],
+      "risposte_en": [
+        "The nymph Echo",
+        "Himself",
+        "Aphrodite",
+        "Eurydice"
+      ],
+      "secondi": 20,
+      "testo": "Di chi si innamorò Narciso guardando la propria immagine nell'acqua?",
+      "testo_en": "Who did Narcissus fall in love with when he looked into the water?"
+    },
+    {
+      "argomento": "Miti greci",
+      "argomento_en": "Greek Myths",
+      "corretta": 1,
+      "risposte": [
+        "Apollo",
+        "Orfeo",
+        "Pan",
+        "Teseo"
+      ],
+      "risposte_en": [
+        "Apollo",
+        "Orpheus",
+        "Pan",
+        "Theseus"
+      ],
+      "secondi": 20,
+      "testo": "Quale musico scese nell'oltretomba per riportare indietro la moglie Euridice?",
+      "testo_en": "Which musician descended into the underworld to bring back his wife Eurydice?"
+    },
+    {
+      "argomento": "Miti greci",
+      "argomento_en": "Greek Myths",
+      "corretta": 1,
+      "risposte": [
+        "Tantalo",
+        "Sisifo",
+        "Issione",
+        "Mida"
+      ],
+      "risposte_en": [
+        "Tantalus",
+        "Sisyphus",
+        "Ixion",
+        "Midas"
+      ],
+      "secondi": 20,
+      "testo": "Chi era condannato a spingere un enorme masso su per una montagna per l'eternità?",
+      "testo_en": "Who was condemned to push a huge boulder up a mountain for eternity?"
+    },
+    {
+      "argomento": "Miti greci",
+      "argomento_en": "Greek Myths",
+      "corretta": 1,
+      "risposte": [
+        "Un tunnel segreto",
+        "Un cavallo di legno",
+        "Una tempesta",
+        "Un ponte galleggiante"
+      ],
+      "risposte_en": [
+        "A secret tunnel",
+        "A wooden horse",
+        "A storm",
+        "A floating bridge"
+      ],
+      "secondi": 20,
+      "testo": "Quale trucco usarono i Greci per entrare nella città di Troia?",
+      "testo_en": "What trick did the Greeks use to enter the city of Troy?"
+    },
+    {
+      "argomento": "Creature mitologiche",
+      "argomento_en": "Mythical Creatures",
+      "corretta": 1,
+      "risposte": [
+        "Ortro",
+        "Cerbero",
+        "Idra",
+        "Chimera"
+      ],
+      "risposte_en": [
+        "Orthrus",
+        "Cerberus",
+        "Hydra",
+        "Chimera"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il cane a tre teste che fa la guardia all'oltretomba?",
+      "testo_en": "What is the name of the three-headed dog guarding the underworld?"
+    },
+    {
+      "argomento": "Creature mitologiche",
+      "argomento_en": "Mythical Creatures",
+      "corretta": 1,
+      "risposte": [
+        "Centauro",
+        "Pegaso",
+        "Grifone",
+        "Sleipnir"
+      ],
+      "risposte_en": [
+        "Centaur",
+        "Pegasus",
+        "Griffin",
+        "Sleipnir"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il cavallo alato della mitologia greca?",
+      "testo_en": "What is the name of the winged horse in Greek mythology?"
+    },
+    {
+      "argomento": "Creature mitologiche",
+      "argomento_en": "Mythical Creatures",
+      "corretta": 1,
+      "risposte": [
+        "Sfinge",
+        "Medusa",
+        "Scilla",
+        "Arpia"
+      ],
+      "risposte_en": [
+        "Sphinx",
+        "Medusa",
+        "Scylla",
+        "Harpy"
+      ],
+      "secondi": 20,
+      "testo": "Quale mostro con serpenti al posto dei capelli trasformava in pietra chi lo guardava?",
+      "testo_en": "Which monster with snakes for hair turned anyone who looked at her to stone?"
+    },
+    {
+      "argomento": "Creature mitologiche",
+      "argomento_en": "Mythical Creatures",
+      "corretta": 1,
+      "risposte": [
+        "Titani",
+        "Ciclopi",
+        "Centauri",
+        "Satiri"
+      ],
+      "risposte_en": [
+        "Titans",
+        "Cyclopes",
+        "Centaurs",
+        "Satyrs"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiamavano i giganti con un solo grande occhio in mezzo alla fronte?",
+      "testo_en": "What were the giants with a single eye in the middle of their forehead called?"
+    },
+    {
+      "argomento": "Creature mitologiche",
+      "argomento_en": "Mythical Creatures",
+      "corretta": 1,
+      "risposte": [
+        "Chimera",
+        "Idra di Lerna",
+        "Sfinge",
+        "Echidna"
+      ],
+      "risposte_en": [
+        "Chimera",
+        "Lernaean Hydra",
+        "Sphinx",
+        "Echidna"
+      ],
+      "secondi": 20,
+      "testo": "Chi era il mostruoso serpente d'acqua a cui ricrescevano le teste appena tagliate?",
+      "testo_en": "Which water serpent grew new heads whenever one was cut off?"
+    },
+    {
+      "argomento": "Creature mitologiche",
+      "argomento_en": "Mythical Creatures",
+      "corretta": 1,
+      "risposte": [
+        "Satiri",
+        "Centauri",
+        "Minotauri",
+        "Grifoni"
+      ],
+      "risposte_en": [
+        "Satyrs",
+        "Centaurs",
+        "Minotaurs",
+        "Griffins"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiamano le creature metà uomo e metà cavallo?",
+      "testo_en": "What are the creatures that are half human and half horse called?"
+    },
+    {
+      "argomento": "Creature mitologiche",
+      "argomento_en": "Mythical Creatures",
+      "corretta": 1,
+      "risposte": [
+        "Minosse",
+        "Caronte",
+        "Ermes",
+        "Tanato"
+      ],
+      "risposte_en": [
+        "Minos",
+        "Charon",
+        "Hermes",
+        "Thanatos"
+      ],
+      "secondi": 20,
+      "testo": "Chi era il traghettatore che portava le anime attraverso il fiume Stige?",
+      "testo_en": "Who was the ferryman who carried souls across the river Styx?"
+    },
+    {
+      "argomento": "Miti romani",
+      "argomento_en": "Roman Myths",
+      "corretta": 1,
+      "risposte": [
+        "Castore e Polluce",
+        "Romolo e Remo",
+        "Enea e Ascanio",
+        "Numa e Tullio"
+      ],
+      "risposte_en": [
+        "Castor and Pollux",
+        "Romulus and Remus",
+        "Aeneas and Ascanius",
+        "Numa and Tullus"
+      ],
+      "secondi": 20,
+      "testo": "Chi sono i due gemelli leggendari che fondarono Roma?",
+      "testo_en": "Who are the two legendary twin brothers who founded Rome?"
+    },
+    {
+      "argomento": "Miti romani",
+      "argomento_en": "Roman Myths",
+      "corretta": 1,
+      "risposte": [
+        "Una cerva",
+        "Una lupa",
+        "Una leonessa",
+        "Un'aquila"
+      ],
+      "risposte_en": [
+        "A deer",
+        "A she-wolf",
+        "A lioness",
+        "An eagle"
+      ],
+      "secondi": 20,
+      "testo": "Quale animale allattò i gemelli Romolo e Remo dopo che furono abbandonati sul Tevere?",
+      "testo_en": "Which animal nursed the twins Romulus and Remus after they were abandoned by the Tiber?"
+    },
+    {
+      "argomento": "Miti romani",
+      "argomento_en": "Roman Myths",
+      "corretta": 1,
+      "risposte": [
+        "Ettore",
+        "Enea",
+        "Paride",
+        "Ulisse"
+      ],
+      "risposte_en": [
+        "Hector",
+        "Aeneas",
+        "Paris",
+        "Odysseus"
+      ],
+      "secondi": 20,
+      "testo": "Quale eroe troiano fuggì in Italia dando origine alla stirpe di Roma nell'Eneide?",
+      "testo_en": "Which Trojan hero fled to Italy and became an ancestor of Rome in the Aeneid?"
+    },
+    {
+      "argomento": "Miti romani",
+      "argomento_en": "Roman Myths",
+      "corretta": 1,
+      "risposte": [
+        "I corvi",
+        "Le oche",
+        "Le aquile",
+        "Le colombe"
+      ],
+      "risposte_en": [
+        "Ravens",
+        "Geese",
+        "Eagles",
+        "Doves"
+      ],
+      "secondi": 20,
+      "testo": "Quali uccelli sacri a Giunone avvertirono i Romani dell'attacco notturno dei Galli sul Campidoglio?",
+      "testo_en": "Which birds sacred to Juno warned the Romans of a night attack by the Gauls on the Capitoline Hill?"
+    },
+    {
+      "argomento": "Miti romani",
+      "argomento_en": "Roman Myths",
+      "corretta": 1,
+      "risposte": [
+        "Cerere",
+        "Vesta",
+        "Flora",
+        "Bellona"
+      ],
+      "risposte_en": [
+        "Ceres",
+        "Vesta",
+        "Flora",
+        "Bellona"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiamava la dea romana del focolare domestico, custodito da sacerdotesse chiamate Vestali?",
+      "testo_en": "What was the Roman goddess of the hearth, served by priestesses called Vestals, named?"
+    }
+  ],
+  "titolo": "Miti Greci e Romani / Greek & Roman Myths"
+}

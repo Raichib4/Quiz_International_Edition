@@ -1,0 +1,905 @@
+{
+  "domande": [
+    {
+      "argomento": "Filosofia Antica",
+      "argomento_en": "Ancient Philosophy",
+      "corretta": 1,
+      "risposte": [
+        "Parmenide",
+        "Eraclito",
+        "Talete",
+        "Democrito"
+      ],
+      "risposte_en": [
+        "Parmenides",
+        "Heraclitus",
+        "Thales",
+        "Democritus"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo presocratico di Efeso è associato al concetto del continuo divenire ('tutto scorre', panta rhei)?",
+      "testo_en": "Which pre-Socratic philosopher from Ephesus is associated with constant flux ('everything flows', panta rhei)?"
+    },
+    {
+      "argomento": "Filosofia Antica",
+      "argomento_en": "Ancient Philosophy",
+      "corretta": 3,
+      "risposte": [
+        "Apologia di Socrate",
+        "Fedone",
+        "Simposio",
+        "La Repubblica"
+      ],
+      "risposte_en": [
+        "Apology",
+        "Phaedo",
+        "Symposium",
+        "The Republic"
+      ],
+      "secondi": 20,
+      "testo": "In quale dialogo di Platone compare il celebre 'Mito della caverna'?",
+      "testo_en": "In which dialogue by Plato does the famous 'Allegory of the Cave' appear?"
+    },
+    {
+      "argomento": "Filosofia Antica",
+      "argomento_en": "Ancient Philosophy",
+      "corretta": 2,
+      "risposte": [
+        "Giardino",
+        "Accademia",
+        "Liceo",
+        "Stoà"
+      ],
+      "risposte_en": [
+        "The Garden",
+        "Academy",
+        "Lyceum",
+        "Stoa"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiamava la scuola filosofica fondata da Aristotele ad Atene, nota anche come Peripato?",
+      "testo_en": "What was the name of the school founded by Aristotle in Athens?"
+    },
+    {
+      "argomento": "Filosofia Antica",
+      "argomento_en": "Ancient Philosophy",
+      "corretta": 2,
+      "risposte": [
+        "Cicerone",
+        "Epitteto",
+        "Marco Aurelio",
+        "Seneca"
+      ],
+      "risposte_en": [
+        "Cicero",
+        "Epictetus",
+        "Marcus Aurelius",
+        "Seneca"
+      ],
+      "secondi": 15,
+      "testo": "Quale filosofo romano e imperatore scrisse i 'Colloqui con sé stesso' (Pensieri), uno dei testi chiave dello stoicismo?",
+      "testo_en": "Which Roman emperor wrote 'Meditations', one of the foundational texts of Stoicism?"
+    },
+    {
+      "argomento": "Filosofia Moderna",
+      "argomento_en": "Modern Philosophy",
+      "corretta": 1,
+      "risposte": [
+        "Gottfried Wilhelm Leibniz",
+        "Baruch Spinoza",
+        "René Descartes",
+        "John Locke"
+      ],
+      "risposte_en": [
+        "Gottfried Wilhelm Leibniz",
+        "Baruch Spinoza",
+        "René Descartes",
+        "John Locke"
+      ],
+      "secondi": 25,
+      "testo": "Quale filosofo olandese di origine ebraico-portoghese espose la sua 'Etica' seguendo un rigoroso metodo geometrico?",
+      "testo_en": "Which 17th-century Dutch philosopher presented his 'Ethics' using a geometric method of axioms and proofs?"
+    },
+    {
+      "argomento": "Filosofia Moderna",
+      "argomento_en": "Modern Philosophy",
+      "corretta": 0,
+      "risposte": [
+        "Immanuel Kant",
+        "Georg Wilhelm Friedrich Hegel",
+        "Arthur Schopenhauer",
+        "Johann Gottlieb Fichte"
+      ],
+      "risposte_en": [
+        "Immanuel Kant",
+        "Georg Wilhelm Friedrich Hegel",
+        "Arthur Schopenhauer",
+        "Johann Gottlieb Fichte"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo tedesco definì l''imperativo categorico' nella 'Critica della ragion pratica'?",
+      "testo_en": "Which German philosopher formulated the 'categorical imperative' as the foundation of moral law?"
+    },
+    {
+      "argomento": "Filosofia Moderna",
+      "argomento_en": "Modern Philosophy",
+      "corretta": 1,
+      "risposte": [
+        "David Hume",
+        "Thomas Hobbes",
+        "John Locke",
+        "Francis Bacon"
+      ],
+      "risposte_en": [
+        "David Hume",
+        "Thomas Hobbes",
+        "John Locke",
+        "Francis Bacon"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo inglese pubblicò il 'Leviatano' nel 1651 descrivendo lo stato di natura come 'guerra di tutti contro tutti'?",
+      "testo_en": "Which English philosopher published 'Leviathan' in 1651, describing the state of nature as 'solitary, poor, nasty, brutish, and short'?"
+    },
+    {
+      "argomento": "Filosofia Moderna",
+      "argomento_en": "Modern Philosophy",
+      "corretta": 0,
+      "risposte": [
+        "David Hume",
+        "Thomas Reid",
+        "George Berkeley",
+        "Adam Smith"
+      ],
+      "risposte_en": [
+        "David Hume",
+        "Thomas Reid",
+        "George Berkeley",
+        "Adam Smith"
+      ],
+      "secondi": 25,
+      "testo": "Quale filosofo scozzese dell'Illuminismo risvegliò Immanuel Kant dal suo celebre 'sonno dogmatico' con la critica al principio di causalità?",
+      "testo_en": "Which Scottish Enlightenment philosopher famously awoke Immanuel Kant from his 'dogmatic slumber'?"
+    },
+    {
+      "argomento": "Filosofia dell'Ottocento",
+      "argomento_en": "19th-Century Philosophy",
+      "corretta": 2,
+      "risposte": [
+        "Ludwig Feuerbach",
+        "Friedrich Nietzsche",
+        "Søren Kierkegaard",
+        "Arthur Schopenhauer"
+      ],
+      "risposte_en": [
+        "Ludwig Feuerbach",
+        "Friedrich Nietzsche",
+        "Søren Kierkegaard",
+        "Arthur Schopenhauer"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo danese è considerato uno dei padri dell'esistenzialismo con opere come 'Aut-Aut' e 'Timore e tremore'?",
+      "testo_en": "Which Danish philosopher is widely regarded as a founder of existentialism with works like 'Either/Or' and 'Fear and Trembling'?"
+    },
+    {
+      "argomento": "Filosofia dell'Ottocento",
+      "argomento_en": "19th-Century Philosophy",
+      "corretta": 3,
+      "risposte": [
+        "La gaia scienza",
+        "Ecce Homo",
+        "Al di là del bene e del male",
+        "Così parlò Zarathustra"
+      ],
+      "risposte_en": [
+        "The Gay Science",
+        "Ecce Homo",
+        "Beyond Good and Evil",
+        "Thus Spoke Zarathustra"
+      ],
+      "secondi": 20,
+      "testo": "In quale opera Friedrich Nietzsche introduce il profeta persiano che annuncia l'Oltreuomo e l'eterno ritorno?",
+      "testo_en": "In which work does Friedrich Nietzsche introduce the concepts of the Übermensch and eternal recurrence through a Persian prophet?"
+    },
+    {
+      "argomento": "Filosofia Contemporanea",
+      "argomento_en": "Contemporary Philosophy",
+      "corretta": 0,
+      "risposte": [
+        "Hannah Arendt",
+        "Simone Weil",
+        "Simone de Beauvoir",
+        "Martha Nussbaum"
+      ],
+      "risposte_en": [
+        "Hannah Arendt",
+        "Simone Weil",
+        "Simone de Beauvoir",
+        "Martha Nussbaum"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofa politica tedesca naturalizzata statunitense coniò l'espressione 'la banalità del male' seguendo il processo Eichmann?",
+      "testo_en": "Which political theorist coined the phrase 'the banality of evil' while covering the Eichmann trial?"
+    },
+    {
+      "argomento": "Filosofia Contemporanea",
+      "argomento_en": "Contemporary Philosophy",
+      "corretta": 0,
+      "risposte": [
+        "Karl Popper",
+        "Thomas Kuhn",
+        "Ludwig Wittgenstein",
+        "Paul Feyerabend"
+      ],
+      "risposte_en": [
+        "Karl Popper",
+        "Thomas Kuhn",
+        "Ludwig Wittgenstein",
+        "Paul Feyerabend"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo della scienza austriaco introdusse il criterio della 'falsificabilità' per distinguere la scienza dalla pseudoscienza?",
+      "testo_en": "Which Austrian-British philosopher of science proposed 'falsifiability' as the criterion demarcating science from non-science?"
+    },
+    {
+      "argomento": "Filosofia Contemporanea",
+      "argomento_en": "Contemporary Philosophy",
+      "corretta": 3,
+      "risposte": [
+        "Richard Rorty",
+        "Robert Nozick",
+        "Michael Sandel",
+        "John Rawls"
+      ],
+      "risposte_en": [
+        "Richard Rorty",
+        "Robert Nozick",
+        "Michael Sandel",
+        "John Rawls"
+      ],
+      "secondi": 25,
+      "testo": "Quale filosofo statunitense pubblicò nel 1971 'Una teoria della giustizia', introducendo l'esperimento mentale del 'velo di ignoranza'?",
+      "testo_en": "Which American philosopher published 'A Theory of Justice' (1971), introducing the 'veil of ignorance' thought experiment?"
+    },
+    {
+      "argomento": "Filosofia Contemporanea",
+      "argomento_en": "Contemporary Philosophy",
+      "corretta": 0,
+      "risposte": [
+        "Ludwig Wittgenstein",
+        "Bertrand Russell",
+        "Martin Heidegger",
+        "Edmund Husserl"
+      ],
+      "risposte_en": [
+        "Ludwig Wittgenstein",
+        "Bertrand Russell",
+        "Martin Heidegger",
+        "Edmund Husserl"
+      ],
+      "secondi": 25,
+      "testo": "Quale filosofo austriaco scrisse il 'Tractatus logico-philosophicus', concludendo con 'Su ciò di cui non si può parlare, si deve tacere'?",
+      "testo_en": "Which Austrian philosopher wrote 'Tractatus Logico-Philosophicus', ending with 'Whereof one cannot speak, thereof one must be silent'?"
+    },
+    {
+      "argomento": "Filosofia Contemporanea",
+      "argomento_en": "Contemporary Philosophy",
+      "corretta": 2,
+      "risposte": [
+        "Jean-Paul Sartre",
+        "Gilles Deleuze",
+        "Michel Foucault",
+        "Jacques Derrida"
+      ],
+      "risposte_en": [
+        "Jean-Paul Sartre",
+        "Gilles Deleuze",
+        "Michel Foucault",
+        "Jacques Derrida"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo francese ha analizzato il rapporto tra potere, sapere e istituzioni in opere come 'Sorvegliare e punire'?",
+      "testo_en": "Which French philosopher analyzed the relationship between power, knowledge, and institutions in 'Discipline and Punish'?"
+    },
+    {
+      "argomento": "Filosofia Contemporanea",
+      "argomento_en": "Contemporary Philosophy",
+      "corretta": 1,
+      "risposte": [
+        "Jürgen Habermas",
+        "Byung-Chul Han",
+        "Slavoj Žižek",
+        "Peter Sloterdijk"
+      ],
+      "risposte_en": [
+        "Jürgen Habermas",
+        "Byung-Chul Han",
+        "Slavoj Žižek",
+        "Peter Sloterdijk"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo sudcoreano-tedesco è l'autore di saggi di critica culturale come 'La società della stanchezza'?",
+      "testo_en": "Which South Korean-born German philosopher wrote cultural criticism essays including 'The Burnout Society'?"
+    },
+    {
+      "argomento": "Filosofia Contemporanea",
+      "argomento_en": "Contemporary Philosophy",
+      "corretta": 2,
+      "risposte": [
+        "Gaston Bachelard",
+        "Imre Lakatos",
+        "Thomas Kuhn",
+        "Karl Popper"
+      ],
+      "risposte_en": [
+        "Gaston Bachelard",
+        "Imre Lakatos",
+        "Thomas Kuhn",
+        "Karl Popper"
+      ],
+      "secondi": 25,
+      "testo": "Quale filosofo della scienza introdusse il concetto di 'cambio di paradigma' ne 'La struttura delle rivoluzioni scientifiche' (1962)?",
+      "testo_en": "Which philosopher of science introduced the concept of a 'paradigm shift' in 'The Structure of Scientific Revolutions' (1962)?"
+    },
+    {
+      "argomento": "Filosofia Orientale",
+      "argomento_en": "Eastern Philosophy",
+      "corretta": 0,
+      "risposte": [
+        "Laozi (Lao Tzu)",
+        "Sun Tzu",
+        "Zhuangzi",
+        "Confucio"
+      ],
+      "risposte_en": [
+        "Laozi (Lao Tzu)",
+        "Sun Tzu",
+        "Zhuangzi",
+        "Confucius"
+      ],
+      "secondi": 20,
+      "testo": "A quale figura semileggendaria della Cina antica è attribuito il testo fondamentale del Taoismo, il 'Tao Te Ching'?",
+      "testo_en": "To which semi-legendary ancient Chinese figure is the foundational Taoist text 'Tao Te Ching' attributed?"
+    },
+    {
+      "argomento": "Letteratura Classica",
+      "argomento_en": "Classic Literature",
+      "corretta": 1,
+      "risposte": [
+        "Virgilio",
+        "Ovidio",
+        "Orazio",
+        "Lucrezio"
+      ],
+      "risposte_en": [
+        "Virgil",
+        "Ovid",
+        "Horace",
+        "Lucretius"
+      ],
+      "secondi": 20,
+      "testo": "Quale autore latino scrisse le 'Metamorfosi', poema mitologico in 15 libri che ha ispirato gran parte dell'arte europea?",
+      "testo_en": "Which Roman poet wrote the 'Metamorphoses', a 15-book mythological poem that inspired centuries of European art?"
+    },
+    {
+      "argomento": "Letteratura Europea",
+      "argomento_en": "European Literature",
+      "corretta": 3,
+      "risposte": [
+        "La nausea",
+        "I miserabili",
+        "Madame Bovary",
+        "Alla ricerca del tempo perduto"
+      ],
+      "risposte_en": [
+        "Nausea",
+        "Les Misérables",
+        "Madame Bovary",
+        "In Search of Lost Time"
+      ],
+      "secondi": 15,
+      "testo": "Quale romanzo di Marcel Proust in sette volumi inizia con il celebre episodio della madeleine inzuppata nel tè?",
+      "testo_en": "Which seven-volume novel by Marcel Proust features the famous episode of the madeleine dipped in tea?"
+    },
+    {
+      "argomento": "Letteratura Europea",
+      "argomento_en": "European Literature",
+      "corretta": 0,
+      "risposte": [
+        "Dublino",
+        "Londra",
+        "Edimburgo",
+        "Trieste"
+      ],
+      "risposte_en": [
+        "Dublin",
+        "London",
+        "Edinburgh",
+        "Trieste"
+      ],
+      "secondi": 15,
+      "testo": "In quale città è ambientata l'intera giornata (il 16 giugno 1904) narrata nell''Ulisse' di James Joyce?",
+      "testo_en": "In which city does the single day (June 16, 1904) of James Joyce's 'Ulysses' take place?"
+    },
+    {
+      "argomento": "Letteratura Europea",
+      "argomento_en": "European Literature",
+      "corretta": 1,
+      "risposte": [
+        "Stefan Zweig",
+        "Robert Musil",
+        "Arthur Schnitzler",
+        "Joseph Roth"
+      ],
+      "risposte_en": [
+        "Stefan Zweig",
+        "Robert Musil",
+        "Arthur Schnitzler",
+        "Joseph Roth"
+      ],
+      "secondi": 25,
+      "testo": "Quale scrittore austriaco scrisse il grande romanzo incompiuto 'L'uomo senza qualità'?",
+      "testo_en": "Which Austrian writer authored the monumental unfinished novel 'The Man Without Qualities'?"
+    },
+    {
+      "argomento": "Letteratura Europea",
+      "argomento_en": "European Literature",
+      "corretta": 0,
+      "risposte": [
+        "Thomas Mann",
+        "Heinrich Böll",
+        "Hermann Hesse",
+        "Günter Grass"
+      ],
+      "risposte_en": [
+        "Thomas Mann",
+        "Heinrich Böll",
+        "Hermann Hesse",
+        "Günter Grass"
+      ],
+      "secondi": 20,
+      "testo": "Quale scrittore tedesco, Nobel nel 1929, ambientò 'La montagna incantata' in un sanatorio alpino a Davos?",
+      "testo_en": "Which German Nobel laureate set his 1924 novel 'The Magic Mountain' in a tuberculosis sanatorium in Davos?"
+    },
+    {
+      "argomento": "Letteratura Europea",
+      "argomento_en": "European Literature",
+      "corretta": 3,
+      "risposte": [
+        "Fëdor Dostoevskij",
+        "Boris Pasternak",
+        "Nikolaj Gogol'",
+        "Michail Bulgakov"
+      ],
+      "risposte_en": [
+        "Fyodor Dostoevsky",
+        "Boris Pasternak",
+        "Nikolai Gogol",
+        "Mikhail Bulgakov"
+      ],
+      "secondi": 20,
+      "testo": "Quale scrittore russo è l'autore del romanzo satirico 'Il maestro e Margherita', pubblicato integralmente solo decenni dopo la sua morte?",
+      "testo_en": "Which Russian author wrote the satirical masterpiece 'The Master and Margarita', published in full decades after his death?"
+    },
+    {
+      "argomento": "Letteratura Europea",
+      "argomento_en": "European Literature",
+      "corretta": 2,
+      "risposte": [
+        "André Malraux",
+        "Jean-Paul Sartre",
+        "Albert Camus",
+        "Louis-Ferdinand Céline"
+      ],
+      "risposte_en": [
+        "André Malraux",
+        "Jean-Paul Sartre",
+        "Albert Camus",
+        "Louis-Ferdinand Céline"
+      ],
+      "secondi": 15,
+      "testo": "Chi è l'autore de 'Lo straniero' (1942) e de 'La peste' (1947), figure chiave della narrativa dell'assurdo?",
+      "testo_en": "Who wrote 'The Stranger' (1942) and 'The Plague' (1947)?"
+    },
+    {
+      "argomento": "Letteratura Europea",
+      "argomento_en": "European Literature",
+      "corretta": 2,
+      "risposte": [
+        "José Saramago",
+        "António Lobo Antunes",
+        "Fernando Pessoa",
+        "Luís de Camões"
+      ],
+      "risposte_en": [
+        "José Saramago",
+        "António Lobo Antunes",
+        "Fernando Pessoa",
+        "Luís de Camões"
+      ],
+      "secondi": 25,
+      "testo": "Quale autore portoghese creò numerosi 'eteronimi' (come Álvaro de Campos, Alberto Caeiro e Ricardo Reis) dotati di biografie e stili propri?",
+      "testo_en": "Which Portuguese writer created multiple 'heteronyms' (including Álvaro de Campos and Ricardo Reis) with distinct styles and biographies?"
+    },
+    {
+      "argomento": "Letteratura Europea",
+      "argomento_en": "European Literature",
+      "corretta": 3,
+      "risposte": [
+        "Fahrenheit 451",
+        "Noi",
+        "1984",
+        "Il mondo nuovo (Brave New World)"
+      ],
+      "risposte_en": [
+        "Fahrenheit 451",
+        "We",
+        "1984",
+        "Brave New World"
+      ],
+      "secondi": 20,
+      "testo": "Quale romanzo distopico del 1932 di Aldous Huxley immagina una società controllata dal condizionamento genetico e dalla droga 'soma'?",
+      "testo_en": "Which 1932 dystopian novel by Aldous Huxley depicts a society controlled by genetic engineering and the drug 'soma'?"
+    },
+    {
+      "argomento": "Letteratura Europea",
+      "argomento_en": "European Literature",
+      "corretta": 2,
+      "risposte": [
+        "Federigo Tozzi",
+        "Carlo Emilio Gadda",
+        "Italo Svevo",
+        "Luigi Pirandello"
+      ],
+      "risposte_en": [
+        "Federigo Tozzi",
+        "Carlo Emilio Gadda",
+        "Italo Svevo",
+        "Luigi Pirandello"
+      ],
+      "secondi": 15,
+      "testo": "Chi ha scritto il romanzo 'La coscienza di Zeno' (1923), uno dei pilastri del romanzo psicologico europeo?",
+      "testo_en": "Who wrote the 1923 psychological novel 'Zeno's Conscience' ('La coscienza di Zeno')?"
+    },
+    {
+      "argomento": "Letteratura Italiana",
+      "argomento_en": "Italian Literature",
+      "corretta": 1,
+      "risposte": [
+        "Primo Levi",
+        "Italo Calvino",
+        "Dino Buzzati",
+        "Umberto Eco"
+      ],
+      "risposte_en": [
+        "Primo Levi",
+        "Italo Calvino",
+        "Dino Buzzati",
+        "Umberto Eco"
+      ],
+      "secondi": 15,
+      "testo": "Quale scrittore italiano è l'autore de 'Le città invisibili', dialogo immaginario tra Marco Polo e Kublai Khan?",
+      "testo_en": "Which Italian author wrote 'Invisible Cities', an imagined dialogue between Marco Polo and Kublai Khan?"
+    },
+    {
+      "argomento": "Letteratura Italiana",
+      "argomento_en": "Italian Literature",
+      "corretta": 1,
+      "risposte": [
+        "Cristo si è fermato a Eboli",
+        "Il Gattopardo",
+        "I Viceré",
+        "I Malavoglia"
+      ],
+      "risposte_en": [
+        "Christ Stopped at Eboli",
+        "The Leopard (Il Gattopardo)",
+        "The Viceroys",
+        "The House by the Medlar Tree"
+      ],
+      "secondi": 15,
+      "testo": "Quale romanzo storico del 1958, pubblicato postumo, racconta il declino dell'aristocrazia siciliana attraverso il principe Fabrizio Salina?",
+      "testo_en": "Which posthumously published 1958 novel by Giuseppe Tomasi di Lampedusa depicts the decline of Sicilian aristocracy?"
+    },
+    {
+      "argomento": "Letteratura Italiana",
+      "argomento_en": "Italian Literature",
+      "corretta": 0,
+      "risposte": [
+        "Il deserto dei Tartari",
+        "La luna e i falò",
+        "Il giardino dei Finzi-Contini",
+        "Fontamara"
+      ],
+      "risposte_en": [
+        "The Tartar Steppe",
+        "The Moon and the Bonfires",
+        "The Garden of the Finzi-Continis",
+        "Fontamara"
+      ],
+      "secondi": 20,
+      "testo": "Quale romanzo del 1940 di Dino Buzzati racconta la lunga attesa del tenente Giovanni Drogo alla Fortezza Bastiani?",
+      "testo_en": "Which 1940 novel by Dino Buzzati follows Lieutenant Giovanni Drogo's lifelong wait at Fort Bastiani?"
+    },
+    {
+      "argomento": "Letteratura Italiana",
+      "argomento_en": "Italian Literature",
+      "corretta": 3,
+      "risposte": [
+        "Cesare Pavese",
+        "Elio Vittorini",
+        "Beppe Fenoglio",
+        "Primo Levi"
+      ],
+      "risposte_en": [
+        "Cesare Pavese",
+        "Elio Vittorini",
+        "Beppe Fenoglio",
+        "Primo Levi"
+      ],
+      "secondi": 15,
+      "testo": "Quale scrittore e chimico torinese raccontò la propria esperienza ad Auschwitz in 'Se questo è un uomo' (1947)?",
+      "testo_en": "Which Italian chemist and writer recounted his survival of Auschwitz in 'If This Is a Man' (1947)?"
+    },
+    {
+      "argomento": "Letteratura Italiana",
+      "argomento_en": "Italian Literature",
+      "corretta": 2,
+      "risposte": [
+        "Bernardo Gui",
+        "Jorge da Burgos",
+        "Guglielmo da Baskerville",
+        "Adso da Melk"
+      ],
+      "risposte_en": [
+        "Bernard Gui",
+        "Jorge of Burgos",
+        "William of Baskerville",
+        "Adso of Melk"
+      ],
+      "secondi": 20,
+      "testo": "Chi è il protagonista investigatore francescano del romanzo 'Il nome della rosa' di Umberto Eco?",
+      "testo_en": "Who is the Franciscan friar investigator in Umberto Eco's 'The Name of the Rose'?"
+    },
+    {
+      "argomento": "Letteratura Latinoamericana",
+      "argomento_en": "Latin American Literature",
+      "corretta": 1,
+      "risposte": [
+        "Gabriel García Márquez",
+        "Jorge Luis Borges",
+        "Julio Cortázar",
+        "Roberto Bolaño"
+      ],
+      "risposte_en": [
+        "Gabriel García Márquez",
+        "Jorge Luis Borges",
+        "Julio Cortázar",
+        "Roberto Bolaño"
+      ],
+      "secondi": 20,
+      "testo": "Quale scrittore argentino è l'autore delle celebri raccolte di racconti labirintici 'Finzioni' e 'L'Aleph'?",
+      "testo_en": "Which Argentine writer authored the labyrinthine short-story collections 'Ficciones' and 'The Aleph'?"
+    },
+    {
+      "argomento": "Letteratura Americana",
+      "argomento_en": "American Literature",
+      "corretta": 0,
+      "risposte": [
+        "Macondo",
+        "Santa María",
+        "Comala",
+        "Yoknapatawpha"
+      ],
+      "risposte_en": [
+        "Macondo",
+        "Santa María",
+        "Comala",
+        "Yoknapatawpha"
+      ],
+      "secondi": 15,
+      "testo": "In quale villaggio immaginario della Colombia è ambientato 'Cent'anni di solitudine' di Gabriel García Márquez?",
+      "testo_en": "In which fictional Colombian town is Gabriel García Márquez's 'One Hundred Years of Solitude' set?"
+    },
+    {
+      "argomento": "Letteratura Americana",
+      "argomento_en": "American Literature",
+      "corretta": 3,
+      "risposte": [
+        "Billy Budd",
+        "Bartleby lo scrivano",
+        "Il vecchio e il mare",
+        "Moby Dick"
+      ],
+      "risposte_en": [
+        "Billy Budd",
+        "Bartleby, the Scrivener",
+        "The Old Man and the Sea",
+        "Moby-Dick"
+      ],
+      "secondi": 15,
+      "testo": "Quale romanzo di Herman Melville del 1851 si apre con la celebre frase 'Chiamatemi Ismaele'?",
+      "testo_en": "Which 1851 novel by Herman Melville opens with the famous line 'Call me Ishmael'?"
+    },
+    {
+      "argomento": "Letteratura Americana",
+      "argomento_en": "American Literature",
+      "corretta": 1,
+      "risposte": [
+        "Ernest Hemingway",
+        "John Steinbeck",
+        "William Faulkner",
+        "F. Scott Fitzgerald"
+      ],
+      "risposte_en": [
+        "Ernest Hemingway",
+        "John Steinbeck",
+        "William Faulkner",
+        "F. Scott Fitzgerald"
+      ],
+      "secondi": 20,
+      "testo": "Quale scrittore statunitense vinse il Premio Pulitzer per 'Furore' (The Grapes of Wrath, 1939) e il Nobel nel 1962?",
+      "testo_en": "Which American author won the Pulitzer Prize for 'The Grapes of Wrath' (1939) and the 1962 Nobel Prize?"
+    },
+    {
+      "argomento": "Letteratura Americana",
+      "argomento_en": "American Literature",
+      "corretta": 2,
+      "risposte": [
+        "Alice Walker",
+        "Zora Neale Hurston",
+        "Toni Morrison",
+        "Maya Angelou"
+      ],
+      "risposte_en": [
+        "Alice Walker",
+        "Zora Neale Hurston",
+        "Toni Morrison",
+        "Maya Angelou"
+      ],
+      "secondi": 20,
+      "testo": "Quale autrice afroamericana vinse il Premio Nobel per la Letteratura nel 1993, celebre per il romanzo 'Amatissima' (Beloved)?",
+      "testo_en": "Which African American author won the 1993 Nobel Prize in Literature and wrote 'Beloved'?"
+    },
+    {
+      "argomento": "Letteratura Americana",
+      "argomento_en": "American Literature",
+      "corretta": 3,
+      "risposte": [
+        "Philip Roth",
+        "Don DeLillo",
+        "Cormac McCarthy",
+        "William Faulkner"
+      ],
+      "risposte_en": [
+        "Philip Roth",
+        "Don DeLillo",
+        "Cormac McCarthy",
+        "William Faulkner"
+      ],
+      "secondi": 25,
+      "testo": "Quale scrittore statunitense creò la contea immaginaria di Yoknapatawpha in romanzi come 'L'urlo e il furore'?",
+      "testo_en": "Which American novelist created the fictional Yoknapatawpha County in works like 'The Sound and the Fury'?"
+    },
+    {
+      "argomento": "Letteratura Asiatica",
+      "argomento_en": "Asian Literature",
+      "corretta": 2,
+      "risposte": [
+        "Kokoro",
+        "Storia di Heike",
+        "Storia di Genji (Genji Monogatari)",
+        "Note del guanciale"
+      ],
+      "risposte_en": [
+        "Kokoro",
+        "The Tale of the Heike",
+        "The Tale of Genji",
+        "The Pillow Book"
+      ],
+      "secondi": 20,
+      "testo": "Quale opera giapponese dell'XI secolo, scritta dalla nobildonna Murasaki Shikibu, è spesso considerata il primo romanzo della storia?",
+      "testo_en": "Which 11th-century Japanese work by noblewoman Murasaki Shikibu is often considered the world's first novel?"
+    },
+    {
+      "argomento": "Letteratura Asiatica",
+      "argomento_en": "Asian Literature",
+      "corretta": 3,
+      "risposte": [
+        "Yukio Mishima",
+        "Kenzaburō Ōe",
+        "Kazuo Ishiguro",
+        "Haruki Murakami"
+      ],
+      "risposte_en": [
+        "Yukio Mishima",
+        "Kenzaburō Ōe",
+        "Kazuo Ishiguro",
+        "Haruki Murakami"
+      ],
+      "secondi": 15,
+      "testo": "Quale scrittore giapponese contemporaneo è l'autore di 'Norwegian Wood', 'Kafka sulla spiaggia' e '1Q84'?",
+      "testo_en": "Which contemporary Japanese novelist wrote 'Norwegian Wood', 'Kafka on the Shore', and '1Q84'?"
+    },
+    {
+      "argomento": "Letteratura Britannica",
+      "argomento_en": "British Literature",
+      "corretta": 0,
+      "risposte": [
+        "Virginia Woolf",
+        "Jane Austen",
+        "Iris Murdoch",
+        "George Eliot"
+      ],
+      "risposte_en": [
+        "Virginia Woolf",
+        "Jane Austen",
+        "Iris Murdoch",
+        "George Eliot"
+      ],
+      "secondi": 15,
+      "testo": "Quale scrittrice britannica, figura chiave del Bloomsbury Group, scrisse 'La signora Dalloway' e 'Gita al faro'?",
+      "testo_en": "Which British modernist writer and Bloomsbury Group member wrote 'Mrs Dalloway' and 'To the Lighthouse'?"
+    },
+    {
+      "argomento": "Letteratura Britannica",
+      "argomento_en": "British Literature",
+      "corretta": 0,
+      "risposte": [
+        "Kazuo Ishiguro",
+        "Ian McEwan",
+        "Salman Rushdie",
+        "Julian Barnes"
+      ],
+      "risposte_en": [
+        "Kazuo Ishiguro",
+        "Ian McEwan",
+        "Salman Rushdie",
+        "Julian Barnes"
+      ],
+      "secondi": 20,
+      "testo": "Quale autore britannico di origine giapponese ha vinto il Nobel nel 2017 ed è celebre per 'Quel che resta del giorno'?",
+      "testo_en": "Which Japanese-born British author won the 2017 Nobel Prize in Literature and wrote 'The Remains of the Day'?"
+    },
+    {
+      "argomento": "Poesia",
+      "argomento_en": "Poetry",
+      "corretta": 1,
+      "risposte": [
+        "Paul Verlaine",
+        "Charles Baudelaire",
+        "Stéphane Mallarmé",
+        "Arthur Rimbaud"
+      ],
+      "risposte_en": [
+        "Paul Verlaine",
+        "Charles Baudelaire",
+        "Stéphane Mallarmé",
+        "Arthur Rimbaud"
+      ],
+      "secondi": 15,
+      "testo": "Quale poeta francese dell'Ottocento pubblicò la raccolta 'I fiori del male' (Les Fleurs du mal, 1857)?",
+      "testo_en": "Which 19th-century French poet published 'The Flowers of Evil' ('Les Fleurs du mal') in 1857?"
+    },
+    {
+      "argomento": "Poesia",
+      "argomento_en": "Poetry",
+      "corretta": 3,
+      "risposte": [
+        "Czesław Miłosz",
+        "Marina Cvetaeva",
+        "Anna Achmatova",
+        "Wisława Szymborska"
+      ],
+      "risposte_en": [
+        "Czesław Miłosz",
+        "Marina Tsvetaeva",
+        "Anna Akhmatova",
+        "Wisława Szymborska"
+      ],
+      "secondi": 25,
+      "testo": "Quale poetessa polacca vinse il Premio Nobel per la Letteratura nel 1996 per la sua poesia ironica e lucida?",
+      "testo_en": "Which Polish poet won the 1996 Nobel Prize in Literature for her precise, ironic verse?"
+    }
+  ],
+  "titolo": "Letteratura e Filosofia (Difficile) / Literature & Philosophy (Hard)"
+}

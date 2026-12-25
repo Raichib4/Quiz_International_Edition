@@ -1,0 +1,1005 @@
+{
+  "domande": [
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 1,
+      "risposte": [
+        "Platone",
+        "Socrate",
+        "Aristotele",
+        "Talete"
+      ],
+      "risposte_en": [
+        "Plato",
+        "Socrates",
+        "Aristotle",
+        "Thales"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo greco è celebre per la frase 'So di non sapere'?",
+      "testo_en": "Which Greek philosopher is famous for the phrase 'I know that I know nothing'?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 0,
+      "risposte": [
+        "Maieutica",
+        "Sofistica",
+        "Stoicismo",
+        "Scolastica"
+      ],
+      "risposte_en": [
+        "Maieutics",
+        "Sophistry",
+        "Stoicism",
+        "Scholasticism"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il metodo dialogico usato da Socrate per far emergere la verità tramite domande?",
+      "testo_en": "What is the Socratic method of asking questions to bring out truth called?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 1,
+      "risposte": [
+        "Mito di Sisifo",
+        "Mito della caverna",
+        "Mito di Icaro",
+        "Mito di Pandora"
+      ],
+      "risposte_en": [
+        "Myth of Sisyphus",
+        "Allegory of the Cave",
+        "Myth of Icarus",
+        "Myth of Pandora"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre mito di Platone descrive uomini incatenati che scambiano ombre per realtà?",
+      "testo_en": "Which famous Plato allegory describes prisoners mistaking shadows for reality?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 1,
+      "risposte": [
+        "Liceo",
+        "Accademia",
+        "Stoà",
+        "Giardino"
+      ],
+      "risposte_en": [
+        "Lyceum",
+        "Academy",
+        "Stoa",
+        "Garden"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiamava la scuola fondata da Platone ad Atene?",
+      "testo_en": "What was the name of the school founded by Plato in Athens?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 2,
+      "risposte": [
+        "Socrate",
+        "Platone",
+        "Aristotele",
+        "Epicuro"
+      ],
+      "risposte_en": [
+        "Socrates",
+        "Plato",
+        "Aristotle",
+        "Epicurus"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo fu maestro di Alessandro Magno e fondò il Liceo?",
+      "testo_en": "Which philosopher tutored Alexander the Great and founded the Lyceum?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 1,
+      "risposte": [
+        "Nell'estremo",
+        "Nel giusto mezzo",
+        "Nel caso",
+        "Nel piacere puro"
+      ],
+      "risposte_en": [
+        "At the extreme",
+        "In the golden mean",
+        "In chance",
+        "In pure pleasure"
+      ],
+      "secondi": 20,
+      "testo": "Secondo Aristotele, che cos'è la virtù morale rispetto a eccesso e difetto?",
+      "testo_en": "According to Aristotle, where does moral virtue lie between excess and deficiency?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 1,
+      "risposte": [
+        "Parmenide",
+        "Eraclito",
+        "Democrito",
+        "Pitagora"
+      ],
+      "risposte_en": [
+        "Parmenides",
+        "Heraclitus",
+        "Democritus",
+        "Pythagoras"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo presocratico è noto per il principio 'Tutto scorre' (Panta rhei)?",
+      "testo_en": "Which pre-Socratic philosopher is known for the idea 'Everything flows' (Panta rhei)?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 1,
+      "risposte": [
+        "Talete",
+        "Democrito",
+        "Empedocle",
+        "Anassimandro"
+      ],
+      "risposte_en": [
+        "Thales",
+        "Democritus",
+        "Empedocles",
+        "Anaximander"
+      ],
+      "secondi": 20,
+      "testo": "Chi sostenne nell'antichità che tutta la materia è composta da particelle indivisibili chiamate atomi?",
+      "testo_en": "Who argued in ancient Greece that all matter is made of indivisible particles called atoms?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 1,
+      "risposte": [
+        "Il fuoco",
+        "L'acqua",
+        "L'aria",
+        "La terra"
+      ],
+      "risposte_en": [
+        "Fire",
+        "Water",
+        "Air",
+        "Earth"
+      ],
+      "secondi": 20,
+      "testo": "Secondo Talete di Mileto, qual è il principio originario (arché) di tutte le cose?",
+      "testo_en": "According to Thales of Miletus, what is the fundamental element (arché) of all things?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 0,
+      "risposte": [
+        "Pitagora",
+        "Zenone",
+        "Gorgia",
+        "Protagora"
+      ],
+      "risposte_en": [
+        "Pythagoras",
+        "Zeno",
+        "Gorgias",
+        "Protagoras"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo e matematico riteneva che l'essenza dell'universo fosse espressa dai numeri?",
+      "testo_en": "Which philosopher and mathematician believed the universe was fundamentally based on numbers?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 0,
+      "risposte": [
+        "Protagora",
+        "Socrate",
+        "Aristotele",
+        "Seneca"
+      ],
+      "risposte_en": [
+        "Protagoras",
+        "Socrates",
+        "Aristotle",
+        "Seneca"
+      ],
+      "secondi": 20,
+      "testo": "Chi affermò 'L'uomo è misura di tutte le cose', principio tipico del relativismo sofista?",
+      "testo_en": "Who stated 'Man is the measure of all things', a key idea of Sophist relativism?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 0,
+      "risposte": [
+        "Stoicismo",
+        "Sofistica",
+        "Cinismo",
+        "Scetticismo"
+      ],
+      "risposte_en": [
+        "Stoicism",
+        "Sophistry",
+        "Cynicism",
+        "Skepticism"
+      ],
+      "secondi": 20,
+      "testo": "Quale scuola filosofica ellenistica insegnava a cercare la serenità (atarassia) attraverso l'autocontrollo?",
+      "testo_en": "Which Hellenistic school taught inner peace by practicing self-control over emotions?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 1,
+      "risposte": [
+        "Zenone",
+        "Epicuro",
+        "Diogene",
+        "Parmenide"
+      ],
+      "risposte_en": [
+        "Zeno",
+        "Epicurus",
+        "Diogenes",
+        "Parmenides"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo greco fondò il 'Giardino' e vedeva nella moderazione dei desideri la chiave della felicità?",
+      "testo_en": "Which Greek philosopher founded 'The Garden' and taught that simple living leads to happiness?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 0,
+      "risposte": [
+        "Diogene di Sinope",
+        "Epicuro",
+        "Aristippo",
+        "Pirrone"
+      ],
+      "risposte_en": [
+        "Diogenes of Sinope",
+        "Epicurus",
+        "Aristippus",
+        "Pyrrho"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo cinico viveva in una botte e si dice abbia chiesto ad Alessandro Magno di spostarsi dal sole?",
+      "testo_en": "Which Cynic philosopher reportedly lived in a barrel and asked Alexander the Great to stand out of his sunlight?"
+    },
+    {
+      "argomento": "Antica Grecia",
+      "argomento_en": "Ancient Greece",
+      "corretta": 0,
+      "risposte": [
+        "Zenone di Elea",
+        "Eraclito",
+        "Talete",
+        "Anassagora"
+      ],
+      "risposte_en": [
+        "Zeno of Elea",
+        "Heraclitus",
+        "Thales",
+        "Anaxagoras"
+      ],
+      "secondi": 20,
+      "testo": "Chi era il filosofo di Elea famoso per i paradossi sul movimento, come quello di Achille e la tartaruga?",
+      "testo_en": "Which philosopher from Elea is famous for paradoxes of motion, such as Achilles and the tortoise?"
+    },
+    {
+      "argomento": "Filosofia Romana",
+      "argomento_en": "Roman Philosophy",
+      "corretta": 1,
+      "risposte": [
+        "Giulio Cesare",
+        "Marco Aurelio",
+        "Nerone",
+        "Augusto"
+      ],
+      "risposte_en": [
+        "Julius Caesar",
+        "Marcus Aurelius",
+        "Nero",
+        "Augustus"
+      ],
+      "secondi": 20,
+      "testo": "Quale imperatore romano è anche l'autore del celebre testo stoico 'Pensieri' (o 'Colloqui con sé stesso')?",
+      "testo_en": "Which Roman emperor wrote the famous Stoic work 'Meditations'?"
+    },
+    {
+      "argomento": "Filosofia Romana",
+      "argomento_en": "Roman Philosophy",
+      "corretta": 1,
+      "risposte": [
+        "Cicerone",
+        "Seneca",
+        "Lucrezio",
+        "Epitteto"
+      ],
+      "risposte_en": [
+        "Cicero",
+        "Seneca",
+        "Lucretius",
+        "Epictetus"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo stoico romano fu precettore di Nerone e scrisse le 'Lettere a Lucilio'?",
+      "testo_en": "Which Roman Stoic philosopher tutored Nero and wrote 'Letters to Lucilius'?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Sant'Agostino",
+        "Tommaso d'Aquino",
+        "Guglielmo di Ockham",
+        "Anselmo d'Aosta"
+      ],
+      "risposte_en": [
+        "Augustine of Hippo",
+        "Thomas Aquinas",
+        "William of Ockham",
+        "Anselm of Canterbury"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo e teologo medievale scrisse la 'Summa Theologiae' unendo fede e pensiero aristotelico?",
+      "testo_en": "Which medieval thinker wrote 'Summa Theologiae', uniting Christian faith with Aristotle?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Preferire la spiegazione più complessa",
+        "Preferire la spiegazione più semplice",
+        "Negare sempre l'evidenza",
+        "Affidarsi solo ai sogni"
+      ],
+      "risposte_en": [
+        "Prefer the most complex explanation",
+        "Prefer the simplest explanation",
+        "Always reject evidence",
+        "Trust only dreams"
+      ],
+      "secondi": 20,
+      "testo": "Cosa sostiene il principio logico noto come 'Rasoio di Ockham'?",
+      "testo_en": "What does the principle known as 'Occam's Razor' advise?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Modern Philosophy",
+      "corretta": 0,
+      "risposte": [
+        "Cartesio",
+        "Spinoza",
+        "Hume",
+        "Kant"
+      ],
+      "risposte_en": [
+        "Descartes",
+        "Spinoza",
+        "Hume",
+        "Kant"
+      ],
+      "secondi": 20,
+      "testo": "Chi pronunciò la celebre formula 'Cogito, ergo sum' ('Penso, dunque sono')?",
+      "testo_en": "Who coined the famous phrase 'Cogito, ergo sum' ('I think, therefore I am')?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Modern Philosophy",
+      "corretta": 1,
+      "risposte": [
+        "Razionalismo",
+        "Empirismo",
+        "Idealismo",
+        "Platonismo"
+      ],
+      "risposte_en": [
+        "Rationalism",
+        "Empiricism",
+        "Idealism",
+        "Platonism"
+      ],
+      "secondi": 20,
+      "testo": "Quale corrente filosofica moderna sostiene che tutta la conoscenza derivi dall'esperienza sensoriale?",
+      "testo_en": "Which philosophical view holds that all knowledge comes from sensory experience?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Modern Philosophy",
+      "corretta": 1,
+      "risposte": [
+        "Thomas Hobbes",
+        "John Locke",
+        "David Hume",
+        "Francis Bacon"
+      ],
+      "risposte_en": [
+        "Thomas Hobbes",
+        "John Locke",
+        "David Hume",
+        "Francis Bacon"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo inglese descrisse la mente del neonato come una 'tabula rasa'?",
+      "testo_en": "Which English philosopher described the newborn mind as a 'tabula rasa' (blank slate)?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Modern Philosophy",
+      "corretta": 1,
+      "risposte": [
+        "John Locke",
+        "Thomas Hobbes",
+        "Jean-Jacques Rousseau",
+        "Niccolò Machiavelli"
+      ],
+      "risposte_en": [
+        "John Locke",
+        "Thomas Hobbes",
+        "Jean-Jacques Rousseau",
+        "Niccolò Machiavelli"
+      ],
+      "secondi": 20,
+      "testo": "Chi scrisse il 'Leviatano' descrivendo lo stato di natura come una 'guerra di tutti contro tutti'?",
+      "testo_en": "Who wrote 'Leviathan', describing the state of nature as a 'war of all against all'?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Modern Philosophy",
+      "corretta": 1,
+      "risposte": [
+        "Tommaso Moro",
+        "Niccolò Machiavelli",
+        "Giordano Bruno",
+        "Erasmo da Rotterdam"
+      ],
+      "risposte_en": [
+        "Thomas More",
+        "Niccolò Machiavelli",
+        "Giordano Bruno",
+        "Erasmus"
+      ],
+      "secondi": 20,
+      "testo": "Quale pensatore del Rinascimento scrisse 'Il Principe' separando politica e morale tradizionale?",
+      "testo_en": "Which Renaissance thinker wrote 'The Prince', separating politics from traditional morality?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Modern Philosophy",
+      "corretta": 1,
+      "risposte": [
+        "Cartesio",
+        "Baruch Spinoza",
+        "Leibniz",
+        "Hegel"
+      ],
+      "risposte_en": [
+        "Descartes",
+        "Baruch Spinoza",
+        "Leibniz",
+        "Hegel"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo olandese identificò Dio con la Natura ('Deus sive Natura')?",
+      "testo_en": "Which Dutch philosopher identified God with Nature ('Deus sive Natura')?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Modern Philosophy",
+      "corretta": 0,
+      "risposte": [
+        "Francis Bacon",
+        "Montaigne",
+        "Voltaire",
+        "Rousseau"
+      ],
+      "risposte_en": [
+        "Francis Bacon",
+        "Montaigne",
+        "Voltaire",
+        "Rousseau"
+      ],
+      "secondi": 20,
+      "testo": "Chi è considerato uno dei padri del metodo scientifico moderno con l'espressione 'Sapere è potere'?",
+      "testo_en": "Who helped pioneer the modern scientific method and popularized the phrase 'Knowledge is power'?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Modern Philosophy",
+      "corretta": 1,
+      "risposte": [
+        "John Locke",
+        "David Hume",
+        "Adam Smith",
+        "George Berkeley"
+      ],
+      "risposte_en": [
+        "John Locke",
+        "David Hume",
+        "Adam Smith",
+        "George Berkeley"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo scozzese mise in dubbio che la semplice abitudine dimostri con certezza il legame causa-effetto?",
+      "testo_en": "Which Scottish philosopher questioned whether habit alone proves cause and effect with certainty?"
+    },
+    {
+      "argomento": "Illuminismo",
+      "argomento_en": "Enlightenment",
+      "corretta": 1,
+      "risposte": [
+        "Voltaire",
+        "Jean-Jacques Rousseau",
+        "Montesquieu",
+        "Diderot"
+      ],
+      "risposte_en": [
+        "Voltaire",
+        "Jean-Jacques Rousseau",
+        "Montesquieu",
+        "Diderot"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo francese sostenne ne 'Il contratto sociale' che la sovranità appartiene al popolo?",
+      "testo_en": "Which French philosopher argued in 'The Social Contract' that sovereignty belongs to the people?"
+    },
+    {
+      "argomento": "Illuminismo",
+      "argomento_en": "Enlightenment",
+      "corretta": 1,
+      "risposte": [
+        "Rousseau",
+        "Montesquieu",
+        "Cartesio",
+        "Pascal"
+      ],
+      "risposte_en": [
+        "Rousseau",
+        "Montesquieu",
+        "Descartes",
+        "Pascal"
+      ],
+      "secondi": 20,
+      "testo": "Quale pensatore francese teorizzò la separazione dei poteri (legislativo, esecutivo, giudiziario)?",
+      "testo_en": "Which French thinker proposed the separation of powers into three branches of government?"
+    },
+    {
+      "argomento": "Illuminismo",
+      "argomento_en": "Enlightenment",
+      "corretta": 1,
+      "risposte": [
+        "Hegel",
+        "Immanuel Kant",
+        "Nietzsche",
+        "Schopenhauer"
+      ],
+      "risposte_en": [
+        "Hegel",
+        "Immanuel Kant",
+        "Nietzsche",
+        "Schopenhauer"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo tedesco definì l'Illuminismo come l'uscita dell'uomo da uno stato di minorità con il motto 'Sapere aude'?",
+      "testo_en": "Which German philosopher defined the Enlightenment with the motto 'Sapere aude' (Dare to know)?"
+    },
+    {
+      "argomento": "Etica",
+      "argomento_en": "Ethics",
+      "corretta": 0,
+      "risposte": [
+        "Imperativo categorico",
+        "Utilitarismo",
+        "Edonismo",
+        "Relativismo"
+      ],
+      "risposte_en": [
+        "Categorical imperative",
+        "Utilitarianism",
+        "Hedonism",
+        "Relativism"
+      ],
+      "secondi": 20,
+      "testo": "Come chiama Kant il principio morale universale che impone di agire come vorremmo agissero tutti?",
+      "testo_en": "What does Kant call the universal moral law that commands us to act as we wish everyone would?"
+    },
+    {
+      "argomento": "Etica",
+      "argomento_en": "Ethics",
+      "corretta": 1,
+      "risposte": [
+        "Stoicismo",
+        "Utilitarismo",
+        "Esistenzialismo",
+        "Razionalismo"
+      ],
+      "risposte_en": [
+        "Stoicism",
+        "Utilitarianism",
+        "Existentialism",
+        "Rationalism"
+      ],
+      "secondi": 20,
+      "testo": "Quale dottrina etica giudica un'azione giusta se produce la massima felicità per il maggior numero di persone?",
+      "testo_en": "Which ethical theory judges an action right if it maximizes happiness for the greatest number?"
+    },
+    {
+      "argomento": "Ottocento",
+      "argomento_en": "19th Century",
+      "corretta": 1,
+      "risposte": [
+        "Kant",
+        "Hegel",
+        "Schopenhauer",
+        "Feuerbach"
+      ],
+      "risposte_en": [
+        "Kant",
+        "Hegel",
+        "Schopenhauer",
+        "Feuerbach"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo tedesco elaborò la dialettica basata su tesi, antitesi e sintesi?",
+      "testo_en": "Which German philosopher developed the dialectical progression often summarized as thesis, antithesis, synthesis?"
+    },
+    {
+      "argomento": "Ottocento",
+      "argomento_en": "19th Century",
+      "corretta": 0,
+      "risposte": [
+        "Arthur Schopenhauer",
+        "Hegel",
+        "Marx",
+        "Fichte"
+      ],
+      "risposte_en": [
+        "Arthur Schopenhauer",
+        "Hegel",
+        "Marx",
+        "Fichte"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo tedesco sostenne che la vita oscilla come un pendolo tra il dolore e la noia?",
+      "testo_en": "Which German philosopher wrote that life swings like a pendulum between pain and boredom?"
+    },
+    {
+      "argomento": "Ottocento",
+      "argomento_en": "19th Century",
+      "corretta": 1,
+      "risposte": [
+        "Arthur Schopenhauer",
+        "Friedrich Nietzsche",
+        "Søren Kierkegaard",
+        "Martin Heidegger"
+      ],
+      "risposte_en": [
+        "Arthur Schopenhauer",
+        "Friedrich Nietzsche",
+        "Søren Kierkegaard",
+        "Martin Heidegger"
+      ],
+      "secondi": 20,
+      "testo": "Chi scrisse 'Così parlò Zarathustra' e introdusse il concetto di 'Oltreuomo' (Übermensch)?",
+      "testo_en": "Who wrote 'Thus Spoke Zarathustra' and introduced the concept of the 'Übermensch'?"
+    },
+    {
+      "argomento": "Ottocento",
+      "argomento_en": "19th Century",
+      "corretta": 0,
+      "risposte": [
+        "Søren Kierkegaard",
+        "Hegel",
+        "Kant",
+        "Husserl"
+      ],
+      "risposte_en": [
+        "Søren Kierkegaard",
+        "Hegel",
+        "Kant",
+        "Husserl"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo danese è considerato un precursore dell'esistenzialismo per la sua riflessione sull'angoscia e sulla scelta?",
+      "testo_en": "Which Danish philosopher is considered a forerunner of existentialism for his focus on choice and anxiety?"
+    },
+    {
+      "argomento": "Ottocento",
+      "argomento_en": "19th Century",
+      "corretta": 1,
+      "risposte": [
+        "Adam Smith",
+        "Karl Marx",
+        "John Stuart Mill",
+        "Max Weber"
+      ],
+      "risposte_en": [
+        "Adam Smith",
+        "Karl Marx",
+        "John Stuart Mill",
+        "Max Weber"
+      ],
+      "secondi": 20,
+      "testo": "Chi scrisse 'Il Capitale' analizzando la storia attraverso la lotta di classe e l'economia?",
+      "testo_en": "Who wrote 'Das Kapital', analyzing history through class struggle and economics?"
+    },
+    {
+      "argomento": "Ottocento",
+      "argomento_en": "19th Century",
+      "corretta": 0,
+      "risposte": [
+        "John Stuart Mill",
+        "Thomas Hobbes",
+        "David Hume",
+        "Bertrand Russell"
+      ],
+      "risposte_en": [
+        "John Stuart Mill",
+        "Thomas Hobbes",
+        "David Hume",
+        "Bertrand Russell"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo inglese difese la libertà individuale nel celebre saggio 'Sulla libertà' (On Liberty)?",
+      "testo_en": "Which English philosopher defended individual freedom in the famous essay 'On Liberty'?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Albert Camus",
+        "Jean-Paul Sartre",
+        "Michel Foucault",
+        "Henri Bergson"
+      ],
+      "risposte_en": [
+        "Albert Camus",
+        "Jean-Paul Sartre",
+        "Michel Foucault",
+        "Henri Bergson"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo francese affermò 'L'esistenza precede l'essenza', principio cardine dell'esistenzialismo?",
+      "testo_en": "Which French philosopher stated 'Existence precedes essence', a core idea of existentialism?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Hannah Arendt",
+        "Simone de Beauvoir",
+        "Simone Weil",
+        "Ayn Rand"
+      ],
+      "risposte_en": [
+        "Hannah Arendt",
+        "Simone de Beauvoir",
+        "Simone Weil",
+        "Ayn Rand"
+      ],
+      "secondi": 20,
+      "testo": "Quale scrittrice e filosofa francese pubblicò 'Il secondo sesso' nel 1949?",
+      "testo_en": "Which French philosopher and writer published 'The Second Sex' in 1949?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Simone de Beauvoir",
+        "Hannah Arendt",
+        "Martha Nussbaum",
+        "Edith Stein"
+      ],
+      "risposte_en": [
+        "Simone de Beauvoir",
+        "Hannah Arendt",
+        "Martha Nussbaum",
+        "Edith Stein"
+      ],
+      "secondi": 20,
+      "testo": "Quale pensatrice tedesca naturalizzata statunitense coniò l'espressione 'la banalità del male'?",
+      "testo_en": "Which German-born political thinker coined the phrase 'the banality of evil'?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 0,
+      "risposte": [
+        "La falsificabilità",
+        "La popolarità",
+        "L'antichità",
+        "La complessità"
+      ],
+      "risposte_en": [
+        "Falsifiability",
+        "Popularity",
+        "Age",
+        "Complexity"
+      ],
+      "secondi": 20,
+      "testo": "Secondo il filosofo della scienza Karl Popper, cosa rende una teoria veramente scientifica?",
+      "testo_en": "According to Karl Popper, what makes a theory truly scientific?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Karl Popper",
+        "Ludwig Wittgenstein",
+        "Martin Heidegger",
+        "Edmund Husserl"
+      ],
+      "risposte_en": [
+        "Karl Popper",
+        "Ludwig Wittgenstein",
+        "Martin Heidegger",
+        "Edmund Husserl"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo austriaco sostenne nel 'Tractatus' che i limiti del mio linguaggio sono i limiti del mio mondo?",
+      "testo_en": "Which Austrian philosopher wrote that the limits of my language mean the limits of my world?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Jean-Paul Sartre",
+        "Albert Camus",
+        "Jacques Derrida",
+        "Paul Ricoeur"
+      ],
+      "risposte_en": [
+        "Jean-Paul Sartre",
+        "Albert Camus",
+        "Jacques Derrida",
+        "Paul Ricoeur"
+      ],
+      "secondi": 20,
+      "testo": "Quale filosofo franco-algerino usò il mito di Sisifo per spiegare il concetto dell'assurdo?",
+      "testo_en": "Which French-Algerian writer and philosopher used the myth of Sisyphus to explain the absurd?"
+    },
+    {
+      "argomento": "Concetti",
+      "argomento_en": "Core Concepts",
+      "corretta": 0,
+      "risposte": [
+        "Epistemologia",
+        "Estetica",
+        "Metafisica",
+        "Logica"
+      ],
+      "risposte_en": [
+        "Epistemology",
+        "Aesthetics",
+        "Metaphysics",
+        "Logic"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il ramo della filosofia che studia cosa possiamo conoscere e come?",
+      "testo_en": "What is the branch of philosophy that studies the nature and limits of knowledge?"
+    },
+    {
+      "argomento": "Concetti",
+      "argomento_en": "Core Concepts",
+      "corretta": 1,
+      "risposte": [
+        "Etica",
+        "Estetica",
+        "Ontologia",
+        "Politica"
+      ],
+      "risposte_en": [
+        "Ethics",
+        "Aesthetics",
+        "Ontology",
+        "Politics"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il ramo della filosofia che studia l'arte e il concetto di bellezza?",
+      "testo_en": "What is the branch of philosophy concerned with art and beauty?"
+    },
+    {
+      "argomento": "Concetti",
+      "argomento_en": "Core Concepts",
+      "corretta": 0,
+      "risposte": [
+        "Amore per la sapienza",
+        "Arte della guerra",
+        "Studio delle stelle",
+        "Potere della parola"
+      ],
+      "risposte_en": [
+        "Love of wisdom",
+        "Art of war",
+        "Study of stars",
+        "Power of speech"
+      ],
+      "secondi": 20,
+      "testo": "Cosa significa letteralmente la parola greca 'filosofia'?",
+      "testo_en": "What does the Greek word 'philosophy' literally mean?"
+    },
+    {
+      "argomento": "Filosofia Orientale",
+      "argomento_en": "Eastern Philosophy",
+      "corretta": 0,
+      "risposte": [
+        "Confucio",
+        "Laozi",
+        "Sun Tzu",
+        "Zhuangzi"
+      ],
+      "risposte_en": [
+        "Confucius",
+        "Laozi",
+        "Sun Tzu",
+        "Zhuangzi"
+      ],
+      "secondi": 20,
+      "testo": "Quale antico pensatore cinese pose armonia familiare, rispetto e rettitudine morale al centro della società?",
+      "testo_en": "Which ancient Chinese thinker placed family harmony, respect, and moral duty at the center of society?"
+    },
+    {
+      "argomento": "Filosofia Orientale",
+      "argomento_en": "Eastern Philosophy",
+      "corretta": 0,
+      "risposte": [
+        "Tao Te Ching",
+        "Dialoghi",
+        "L'arte della guerra",
+        "Bhagavad Gita"
+      ],
+      "risposte_en": [
+        "Tao Te Ching",
+        "Analects",
+        "The Art of War",
+        "Bhagavad Gita"
+      ],
+      "secondi": 20,
+      "testo": "Quale testo fondamentale del taoismo, attribuito a Laozi, parla dell'armonia con la 'Via' (Tao)?",
+      "testo_en": "Which foundational Taoist text attributed to Laozi teaches harmony with the 'Way' (Tao)?"
+    },
+    {
+      "argomento": "Logica",
+      "argomento_en": "Logic",
+      "corretta": 0,
+      "risposte": [
+        "Sillogismo",
+        "Paradosso",
+        "Metafora",
+        "Assioma"
+      ],
+      "risposte_en": [
+        "Syllogism",
+        "Paradox",
+        "Metaphor",
+        "Axiom"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il ragionamento logico studiato da Aristotele composto da due premesse e una conclusione?",
+      "testo_en": "What is the form of logical reasoning studied by Aristotle with two premises and a conclusion?"
+    }
+  ],
+  "titolo": "Filosofi e Principi di Filosofia / Philosophers & Principles"
+}

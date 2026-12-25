@@ -1,0 +1,1005 @@
+{
+  "domande": [
+    {
+      "argomento": "Età dei Comuni",
+      "argomento_en": "Age of Communes",
+      "corretta": 1,
+      "risposte": [
+        "Battaglia di Cortenuova",
+        "Battaglia di Legnano",
+        "Battaglia di Campaldino",
+        "Battaglia di Fornovo"
+      ],
+      "risposte_en": [
+        "Battle of Cortenuova",
+        "Battle of Legnano",
+        "Battle of Campaldino",
+        "Battle of Fornovo"
+      ],
+      "secondi": 20,
+      "testo": "In quale celebre battaglia del 1176 la Lega Lombarda sconfisse l'imperatore Federico Barbarossa?",
+      "testo_en": "In which famous 1176 battle did the Lombard League defeat Emperor Frederick Barbarossa?"
+    },
+    {
+      "argomento": "Età dei Comuni",
+      "argomento_en": "Age of Communes",
+      "corretta": 1,
+      "risposte": [
+        "Pace di Lodi",
+        "Pace di Costanza",
+        "Pace di Westfalia",
+        "Pace di Cateau-Cambrésis"
+      ],
+      "risposte_en": [
+        "Peace of Lodi",
+        "Peace of Constance",
+        "Peace of Westphalia",
+        "Peace of Cateau-Cambrésis"
+      ],
+      "secondi": 20,
+      "testo": "Quale trattato di pace del 1183 riconobbe ufficialmente l'autonomia dei Comuni italiani?",
+      "testo_en": "Which 1183 peace treaty officially recognized the autonomy of the Italian communes?"
+    },
+    {
+      "argomento": "Età dei Comuni",
+      "argomento_en": "Age of Communes",
+      "corretta": 1,
+      "risposte": [
+        "Patrizi e Plebei",
+        "Guelfi e Ghibellini",
+        "Bianchi e Rossi",
+        "Giacobini e Girondini"
+      ],
+      "risposte_en": [
+        "Patricians and Plebeians",
+        "Guelphs and Ghibellines",
+        "Whites and Reds",
+        "Jacobins and Girondins"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiamavano le due fazioni politiche rivali nei Comuni medievali: una fedele al Papa e l'altra all'Imperatore?",
+      "testo_en": "What were the two rival political factions in medieval Italian communes: one supporting the Pope and one the Emperor?"
+    },
+    {
+      "argomento": "Repubbliche Marinare",
+      "argomento_en": "Maritime Republics",
+      "corretta": 1,
+      "risposte": [
+        "Roma, Napoli, Palermo, Bari",
+        "Amalfi, Pisa, Genova, Venezia",
+        "Milano, Torino, Firenze, Bologna",
+        "Trieste, Ancona, Taranto, Cagliari"
+      ],
+      "risposte_en": [
+        "Rome, Naples, Palermo, Bari",
+        "Amalfi, Pisa, Genoa, Venice",
+        "Milan, Turin, Florence, Bologna",
+        "Trieste, Ancona, Taranto, Cagliari"
+      ],
+      "secondi": 20,
+      "testo": "Quali sono le quattro più celebri Repubbliche Marinare italiane?",
+      "testo_en": "Which are the four most famous Italian Maritime Republics?"
+    },
+    {
+      "argomento": "Signorie",
+      "argomento_en": "Lordships",
+      "corretta": 1,
+      "risposte": [
+        "Visconti",
+        "Medici",
+        "Gonzaga",
+        "Este"
+      ],
+      "risposte_en": [
+        "Visconti",
+        "Medici",
+        "Gonzaga",
+        "Este"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre famiglia di banchieri governò Firenze tra il XV e il XVIII secolo?",
+      "testo_en": "Which famous banking family ruled Florence between the 15th and 18th centuries?"
+    },
+    {
+      "argomento": "Signorie",
+      "argomento_en": "Lordships",
+      "corretta": 1,
+      "risposte": [
+        "Savoia",
+        "Sforza",
+        "Medici",
+        "Malatesta"
+      ],
+      "risposte_en": [
+        "Savoy",
+        "Sforza",
+        "Medici",
+        "Malatesta"
+      ],
+      "secondi": 20,
+      "testo": "Quale famiglia subentrò ai Visconti nel governo del Ducato di Milano nel 1450?",
+      "testo_en": "Which family succeeded the Visconti as rulers of the Duchy of Milan in 1450?"
+    },
+    {
+      "argomento": "Rinascimento",
+      "argomento_en": "Renaissance",
+      "corretta": 1,
+      "risposte": [
+        "Pace di Costanza",
+        "Pace di Lodi",
+        "Pace di Utrecht",
+        "Trattato di Campoformio"
+      ],
+      "risposte_en": [
+        "Peace of Constance",
+        "Peace of Lodi",
+        "Treaty of Utrecht",
+        "Treaty of Campo Formio"
+      ],
+      "secondi": 20,
+      "testo": "Quale accordo del 1454 inaugurò un quarantennio di relativa pace ed equilibrio tra gli Stati italiani?",
+      "testo_en": "Which 1454 agreement ushered in roughly forty years of peace and balance of power among Italian states?"
+    },
+    {
+      "argomento": "Rinascimento",
+      "argomento_en": "Renaissance",
+      "corretta": 1,
+      "risposte": [
+        "Cosimo il Vecchio",
+        "Lorenzo de' Medici",
+        "Girolamo Savonarola",
+        "Niccolò Machiavelli"
+      ],
+      "risposte_en": [
+        "Cosimo the Elder",
+        "Lorenzo de' Medici",
+        "Girolamo Savonarola",
+        "Niccolò Machiavelli"
+      ],
+      "secondi": 20,
+      "testo": "Quale fiorentino era soprannominato 'il Magnifico' per il suo ruolo politico e il mecenatismo artistico?",
+      "testo_en": "Which Florentine ruler was nicknamed 'the Magnificent' for his diplomacy and patronage of the arts?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern Era",
+      "corretta": 1,
+      "risposte": [
+        "Luigi XIV",
+        "Carlo VIII",
+        "Francesco I",
+        "Enrico IV"
+      ],
+      "risposte_en": [
+        "Louis XIV",
+        "Charles VIII",
+        "Francis I",
+        "Henry IV"
+      ],
+      "secondi": 20,
+      "testo": "Quale re di Francia scese in Italia nel 1494 dando inizio alle Guerre d'Italia?",
+      "testo_en": "Which French king invaded Italy in 1494, starting the Italian Wars?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern Era",
+      "corretta": 1,
+      "risposte": [
+        "Pace di Lodi",
+        "Pace di Cateau-Cambrésis",
+        "Pace di Westfalia",
+        "Congresso di Vienna"
+      ],
+      "risposte_en": [
+        "Peace of Lodi",
+        "Peace of Cateau-Cambrésis",
+        "Peace of Westphalia",
+        "Congress of Vienna"
+      ],
+      "secondi": 20,
+      "testo": "Quale pace del 1559 sancì il lungo predominio spagnolo su gran parte della penisola italiana?",
+      "testo_en": "Which 1559 peace treaty sealed long-lasting Spanish dominance over much of the Italian peninsula?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern Era",
+      "corretta": 1,
+      "risposte": [
+        "Battaglia di Trafalgar",
+        "Battaglia di Lepanto",
+        "Battaglia di Azio",
+        "Battaglia di Lissa"
+      ],
+      "risposte_en": [
+        "Battle of Trafalgar",
+        "Battle of Lepanto",
+        "Battle of Actium",
+        "Battle of Lissa"
+      ],
+      "secondi": 20,
+      "testo": "Quale grande battaglia navale del 1571 vide la Lega Santa (con Venezia) sconfiggere l'Impero Ottomano?",
+      "testo_en": "In which 1571 naval battle did the Holy League (including Venice) defeat the Ottoman Empire?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern Era",
+      "corretta": 1,
+      "risposte": [
+        "Cola di Rienzo",
+        "Masaniello",
+        "Ettore Fieramosca",
+        "Andrea Doria"
+      ],
+      "risposte_en": [
+        "Cola di Rienzo",
+        "Masaniello",
+        "Ettore Fieramosca",
+        "Andrea Doria"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiamava la celebre rivolta popolare scoppiata a Napoli nel 1647 contro il dominio spagnolo?",
+      "testo_en": "Who led the famous 1647 popular revolt in Naples against Spanish rule?"
+    },
+    {
+      "argomento": "Settecento",
+      "argomento_en": "18th Century",
+      "corretta": 1,
+      "risposte": [
+        "Trattato di Tolentino",
+        "Trattato di Campoformio",
+        "Trattato di Vienna",
+        "Trattato di Zurich"
+      ],
+      "risposte_en": [
+        "Treaty of Tolentino",
+        "Treaty of Campo Formio",
+        "Treaty of Vienna",
+        "Treaty of Zurich"
+      ],
+      "secondi": 20,
+      "testo": "Quale trattato del 1797 firmò Napoleone cedendo la Repubblica di Venezia all'Austria?",
+      "testo_en": "Which 1797 treaty signed by Napoleon ceded the Republic of Venice to Austria?"
+    },
+    {
+      "argomento": "Settecento",
+      "argomento_en": "18th Century",
+      "corretta": 1,
+      "risposte": [
+        "Milano",
+        "Reggio Emilia",
+        "Bologna",
+        "Modena"
+      ],
+      "risposte_en": [
+        "Milan",
+        "Reggio Emilia",
+        "Bologna",
+        "Modena"
+      ],
+      "secondi": 20,
+      "testo": "In quale città nacque il Tricolore italiano nel 1797 come bandiera della Repubblica Cispadana?",
+      "testo_en": "In which city was the Italian Tricolore flag first adopted in 1797 by the Cispadane Republic?"
+    },
+    {
+      "argomento": "Risorgimento",
+      "argomento_en": "Risorgimento",
+      "corretta": 1,
+      "risposte": [
+        "Giuseppe Garibaldi",
+        "Giuseppe Mazzini",
+        "Camillo Benso di Cavour",
+        "Carlo Cattaneo"
+      ],
+      "risposte_en": [
+        "Giuseppe Garibaldi",
+        "Giuseppe Mazzini",
+        "Camillo Benso di Cavour",
+        "Carlo Cattaneo"
+      ],
+      "secondi": 20,
+      "testo": "Chi fondò nel 1831 la società segreta 'Giovine Italia' per l'indipendenza e l'unità repubblicana?",
+      "testo_en": "Who founded the secret society 'Young Italy' (Giovine Italia) in 1831?"
+    },
+    {
+      "argomento": "Risorgimento",
+      "argomento_en": "Risorgimento",
+      "corretta": 1,
+      "risposte": [
+        "1821",
+        "1848",
+        "1859",
+        "1866"
+      ],
+      "risposte_en": [
+        "1821",
+        "1848",
+        "1859",
+        "1866"
+      ],
+      "secondi": 20,
+      "testo": "In quale anno si svolsero le Cinque Giornate di Milano contro la dominazione austriaca?",
+      "testo_en": "In what year did the Five Days of Milan uprising against Austrian rule take place?"
+    },
+    {
+      "argomento": "Risorgimento",
+      "argomento_en": "Risorgimento",
+      "corretta": 1,
+      "risposte": [
+        "Costituzione Repubblicana",
+        "Statuto Albertino",
+        "Legge delle Guarentigie",
+        "Carta del Lavoro"
+      ],
+      "risposte_en": [
+        "Republican Constitution",
+        "Statuto Albertino",
+        "Law of Guarantees",
+        "Charter of Labor"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiamava la costituzione concessa da re Carlo Alberto di Savoia nel marzo 1848?",
+      "testo_en": "What was the constitution granted by King Charles Albert of Savoy in March 1848 called?"
+    },
+    {
+      "argomento": "Risorgimento",
+      "argomento_en": "Risorgimento",
+      "corretta": 1,
+      "risposte": [
+        "Giuseppe Mazzini",
+        "Camillo Benso, conte di Cavour",
+        "Vincenzo Gioberti",
+        "Francesco Crispi"
+      ],
+      "risposte_en": [
+        "Giuseppe Mazzini",
+        "Camillo Benso, Count of Cavour",
+        "Vincenzo Gioberti",
+        "Francesco Crispi"
+      ],
+      "secondi": 20,
+      "testo": "Chi era il capo del governo piemontese che strinse l'alleanza con Napoleone III per la Seconda guerra d'indipendenza?",
+      "testo_en": "Who was the Piedmontese prime minister who allied with Napoleon III in the Second War of Independence?"
+    },
+    {
+      "argomento": "Risorgimento",
+      "argomento_en": "Risorgimento",
+      "corretta": 1,
+      "risposte": [
+        "Savona",
+        "Quarto (Genova)",
+        "La Spezia",
+        "Sanremo"
+      ],
+      "risposte_en": [
+        "Savona",
+        "Quarto (Genoa)",
+        "La Spezia",
+        "Sanremo"
+      ],
+      "secondi": 20,
+      "testo": "Da quale località ligure salpò la Spedizione dei Mille di Garibaldi nel maggio 1860?",
+      "testo_en": "From which Ligurian town did Garibaldi's Expedition of the Thousand set sail in May 1860?"
+    },
+    {
+      "argomento": "Risorgimento",
+      "argomento_en": "Risorgimento",
+      "corretta": 1,
+      "risposte": [
+        "Palermo",
+        "Marsala",
+        "Catania",
+        "Siracusa"
+      ],
+      "risposte_en": [
+        "Palermo",
+        "Marsala",
+        "Catania",
+        "Syracuse"
+      ],
+      "secondi": 20,
+      "testo": "In quale porto siciliano sbarcarono i Mille l'11 maggio 1860?",
+      "testo_en": "At which Sicilian port did Garibaldi's Thousand land on May 11, 1860?"
+    },
+    {
+      "argomento": "Risorgimento",
+      "argomento_en": "Risorgimento",
+      "corretta": 1,
+      "risposte": [
+        "Gaeta",
+        "Teano",
+        "Capua",
+        "Salerno"
+      ],
+      "risposte_en": [
+        "Gaeta",
+        "Teano",
+        "Capua",
+        "Salerno"
+      ],
+      "secondi": 20,
+      "testo": "In quale cittadina campana avvenne il celebre incontro tra Garibaldi e Vittorio Emanuele II nel 1860?",
+      "testo_en": "In which town did Garibaldi meet King Victor Emmanuel II in October 1860?"
+    },
+    {
+      "argomento": "Regno d'Italia",
+      "argomento_en": "Kingdom of Italy",
+      "corretta": 0,
+      "risposte": [
+        "17 marzo 1861",
+        "20 settembre 1870",
+        "2 giugno 1946",
+        "25 aprile 1945"
+      ],
+      "risposte_en": [
+        "March 17, 1861",
+        "September 20, 1870",
+        "June 2, 1946",
+        "April 25, 1945"
+      ],
+      "secondi": 20,
+      "testo": "In quale data fu ufficialmente proclamato il Regno d'Italia?",
+      "testo_en": "On what date was the Kingdom of Italy officially proclaimed?"
+    },
+    {
+      "argomento": "Regno d'Italia",
+      "argomento_en": "Kingdom of Italy",
+      "corretta": 1,
+      "risposte": [
+        "Firenze",
+        "Torino",
+        "Roma",
+        "Milano"
+      ],
+      "risposte_en": [
+        "Florence",
+        "Turin",
+        "Rome",
+        "Milan"
+      ],
+      "secondi": 20,
+      "testo": "Quale città fu la prima capitale del Regno d'Italia (1861-1865)?",
+      "testo_en": "Which city was the first capital of the Kingdom of Italy (1861–1865)?"
+    },
+    {
+      "argomento": "Regno d'Italia",
+      "argomento_en": "Kingdom of Italy",
+      "corretta": 1,
+      "risposte": [
+        "17 marzo 1861",
+        "20 settembre 1870",
+        "4 novembre 1918",
+        "11 febbraio 1929"
+      ],
+      "risposte_en": [
+        "March 17, 1861",
+        "September 20, 1870",
+        "November 4, 1918",
+        "February 11, 1929"
+      ],
+      "secondi": 20,
+      "testo": "In quale data i bersaglieri entrarono a Roma attraverso la Breccia di Porta Pia?",
+      "testo_en": "On what date did Italian troops enter Rome through the breach at Porta Pia?"
+    },
+    {
+      "argomento": "Regno d'Italia",
+      "argomento_en": "Kingdom of Italy",
+      "corretta": 1,
+      "risposte": [
+        "Francesco Crispi",
+        "Giovanni Giolitti",
+        "Antonio Salandra",
+        "Sidney Sonnino"
+      ],
+      "risposte_en": [
+        "Francesco Crispi",
+        "Giovanni Giolitti",
+        "Antonio Salandra",
+        "Sidney Sonnino"
+      ],
+      "secondi": 20,
+      "testo": "Quale statista piemontese guidò a lungo la politica italiana nei primi quindici anni del Novecento ('età giolittiana')?",
+      "testo_en": "Which statesman dominated Italian politics in the early 20th century (the 'Giolittian era')?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "28 luglio 1914",
+        "24 maggio 1915",
+        "24 ottobre 1917",
+        "4 novembre 1918"
+      ],
+      "risposte_en": [
+        "July 28, 1914",
+        "May 24, 1915",
+        "October 24, 1917",
+        "November 4, 1918"
+      ],
+      "secondi": 20,
+      "testo": "In quale data l'Italia entrò nella Prima guerra mondiale?",
+      "testo_en": "On what date did Italy enter World War I?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Caporetto",
+        "Vittorio Veneto",
+        "Ortigara",
+        "Isonzo"
+      ],
+      "risposte_en": [
+        "Caporetto",
+        "Vittorio Veneto",
+        "Ortigara",
+        "Isonzo"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre vittoria italiana dell'ottobre-novembre 1918 segnò la fine della guerra contro l'Austria-Ungheria?",
+      "testo_en": "Which decisive Italian victory in late 1918 ended the war against Austria-Hungary?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 0,
+      "risposte": [
+        "28 ottobre 1922",
+        "10 giugno 1924",
+        "11 febbraio 1929",
+        "10 giugno 1940"
+      ],
+      "risposte_en": [
+        "October 28, 1922",
+        "June 10, 1924",
+        "February 11, 1929",
+        "June 10, 1940"
+      ],
+      "secondi": 20,
+      "testo": "In quale data avvenne la Marcia su Roma che portò Benito Mussolini al potere?",
+      "testo_en": "On what date did the March on Rome take place, bringing Benito Mussolini to power?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Trattato di Rapallo",
+        "Patti Lateranensi",
+        "Trattato di Osimo",
+        "Accordi di Stresa"
+      ],
+      "risposte_en": [
+        "Treaty of Rapallo",
+        "Lateran Pacts",
+        "Treaty of Osimo",
+        "Stresa Agreement"
+      ],
+      "secondi": 20,
+      "testo": "Quali accordi del 1929 tra il Regno d'Italia e la Santa Sede posero fine alla 'Questione Romana'?",
+      "testo_en": "Which 1929 agreements between the Kingdom of Italy and the Holy See resolved the 'Roman Question'?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "1° settembre 1939",
+        "10 giugno 1940",
+        "25 luglio 1943",
+        "8 settembre 1943"
+      ],
+      "risposte_en": [
+        "September 1, 1939",
+        "June 10, 1940",
+        "July 25, 1943",
+        "September 8, 1943"
+      ],
+      "secondi": 20,
+      "testo": "In quale data l'Italia dichiarò guerra a Francia e Gran Bretagna entrando nella Seconda guerra mondiale?",
+      "testo_en": "On what date did Italy enter World War II by declaring war on France and Britain?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "25 luglio 1943",
+        "8 settembre 1943",
+        "4 giugno 1944",
+        "25 aprile 1945"
+      ],
+      "risposte_en": [
+        "July 25, 1943",
+        "September 8, 1943",
+        "June 4, 1944",
+        "April 25, 1945"
+      ],
+      "secondi": 20,
+      "testo": "Quale data è ricordata come l'annuncio dell'Armistizio di Cassibile firmato dall'Italia con gli Alleati?",
+      "testo_en": "On what date was Italy's armistice with the Allies publicly announced in 1943?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "2 giugno",
+        "25 aprile",
+        "4 novembre",
+        "1° maggio"
+      ],
+      "risposte_en": [
+        "June 2",
+        "April 25",
+        "November 4",
+        "May 1"
+      ],
+      "secondi": 20,
+      "testo": "Quale festa nazionale italiana celebra ogni anno la Liberazione dal nazifascismo?",
+      "testo_en": "Which Italian national holiday commemorates the Liberation from Nazi-Fascism?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "25 aprile 1945",
+        "2 giugno 1946",
+        "1° gennaio 1948",
+        "18 aprile 1948"
+      ],
+      "risposte_en": [
+        "April 25, 1945",
+        "June 2, 1946",
+        "January 1, 1948",
+        "April 18, 1948"
+      ],
+      "secondi": 20,
+      "testo": "In quale data si svolse il referendum istituzionale con cui gli italiani scelsero la Repubblica?",
+      "testo_en": "On what date did Italians vote in the institutional referendum to choose a Republic?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Enrico De Nicola",
+        "Luigi Einaudi",
+        "Giovanni Gronchi",
+        "Sandro Pertini"
+      ],
+      "risposte_en": [
+        "Enrico De Nicola",
+        "Luigi Einaudi",
+        "Giovanni Gronchi",
+        "Sandro Pertini"
+      ],
+      "secondi": 20,
+      "testo": "Chi fu il primo Presidente della Repubblica Italiana eletto nel 1948?",
+      "testo_en": "Who was the first President of the Italian Republic elected by Parliament in 1948?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "2 giugno 1946",
+        "1° gennaio 1948",
+        "27 dicembre 1947",
+        "18 aprile 1948"
+      ],
+      "risposte_en": [
+        "June 2, 1946",
+        "January 1, 1948",
+        "December 27, 1947",
+        "April 18, 1948"
+      ],
+      "secondi": 20,
+      "testo": "In quale data è entrata in vigore la Costituzione della Repubblica Italiana?",
+      "testo_en": "On what date did the Constitution of the Italian Republic enter into force?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Palmiro Togliatti",
+        "Alcide De Gasperi",
+        "Aldo Moro",
+        "Bettino Craxi"
+      ],
+      "risposte_en": [
+        "Palmiro Togliatti",
+        "Alcide De Gasperi",
+        "Aldo Moro",
+        "Bettino Craxi"
+      ],
+      "secondi": 20,
+      "testo": "Chi era il capo del governo italiano negli anni della ricostruzione post-bellica e del Piano Marshall?",
+      "testo_en": "Who was Italy's Prime Minister during post-war reconstruction and the Marshall Plan?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "1948",
+        "1954",
+        "1960",
+        "1964"
+      ],
+      "risposte_en": [
+        "1948",
+        "1954",
+        "1960",
+        "1964"
+      ],
+      "secondi": 20,
+      "testo": "In che anno fu inaugurata la prima tratta della TV pubblica italiana (RAI)?",
+      "testo_en": "In what year did Italy's public television broadcaster RAI begin regular broadcasts?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Trattato di Maastricht",
+        "Trattato di Roma",
+        "Trattato di Schengen",
+        "Trattato di Lisbona"
+      ],
+      "risposte_en": [
+        "Maastricht Treaty",
+        "Treaty of Rome",
+        "Schengen Agreement",
+        "Treaty of Lisbon"
+      ],
+      "secondi": 20,
+      "testo": "Quale trattato firmato nella capitale italiana nel 1957 diede vita alla CEE (Comunità Economica Europea)?",
+      "testo_en": "Which 1957 treaty signed in Italy's capital established the European Economic Community?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Milano",
+        "Roma",
+        "Torino",
+        "Napoli"
+      ],
+      "risposte_en": [
+        "Milan",
+        "Rome",
+        "Turin",
+        "Naples"
+      ],
+      "secondi": 20,
+      "testo": "In quale città italiana si svolsero i Giochi Olimpici estivi del 1960?",
+      "testo_en": "Which Italian city hosted the 1960 Summer Olympic Games?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Nuovo Rinascimento",
+        "Miracolo economico (Boom)",
+        "Anni di piombo",
+        "Prima Repubblica"
+      ],
+      "risposte_en": [
+        "New Renaissance",
+        "Economic Miracle (Boom)",
+        "Years of Lead",
+        "First Republic"
+      ],
+      "secondi": 20,
+      "testo": "Come viene chiamato il periodo di forte crescita industriale ed economica italiana tra la fine degli anni '50 e i primi '60?",
+      "testo_en": "What is Italy's rapid post-war economic growth period (late 1950s–early 1960s) called?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Autostrada dei Fiori",
+        "Autostrada del Sole (A1)",
+        "Autostrada Serenissima",
+        "Autostrada del Brennero"
+      ],
+      "risposte_en": [
+        "Autostrada dei Fiori",
+        "Autostrada del Sole (A1)",
+        "Autostrada Serenissima",
+        "Brenner Motorway"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre autostrada fu inaugurata nel 1964 collegando Milano a Napoli?",
+      "testo_en": "Which major motorway opened in 1964 linking Milan to Naples?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "1968",
+        "1970",
+        "1974",
+        "1978"
+      ],
+      "risposte_en": [
+        "1968",
+        "1970",
+        "1974",
+        "1978"
+      ],
+      "secondi": 20,
+      "testo": "In che anno fu approvato lo Statuto dei Lavoratori in Italia?",
+      "testo_en": "In what year was Italy's Workers' Statute (Statuto dei Lavoratori) enacted?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Legge sull'aborto",
+        "Legge sul divorzio",
+        "Legge sul servizio militare",
+        "Legge sull'istruzione"
+      ],
+      "risposte_en": [
+        "Abortion law",
+        "Divorce law",
+        "Military service law",
+        "Education law"
+      ],
+      "secondi": 20,
+      "testo": "Quale legge storica fu confermata dal referendum popolare italiano del 1974?",
+      "testo_en": "Which landmark law was upheld by an Italian popular referendum in 1974?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Giovanni Leone",
+        "Sandro Pertini",
+        "Francesco Cossiga",
+        "Oscar Luigi Scalfaro"
+      ],
+      "risposte_en": [
+        "Giovanni Leone",
+        "Sandro Pertini",
+        "Francesco Cossiga",
+        "Oscar Luigi Scalfaro"
+      ],
+      "secondi": 20,
+      "testo": "Chi fu il Presidente della Repubblica Italiana eletto nel 1978 e rimasto molto popolare fino al 1985?",
+      "testo_en": "Who was the widely popular President of Italy serving from 1978 to 1985?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Giulio Andreotti",
+        "Aldo Moro",
+        "Enrico Berlinguer",
+        "Bettino Craxi"
+      ],
+      "risposte_en": [
+        "Giulio Andreotti",
+        "Aldo Moro",
+        "Enrico Berlinguer",
+        "Bettino Craxi"
+      ],
+      "secondi": 20,
+      "testo": "Quale statista e leader della Democrazia Cristiana fu rapito e ucciso dalle Brigate Rosse nel 1978?",
+      "testo_en": "Which Italian statesman was kidnapped and murdered by the Red Brigades in 1978?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Rocco Chinnici e Carlo Alberto dalla Chiesa",
+        "Giovanni Falcone e Paolo Borsellino",
+        "Pio La Torre e Piersanti Mattarella",
+        "Cesare Terranova e Gaetano Costa"
+      ],
+      "risposte_en": [
+        "Rocco Chinnici and Carlo Alberto dalla Chiesa",
+        "Giovanni Falcone and Paolo Borsellino",
+        "Pio La Torre and Piersanti Mattarella",
+        "Cesare Terranova and Gaetano Costa"
+      ],
+      "secondi": 20,
+      "testo": "Quali due magistrati antimafia furono assassinati a Palermo nelle stragi di Capaci e via D'Amelio nel 1992?",
+      "testo_en": "Which two anti-Mafia magistrates were assassinated in Palermo in 1992?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Scudo",
+        "Lira italiana",
+        "Fiorino",
+        "Marco"
+      ],
+      "risposte_en": [
+        "Scudo",
+        "Italian lira",
+        "Florin",
+        "Mark"
+      ],
+      "secondi": 20,
+      "testo": "Quale valuta fu sostituita definitivamente dall'euro in Italia il 1° gennaio 2002?",
+      "testo_en": "Which currency was replaced by euro cash in Italy on January 1, 2002?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Roma",
+        "Milano",
+        "Torino",
+        "Bologna"
+      ],
+      "risposte_en": [
+        "Rome",
+        "Milan",
+        "Turin",
+        "Bologna"
+      ],
+      "secondi": 20,
+      "testo": "Quale città italiana ospitò l'Esposizione Universale (Expo) nel 2015?",
+      "testo_en": "Which Italian city hosted the World Expo in 2015?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Giorgio Napolitano",
+        "Sergio Mattarella",
+        "Carlo Azeglio Ciampi",
+        "Mario Draghi"
+      ],
+      "risposte_en": [
+        "Giorgio Napolitano",
+        "Sergio Mattarella",
+        "Carlo Azeglio Ciampi",
+        "Mario Draghi"
+      ],
+      "secondi": 20,
+      "testo": "Chi è stato eletto Presidente della Repubblica Italiana per la prima volta nel 2015 e rieletto nel 2022?",
+      "testo_en": "Who was first elected President of Italy in 2015 and re-elected in 2022?"
+    },
+    {
+      "argomento": "Repubblica",
+      "argomento_en": "Italian Republic",
+      "corretta": 1,
+      "risposte": [
+        "Torino e Sestriere",
+        "Milano e Cortina d'Ampezzo",
+        "Bolzano e Madonna di Campiglio",
+        "Aosta e Courmayeur"
+      ],
+      "risposte_en": [
+        "Turin and Sestriere",
+        "Milan and Cortina d'Ampezzo",
+        "Bolzano and Madonna di Campiglio",
+        "Aosta and Courmayeur"
+      ],
+      "secondi": 20,
+      "testo": "Quali due località italiane hanno ospitato i Giochi Olimpici invernali del 2026?",
+      "testo_en": "Which two Italian locations hosted the 2026 Winter Olympic Games?"
+    }
+  ],
+  "titolo": "Storia d'Italia (Dai Comuni a Oggi) / History of Italy"
+}

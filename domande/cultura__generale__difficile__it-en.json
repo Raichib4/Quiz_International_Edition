@@ -1,0 +1,1005 @@
+{
+  "domande": [
+    {
+      "argomento": "Storia",
+      "argomento_en": "History",
+      "corretta": 0,
+      "risposte": [
+        "Caracalla",
+        "Marco Aurelio",
+        "Adriano",
+        "Settimio Severo"
+      ],
+      "risposte_en": [
+        "Caracalla",
+        "Marcus Aurelius",
+        "Hadrian",
+        "Septimius Severus"
+      ],
+      "secondi": 25,
+      "testo": "Quale imperatore romano emanò nel 212 d.C. la 'Constitutio Antoniniana', estendendo la cittadinanza romana a quasi tutti gli abitanti liberi dell'Impero?",
+      "testo_en": "Which Roman emperor issued the 'Constitutio Antoniniana' in 212 AD, granting Roman citizenship to nearly all free men in the Empire?"
+    },
+    {
+      "argomento": "Storia",
+      "argomento_en": "History",
+      "corretta": 2,
+      "risposte": [
+        "Trattato di Rastatt",
+        "Pace di Aquisgrana",
+        "Trattato di Utrecht",
+        "Trattato di Nimega"
+      ],
+      "risposte_en": [
+        "Treaty of Rastatt",
+        "Treaty of Aix-la-Chapelle",
+        "Treaty of Utrecht",
+        "Treaties of Nijmegen"
+      ],
+      "secondi": 25,
+      "testo": "Come si chiamava il trattato del 1713 che pose fine alla Guerra di successione spagnola, cedendo Gibilterra alla Gran Bretagna?",
+      "testo_en": "Which 1713 treaty ended the War of the Spanish Succession and ceded Gibraltar to Great Britain?"
+    },
+    {
+      "argomento": "Storia",
+      "argomento_en": "History",
+      "corretta": 0,
+      "risposte": [
+        "Tiro",
+        "Biblo",
+        "Ugarit",
+        "Sidone"
+      ],
+      "risposte_en": [
+        "Tyre",
+        "Byblos",
+        "Ugarit",
+        "Sidon"
+      ],
+      "secondi": 25,
+      "testo": "Quale città-stato fenicia fondò la colonia di Cartagine intorno all'814 a.C.?",
+      "testo_en": "Which Phoenician city-state founded the colony of Carthage around 814 BC?"
+    },
+    {
+      "argomento": "Storia",
+      "argomento_en": "History",
+      "corretta": 0,
+      "risposte": [
+        "Caterina II di Russia",
+        "Maria Teresa d'Austria",
+        "Elisabetta I d'Inghilterra",
+        "Cristina di Svezia"
+      ],
+      "risposte_en": [
+        "Catherine the Great of Russia",
+        "Maria Theresa of Austria",
+        "Elizabeth I of England",
+        "Christina of Sweden"
+      ],
+      "secondi": 25,
+      "testo": "Quale sovrana europea era soprannominata 'la Semiramide del Nord'?",
+      "testo_en": "Which European monarch was nicknamed 'the Semiramis of the North'?"
+    },
+    {
+      "argomento": "Storia",
+      "argomento_en": "History",
+      "corretta": 3,
+      "risposte": [
+        "1415",
+        "1478",
+        "1492",
+        "1454"
+      ],
+      "risposte_en": [
+        "1415",
+        "1478",
+        "1492",
+        "1454"
+      ],
+      "secondi": 25,
+      "testo": "In quale anno venne firmata la Pace di Lodi, che garantì circa quarant'anni di equilibrio tra gli Stati italiani del Rinascimento?",
+      "testo_en": "In what year was the Peace of Lodi signed, establishing roughly forty years of stability among Renaissance Italian states?"
+    },
+    {
+      "argomento": "Geografia",
+      "argomento_en": "Geography",
+      "corretta": 2,
+      "risposte": [
+        "Svizzera",
+        "Città del Vaticano",
+        "Nepal",
+        "Bhutan"
+      ],
+      "risposte_en": [
+        "Switzerland",
+        "Vatican City",
+        "Nepal",
+        "Bhutan"
+      ],
+      "secondi": 20,
+      "testo": "Qual è l'unico Stato sovrano al mondo la cui bandiera nazionale non ha forma rettangolare né quadrata?",
+      "testo_en": "Which is the only sovereign country in the world whose national flag is neither rectangular nor square?"
+    },
+    {
+      "argomento": "Geografia",
+      "argomento_en": "Geography",
+      "corretta": 2,
+      "risposte": [
+        "Zambesi",
+        "Nilo",
+        "Congo",
+        "Niger"
+      ],
+      "risposte_en": [
+        "Zambezi",
+        "Nile",
+        "Congo",
+        "Niger"
+      ],
+      "secondi": 25,
+      "testo": "Quale fiume africano attraversa due volte l'Equatore lungo il suo percorso verso l'Oceano Atlantico?",
+      "testo_en": "Which African river crosses the Equator twice on its way to the Atlantic Ocean?"
+    },
+    {
+      "argomento": "Geografia",
+      "argomento_en": "Geography",
+      "corretta": 2,
+      "risposte": [
+        "Andorra",
+        "Kirghizistan",
+        "Uzbekistan",
+        "Paraguay"
+      ],
+      "risposte_en": [
+        "Andorra",
+        "Kyrgyzstan",
+        "Uzbekistan",
+        "Paraguay"
+      ],
+      "secondi": 25,
+      "testo": "Quale Stato senza sbocco sul mare è circondato interamente da altri Stati a loro volta senza sbocco sul mare (doppiamente intercluso), insieme al Liechtenstein?",
+      "testo_en": "Along with Liechtenstein, which is the only other doubly landlocked country in the world?"
+    },
+    {
+      "argomento": "Geografia",
+      "argomento_en": "Geography",
+      "corretta": 2,
+      "risposte": [
+        "Yangon",
+        "Mandalay",
+        "Naypyidaw",
+        "Bagan"
+      ],
+      "risposte_en": [
+        "Yangon",
+        "Mandalay",
+        "Naypyidaw",
+        "Bagan"
+      ],
+      "secondi": 20,
+      "testo": "Qual è la capitale ufficiale del Myanmar (Birmania) dal 2005?",
+      "testo_en": "What has been the official capital city of Myanmar since 2005?"
+    },
+    {
+      "argomento": "Geografia",
+      "argomento_en": "Geography",
+      "corretta": 0,
+      "risposte": [
+        "Cile",
+        "Bolivia",
+        "Perù",
+        "Namibia"
+      ],
+      "risposte_en": [
+        "Chile",
+        "Bolivia",
+        "Peru",
+        "Namibia"
+      ],
+      "secondi": 20,
+      "testo": "In quale Paese si trova il deserto di Atacama, considerato il deserto non polare più arido della Terra?",
+      "testo_en": "In which country is the Atacama Desert, the driest non-polar desert on Earth, primarily located?"
+    },
+    {
+      "argomento": "Arte",
+      "argomento_en": "Art",
+      "corretta": 2,
+      "risposte": [
+        "Frans Hals",
+        "Jan Steen",
+        "Rembrandt van Rijn",
+        "Johannes Vermeer"
+      ],
+      "risposte_en": [
+        "Frans Hals",
+        "Jan Steen",
+        "Rembrandt van Rijn",
+        "Johannes Vermeer"
+      ],
+      "secondi": 20,
+      "testo": "Quale pittore olandese del XVII secolo dipinse 'La ronda di notte'?",
+      "testo_en": "Which 17th-century Dutch painter created 'The Night Watch'?"
+    },
+    {
+      "argomento": "Arte",
+      "argomento_en": "Art",
+      "corretta": 0,
+      "risposte": [
+        "Museo del Prado",
+        "Palazzo Reale",
+        "Museo Reina Sofía",
+        "Museo Thyssen-Bornemisza"
+      ],
+      "risposte_en": [
+        "Museo del Prado",
+        "Royal Palace",
+        "Museo Reina Sofía",
+        "Thyssen-Bornemisza Museum"
+      ],
+      "secondi": 20,
+      "testo": "In quale museo di Madrid è custodito 'Las Meninas' di Diego Velázquez?",
+      "testo_en": "In which Madrid museum is Diego Velázquez's 'Las Meninas' housed?"
+    },
+    {
+      "argomento": "Arte",
+      "argomento_en": "Art",
+      "corretta": 1,
+      "risposte": [
+        "Donato Bramante",
+        "Filippo Brunelleschi",
+        "Lorenzo Ghiberti",
+        "Leon Battista Alberti"
+      ],
+      "risposte_en": [
+        "Donato Bramante",
+        "Filippo Brunelleschi",
+        "Lorenzo Ghiberti",
+        "Leon Battista Alberti"
+      ],
+      "secondi": 20,
+      "testo": "Quale architetto del Rinascimento progettò la cupola di Santa Maria del Fiore a Firenze senza l'uso di armature di sostegno tradizionali?",
+      "testo_en": "Which Renaissance architect engineered the dome of Florence Cathedral without traditional wooden centering?"
+    },
+    {
+      "argomento": "Arte",
+      "argomento_en": "Art",
+      "corretta": 0,
+      "risposte": [
+        "Dadaismo",
+        "Surrealismo",
+        "Futurismo",
+        "Espressionismo"
+      ],
+      "risposte_en": [
+        "Dadaism",
+        "Surrealism",
+        "Futurism",
+        "Expressionism"
+      ],
+      "secondi": 25,
+      "testo": "Quale corrente artistica del primo Novecento nacque a Zurigo attorno al Cabaret Voltaire?",
+      "testo_en": "Which early 20th-century art movement was born in Zurich around the Cabaret Voltaire?"
+    },
+    {
+      "argomento": "Arte",
+      "argomento_en": "Art",
+      "corretta": 3,
+      "risposte": [
+        "Gian Lorenzo Bernini",
+        "Alessandro Algardi",
+        "Antonio Canova",
+        "Giuseppe Sanmartino"
+      ],
+      "risposte_en": [
+        "Gian Lorenzo Bernini",
+        "Alessandro Algardi",
+        "Antonio Canova",
+        "Giuseppe Sanmartino"
+      ],
+      "secondi": 25,
+      "testo": "Quale scultore italiano realizzò il celebre 'Cristo velato' nella Cappella Sansevero a Napoli?",
+      "testo_en": "Which Italian sculptor created the famous 'Veiled Christ' in the Sansevero Chapel in Naples?"
+    },
+    {
+      "argomento": "Economia",
+      "argomento_en": "Economics",
+      "corretta": 3,
+      "risposte": [
+        "Milton Friedman",
+        "David Ricardo",
+        "Friedrich Hayek",
+        "John Maynard Keynes"
+      ],
+      "risposte_en": [
+        "Milton Friedman",
+        "David Ricardo",
+        "Friedrich Hayek",
+        "John Maynard Keynes"
+      ],
+      "secondi": 20,
+      "testo": "Quale economista britannico pubblicò nel 1936 la 'Teoria generale dell'occupazione, dell'interesse e della moneta'?",
+      "testo_en": "Which British economist published 'The General Theory of Employment, Interest and Money' in 1936?"
+    },
+    {
+      "argomento": "Economia",
+      "argomento_en": "Economics",
+      "corretta": 0,
+      "risposte": [
+        "Beni di Veblen",
+        "Beni di Giffen",
+        "Beni anelastici",
+        "Beni complementari"
+      ],
+      "risposte_en": [
+        "Veblen goods",
+        "Giffen goods",
+        "Inelastic goods",
+        "Complementary goods"
+      ],
+      "secondi": 25,
+      "testo": "Come viene chiamato in economia il fenomeno per cui una crescita del prezzo di un bene di lusso può aumentarne la domanda per effetto di status?",
+      "testo_en": "In economics, what are luxury goods called whose demand rises as their price increases due to status signaling?"
+    },
+    {
+      "argomento": "Economia",
+      "argomento_en": "Economics",
+      "corretta": 3,
+      "risposte": [
+        "Conferenza di San Francisco",
+        "Accordi del Plaza",
+        "Conferenza di Dumbarton Oaks",
+        "Conferenza di Bretton Woods"
+      ],
+      "risposte_en": [
+        "San Francisco Conference",
+        "Plaza Accord",
+        "Dumbarton Oaks Conference",
+        "Bretton Woods Conference"
+      ],
+      "secondi": 20,
+      "testo": "Quale conferenza del 1944 stabilì il sistema monetario internazionale basato sulla convertibilità del dollaro in oro e creò il FMI?",
+      "testo_en": "Which 1944 conference established the gold-backed US dollar system and created the IMF?"
+    },
+    {
+      "argomento": "Economia",
+      "argomento_en": "Economics",
+      "corretta": 3,
+      "risposte": [
+        "Curva di Phillips",
+        "Indice di Big Mac",
+        "Indice di Herfindahl",
+        "Coefficiente di Gini"
+      ],
+      "risposte_en": [
+        "Phillips curve",
+        "Big Mac Index",
+        "Herfindahl index",
+        "Gini coefficient"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama l'indice statistico compreso tra 0 e 1 utilizzato per misurare la disuguaglianza nella distribuzione del reddito?",
+      "testo_en": "What is the statistical measure between 0 and 1 used to gauge income inequality?"
+    },
+    {
+      "argomento": "Economia",
+      "argomento_en": "Economics",
+      "corretta": 2,
+      "risposte": [
+        "Thomas Malthus",
+        "Alfred Marshall",
+        "Adam Smith",
+        "John Stuart Mill"
+      ],
+      "risposte_en": [
+        "Thomas Malthus",
+        "Alfred Marshall",
+        "Adam Smith",
+        "John Stuart Mill"
+      ],
+      "secondi": 15,
+      "testo": "Quale economista scozzese formulò il concetto della 'mano invisibile' nella 'Ricchezza delle nazioni' (1776)?",
+      "testo_en": "Which Scottish economist introduced the concept of the 'invisible hand' in 'The Wealth of Nations' (1776)?"
+    },
+    {
+      "argomento": "Diritto e Istituzioni",
+      "argomento_en": "Law & Institutions",
+      "corretta": 0,
+      "risposte": [
+        "Ne bis in idem",
+        "Habeas corpus",
+        "Pacta sunt servanda",
+        "Dura lex, sed lex"
+      ],
+      "risposte_en": [
+        "Ne bis in idem",
+        "Habeas corpus",
+        "Pacta sunt servanda",
+        "Dura lex, sed lex"
+      ],
+      "secondi": 25,
+      "testo": "Quale locuzione latina indica il principio giuridico secondo cui nessuno può essere giudicato due volte per lo stesso fatto?",
+      "testo_en": "Which Latin legal maxim expresses the principle that no one may be tried twice for the same offense?"
+    },
+    {
+      "argomento": "Diritto e Istituzioni",
+      "argomento_en": "Law & Institutions",
+      "corretta": 2,
+      "risposte": [
+        "Parigi",
+        "Lione",
+        "Strasburgo",
+        "Nizza"
+      ],
+      "risposte_en": [
+        "Paris",
+        "Lyon",
+        "Strasbourg",
+        "Nice"
+      ],
+      "secondi": 20,
+      "testo": "In quale città francese ha sede la Corte Europea dei Diritti dell'Uomo (CEDU)?",
+      "testo_en": "In which French city is the European Court of Human Rights (ECHR) headquartered?"
+    },
+    {
+      "argomento": "Diritto e Istituzioni",
+      "argomento_en": "Law & Institutions",
+      "corretta": 2,
+      "risposte": [
+        "Trattato di Amsterdam",
+        "Trattato di Roma",
+        "Trattato di Maastricht",
+        "Trattato di Nizza"
+      ],
+      "risposte_en": [
+        "Treaty of Amsterdam",
+        "Treaty of Rome",
+        "Maastricht Treaty",
+        "Treaty of Nice"
+      ],
+      "secondi": 20,
+      "testo": "Quale trattato del 1992 ha istituito formalmente l'Unione Europea e posto le basi per la moneta unica?",
+      "testo_en": "Which 1992 treaty formally established the European Union and paved the way for the euro?"
+    },
+    {
+      "argomento": "Linguistica",
+      "argomento_en": "Linguistics",
+      "corretta": 3,
+      "risposte": [
+        "Indoeuropea",
+        "Altaica",
+        "Slava",
+        "Uralica"
+      ],
+      "risposte_en": [
+        "Indo-European",
+        "Altaic",
+        "Slavic",
+        "Uralic"
+      ],
+      "secondi": 25,
+      "testo": "A quale grande famiglia linguistica appartengono l'ungherese, il finlandese e l'estone?",
+      "testo_en": "To which major language family do Hungarian, Finnish, and Estonian belong?"
+    },
+    {
+      "argomento": "Linguistica",
+      "argomento_en": "Linguistics",
+      "corretta": 0,
+      "risposte": [
+        "Jean-François Champollion",
+        "Howard Carter",
+        "Arthur Evans",
+        "Heinrich Schliemann"
+      ],
+      "risposte_en": [
+        "Jean-François Champollion",
+        "Howard Carter",
+        "Arthur Evans",
+        "Heinrich Schliemann"
+      ],
+      "secondi": 20,
+      "testo": "Quale studioso francese riuscì a decifrare i geroglifici egizi nel 1822 grazie alla Stele di Rosetta?",
+      "testo_en": "Which French scholar deciphered Egyptian hieroglyphs in 1822 using the Rosetta Stone?"
+    },
+    {
+      "argomento": "Linguistica",
+      "argomento_en": "Linguistics",
+      "corretta": 3,
+      "risposte": [
+        "Maltese",
+        "Gaelico scozzese",
+        "Albanese",
+        "Basco (Euskara)"
+      ],
+      "risposte_en": [
+        "Maltese",
+        "Scottish Gaelic",
+        "Albanian",
+        "Basque (Euskara)"
+      ],
+      "secondi": 20,
+      "testo": "Quale lingua europea moderna è considerata una 'lingua isolata', priva di parentela dimostrata con qualsiasi altra famiglia linguistica?",
+      "testo_en": "Which modern European language is considered a language isolate, unrelated to any other known language family?"
+    },
+    {
+      "argomento": "Mitologia e Religioni",
+      "argomento_en": "Mythology & Religions",
+      "corretta": 1,
+      "risposte": [
+        "Tanato",
+        "Caronte",
+        "Cerbero",
+        "Minosse"
+      ],
+      "risposte_en": [
+        "Thanatos",
+        "Charon",
+        "Cerberus",
+        "Minos"
+      ],
+      "secondi": 15,
+      "testo": "Nella mitologia greca, chi era il traghettatore delle anime attraverso il fiume Acheronte verso gli Inferi?",
+      "testo_en": "In Greek mythology, who ferried the souls of the dead across the river Acheron to the Underworld?"
+    },
+    {
+      "argomento": "Mitologia e Religioni",
+      "argomento_en": "Mythology & Religions",
+      "corretta": 0,
+      "risposte": [
+        "Hadith",
+        "Sutra",
+        "Talmud",
+        "Torah"
+      ],
+      "risposte_en": [
+        "Hadith",
+        "Sutra",
+        "Talmud",
+        "Torah"
+      ],
+      "secondi": 25,
+      "testo": "Come si chiama la raccolta dei detti e delle azioni del profeta Maometto che affianca il Corano nella tradizione islamica?",
+      "testo_en": "What is the collection of sayings and actions of the Prophet Muhammad alongside the Quran called?"
+    },
+    {
+      "argomento": "Mitologia e Religioni",
+      "argomento_en": "Mythology & Religions",
+      "corretta": 2,
+      "risposte": [
+        "Sleipnir",
+        "Jörmungandr",
+        "Yggdrasil",
+        "Bifröst"
+      ],
+      "risposte_en": [
+        "Sleipnir",
+        "Jörmungandr",
+        "Yggdrasil",
+        "Bifröst"
+      ],
+      "secondi": 20,
+      "testo": "Nella mitologia norrena, qual è il nome del grande frassino che collega i nove mondi?",
+      "testo_en": "In Norse mythology, what is the name of the immense sacred ash tree that connects the nine worlds?"
+    },
+    {
+      "argomento": "Architettura",
+      "argomento_en": "Architecture",
+      "corretta": 0,
+      "risposte": [
+        "Le Corbusier",
+        "Alvar Aalto",
+        "Ludwig Mies van der Rohe",
+        "Walter Gropius"
+      ],
+      "risposte_en": [
+        "Le Corbusier",
+        "Alvar Aalto",
+        "Ludwig Mies van der Rohe",
+        "Walter Gropius"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre architetto svizzero-francese formulò i 'Cinque punti della nuova architettura' e progettò Villa Savoye?",
+      "testo_en": "Which Swiss-French architect formulated the 'Five Points of Architecture' and designed Villa Savoye?"
+    },
+    {
+      "argomento": "Architettura",
+      "argomento_en": "Architecture",
+      "corretta": 3,
+      "risposte": [
+        "Hokkaido",
+        "Okinawa",
+        "Miyajima",
+        "Naoshima"
+      ],
+      "risposte_en": [
+        "Hokkaido",
+        "Okinawa",
+        "Miyajima",
+        "Naoshima"
+      ],
+      "secondi": 25,
+      "testo": "In quale città giapponese si trova il Museo d'Arte Contemporanea progettato da Tadao Ando noto come Chichu Art Museum?",
+      "testo_en": "On which Japanese art island is Tadao Ando's Chichu Art Museum located?"
+    },
+    {
+      "argomento": "Architettura",
+      "argomento_en": "Architecture",
+      "corretta": 2,
+      "risposte": [
+        "Romanico",
+        "Barocco",
+        "Gotico",
+        "Neoclassico"
+      ],
+      "risposte_en": [
+        "Romanesque",
+        "Baroque",
+        "Gothic",
+        "Neoclassical"
+      ],
+      "secondi": 15,
+      "testo": "Quale stile architettonico medievale è caratterizzato da archi a sesto acuto, volte a crociera ogivali e archi rampanti?",
+      "testo_en": "Which medieval architectural style is characterized by pointed arches, ribbed vaults, and flying buttresses?"
+    },
+    {
+      "argomento": "Gastronomia",
+      "argomento_en": "Gastronomy",
+      "corretta": 0,
+      "risposte": [
+        "Zafferano",
+        "Cardamomo verde",
+        "Macis",
+        "Vaniglia Bourbon"
+      ],
+      "risposte_en": [
+        "Saffron",
+        "Green cardamom",
+        "Mace",
+        "Bourbon vanilla"
+      ],
+      "secondi": 15,
+      "testo": "Quale spezia, la più costosa al mondo per peso, è ricavata dagli stigmi essiccati del fiore Crocus sativus?",
+      "testo_en": "Which spice, the most expensive in the world by weight, comes from the dried stigmas of Crocus sativus?"
+    },
+    {
+      "argomento": "Gastronomia",
+      "argomento_en": "Gastronomy",
+      "corretta": 3,
+      "risposte": [
+        "Comté",
+        "Brie de Meaux",
+        "Camembert",
+        "Roquefort"
+      ],
+      "risposte_en": [
+        "Comté",
+        "Brie de Meaux",
+        "Camembert",
+        "Roquefort"
+      ],
+      "secondi": 20,
+      "testo": "Quale formaggio francese erborinato a latte di pecora viene stagionato nelle grotte naturali di Combalou?",
+      "testo_en": "Which French sheep's-milk blue cheese is aged in the natural caves of Combalou?"
+    },
+    {
+      "argomento": "Gastronomia",
+      "argomento_en": "Gastronomy",
+      "corretta": 1,
+      "risposte": [
+        "Pisco",
+        "Tequila",
+        "Mezcal",
+        "Sotol"
+      ],
+      "risposte_en": [
+        "Pisco",
+        "Tequila",
+        "Mezcal",
+        "Sotol"
+      ],
+      "secondi": 20,
+      "testo": "Quale distillato messicano può essere prodotto legalmente solo da agave blu (Agave tequilana) in specifiche regioni?",
+      "testo_en": "Which Mexican spirit must legally be made from blue agave (Agave tequilana) in designated regions?"
+    },
+    {
+      "argomento": "Premi Nobel",
+      "argomento_en": "Nobel Prizes",
+      "corretta": 2,
+      "risposte": [
+        "Premio Nobel per l'Economia",
+        "Premio Nobel per la Letteratura",
+        "Premio Nobel per la Pace",
+        "Premio Nobel per la Medicina"
+      ],
+      "risposte_en": [
+        "Nobel Memorial Prize in Economics",
+        "Nobel Prize in Literature",
+        "Nobel Peace Prize",
+        "Nobel Prize in Physiology or Medicine"
+      ],
+      "secondi": 15,
+      "testo": "Qual è l'unico Premio Nobel che non viene assegnato a Stoccolma ma a Oslo?",
+      "testo_en": "Which is the only Nobel Prize awarded in Oslo rather than Stockholm?"
+    },
+    {
+      "argomento": "Premi Nobel",
+      "argomento_en": "Nobel Prizes",
+      "corretta": 2,
+      "risposte": [
+        "John Bardeen",
+        "Frederick Sanger",
+        "Marie Curie",
+        "Linus Pauling"
+      ],
+      "risposte_en": [
+        "John Bardeen",
+        "Frederick Sanger",
+        "Marie Curie",
+        "Linus Pauling"
+      ],
+      "secondi": 20,
+      "testo": "Chi è stata l'unica persona nella storia a vincere due Premi Nobel in due diverse discipline scientifiche (Fisica e Chimica)?",
+      "testo_en": "Who is the only person in history to win Nobel Prizes in two different scientific fields (Physics and Chemistry)?"
+    },
+    {
+      "argomento": "Premi Nobel",
+      "argomento_en": "Nobel Prizes",
+      "corretta": 2,
+      "risposte": [
+        "1958",
+        "1945",
+        "1969",
+        "1901"
+      ],
+      "risposte_en": [
+        "1958",
+        "1945",
+        "1969",
+        "1901"
+      ],
+      "secondi": 25,
+      "testo": "In quale anno è stato assegnato per la prima volta il Premio della Banca di Svezia per le scienze economiche in memoria di Alfred Nobel?",
+      "testo_en": "In what year was the Nobel Memorial Prize in Economic Sciences first awarded?"
+    },
+    {
+      "argomento": "Design e Moda",
+      "argomento_en": "Design & Fashion",
+      "corretta": 0,
+      "risposte": [
+        "Bauhaus",
+        "De Stijl",
+        "Secessione",
+        "Art Nouveau"
+      ],
+      "risposte_en": [
+        "Bauhaus",
+        "De Stijl",
+        "Secession",
+        "Art Nouveau"
+      ],
+      "secondi": 20,
+      "testo": "Quale scuola tedesca di arte, architettura e design fu fondata da Walter Gropius a Weimar nel 1919?",
+      "testo_en": "Which influential German school of art, architecture, and design was founded by Walter Gropius in Weimar in 1919?"
+    },
+    {
+      "argomento": "Design e Moda",
+      "argomento_en": "Design & Fashion",
+      "corretta": 3,
+      "risposte": [
+        "Gio Ponti",
+        "Vico Magistretti",
+        "Ettore Sottsass",
+        "Achille Castiglioni"
+      ],
+      "risposte_en": [
+        "Gio Ponti",
+        "Vico Magistretti",
+        "Ettore Sottsass",
+        "Achille Castiglioni"
+      ],
+      "secondi": 25,
+      "testo": "Quale designer italiano progettò insieme al fratello Pier Giacomo la celebre lampada ad arco 'Arco' per Flos nel 1962?",
+      "testo_en": "Which Italian designer co-created the iconic 1962 'Arco' floor lamp for Flos with his brother Pier Giacomo?"
+    },
+    {
+      "argomento": "Psicologia",
+      "argomento_en": "Psychology",
+      "corretta": 1,
+      "risposte": [
+        "Effetto Pigmalione",
+        "Effetto Dunning-Kruger",
+        "Effetto Hawthorne",
+        "Effetto Alone"
+      ],
+      "risposte_en": [
+        "Pygmalion effect",
+        "Dunning-Kruger effect",
+        "Hawthorne effect",
+        "Halo effect"
+      ],
+      "secondi": 20,
+      "testo": "Quale bias cognitivo descrive la tendenza delle persone meno competenti in un campo a sopravvalutare le proprie capacità?",
+      "testo_en": "Which cognitive bias describes the tendency of people with low ability in a task to overestimate their competence?"
+    },
+    {
+      "argomento": "Psicologia",
+      "argomento_en": "Psychology",
+      "corretta": 1,
+      "risposte": [
+        "Herbert Simon",
+        "Daniel Kahneman",
+        "Richard Thaler",
+        "Dan Ariely"
+      ],
+      "risposte_en": [
+        "Herbert Simon",
+        "Daniel Kahneman",
+        "Richard Thaler",
+        "Dan Ariely"
+      ],
+      "secondi": 20,
+      "testo": "Quale psicologo israeliano-americano, Nobel per l'Economia nel 2002, ha reso celebri i concetti di 'Sistema 1' e 'Sistema 2'?",
+      "testo_en": "Which psychologist, winner of the 2002 Nobel Prize in Economics, popularized 'System 1' and 'System 2' thinking?"
+    },
+    {
+      "argomento": "Psicologia",
+      "argomento_en": "Psychology",
+      "corretta": 0,
+      "risposte": [
+        "Esperimento di Milgram",
+        "Esperimento di Asch",
+        "Esperimento di Pavlov",
+        "Esperimento della prigione di Stanford"
+      ],
+      "risposte_en": [
+        "Milgram experiment",
+        "Asch conformity experiment",
+        "Pavlov's experiment",
+        "Stanford prison experiment"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre esperimento del 1961 alla Yale University studiò l'obbedienza all'autorità tramite finte scosse elettriche?",
+      "testo_en": "Which famous 1961 Yale University experiment studied obedience to authority using simulated electric shocks?"
+    },
+    {
+      "argomento": "Astronomia e Calendario",
+      "argomento_en": "Astronomy & Calendar",
+      "corretta": 0,
+      "risposte": [
+        "Gregorio XIII",
+        "Sisto V",
+        "Giulio II",
+        "Leone X"
+      ],
+      "risposte_en": [
+        "Gregory XIII",
+        "Sixtus V",
+        "Julius II",
+        "Leo X"
+      ],
+      "secondi": 20,
+      "testo": "Quale papa introdusse nel 1582 la riforma del calendario ancora oggi in uso nella maggior parte del mondo?",
+      "testo_en": "Which pope introduced the calendar reform in 1582 that is still used across most of the world today?"
+    },
+    {
+      "argomento": "Astronomia e Calendario",
+      "argomento_en": "Astronomy & Calendar",
+      "corretta": 3,
+      "risposte": [
+        "7 giorni",
+        "3 giorni",
+        "14 giorni",
+        "10 giorni"
+      ],
+      "risposte_en": [
+        "7 days",
+        "3 days",
+        "14 days",
+        "10 days"
+      ],
+      "secondi": 25,
+      "testo": "Quanti giorni furono 'saltati' in Italia nell'ottobre 1582 per riallineare il calendario giuliano con l'equinozio di primavera?",
+      "testo_en": "How many days were skipped in October 1582 when transitioning from the Julian to the Gregorian calendar?"
+    },
+    {
+      "argomento": "Curiosità Storiche",
+      "argomento_en": "Historical Trivia",
+      "corretta": 3,
+      "risposte": [
+        "Parigi",
+        "Vienna",
+        "Bruxelles",
+        "Londra"
+      ],
+      "risposte_en": [
+        "Paris",
+        "Vienna",
+        "Brussels",
+        "London"
+      ],
+      "secondi": 20,
+      "testo": "Quale città europea ospitò nel 1851 la prima Esposizione Universale (Great Exhibition) all'interno del Crystal Palace?",
+      "testo_en": "Which European city hosted the first World's Fair (the Great Exhibition) in 1851 inside the Crystal Palace?"
+    },
+    {
+      "argomento": "Curiosità Storiche",
+      "argomento_en": "Historical Trivia",
+      "corretta": 3,
+      "risposte": [
+        "Ernest Shackleton",
+        "Robert Falcon Scott",
+        "Fridtjof Nansen",
+        "Roald Amundsen"
+      ],
+      "risposte_en": [
+        "Ernest Shackleton",
+        "Robert Falcon Scott",
+        "Fridtjof Nansen",
+        "Roald Amundsen"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre esploratore norvegese raggiunse per primo il Polo Sud geografico nel dicembre 1911?",
+      "testo_en": "Which Norwegian explorer was the first to reach the geographic South Pole in December 1911?"
+    },
+    {
+      "argomento": "Curiosità Storiche",
+      "argomento_en": "Historical Trivia",
+      "corretta": 3,
+      "risposte": [
+        "Lorenz",
+        "Ultra",
+        "Colossus",
+        "Enigma"
+      ],
+      "risposte_en": [
+        "Lorenz",
+        "Ultra",
+        "Colossus",
+        "Enigma"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiamava la macchina crittografica tedesca decifrata dal team di Alan Turing a Bletchley Park durante la Seconda guerra mondiale?",
+      "testo_en": "What was the name of the German cipher machine broken by Alan Turing's team at Bletchley Park during WWII?"
+    },
+    {
+      "argomento": "Curiosità Scientifiche",
+      "argomento_en": "Scientific Trivia",
+      "corretta": 1,
+      "risposte": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Watt"
+      ],
+      "risposte_en": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Watt"
+      ],
+      "secondi": 15,
+      "testo": "Quale unità di misura del Sistema Internazionale misura l'intensità della corrente elettrica?",
+      "testo_en": "Which SI base unit measures electric current?"
+    },
+    {
+      "argomento": "Curiosità Culturali",
+      "argomento_en": "Cultural Trivia",
+      "corretta": 1,
+      "risposte": [
+        "Padova",
+        "Bologna",
+        "Salerno",
+        "Pavia"
+      ],
+      "risposte_en": [
+        "Padua",
+        "Bologna",
+        "Salerno",
+        "Pavia"
+      ],
+      "secondi": 15,
+      "testo": "In quale città italiana fu fondata nel 1088 quella che è considerata la più antica università in attività continua del mondo occidentale?",
+      "testo_en": "In which Italian city was the oldest continuously operating university in the Western world founded in 1088?"
+    }
+  ],
+  "titolo": "Cultura Generale (Difficile) / General Knowledge (Hard)"
+}

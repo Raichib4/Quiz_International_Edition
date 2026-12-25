@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "Bollicine",
+      "argomento_en": "Sparkling Wines",
+      "corretta": 1,
+      "risposte": [
+        "Metodo Charmat (o Martinotti)",
+        "Metodo Classico (Champenoise)",
+        "Metodo Ancestrale",
+        "Gassificazione artificiale"
+      ],
+      "risposte_en": [
+        "Charmat (Martinotti) method",
+        "Traditional method (Méthode Champenoise)",
+        "Ancestral method",
+        "Carbonation"
+      ],
+      "secondi": 20,
+      "testo": "Qual è il nome del metodo di spumantizzazione in cui la seconda fermentazione avviene direttamente in bottiglia (usato per Champagne e Franciacorta)?",
+      "testo_en": "What is the sparkling wine production method where the second fermentation takes place directly inside the bottle (used for Champagne and Franciacorta)?"
+    },
+    {
+      "argomento": "Bollicine",
+      "argomento_en": "Sparkling Wines",
+      "corretta": 1,
+      "risposte": [
+        "Chardonnay",
+        "Glera",
+        "Pinot Grigio",
+        "Vermentino"
+      ],
+      "risposte_en": [
+        "Chardonnay",
+        "Glera",
+        "Pinot Grigio",
+        "Vermentino"
+      ],
+      "secondi": 15,
+      "testo": "Quale vitigno a bacca bianca è la base principale del Prosecco?",
+      "testo_en": "Which white grape variety is the primary base for Prosecco?"
+    },
+    {
+      "argomento": "Bollicine",
+      "argomento_en": "Sparkling Wines",
+      "corretta": 1,
+      "risposte": [
+        "Borgogna",
+        "Champagne",
+        "Bordeaux",
+        "Loira"
+      ],
+      "risposte_en": [
+        "Burgundy",
+        "Champagne",
+        "Bordeaux",
+        "Loire Valley"
+      ],
+      "secondi": 15,
+      "testo": "In quale regione francese viene prodotto esclusivamente il vero Champagne?",
+      "testo_en": "In which French region is authentic Champagne exclusively produced?"
+    },
+    {
+      "argomento": "Bollicine",
+      "argomento_en": "Sparkling Wines",
+      "corretta": 0,
+      "risposte": [
+        "Chardonnay, Pinot Noir e Pinot Meunier",
+        "Sauvignon Blanc, Merlot e Cabernet",
+        "Glera, Moscato e Malvasia",
+        "Riesling, Syrah e Grenache"
+      ],
+      "risposte_en": [
+        "Chardonnay, Pinot Noir, and Pinot Meunier",
+        "Sauvignon Blanc, Merlot, and Cabernet",
+        "Glera, Moscato, and Malvasia",
+        "Riesling, Syrah, and Grenache"
+      ],
+      "secondi": 20,
+      "testo": "Quali sono i tre vitigni principali più usati nella produzione dello Champagne?",
+      "testo_en": "Which three grape varieties are most commonly used to make Champagne?"
+    },
+    {
+      "argomento": "Bollicine",
+      "argomento_en": "Sparkling Wines",
+      "corretta": 0,
+      "risposte": [
+        "Prodotto solo da uve a bacca bianca (solitamente Chardonnay)",
+        "Prodotto senza zuccheri residui",
+        "Affinato solo in acciaio",
+        "Prodotto in una sola annata"
+      ],
+      "risposte_en": [
+        "Made exclusively from white grapes (usually Chardonnay)",
+        "Made with zero residual sugar",
+        "Aged only in stainless steel",
+        "Made from a single vintage"
+      ],
+      "secondi": 20,
+      "testo": "Che cosa significa la dicitura 'Blanc de Blancs' sull'etichetta di uno spumante o Champagne?",
+      "testo_en": "What does 'Blanc de Blancs' mean on a Champagne or sparkling wine label?"
+    },
+    {
+      "argomento": "Bollicine",
+      "argomento_en": "Sparkling Wines",
+      "corretta": 1,
+      "risposte": [
+        "Brut Nature",
+        "Millesimato (Vintage)",
+        "Riserva",
+        "Cuvée"
+      ],
+      "risposte_en": [
+        "Brut Nature",
+        "Vintage (Millesimato)",
+        "Reserve",
+        "Cuvée"
+      ],
+      "secondi": 15,
+      "testo": "Quale termine sull'etichetta di uno Champagne o spumante Metodo Classico indica un vino ottenuto da uve di una singola annata?",
+      "testo_en": "Which term indicates a sparkling wine made exclusively from grapes harvested in a single year?"
+    },
+    {
+      "argomento": "Bollicine",
+      "argomento_en": "Sparkling Wines",
+      "corretta": 1,
+      "risposte": [
+        "Bergamo",
+        "Brescia",
+        "Pavia",
+        "Sondrio"
+      ],
+      "risposte_en": [
+        "Bergamo",
+        "Brescia",
+        "Pavia",
+        "Sondrio"
+      ],
+      "secondi": 15,
+      "testo": "In quale provincia lombarda nasce il Franciacorta DOCG?",
+      "testo_en": "In which northern Italian province is Franciacorta DOCG produced?"
+    },
+    {
+      "argomento": "Bollicine",
+      "argomento_en": "Sparkling Wines",
+      "corretta": 1,
+      "risposte": [
+        "Rioja",
+        "Cava",
+        "Sherry",
+        "Albariño"
+      ],
+      "risposte_en": [
+        "Rioja",
+        "Cava",
+        "Sherry",
+        "Albariño"
+      ],
+      "secondi": 15,
+      "testo": "Qual è il nome dello spumante spagnolo più celebre prodotto principalmente in Catalogna con Metodo Classico?",
+      "testo_en": "What is the most famous Spanish sparkling wine made primarily in Catalonia using the traditional method?"
+    },
+    {
+      "argomento": "Vini Rossi Italiani",
+      "argomento_en": "Italian Red Wines",
+      "corretta": 1,
+      "risposte": [
+        "Barbera",
+        "Nebbiolo",
+        "Sangiovese",
+        "Dolcetto"
+      ],
+      "risposte_en": [
+        "Barbera",
+        "Nebbiolo",
+        "Sangiovese",
+        "Dolcetto"
+      ],
+      "secondi": 15,
+      "testo": "Da quale nobile vitigno autoctono piemontese si producono sia il Barolo sia il Barbaresco?",
+      "testo_en": "From which noble Piedmontese grape variety are both Barolo and Barbaresco made?"
+    },
+    {
+      "argomento": "Vini Rossi Italiani",
+      "argomento_en": "Italian Red Wines",
+      "corretta": 1,
+      "risposte": [
+        "Montepulciano",
+        "Sangiovese",
+        "Corvina",
+        "Aglianico"
+      ],
+      "risposte_en": [
+        "Montepulciano",
+        "Sangiovese",
+        "Corvina",
+        "Aglianico"
+      ],
+      "secondi": 15,
+      "testo": "Qual è il vitigno a bacca rossa fondamentale del Chianti Classico e del Brunello di Montalcino?",
+      "testo_en": "Which red grape variety is the backbone of both Chianti Classico and Brunello di Montalcino?"
+    },
+    {
+      "argomento": "Vini Rossi Italiani",
+      "argomento_en": "Italian Red Wines",
+      "corretta": 0,
+      "risposte": [
+        "Appassimento naturale delle uve su graticci",
+        "Fermentazione in anfora sotto terra",
+        "Aggiunta di alcol da vino",
+        "Raccolta di uve congelate"
+      ],
+      "risposte_en": [
+        "Drying grapes on mats/racks before pressing (appassimento)",
+        "Fermentation in buried clay amphorae",
+        "Fortifying with grape spirit",
+        "Harvesting frozen grapes"
+      ],
+      "secondi": 20,
+      "testo": "Quale tecnica di appassimento delle uve è tipica nella produzione dell'Amarone della Valpolicella?",
+      "testo_en": "Which winemaking process gives Amarone della Valpolicella its rich, concentrated flavor?"
+    },
+    {
+      "argomento": "Vini Rossi Italiani",
+      "argomento_en": "Italian Red Wines",
+      "corretta": 1,
+      "risposte": [
+        "Primitivo",
+        "Lambrusco",
+        "Lagrein",
+        "Nero d'Avola"
+      ],
+      "risposte_en": [
+        "Primitivo",
+        "Lambrusco",
+        "Lagrein",
+        "Nero d'Avola"
+      ],
+      "secondi": 15,
+      "testo": "Quale celebre vino rosso frizzante è tipico dell'Emilia-Romagna?",
+      "testo_en": "Which famous lightly sparkling red wine is typical of Italy's Emilia-Romagna region?"
+    },
+    {
+      "argomento": "Vini Rossi Italiani",
+      "argomento_en": "Italian Red Wines",
+      "corretta": 1,
+      "risposte": [
+        "Sicilia",
+        "Puglia",
+        "Calabria",
+        "Campania"
+      ],
+      "risposte_en": [
+        "Sicily",
+        "Puglia (Apulia)",
+        "Calabria",
+        "Campania"
+      ],
+      "secondi": 15,
+      "testo": "Da quale regione italiana proviene il Primitivo di Manduria?",
+      "testo_en": "From which Italian region does Primitivo di Manduria come?"
+    },
+    {
+      "argomento": "Vini Bianchi",
+      "argomento_en": "White Wines",
+      "corretta": 0,
+      "risposte": [
+        "Pinot Grigio",
+        "Primitivo",
+        "Nebbiolo",
+        "Syrah"
+      ],
+      "risposte_en": [
+        "Pinot Grigio",
+        "Primitivo",
+        "Nebbiolo",
+        "Syrah"
+      ],
+      "secondi": 15,
+      "testo": "Quale vitigno a bacca bianca è il più famoso per i vini bianchi minerali del Friuli-Venezia Giulia e dell'Alto Adige?",
+      "testo_en": "Which crisp white grape is famous for both northern Italian styles and Alsace wines, often showing pear and citrus notes?"
+    },
+    {
+      "argomento": "Vini Bianchi",
+      "argomento_en": "White Wines",
+      "corretta": 0,
+      "risposte": [
+        "Borgogna",
+        "Provenza",
+        "Rodano",
+        "Alsazia"
+      ],
+      "risposte_en": [
+        "Burgundy",
+        "Provence",
+        "Rhône Valley",
+        "Alsace"
+      ],
+      "secondi": 20,
+      "testo": "Quale regione francese è celebre per il Chablis, prodotto in purezza da uve Chardonnay?",
+      "testo_en": "Which French wine region is home to Chablis, made 100% from Chardonnay?"
+    },
+    {
+      "argomento": "Vini Bianchi",
+      "argomento_en": "White Wines",
+      "corretta": 1,
+      "risposte": [
+        "Vaniglia e cacao",
+        "Agrumi, erba tagliata e frutto della passione",
+        "Frutti di bosco neri e pepe",
+        "Cuoio e tabacco"
+      ],
+      "risposte_en": [
+        "Vanilla and cocoa",
+        "Citrus, cut grass, and passion fruit",
+        "Blackberry and black pepper",
+        "Leather and tobacco"
+      ],
+      "secondi": 15,
+      "testo": "Quale caratteristico aroma fruttato ed erbaceo (spesso uva spina, pompelmo o foglia di pomodoro) distingue il Sauvignon Blanc?",
+      "testo_en": "Which bright, aromatic notes are classic signatures of Sauvignon Blanc?"
+    },
+    {
+      "argomento": "Vini Dolci e da Dessert",
+      "argomento_en": "Dessert Wines",
+      "corretta": 1,
+      "risposte": [
+        "Barolo Chinato",
+        "Moscato d'Asti",
+        "Marsala Secco",
+        "Sagrantino"
+      ],
+      "risposte_en": [
+        "Barolo Chinato",
+        "Moscato d'Asti",
+        "Dry Marsala",
+        "Sagrantino"
+      ],
+      "secondi": 15,
+      "testo": "Quale vino dolce aromatico e leggermente frizzante del Piemonte si abbina tradizionalmente al panettone e al pandoro?",
+      "testo_en": "Which sweet, aromatic, lightly sparkling Piedmontese wine is traditionally paired with panettone?"
+    },
+    {
+      "argomento": "Vini Dolci e da Dessert",
+      "argomento_en": "Dessert Wines",
+      "corretta": 1,
+      "risposte": [
+        "Spagna",
+        "Portogallo",
+        "Francia",
+        "Grecia"
+      ],
+      "risposte_en": [
+        "Spain",
+        "Portugal",
+        "France",
+        "Greece"
+      ],
+      "secondi": 15,
+      "testo": "Da quale Paese proviene il celebre vino fortificato noto come Porto (Port)?",
+      "testo_en": "From which country does the famous fortified wine known as Port originate?"
+    },
+    {
+      "argomento": "Degustazione e Servizio",
+      "argomento_en": "Tasting & Service",
+      "corretta": 2,
+      "risposte": [
+        "Extra Dry",
+        "Brut",
+        "Pas Dosé (Brut Nature)",
+        "Demi-Sec"
+      ],
+      "risposte_en": [
+        "Extra Dry",
+        "Brut",
+        "Brut Nature (Zero Dosage)",
+        "Demi-Sec"
+      ],
+      "secondi": 20,
+      "testo": "In termini di residuo zuccherino, quale di queste diciture indica uno spumante PIÙ secco (meno dolce)?",
+      "testo_en": "In terms of residual sugar, which of these sparkling wine labels indicates the DRIEST style (least sweet)?"
+    },
+    {
+      "argomento": "Degustazione e Servizio",
+      "argomento_en": "Tasting & Service",
+      "corretta": 1,
+      "risposte": [
+        "16–18 °C",
+        "6–8 °C",
+        "1–2 °C",
+        "20–22 °C"
+      ],
+      "risposte_en": [
+        "16–18 °C (61–64 °F)",
+        "6–8 °C (43–46 °F)",
+        "1–2 °C (34–36 °F)",
+        "20–22 °C (68–72 °F)"
+      ],
+      "secondi": 15,
+      "testo": "Qual è la temperatura di servizio ideale per uno Champagne o uno spumante Metodo Classico?",
+      "testo_en": "What is the generally recommended serving temperature for Champagne or a traditional method sparkling wine?"
+    },
+    {
+      "argomento": "Degustazione e Servizio",
+      "argomento_en": "Tasting & Service",
+      "corretta": 1,
+      "risposte": [
+        "Solfiti",
+        "Tannini",
+        "Lieviti",
+        "Esteri"
+      ],
+      "risposte_en": [
+        "Sulfites",
+        "Tannins",
+        "Yeasts",
+        "Esters"
+      ],
+      "secondi": 15,
+      "testo": "Quali sostanze naturali presenti soprattutto nelle bucce dell'uva danno ai vini rossi la sensazione di 'allappante' o asciugante in bocca?",
+      "testo_en": "Which natural compounds found mostly in grape skins give red wines a drying, astringent mouthfeel?"
+    },
+    {
+      "argomento": "Degustazione e Servizio",
+      "argomento_en": "Tasting & Service",
+      "corretta": 1,
+      "risposte": [
+        "Flûte",
+        "Decanter",
+        "Shaker",
+        "Tumbler"
+      ],
+      "risposte_en": [
+        "Flute",
+        "Decanter",
+        "Shaker",
+        "Tumbler"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama il contenitore in vetro dalla base larga usato per ossigenare i vini rossi importanti e separarli dai sedimenti?",
+      "testo_en": "What is the wide-bottomed glass vessel used to aerate bold red wines and separate sediment called?"
+    },
+    {
+      "argomento": "Vini del Mondo",
+      "argomento_en": "World Wines",
+      "corretta": 0,
+      "risposte": [
+        "Un vino dolce francese di Bordeaux ottenuto da uve colpite da muffa nobile",
+        "Un vino rosso secco della Toscana",
+        "Uno spumante metodo Charmat tedesco",
+        "Un liquore a base di noci"
+      ],
+      "risposte_en": [
+        "A sweet French Bordeaux wine made from grapes affected by noble rot",
+        "A dry Tuscan red wine",
+        "A German Charmat sparkling wine",
+        "A walnut liqueur"
+      ],
+      "secondi": 25,
+      "testo": "Che cos'è un 'Sauternes', uno dei vini dolci muffati più celebri al mondo?",
+      "testo_en": "What is 'Sauternes', one of the world's most famous sweet dessert wines?"
+    },
+    {
+      "argomento": "Abbinamenti della Vigilia",
+      "argomento_en": "Christmas Eve Pairings",
+      "corretta": 1,
+      "risposte": [
+        "Un rosso molto tannico e barricato",
+        "Uno spumante Metodo Classico Brut o un bianco fresco e sapido",
+        "Un vino dolce liquoroso",
+        "Un amaro alle erbe"
+      ],
+      "risposte_en": [
+        "A heavily oaked, high-tannin red",
+        "A crisp Brut sparkling wine or fresh mineral white",
+        "A sweet fortified wine",
+        "An herbal amaro"
+      ],
+      "secondi": 15,
+      "testo": "Con una classica cena della Vigilia a base di pesce, crostacei e crudi, quale abbinamento funziona generalmente meglio?",
+      "testo_en": "With a traditional seafood Christmas Eve dinner, which pairing generally works best?"
+    },
+    {
+      "argomento": "Classificazioni",
+      "argomento_en": "Classifications",
+      "corretta": 0,
+      "risposte": [
+        "Denominazione di Origine Controllata e Garantita",
+        "Distillato Originale Certificato e Garantito",
+        "Denominazione Operativa di Coltivazione Generale",
+        "Documento Originale Cantina Garantita"
+      ],
+      "risposte_en": [
+        "Denominazione di Origine Controllata e Garantita",
+        "Distillato Originale Certificato e Garantito",
+        "Denominazione Operativa di Coltivazione Generale",
+        "Documento Originale Cantina Garantita"
+      ],
+      "secondi": 15,
+      "testo": "Che cosa significa la sigla italiana DOCG sulle etichette dei vini?",
+      "testo_en": "What does the Italian wine label acronym DOCG stand for?"
+    }
+  ],
+  "titolo": "Vini e Spumanti / Wines & Sparkling Wines"
+}

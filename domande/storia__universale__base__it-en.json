@@ -1,0 +1,1005 @@
+{
+  "domande": [
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Ancient History",
+      "corretta": 1,
+      "risposte": [
+        "Egizi",
+        "Sumeri",
+        "Fenici",
+        "Persiani"
+      ],
+      "risposte_en": [
+        "Egyptians",
+        "Sumerians",
+        "Phoenicians",
+        "Persians"
+      ],
+      "secondi": 20,
+      "testo": "Quale antica civiltà della Mesopotamia inventò la scrittura cuneiforme intorno al 3200 a.C.?",
+      "testo_en": "Which ancient Mesopotamian civilization invented cuneiform writing around 3200 BC?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Ancient History",
+      "corretta": 1,
+      "risposte": [
+        "Tutankhamon",
+        "Cheope",
+        "Ramses II",
+        "Micerino"
+      ],
+      "risposte_en": [
+        "Tutankhamun",
+        "Khufu (Cheops)",
+        "Ramesses II",
+        "Menkaure"
+      ],
+      "secondi": 20,
+      "testo": "Per quale faraone fu costruita la Grande Piramide di Giza intorno al 2560 a.C.?",
+      "testo_en": "For which pharaoh was the Great Pyramid of Giza built around 2560 BC?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Ancient History",
+      "corretta": 1,
+      "risposte": [
+        "Nabucodonosor II",
+        "Hammurabi",
+        "Ciro il Grande",
+        "Sargon"
+      ],
+      "risposte_en": [
+        "Nebuchadnezzar II",
+        "Hammurabi",
+        "Cyrus the Great",
+        "Sargon"
+      ],
+      "secondi": 20,
+      "testo": "Quale sovrano babilonese fece incidere uno dei più antichi codici di leggi scritti della storia?",
+      "testo_en": "Which Babylonian king had one of the oldest written law codes in history carved in stone?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Ancient History",
+      "corretta": 0,
+      "risposte": [
+        "776 a.C.",
+        "509 a.C.",
+        "490 a.C.",
+        "323 a.C."
+      ],
+      "risposte_en": [
+        "776 BC",
+        "509 BC",
+        "490 BC",
+        "323 BC"
+      ],
+      "secondi": 20,
+      "testo": "In quale anno si tenne la prima edizione documentata dei Giochi Olimpici antichi in Grecia?",
+      "testo_en": "In what year were the first recorded ancient Olympic Games held in Greece?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Ancient History",
+      "corretta": 1,
+      "risposte": [
+        "853 a.C.",
+        "753 a.C.",
+        "653 a.C.",
+        "509 a.C."
+      ],
+      "risposte_en": [
+        "853 BC",
+        "753 BC",
+        "653 BC",
+        "509 BC"
+      ],
+      "secondi": 20,
+      "testo": "Qual è la data tradizionale della fondazione di Roma?",
+      "testo_en": "What is the traditional founding year of Rome?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Ancient History",
+      "corretta": 1,
+      "risposte": [
+        "Battaglia di Canne",
+        "Battaglia di Maratona",
+        "Battaglia di Zama",
+        "Battaglia di Azio"
+      ],
+      "risposte_en": [
+        "Battle of Cannae",
+        "Battle of Marathon",
+        "Battle of Zama",
+        "Battle of Actium"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre battaglia del 490 a.C. vide i Greci sconfiggere i Persiani?",
+      "testo_en": "In which famous 490 BC battle did the Greeks defeat the Persians?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Ancient History",
+      "corretta": 1,
+      "risposte": [
+        "Filippo II",
+        "Alessandro Magno",
+        "Leonida",
+        "Pericle"
+      ],
+      "risposte_en": [
+        "Philip II",
+        "Alexander the Great",
+        "Leonidas",
+        "Pericles"
+      ],
+      "secondi": 20,
+      "testo": "Chi fu il grande condottiero macedone che creò un vasto impero fino all'India nel IV secolo a.C.?",
+      "testo_en": "Who was the Macedonian conqueror who built an empire reaching India in the 4th century BC?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Ancient History",
+      "corretta": 1,
+      "risposte": [
+        "Amilcare",
+        "Annibale",
+        "Pirro",
+        "Asdrubale"
+      ],
+      "risposte_en": [
+        "Hamilcar",
+        "Hannibal",
+        "Pyrrhus",
+        "Hasdrubal"
+      ],
+      "secondi": 20,
+      "testo": "Quale generale cartaginese attraversò le Alpi con gli elefanti contro Roma?",
+      "testo_en": "Which Carthaginian general crossed the Alps with war elephants against Rome?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Ancient History",
+      "corretta": 1,
+      "risposte": [
+        "58 a.C.",
+        "44 a.C.",
+        "27 a.C.",
+        "14 d.C."
+      ],
+      "risposte_en": [
+        "58 BC",
+        "44 BC",
+        "27 BC",
+        "14 AD"
+      ],
+      "secondi": 20,
+      "testo": "In quale anno fu assassinato Giulio Cesare alle Idi di marzo?",
+      "testo_en": "In what year was Julius Caesar assassinated on the Ides of March?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Ancient History",
+      "corretta": 1,
+      "risposte": [
+        "Giulio Cesare",
+        "Ottaviano Augusto",
+        "Nerone",
+        "Traiano"
+      ],
+      "risposte_en": [
+        "Julius Caesar",
+        "Augustus",
+        "Nero",
+        "Trajan"
+      ],
+      "secondi": 20,
+      "testo": "Chi fu il primo imperatore romano nel 27 a.C.?",
+      "testo_en": "Who became the first Roman emperor in 27 BC?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Ancient History",
+      "corretta": 1,
+      "risposte": [
+        "44 a.C.",
+        "79 d.C.",
+        "117 d.C.",
+        "313 d.C."
+      ],
+      "risposte_en": [
+        "44 BC",
+        "79 AD",
+        "117 AD",
+        "313 AD"
+      ],
+      "secondi": 20,
+      "testo": "In quale anno l'eruzione del Vesuvio distrusse Pompei ed Ercolano?",
+      "testo_en": "In what year did the eruption of Mount Vesuvius destroy Pompeii and Herculaneum?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Ancient History",
+      "corretta": 1,
+      "risposte": [
+        "Diocleziano",
+        "Costantino",
+        "Teodosio",
+        "Marco Aurelio"
+      ],
+      "risposte_en": [
+        "Diocletian",
+        "Constantine",
+        "Theodosius",
+        "Marcus Aurelius"
+      ],
+      "secondi": 20,
+      "testo": "Quale imperatore romano concesse la libertà di culto ai cristiani con l'Editto di Milano (313 d.C.)?",
+      "testo_en": "Which Roman emperor granted religious freedom to Christians with the Edict of Milan (313 AD)?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Ancient History",
+      "corretta": 1,
+      "risposte": [
+        "410 d.C.",
+        "476 d.C.",
+        "527 d.C.",
+        "800 d.C."
+      ],
+      "risposte_en": [
+        "410 AD",
+        "476 AD",
+        "527 AD",
+        "800 AD"
+      ],
+      "secondi": 20,
+      "testo": "Quale anno segna tradizionalmente la caduta dell'Impero Romano d'Occidente?",
+      "testo_en": "Which year traditionally marks the fall of the Western Roman Empire?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 0,
+      "risposte": [
+        "Carlo Magno",
+        "Ottone I",
+        "Federico Barbarossa",
+        "Clodoveo"
+      ],
+      "risposte_en": [
+        "Charlemagne",
+        "Otto I",
+        "Frederick Barbarossa",
+        "Clovis"
+      ],
+      "secondi": 20,
+      "testo": "Chi fu incoronato imperatore del Sacro Romano Impero la notte di Natale dell'anno 800?",
+      "testo_en": "Who was crowned Emperor of the Romans on Christmas Day in the year 800?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Battaglia di Azincourt",
+        "Battaglia di Hastings",
+        "Battaglia di Poitiers",
+        "Battaglia di Lepanto"
+      ],
+      "risposte_en": [
+        "Battle of Agincourt",
+        "Battle of Hastings",
+        "Battle of Tours",
+        "Battle of Lepanto"
+      ],
+      "secondi": 20,
+      "testo": "Quale battaglia del 1066 aprì la strada alla conquista normanna dell'Inghilterra?",
+      "testo_en": "Which 1066 battle led to the Norman conquest of England?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Bill of Rights",
+        "Magna Carta",
+        "Editto di Nantes",
+        "Pace di Westfalia"
+      ],
+      "risposte_en": [
+        "Bill of Rights",
+        "Magna Carta",
+        "Edict of Nantes",
+        "Peace of Westphalia"
+      ],
+      "secondi": 20,
+      "testo": "Quale storico documento inglese, firmato nel 1215 da re Giovanni, limitò il potere del sovrano?",
+      "testo_en": "Which historic English charter signed by King John in 1215 limited royal power?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Impero Ottomano",
+        "Impero Mongolo",
+        "Impero Ming",
+        "Impero Moghul"
+      ],
+      "risposte_en": [
+        "Ottoman Empire",
+        "Mongol Empire",
+        "Ming Empire",
+        "Mughal Empire"
+      ],
+      "secondi": 20,
+      "testo": "Quale grande impero asiatico fondò Gengis Khan all'inizio del XIII secolo?",
+      "testo_en": "Which vast empire did Genghis Khan found in the early 13th century?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Influenza spagnola",
+        "Peste Nera",
+        "Colera",
+        "Vaiolo"
+      ],
+      "risposte_en": [
+        "Spanish flu",
+        "Black Death",
+        "Cholera",
+        "Smallpox"
+      ],
+      "secondi": 20,
+      "testo": "Quale terribile pandemia colpì l'Europa intorno al 1347-1351?",
+      "testo_en": "Which devastating pandemic struck Europe around 1347–1351?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "1348",
+        "1453",
+        "1492",
+        "1517"
+      ],
+      "risposte_en": [
+        "1348",
+        "1453",
+        "1492",
+        "1517"
+      ],
+      "secondi": 20,
+      "testo": "In che anno cadde Costantinopoli nelle mani dell'Impero Ottomano?",
+      "testo_en": "In what year did Constantinople fall to the Ottoman Empire?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern Era",
+      "corretta": 1,
+      "risposte": [
+        "Leonardo da Vinci",
+        "Johannes Gutenberg",
+        "Galileo Galilei",
+        "Niccolò Copernico"
+      ],
+      "risposte_en": [
+        "Leonardo da Vinci",
+        "Johannes Gutenberg",
+        "Galileo Galilei",
+        "Nicolaus Copernicus"
+      ],
+      "secondi": 20,
+      "testo": "Chi inventò in Europa la stampa a caratteri mobili intorno al 1450?",
+      "testo_en": "Who introduced the movable-type printing press in Europe around 1450?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern Era",
+      "corretta": 1,
+      "risposte": [
+        "1453",
+        "1492",
+        "1519",
+        "1588"
+      ],
+      "risposte_en": [
+        "1453",
+        "1492",
+        "1519",
+        "1588"
+      ],
+      "secondi": 20,
+      "testo": "Quale anno segna il primo sbarco di Cristoforo Colombo nelle Americhe?",
+      "testo_en": "In what year did Christopher Columbus first reach the Americas?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern Era",
+      "corretta": 1,
+      "risposte": [
+        "Giovanni Calvino",
+        "Martin Lutero",
+        "Enrico VIII",
+        "Erasmo da Rotterdam"
+      ],
+      "risposte_en": [
+        "John Calvin",
+        "Martin Luther",
+        "Henry VIII",
+        "Erasmus"
+      ],
+      "secondi": 20,
+      "testo": "Chi affisse nel 1517 le sue 95 tesi a Wittenberg, dando inizio alla Riforma protestante?",
+      "testo_en": "Who nailed his 95 Theses in Wittenberg in 1517, sparking the Protestant Reformation?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern Era",
+      "corretta": 1,
+      "risposte": [
+        "Vasco da Gama",
+        "Ferdinando Magellano",
+        "Amerigo Vespucci",
+        "Francis Drake"
+      ],
+      "risposte_en": [
+        "Vasco da Gama",
+        "Ferdinand Magellan",
+        "Amerigo Vespucci",
+        "Francis Drake"
+      ],
+      "secondi": 20,
+      "testo": "Quale navigatore guidò la prima spedizione a circumnavigare il globo (1519-1522)?",
+      "testo_en": "Which explorer led the expedition that completed the first circumnavigation of the globe (1519–1522)?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern Era",
+      "corretta": 1,
+      "risposte": [
+        "Pace di Lodi",
+        "Pace di Westfalia",
+        "Pace di Utrecht",
+        "Congresso di Vienna"
+      ],
+      "risposte_en": [
+        "Peace of Lodi",
+        "Peace of Westphalia",
+        "Treaty of Utrecht",
+        "Congress of Vienna"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre pace del 1648 pose fine alla Guerra dei Trent'anni in Europa?",
+      "testo_en": "Which 1648 treaty ended the Thirty Years' War in Europe?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern Era",
+      "corretta": 0,
+      "risposte": [
+        "1776",
+        "1789",
+        "1804",
+        "1861"
+      ],
+      "risposte_en": [
+        "1776",
+        "1789",
+        "1804",
+        "1861"
+      ],
+      "secondi": 20,
+      "testo": "In che anno fu firmata la Dichiarazione d'Indipendenza degli Stati Uniti?",
+      "testo_en": "In what year was the United States Declaration of Independence signed?"
+    },
+    {
+      "argomento": "Età Moderna",
+      "argomento_en": "Early Modern Era",
+      "corretta": 1,
+      "risposte": [
+        "La battaglia di Waterloo",
+        "La presa della Bastiglia",
+        "La firma del Codice civile",
+        "La fuga di Varennes"
+      ],
+      "risposte_en": [
+        "Battle of Waterloo",
+        "Storming of the Bastille",
+        "Napoleonic Code",
+        "Flight to Varennes"
+      ],
+      "secondi": 20,
+      "testo": "Quale evento del 14 luglio 1789 è considerato l'inizio della Rivoluzione francese?",
+      "testo_en": "Which event on July 14, 1789 is considered the start of the French Revolution?"
+    },
+    {
+      "argomento": "Ottocento",
+      "argomento_en": "19th Century",
+      "corretta": 1,
+      "risposte": [
+        "Austerlitz",
+        "Waterloo",
+        "Trafalgar",
+        "Lipsia"
+      ],
+      "risposte_en": [
+        "Austerlitz",
+        "Waterloo",
+        "Trafalgar",
+        "Leipzig"
+      ],
+      "secondi": 20,
+      "testo": "In quale battaglia del 1815 fu sconfitto definitivamente Napoleone Bonaparte?",
+      "testo_en": "At which 1815 battle was Napoleon Bonaparte finally defeated?"
+    },
+    {
+      "argomento": "Ottocento",
+      "argomento_en": "19th Century",
+      "corretta": 1,
+      "risposte": [
+        "1848",
+        "1861",
+        "1870",
+        "1918"
+      ],
+      "risposte_en": [
+        "1848",
+        "1861",
+        "1870",
+        "1918"
+      ],
+      "secondi": 20,
+      "testo": "In che anno fu proclamato il Regno d'Italia?",
+      "testo_en": "In what year was the Kingdom of Italy proclaimed?"
+    },
+    {
+      "argomento": "Ottocento",
+      "argomento_en": "19th Century",
+      "corretta": 1,
+      "risposte": [
+        "George Washington",
+        "Abraham Lincoln",
+        "Thomas Jefferson",
+        "Theodore Roosevelt"
+      ],
+      "risposte_en": [
+        "George Washington",
+        "Abraham Lincoln",
+        "Thomas Jefferson",
+        "Theodore Roosevelt"
+      ],
+      "secondi": 20,
+      "testo": "Chi era il presidente degli Stati Uniti durante la guerra civile americana (1861-1865)?",
+      "testo_en": "Who was the President of the United States during the American Civil War (1861–1865)?"
+    },
+    {
+      "argomento": "Ottocento",
+      "argomento_en": "19th Century",
+      "corretta": 1,
+      "risposte": [
+        "Canale di Panama",
+        "Canale di Suez",
+        "Canale di Corinto",
+        "Canale di Kiel"
+      ],
+      "risposte_en": [
+        "Panama Canal",
+        "Suez Canal",
+        "Corinth Canal",
+        "Kiel Canal"
+      ],
+      "secondi": 20,
+      "testo": "Quale grande canale fu inaugurato nel 1869 collegando il Mediterraneo al Mar Rosso?",
+      "testo_en": "Which major canal opened in 1869, linking the Mediterranean Sea to the Red Sea?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Fratelli Lumière",
+        "Fratelli Wright",
+        "Fratelli Montgolfier",
+        "Fratelli Grimm"
+      ],
+      "risposte_en": [
+        "Lumière brothers",
+        "Wright brothers",
+        "Montgolfier brothers",
+        "Brothers Grimm"
+      ],
+      "secondi": 20,
+      "testo": "Quali fratelli realizzarono nel 1903 il primo volo motorizzato controllato nella storia?",
+      "testo_en": "Which brothers made the first controlled powered flight in history in 1903?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Lusitania",
+        "Titanic",
+        "Queen Mary",
+        "Andrea Doria"
+      ],
+      "risposte_en": [
+        "Lusitania",
+        "Titanic",
+        "Queen Mary",
+        "Andrea Doria"
+      ],
+      "secondi": 20,
+      "testo": "Quale transatlantico affondò nel 1912 dopo l'urto con un iceberg nell'Atlantico?",
+      "testo_en": "Which ocean liner sank in 1912 after hitting an iceberg in the North Atlantic?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "1912",
+        "1914",
+        "1917",
+        "1918"
+      ],
+      "risposte_en": [
+        "1912",
+        "1914",
+        "1917",
+        "1918"
+      ],
+      "secondi": 20,
+      "testo": "In che anno scoppiò la Prima guerra mondiale?",
+      "testo_en": "In what year did World War I begin?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Iosif Stalin",
+        "Vladimir Lenin",
+        "Nicola II",
+        "Mikhail Gorbaciov"
+      ],
+      "risposte_en": [
+        "Joseph Stalin",
+        "Vladimir Lenin",
+        "Nicholas II",
+        "Mikhail Gorbachev"
+      ],
+      "secondi": 20,
+      "testo": "Chi guidò la Rivoluzione d'ottobre in Russia nel 1917?",
+      "testo_en": "Who led the October Revolution in Russia in 1917?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "1925",
+        "1929",
+        "1933",
+        "1939"
+      ],
+      "risposte_en": [
+        "1925",
+        "1929",
+        "1933",
+        "1939"
+      ],
+      "secondi": 20,
+      "testo": "In che anno il crollo di Wall Street diede inizio alla Grande Depressione?",
+      "testo_en": "In what year did the Wall Street Crash trigger the Great Depression?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "L'attacco di Pearl Harbor",
+        "L'invasione della Polonia",
+        "Lo sbarco in Normandia",
+        "La caduta di Parigi"
+      ],
+      "risposte_en": [
+        "Attack on Pearl Harbor",
+        "Invasion of Poland",
+        "D-Day landings",
+        "Fall of Paris"
+      ],
+      "secondi": 20,
+      "testo": "Quale evento del 1° settembre 1939 segnò l'inizio della Seconda guerra mondiale in Europa?",
+      "testo_en": "Which event on September 1, 1939 marked the start of World War II in Europe?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 0,
+      "risposte": [
+        "6 giugno 1944",
+        "25 aprile 1945",
+        "8 maggio 1945",
+        "7 dicembre 1941"
+      ],
+      "risposte_en": [
+        "June 6, 1944",
+        "April 25, 1945",
+        "May 8, 1945",
+        "December 7, 1941"
+      ],
+      "secondi": 20,
+      "testo": "In quale data avvenne lo sbarco degli Alleati in Normandia (D-Day)?",
+      "testo_en": "On what date did the Allied D-Day landings in Normandy take place?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "1919",
+        "1945",
+        "1949",
+        "1957"
+      ],
+      "risposte_en": [
+        "1919",
+        "1945",
+        "1949",
+        "1957"
+      ],
+      "secondi": 20,
+      "testo": "In che anno fu fondata l'Organizzazione delle Nazioni Unite (ONU)?",
+      "testo_en": "In what year was the United Nations (UN) founded?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "1945",
+        "1946",
+        "1948",
+        "1950"
+      ],
+      "risposte_en": [
+        "1945",
+        "1946",
+        "1948",
+        "1950"
+      ],
+      "secondi": 20,
+      "testo": "In quale anno si tenne il referendum con cui l'Italia scelse la Repubblica?",
+      "testo_en": "In what year did Italy vote in a referendum to become a Republic?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Nelson Mandela",
+        "Mahatma Gandhi",
+        "Mao Zedong",
+        "Martin Luther King"
+      ],
+      "risposte_en": [
+        "Nelson Mandela",
+        "Mahatma Gandhi",
+        "Mao Zedong",
+        "Martin Luther King Jr."
+      ],
+      "secondi": 20,
+      "testo": "Chi fu il leader della lotta non violenta per l'indipendenza dell'India nel 1947?",
+      "testo_en": "Who led the nonviolent movement for India's independence in 1947?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Trattato di Maastricht",
+        "Trattato di Roma",
+        "Trattato di Versailles",
+        "Trattato di Schengen"
+      ],
+      "risposte_en": [
+        "Maastricht Treaty",
+        "Treaty of Rome",
+        "Treaty of Versailles",
+        "Schengen Agreement"
+      ],
+      "secondi": 20,
+      "testo": "Quale trattato del 1957 istituì la Comunità Economica Europea (CEE)?",
+      "testo_en": "Which 1957 treaty established the European Economic Community (EEC)?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Neil Armstrong",
+        "Jurij Gagarin",
+        "Buzz Aldrin",
+        "John Glenn"
+      ],
+      "risposte_en": [
+        "Neil Armstrong",
+        "Yuri Gagarin",
+        "Buzz Aldrin",
+        "John Glenn"
+      ],
+      "secondi": 20,
+      "testo": "Chi fu il primo essere umano a volare nello spazio nel 1961?",
+      "testo_en": "Who was the first human to journey into outer space in 1961?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Malcolm X",
+        "Martin Luther King Jr.",
+        "Nelson Mandela",
+        "Rosa Parks"
+      ],
+      "risposte_en": [
+        "Malcolm X",
+        "Martin Luther King Jr.",
+        "Nelson Mandela",
+        "Rosa Parks"
+      ],
+      "secondi": 20,
+      "testo": "Quale attivista pronunciò il celebre discorso 'I Have a Dream' a Washington nel 1963?",
+      "testo_en": "Which civil rights leader delivered the 'I Have a Dream' speech in Washington in 1963?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 2,
+      "risposte": [
+        "1961",
+        "1965",
+        "1969",
+        "1972"
+      ],
+      "risposte_en": [
+        "1961",
+        "1965",
+        "1969",
+        "1972"
+      ],
+      "secondi": 20,
+      "testo": "In che anno l'Apollo 11 portò il primo uomo sulla Luna?",
+      "testo_en": "In what year did Apollo 11 land the first humans on the Moon?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 0,
+      "risposte": [
+        "9 novembre 1989",
+        "26 dicembre 1991",
+        "1° gennaio 1990",
+        "3 ottobre 1990"
+      ],
+      "risposte_en": [
+        "November 9, 1989",
+        "December 26, 1991",
+        "January 1, 1990",
+        "October 3, 1990"
+      ],
+      "secondi": 20,
+      "testo": "In quale data cadde il Muro di Berlino?",
+      "testo_en": "On what date did the Berlin Wall fall?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 2,
+      "risposte": [
+        "1989",
+        "1990",
+        "1991",
+        "1993"
+      ],
+      "risposte_en": [
+        "1989",
+        "1990",
+        "1991",
+        "1993"
+      ],
+      "secondi": 20,
+      "testo": "In che anno avvenne la dissoluzione ufficiale dell'Unione Sovietica?",
+      "testo_en": "In what year was the Soviet Union officially dissolved?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "20th Century",
+      "corretta": 1,
+      "risposte": [
+        "Desmond Tutu",
+        "Nelson Mandela",
+        "F. W. de Klerk",
+        "Kofi Annan"
+      ],
+      "risposte_en": [
+        "Desmond Tutu",
+        "Nelson Mandela",
+        "F. W. de Klerk",
+        "Kofi Annan"
+      ],
+      "secondi": 20,
+      "testo": "Chi fu eletto primo presidente nero del Sudafrica nel 1994 dopo la fine dell'apartheid?",
+      "testo_en": "Who was elected South Africa's first Black president in 1994 after apartheid ended?"
+    },
+    {
+      "argomento": "XXI Secolo",
+      "argomento_en": "21st Century",
+      "corretta": 2,
+      "risposte": [
+        "1999",
+        "2000",
+        "2002",
+        "2004"
+      ],
+      "risposte_en": [
+        "1999",
+        "2000",
+        "2002",
+        "2004"
+      ],
+      "secondi": 20,
+      "testo": "In che anno sono entrate in circolazione le banconote e le monete in euro?",
+      "testo_en": "In what year did euro banknotes and coins enter circulation?"
+    },
+    {
+      "argomento": "XXI Secolo",
+      "argomento_en": "21st Century",
+      "corretta": 1,
+      "risposte": [
+        "2019",
+        "2020",
+        "2021",
+        "2022"
+      ],
+      "risposte_en": [
+        "2019",
+        "2020",
+        "2021",
+        "2022"
+      ],
+      "secondi": 20,
+      "testo": "In che anno l'OMS dichiarò il COVID-19 una pandemia globale?",
+      "testo_en": "In what year did the WHO declare COVID-19 a global pandemic?"
+    },
+    {
+      "argomento": "XXI Secolo",
+      "argomento_en": "21st Century",
+      "corretta": 1,
+      "risposte": [
+        "Kepler",
+        "James Webb",
+        "Spitzer",
+        "Chandra"
+      ],
+      "risposte_en": [
+        "Kepler",
+        "James Webb",
+        "Spitzer",
+        "Chandra"
+      ],
+      "secondi": 20,
+      "testo": "Quale telescopio spaziale lanciato nel 2021 ha sostituito idealmente Hubble nell'osservazione infrarossa dell'universo?",
+      "testo_en": "Which space telescope launched in 2021 succeeded Hubble as the premier infrared observatory?"
+    }
+  ],
+  "titolo": "Storia Universale (4000 a.C. - Oggi) / World History"
+}
