@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "Fusi Orari",
+      "argomento_en": "Time Zones",
+      "corretta": 1,
+      "risposte": [
+        "Australia",
+        "Kiribati (Isola Kiritimati)",
+        "Giappone",
+        "Brasile"
+      ],
+      "risposte_en": [
+        "Australia",
+        "Kiribati (Kiritimati Island)",
+        "Japan",
+        "Brazil"
+      ],
+      "secondi": 20,
+      "testo": "Quale Paese dell'Oceania è il PRIMO al mondo a festeggiare il Capodanno grazie al fuso orario UTC+14?",
+      "testo_en": "Which Pacific island nation is the FIRST country in the world to welcome the New Year (UTC+14)?"
+    },
+    {
+      "argomento": "Fusi Orari",
+      "argomento_en": "Time Zones",
+      "corretta": 3,
+      "risposte": [
+        "New York",
+        "Roma",
+        "Tokyo",
+        "Sydney"
+      ],
+      "risposte_en": [
+        "New York",
+        "Rome",
+        "Tokyo",
+        "Sydney"
+      ],
+      "secondi": 15,
+      "testo": "Tra queste grandi città del mondo, quale festeggia per PRIMA la mezzanotte del 31 dicembre?",
+      "testo_en": "Among these major world cities, which one celebrates New Year's midnight FIRST?"
+    },
+    {
+      "argomento": "Fusi Orari",
+      "argomento_en": "Time Zones",
+      "corretta": 0,
+      "risposte": [
+        "Le 18:00 del 31 dicembre",
+        "Le 12:00 del 31 dicembre",
+        "Le 22:00 del 31 dicembre",
+        "Le 06:00 del 1° gennaio"
+      ],
+      "risposte_en": [
+        "6:00 PM on December 31",
+        "12:00 PM on December 31",
+        "10:00 PM on December 31",
+        "6:00 AM on January 1"
+      ],
+      "secondi": 20,
+      "testo": "Quando a Roma scocca la mezzanotte del 1° gennaio, che ore sono a New York (6 ore indietro)?",
+      "testo_en": "When it strikes midnight on January 1 in Rome, what time is it in New York (6 hours behind)?"
+    },
+    {
+      "argomento": "Fusi Orari",
+      "argomento_en": "Time Zones",
+      "corretta": 1,
+      "risposte": [
+        "12",
+        "24",
+        "48",
+        "36"
+      ],
+      "risposte_en": [
+        "12",
+        "24",
+        "48",
+        "36"
+      ],
+      "secondi": 15,
+      "testo": "Quanti fusi orari principali (di un'ora ciascuno) dividono teoricamente la Terra?",
+      "testo_en": "How many standard one-hour time zones theoretically divide the Earth?"
+    },
+    {
+      "argomento": "Tradizioni in Italia",
+      "argomento_en": "Italian Traditions",
+      "corretta": 3,
+      "risposte": [
+        "Blu",
+        "Giallo",
+        "Verde",
+        "Rosso"
+      ],
+      "risposte_en": [
+        "Blue",
+        "Yellow",
+        "Green",
+        "Red"
+      ],
+      "secondi": 15,
+      "testo": "Quale colore di intimo si usa tradizionalmente indossare in Italia a Capodanno come portafortuna?",
+      "testo_en": "Which color of underwear is traditionally worn in Italy on New Year's Eve for good luck?"
+    },
+    {
+      "argomento": "Tradizioni in Italia",
+      "argomento_en": "Italian Traditions",
+      "corretta": 1,
+      "risposte": [
+        "Risotto allo zafferano",
+        "Cotechino o zampone",
+        "Cotoletta alla milanese",
+        "Lasagne al pesto"
+      ],
+      "risposte_en": [
+        "Saffron risotto",
+        "Cotechino or zampone",
+        "Veal cutlet",
+        "Pesto lasagna"
+      ],
+      "secondi": 15,
+      "testo": "Quale piatto tipico italiano si mangia spesso insieme alle lenticchie durante il cenone di San Silvestro?",
+      "testo_en": "Which traditional Italian dish is commonly served alongside lentils on New Year's Eve?"
+    },
+    {
+      "argomento": "Tradizioni in Italia",
+      "argomento_en": "Italian Traditions",
+      "corretta": 3,
+      "risposte": [
+        "Perché è un antico dio romano",
+        "Perché è il nome di una stella invernale",
+        "Perché fu inventato da uno chef di nome Silvestro",
+        "Perché il 31 dicembre ricorre la festa di Papa Silvestro I"
+      ],
+      "risposte_en": [
+        "Because it was an ancient Roman god",
+        "Because it is the name of a winter star",
+        "Because a chef named Sylvester invented the feast",
+        "Because December 31 is the feast day of Pope Sylvester I"
+      ],
+      "secondi": 20,
+      "testo": "Perché il 31 dicembre viene chiamato anche 'Notte di San Silvestro'?",
+      "testo_en": "Why is December 31 also called 'Saint Sylvester's Night' in Italy and several European countries?"
+    },
+    {
+      "argomento": "Tradizioni nel Mondo",
+      "argomento_en": "World Traditions",
+      "corretta": 0,
+      "risposte": [
+        "Rompere vecchi piatti davanti alla loro porta",
+        "Appendere un pesce finto",
+        "Lasciare una scarpa piena di neve",
+        "Disegnare un orologio col gesso"
+      ],
+      "risposte_en": [
+        "Smashing old plates on their doorstep",
+        "Hanging a paper fish",
+        "Leaving a shoe full of snow",
+        "Drawing a clock in chalk"
+      ],
+      "secondi": 20,
+      "testo": "In Danimarca, quale bizzarra tradizione portafortuna si fa davanti alla porta degli amici la notte di Capodanno?",
+      "testo_en": "In Denmark, what unusual good-luck tradition involves friends' front doors on New Year's Eve?"
+    },
+    {
+      "argomento": "Tradizioni nel Mondo",
+      "argomento_en": "World Traditions",
+      "corretta": 0,
+      "risposte": [
+        "Bianco (simbolo di pace)",
+        "Nero",
+        "Viola",
+        "Arancione"
+      ],
+      "risposte_en": [
+        "White (symbol of peace)",
+        "Black",
+        "Purple",
+        "Orange"
+      ],
+      "secondi": 15,
+      "testo": "In Brasile, di che colore si vestono quasi tutti per festeggiare Capodanno in spiaggia?",
+      "testo_en": "In Brazil, what color do most people wear to celebrate New Year's Eve on the beach?"
+    },
+    {
+      "argomento": "Tradizioni nel Mondo",
+      "argomento_en": "World Traditions",
+      "corretta": 2,
+      "risposte": [
+        "10 onde",
+        "12 onde",
+        "7 onde",
+        "3 onde"
+      ],
+      "risposte_en": [
+        "10 waves",
+        "12 waves",
+        "7 waves",
+        "3 waves"
+      ],
+      "secondi": 20,
+      "testo": "In Brasile, quante onde del mare si saltano a mezzanotte esprimendo un desiderio per ognuna?",
+      "testo_en": "In Brazil, how many ocean waves do people traditionally jump over at midnight, making a wish for each?"
+    },
+    {
+      "argomento": "Tradizioni nel Mondo",
+      "argomento_en": "World Traditions",
+      "corretta": 2,
+      "risposte": [
+        "Un orologio d'oro",
+        "Un'aquila meccanica",
+        "Una grande sfera luminosa di cristallo (Ball Drop)",
+        "Una mela gigante gonfiabile"
+      ],
+      "risposte_en": [
+        "A golden clock",
+        "A mechanical eagle",
+        "A giant illuminated crystal ball (Ball Drop)",
+        "A giant inflatable apple"
+      ],
+      "secondi": 15,
+      "testo": "A New York, nella celebre Times Square, che cosa scende lentamente lungo un palo nei 60 secondi prima della mezzanotte?",
+      "testo_en": "In New York's Times Square, what descends down a pole during the final 60 seconds before midnight?"
+    },
+    {
+      "argomento": "Tradizioni nel Mondo",
+      "argomento_en": "World Traditions",
+      "corretta": 2,
+      "risposte": [
+        "Celtic Eve",
+        "Boxing Night",
+        "Hogmanay",
+        "Highland Day"
+      ],
+      "risposte_en": [
+        "Celtic Eve",
+        "Boxing Night",
+        "Hogmanay",
+        "Highland Day"
+      ],
+      "secondi": 25,
+      "testo": "In Scozia, come viene chiamato tradizionalmente il Capodanno?",
+      "testo_en": "What is New Year's Eve traditionally called in Scotland?"
+    },
+    {
+      "argomento": "Tradizioni nel Mondo",
+      "argomento_en": "World Traditions",
+      "corretta": 1,
+      "risposte": [
+        "12 volte",
+        "108 volte",
+        "24 volte",
+        "100 volte"
+      ],
+      "risposte_en": [
+        "12 times",
+        "108 times",
+        "24 times",
+        "100 times"
+      ],
+      "secondi": 25,
+      "testo": "In Giappone, quante volte vengono suonate le campane dei templi buddisti nella notte di Capodanno (Joya no Kane)?",
+      "testo_en": "In Japan, how many times are Buddhist temple bells rung on New Year's Eve (Joya no Kane)?"
+    },
+    {
+      "argomento": "Tradizioni nel Mondo",
+      "argomento_en": "World Traditions",
+      "corretta": 2,
+      "risposte": [
+        "Un campanellino",
+        "Una chiave di legno",
+        "Una monetina portafortuna",
+        "Una mandorla d'oro"
+      ],
+      "risposte_en": [
+        "A tiny bell",
+        "A wooden key",
+        "A lucky coin",
+        "A golden almond"
+      ],
+      "secondi": 20,
+      "testo": "In Grecia, cosa viene nascosto all'interno della torta di Capodanno chiamata 'Vasilopita'?",
+      "testo_en": "In Greece, what lucky object is baked inside the New Year's cake called 'Vasilopita'?"
+    },
+    {
+      "argomento": "Tradizioni nel Mondo",
+      "argomento_en": "World Traditions",
+      "corretta": 3,
+      "risposte": [
+        "Lanciano aeroplanini di carta dal balcone",
+        "Dormono con il passaporto sotto il cuscino",
+        "Indossano gli scarponi da montagna",
+        "Corrono intorno all'isolato con una valigia vuota"
+      ],
+      "risposte_en": [
+        "Throw paper airplanes from the balcony",
+        "Sleep with their passport under the pillow",
+        "Wear hiking boots at dinner",
+        "Run around the block carrying an empty suitcase"
+      ],
+      "secondi": 20,
+      "testo": "In Colombia e in altri Paesi sudamericani, cosa fanno a mezzanotte le persone che desiderano fare tanti viaggi nell'anno nuovo?",
+      "testo_en": "In Colombia and several Latin American countries, what do people do at midnight if they want a year full of travel?"
+    },
+    {
+      "argomento": "Storia del Calendario",
+      "argomento_en": "Calendar History",
+      "corretta": 2,
+      "risposte": [
+        "Marte",
+        "Giove",
+        "Giano (Janus)",
+        "Saturno"
+      ],
+      "risposte_en": [
+        "Mars",
+        "Jupiter",
+        "Janus",
+        "Saturn"
+      ],
+      "secondi": 15,
+      "testo": "Da quale dio romano a due facce — una che guarda il passato e una il futuro — prende il nome il mese di gennaio?",
+      "testo_en": "Which two-faced Roman god—looking back at the old year and forward to the new—gives January its name?"
+    },
+    {
+      "argomento": "Storia del Calendario",
+      "argomento_en": "Calendar History",
+      "corretta": 1,
+      "risposte": [
+        "Nerone",
+        "Giulio Cesare",
+        "Costantino",
+        "Augusto"
+      ],
+      "risposte_en": [
+        "Nero",
+        "Julius Caesar",
+        "Constantine",
+        "Augustus"
+      ],
+      "secondi": 20,
+      "testo": "Quale condottiero romano stabilì nel 46 a.C. che l'anno dovesse iniziare ufficialmente il 1° gennaio?",
+      "testo_en": "Which Roman leader established January 1 as the official start of the new year in 46 BC?"
+    },
+    {
+      "argomento": "Calendari nel Mondo",
+      "argomento_en": "World Calendars",
+      "corretta": 2,
+      "risposte": [
+        "Sempre il 1° gennaio",
+        "Il 21 marzo",
+        "Tra fine gennaio e metà febbraio",
+        "Il 1° novembre"
+      ],
+      "risposte_en": [
+        "Always on January 1",
+        "On March 21",
+        "Between late January and mid-February",
+        "On November 1"
+      ],
+      "secondi": 15,
+      "testo": "Nel calendario cinese tradizionale, quando cade solitamente il Capodanno Cinese?",
+      "testo_en": "In the traditional Chinese calendar, when does Chinese New Year usually fall?"
+    },
+    {
+      "argomento": "Musica e Cultura",
+      "argomento_en": "Music & Culture",
+      "corretta": 1,
+      "risposte": [
+        "Salisburgo",
+        "Vienna",
+        "Monaco di Baviera",
+        "Praga"
+      ],
+      "risposte_en": [
+        "Salzburg",
+        "Vienna",
+        "Munich",
+        "Prague"
+      ],
+      "secondi": 15,
+      "testo": "In quale città europea si tiene ogni 1° gennaio il famosissimo Concerto di Capodanno con la Marcia di Radetzky?",
+      "testo_en": "In which European city is the world-famous New Year's Day Concert featuring the Radetzky March held every January 1?"
+    },
+    {
+      "argomento": "Musica e Cultura",
+      "argomento_en": "Music & Culture",
+      "corretta": 1,
+      "risposte": [
+        "Danny Boy",
+        "Auld Lang Syne",
+        "Amazing Grace",
+        "Greensleeves"
+      ],
+      "risposte_en": [
+        "Danny Boy",
+        "Auld Lang Syne",
+        "Amazing Grace",
+        "Greensleeves"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre canto scozzese viene intonato a mezzanotte nei Paesi anglosassoni per salutare l'anno vecchio?",
+      "testo_en": "Which traditional Scottish song is famously sung at midnight across English-speaking countries to ring in the New Year?"
+    },
+    {
+      "argomento": "Scienza e Fuochi",
+      "argomento_en": "Science & Fireworks",
+      "corretta": 1,
+      "risposte": [
+        "Egitto",
+        "Cina",
+        "Grecia",
+        "India"
+      ],
+      "risposte_en": [
+        "Egypt",
+        "China",
+        "Greece",
+        "India"
+      ],
+      "secondi": 15,
+      "testo": "In quale Paese antico sono stati inventati i fuochi d'artificio oltre mille anni fa?",
+      "testo_en": "In which ancient country were fireworks invented over a thousand years ago?"
+    },
+    {
+      "argomento": "Scienza e Fuochi",
+      "argomento_en": "Science & Fireworks",
+      "corretta": 2,
+      "risposte": [
+        "Sodio",
+        "Carbonio",
+        "Bario",
+        "Ferro"
+      ],
+      "risposte_en": [
+        "Sodium",
+        "Carbon",
+        "Barium",
+        "Iron"
+      ],
+      "secondi": 25,
+      "testo": "Quale elemento chimico viene usato nei fuochi d'artificio per ottenere il colore verde brillante?",
+      "testo_en": "Which chemical element is used in fireworks to create a bright green color?"
+    },
+    {
+      "argomento": "Scienza e Fuochi",
+      "argomento_en": "Science & Fireworks",
+      "corretta": 2,
+      "risposte": [
+        "366",
+        "360",
+        "365",
+        "364"
+      ],
+      "risposte_en": [
+        "366",
+        "360",
+        "365",
+        "364"
+      ],
+      "secondi": 15,
+      "testo": "Quante volte compie una rotazione completa su sé stessa la Terra in un anno non bisestile?",
+      "testo_en": "How many days make up a standard non-leap year?"
+    },
+    {
+      "argomento": "Curiosità",
+      "argomento_en": "Trivia",
+      "corretta": 1,
+      "risposte": [
+        "Brisbane",
+        "Sydney",
+        "Melbourne",
+        "Canberra"
+      ],
+      "risposte_en": [
+        "Brisbane",
+        "Sydney",
+        "Melbourne",
+        "Canberra"
+      ],
+      "secondi": 15,
+      "testo": "Quale famosa città australiana è celebre per i suoi spettacolari fuochi d'artificio sull'Harbour Bridge e l'Opera House?",
+      "testo_en": "Which Australian city is famous for its spectacular New Year's fireworks over the Harbour Bridge and Opera House?"
+    },
+    {
+      "argomento": "Curiosità",
+      "argomento_en": "Trivia",
+      "corretta": 0,
+      "risposte": [
+        "'Prego, prego' (un invito cortese)",
+        "'Cento anni'",
+        "'Buona notte'",
+        "'Cinque stelle'"
+      ],
+      "risposte_en": [
+        "'Please, please' (a polite invitation)",
+        "'One hundred years'",
+        "'Good night'",
+        "'Five stars'"
+      ],
+      "secondi": 20,
+      "testo": "Cosa significa il brindisi italiano 'Cin cin' nella sua origine storica (dal cinese 'qǐng qǐng')?",
+      "testo_en": "What does the Italian toast 'Cin cin' originally derive from (from the Chinese 'qǐng qǐng')?"
+    }
+  ],
+  "titolo": "Capodanno nel Mondo (Base) / New Year Around the World (Easy)"
+}

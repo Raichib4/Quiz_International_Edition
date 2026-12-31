@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "Protagonisti",
+      "argomento_en": "Characters",
+      "corretta": 3,
+      "risposte": [
+        "Rodi",
+        "Corfù",
+        "Creta",
+        "Itaca"
+      ],
+      "risposte_en": [
+        "Rhodes",
+        "Corfu",
+        "Crete",
+        "Ithaca"
+      ],
+      "secondi": 15,
+      "testo": "Di quale isola greca è re Ulisse (Odisseo)?",
+      "testo_en": "Of which Greek island is Odysseus (Ulysses) the king?"
+    },
+    {
+      "argomento": "Protagonisti",
+      "argomento_en": "Characters",
+      "corretta": 3,
+      "risposte": [
+        "Cassandra",
+        "Elena",
+        "Andromaca",
+        "Penelope"
+      ],
+      "risposte_en": [
+        "Cassandra",
+        "Helen",
+        "Andromache",
+        "Penelope"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama la moglie fedele di Ulisse che lo attende per vent'anni?",
+      "testo_en": "What is the name of Odysseus's faithful wife who waits twenty years for him?"
+    },
+    {
+      "argomento": "Protagonisti",
+      "argomento_en": "Characters",
+      "corretta": 1,
+      "risposte": [
+        "Patroclo",
+        "Telemaco",
+        "Ettore",
+        "Achille"
+      ],
+      "risposte_en": [
+        "Patroclus",
+        "Telemachus",
+        "Hector",
+        "Achilles"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama il figlio di Ulisse che parte alla ricerca di notizie del padre?",
+      "testo_en": "What is the name of Odysseus's son who sets out to search for news of his father?"
+    },
+    {
+      "argomento": "Protagonisti",
+      "argomento_en": "Characters",
+      "corretta": 2,
+      "risposte": [
+        "Era",
+        "Afrodite",
+        "Atena",
+        "Artemide"
+      ],
+      "risposte_en": [
+        "Hera",
+        "Aphrodite",
+        "Athena",
+        "Artemis"
+      ],
+      "secondi": 15,
+      "testo": "Quale dea protegge e aiuta Ulisse per tutto il suo viaggio di ritorno?",
+      "testo_en": "Which goddess protects and guides Odysseus throughout his journey home?"
+    },
+    {
+      "argomento": "Protagonisti",
+      "argomento_en": "Characters",
+      "corretta": 0,
+      "risposte": [
+        "Poseidone",
+        "Ade",
+        "Ares",
+        "Zeus"
+      ],
+      "risposte_en": [
+        "Poseidon",
+        "Hades",
+        "Ares",
+        "Zeus"
+      ],
+      "secondi": 15,
+      "testo": "Quale dio del mare ostacola il ritorno di Ulisse per vendicare suo figlio Polifemo?",
+      "testo_en": "Which god of the sea blocks Odysseus's return to avenge his son Polyphemus?"
+    },
+    {
+      "argomento": "La Guerra di Troia",
+      "argomento_en": "The Trojan War",
+      "corretta": 3,
+      "risposte": [
+        "Lo scudo specchiante",
+        "La nave invisibile",
+        "Il tunnel segreto",
+        "Il cavallo di legno"
+      ],
+      "risposte_en": [
+        "The mirrored shield",
+        "The invisible ship",
+        "The secret tunnel",
+        "The wooden horse"
+      ],
+      "secondi": 15,
+      "testo": "Quale celebre stratagemma ideato da Ulisse permise ai Greci di conquistare Troia?",
+      "testo_en": "Which famous trick devised by Odysseus allowed the Greeks to conquer Troy?"
+    },
+    {
+      "argomento": "Il Viaggio",
+      "argomento_en": "The Journey",
+      "corretta": 2,
+      "risposte": [
+        "3 anni",
+        "5 anni",
+        "10 anni",
+        "20 anni"
+      ],
+      "risposte_en": [
+        "3 years",
+        "5 years",
+        "10 years",
+        "20 years"
+      ],
+      "secondi": 15,
+      "testo": "Quanti anni dura il viaggio di ritorno di Ulisse dopo la fine della guerra di Troia?",
+      "testo_en": "How many years does Odysseus's journey home last after the Trojan War ends?"
+    },
+    {
+      "argomento": "I Ciclopi",
+      "argomento_en": "The Cyclopes",
+      "corretta": 1,
+      "risposte": [
+        "Prometeo",
+        "Polifemo",
+        "Atlante",
+        "Tifeo"
+      ],
+      "risposte_en": [
+        "Prometheus",
+        "Polyphemus",
+        "Atlas",
+        "Typhon"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama il ciclope gigante con un solo occhio che imprigiona Ulisse e i suoi compagni in una grotta?",
+      "testo_en": "What is the name of the one-eyed giant Cyclops who traps Odysseus and his men in a cave?"
+    },
+    {
+      "argomento": "I Ciclopi",
+      "argomento_en": "The Cyclopes",
+      "corretta": 0,
+      "risposte": [
+        "Nessuno",
+        "Vento",
+        "Ombra",
+        "Straniero"
+      ],
+      "risposte_en": [
+        "Nobody",
+        "Wind",
+        "Shadow",
+        "Stranger"
+      ],
+      "secondi": 15,
+      "testo": "Quale finto nome dice Ulisse a Polifemo per ingannarlo?",
+      "testo_en": "What fake name does Odysseus give Polyphemus to trick him?"
+    },
+    {
+      "argomento": "I Ciclopi",
+      "argomento_en": "The Cyclopes",
+      "corretta": 2,
+      "risposte": [
+        "Nuotando in un fiume sotterraneo",
+        "Scavando un buco nella roccia",
+        "Aggrappati sotto la pancia dei montoni",
+        "Travestiti da ciclopi"
+      ],
+      "risposte_en": [
+        "Swimming through an underground river",
+        "Digging a tunnel through the rock",
+        "Clinging underneath the bellies of his rams",
+        "Disguised as Cyclopes"
+      ],
+      "secondi": 20,
+      "testo": "Come riescono Ulisse e i suoi compagni a uscire dalla grotta di Polifemo senza farsi scoprire?",
+      "testo_en": "How do Odysseus and his men escape Polyphemus's cave without being detected?"
+    },
+    {
+      "argomento": "Tappe del Viaggio",
+      "argomento_en": "Stops on the Journey",
+      "corretta": 1,
+      "risposte": [
+        "Una vela magica",
+        "Un otre di pelle contenente tutti i venti contrari",
+        "Una bussola d'oro",
+        "Un remo d'argento"
+      ],
+      "risposte_en": [
+        "A magic sail",
+        "A leather bag containing all the unfavorable winds",
+        "A golden compass",
+        "A silver oar"
+      ],
+      "secondi": 20,
+      "testo": "Che cosa regala Eolo, il dio dei venti, a Ulisse per aiutarlo a tornare subito a Itaca?",
+      "testo_en": "What gift does Aeolus, keeper of the winds, give Odysseus to help him sail straight home?"
+    },
+    {
+      "argomento": "Tappe del Viaggio",
+      "argomento_en": "Stops on the Journey",
+      "corretta": 0,
+      "risposte": [
+        "Maiali",
+        "Corvi",
+        "Lupi",
+        "Rane"
+      ],
+      "risposte_en": [
+        "Pigs",
+        "Ravens",
+        "Wolves",
+        "Frogs"
+      ],
+      "secondi": 15,
+      "testo": "In quali animali trasforma la maga Circe i compagni di Ulisse con una pozione?",
+      "testo_en": "Into what animals does the sorceress Circe turn Odysseus's men with a potion?"
+    },
+    {
+      "argomento": "Tappe del Viaggio",
+      "argomento_en": "Stops on the Journey",
+      "corretta": 3,
+      "risposte": [
+        "Il loto d'oro",
+        "L'ambrosia",
+        "La mandragora",
+        "L'erba moly"
+      ],
+      "risposte_en": [
+        "Golden lotus",
+        "Ambrosia",
+        "Mandrake",
+        "Moly"
+      ],
+      "secondi": 25,
+      "testo": "Quale pianta magica consegna Ermes a Ulisse per renderlo immune agli incantesimi di Circe?",
+      "testo_en": "What magical herb does Hermes give Odysseus to protect him from Circe's spells?"
+    },
+    {
+      "argomento": "Mostri e Pericoli",
+      "argomento_en": "Monsters & Perils",
+      "corretta": 0,
+      "risposte": [
+        "Tappa loro le orecchie con la cera",
+        "Suona tamburi fortissimi",
+        "Li chiude sottocoperta",
+        "Li fa remare bendati"
+      ],
+      "risposte_en": [
+        "Plugs their ears with beeswax",
+        "Beats loud drums",
+        "Locks them below deck",
+        "Makes them row blindfolded"
+      ],
+      "secondi": 15,
+      "testo": "Cosa fa Ulisse ai suoi marinai per impedire che vengano incantati dal canto delle Sirene?",
+      "testo_en": "What does Odysseus do to his crew to stop them from hearing the Sirens' enchanting song?"
+    },
+    {
+      "argomento": "Mostri e Pericoli",
+      "argomento_en": "Monsters & Perils",
+      "corretta": 3,
+      "risposte": [
+        "Si tuffa in mare legato a una corda",
+        "Indossa un elmo magico",
+        "Si nasconde dentro una botte",
+        "Si fa legare all'albero maestro della nave"
+      ],
+      "risposte_en": [
+        "Dives into the sea tied to a rope",
+        "Wears a magic helmet",
+        "Hides inside a barrel",
+        "Has himself tied to the ship's mast"
+      ],
+      "secondi": 15,
+      "testo": "E cosa fa invece Ulisse per sé stesso, visto che vuole ascoltare il canto delle Sirene senza morire?",
+      "testo_en": "What does Odysseus do for himself so he can hear the Sirens' song safely?"
+    },
+    {
+      "argomento": "Mostri e Pericoli",
+      "argomento_en": "Monsters & Perils",
+      "corretta": 1,
+      "risposte": [
+        "Medusa e Idra",
+        "Scilla e Cariddi",
+        "Cerbero e Chimera",
+        "Minotauro e Sfinge"
+      ],
+      "risposte_en": [
+        "Medusa and Hydra",
+        "Scylla and Charybdis",
+        "Cerberus and Chimera",
+        "Minotaur and Sphinx"
+      ],
+      "secondi": 15,
+      "testo": "Quali sono i due terribili mostri marini che sorvegliano uno stretto passaggio di mare (tradizionalmente lo Stretto di Messina)?",
+      "testo_en": "What are the two sea monsters guarding a narrow strait that Odysseus must sail between?"
+    },
+    {
+      "argomento": "Tappe del Viaggio",
+      "argomento_en": "Stops on the Journey",
+      "corretta": 1,
+      "risposte": [
+        "Dona una forza sovrumana",
+        "Fa dimenticare la patria e il desiderio di tornare a casa",
+        "Fa diventare invisibili",
+        "Fa addormentare per cento anni"
+      ],
+      "risposte_en": [
+        "Grants superhuman strength",
+        "Makes you forget home and lose the desire to return",
+        "Makes you invisible",
+        "Puts you to sleep for a hundred years"
+      ],
+      "secondi": 20,
+      "testo": "Quale effetto provoca il frutto mangiato nella terra dei Lotofagi?",
+      "testo_en": "What effect does eating the fruit in the land of the Lotus-Eaters have?"
+    },
+    {
+      "argomento": "Tappe del Viaggio",
+      "argomento_en": "Stops on the Journey",
+      "corretta": 3,
+      "risposte": [
+        "Teti",
+        "Circe",
+        "Nausicaa",
+        "Calipso"
+      ],
+      "risposte_en": [
+        "Thetis",
+        "Circe",
+        "Nausicaa",
+        "Calypso"
+      ],
+      "secondi": 20,
+      "testo": "Quale ninfa trattiene Ulisse per sette anni sulla sua isola di Ogigia, offrendogli l'immortalità?",
+      "testo_en": "Which nymph keeps Odysseus on her island of Ogygia for seven years, offering him immortality?"
+    },
+    {
+      "argomento": "Tappe del Viaggio",
+      "argomento_en": "Stops on the Journey",
+      "corretta": 3,
+      "risposte": [
+        "Fedra",
+        "Dafne",
+        "Arianna",
+        "Nausicaa"
+      ],
+      "risposte_en": [
+        "Phaedra",
+        "Daphne",
+        "Ariadne",
+        "Nausicaa"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama la principessa dei Feaci che trova Ulisse naufrago sulla spiaggia e lo aiuta a raggiungere la reggia di suo padre Alcinoo?",
+      "testo_en": "What is the name of the Phaeacian princess who finds shipwrecked Odysseus on the beach?"
+    },
+    {
+      "argomento": "Il Ritorno a Itaca",
+      "argomento_en": "Return to Ithaca",
+      "corretta": 2,
+      "risposte": [
+        "Il re Alcinoo",
+        "Il falco di Telemaco",
+        "Il suo vecchio cane Argo",
+        "Il suo cavallo bianco"
+      ],
+      "risposte_en": [
+        "King Alcinous",
+        "Telemachus's falcon",
+        "His old dog Argos",
+        "His white horse"
+      ],
+      "secondi": 15,
+      "testo": "Chi è l'unico essere vivente che riconosce subito Ulisse travestito da mendicante al suo ritorno a Itaca?",
+      "testo_en": "Who is the only living creature to immediately recognize Odysseus disguised as a beggar upon his return?"
+    },
+    {
+      "argomento": "Il Ritorno a Itaca",
+      "argomento_en": "Return to Ithaca",
+      "corretta": 1,
+      "risposte": [
+        "Finge di essere malata",
+        "Tesse una tela di giorno e la disfa di notte",
+        "Chiede un indovinello impossibile",
+        "Nasconde le chiavi del palazzo"
+      ],
+      "risposte_en": [
+        "Pretends to be ill",
+        "Weaves a shroud by day and unravels it at night",
+        "Asks an impossible riddle",
+        "Hides the palace keys"
+      ],
+      "secondi": 15,
+      "testo": "Quale trucco usa Penelope per rimandare per anni la scelta di un nuovo marito tra i Proci?",
+      "testo_en": "What trick does Penelope use to delay choosing a new husband among the suitors?"
+    },
+    {
+      "argomento": "Il Ritorno a Itaca",
+      "argomento_en": "Return to Ithaca",
+      "corretta": 3,
+      "risposte": [
+        "Sollevare un masso di bronzo",
+        "Sconfiggere Telemaco a duello",
+        "Vincere una gara di nuoto",
+        "Tendere l'arco di Ulisse e far passare una freccia attraverso dodici scuri"
+      ],
+      "risposte_en": [
+        "Lift a bronze boulder",
+        "Defeat Telemachus in a duel",
+        "Win a swimming race",
+        "String Odysseus's bow and shoot an arrow through twelve axe heads"
+      ],
+      "secondi": 20,
+      "testo": "Quale prova propone Penelope ai Proci per decidere chi potrà sposarla?",
+      "testo_en": "What contest does Penelope set for the suitors to win her hand in marriage?"
+    },
+    {
+      "argomento": "Il Ritorno a Itaca",
+      "argomento_en": "Return to Ithaca",
+      "corretta": 0,
+      "risposte": [
+        "La vecchia nutrice Euriclea",
+        "La dea Atena",
+        "Il pastore Eumeo",
+        "Penelope"
+      ],
+      "risposte_en": [
+        "His old nurse Eurycleia",
+        "The goddess Athena",
+        "The swineherd Eumaeus",
+        "Penelope"
+      ],
+      "secondi": 20,
+      "testo": "Chi riconosce Ulisse lavandogli i piedi grazie a una vecchia cicatrice sulla gamba?",
+      "testo_en": "Who recognizes Odysseus while washing his feet because of an old scar on his leg?"
+    },
+    {
+      "argomento": "Il Ritorno a Itaca",
+      "argomento_en": "Return to Ithaca",
+      "corretta": 3,
+      "risposte": [
+        "È fatto d'oro massiccio",
+        "Ha i loro nomi incisi sotto",
+        "È stato regalato da Zeus",
+        "È stato intagliato nel tronco di un ulivo radicato nel terreno e non si può spostare"
+      ],
+      "risposte_en": [
+        "It is made of solid gold",
+        "Their names are carved underneath",
+        "It was a gift from Zeus",
+        "It was carved from a living olive tree rooted in the ground and cannot be moved"
+      ],
+      "secondi": 20,
+      "testo": "Quale segreto sul loro letto nuziale permette a Penelope di essere sicura al 100% che lo straniero sia davvero Ulisse?",
+      "testo_en": "What secret about their marriage bed convinces Penelope that the stranger is truly Odysseus?"
+    },
+    {
+      "argomento": "L'Autore",
+      "argomento_en": "The Author",
+      "corretta": 3,
+      "risposte": [
+        "Esiodo",
+        "Virgilio",
+        "Sofocle",
+        "Omero"
+      ],
+      "risposte_en": [
+        "Hesiod",
+        "Virgil",
+        "Sophocles",
+        "Homer"
+      ],
+      "secondi": 15,
+      "testo": "A quale grande poeta dell'antica Grecia è attribuita la composizione dell'Odissea (e dell'Iliade)?",
+      "testo_en": "To which ancient Greek poet is the composition of the Odyssey (and the Iliad) attributed?"
+    }
+  ],
+  "titolo": "L'Odissea (Medio) / The Odyssey (Medium)"
+}

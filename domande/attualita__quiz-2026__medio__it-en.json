@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "Olimpiadi 2026",
+      "argomento_en": "2026 Olympics",
+      "corretta": 2,
+      "risposte": [
+        "Bolzano e Madonna di Campiglio",
+        "Aosta e Courmayeur",
+        "Milano e Cortina d'Ampezzo",
+        "Torino e Sestriere"
+      ],
+      "risposte_en": [
+        "Bolzano and Madonna di Campiglio",
+        "Aosta and Courmayeur",
+        "Milan and Cortina d'Ampezzo",
+        "Turin and Sestriere"
+      ],
+      "secondi": 15,
+      "testo": "Quali due località italiane danno il nome ai Giochi Olimpici Invernali del 2026?",
+      "testo_en": "Which two Italian locations give their name to the 2026 Winter Olympic Games?"
+    },
+    {
+      "argomento": "Olimpiadi 2026",
+      "argomento_en": "2026 Olympics",
+      "corretta": 2,
+      "risposte": [
+        "Due stambecchi",
+        "Due marmotte",
+        "Due ermellini",
+        "Due lupi"
+      ],
+      "risposte_en": [
+        "Two ibexes",
+        "Two marmots",
+        "Two stoats",
+        "Two wolves"
+      ],
+      "secondi": 20,
+      "testo": "Quale animale rappresentano Tina e Milo, le mascotte ufficiali delle Olimpiadi e Paralimpiadi di Milano-Cortina 2026?",
+      "testo_en": "Which animal are Tina and Milo, the official mascots of the Milano-Cortina 2026 Winter Games?"
+    },
+    {
+      "argomento": "Olimpiadi 2026",
+      "argomento_en": "2026 Olympics",
+      "corretta": 2,
+      "risposte": [
+        "Arena Civica",
+        "Stadio Olimpico",
+        "Stadio San Siro (Giuseppe Meazza)",
+        "Forum di Assago"
+      ],
+      "risposte_en": [
+        "Arena Civica",
+        "Stadio Olimpico",
+        "San Siro Stadium",
+        "Assago Forum"
+      ],
+      "secondi": 15,
+      "testo": "In quale celebre stadio milanese si svolge la cerimonia di apertura delle Olimpiadi Invernali 2026?",
+      "testo_en": "In which famous Milan stadium is the Opening Ceremony of the 2026 Winter Olympics held?"
+    },
+    {
+      "argomento": "Olimpiadi 2026",
+      "argomento_en": "2026 Olympics",
+      "corretta": 3,
+      "risposte": [
+        "Anfiteatro di Pompei",
+        "Colosseo di Roma",
+        "Teatro Greco di Taormina",
+        "Arena di Verona"
+      ],
+      "risposte_en": [
+        "Pompeii Amphitheatre",
+        "Colosseum in Rome",
+        "Greek Theatre of Taormina",
+        "Verona Arena"
+      ],
+      "secondi": 15,
+      "testo": "In quale antico anfiteatro romano si tiene la cerimonia di chiusura delle Olimpiadi Invernali 2026?",
+      "testo_en": "In which ancient Roman amphitheatre is the Closing Ceremony of the 2026 Winter Olympics held?"
+    },
+    {
+      "argomento": "Olimpiadi 2026",
+      "argomento_en": "2026 Olympics",
+      "corretta": 1,
+      "risposte": [
+        "Arrampicata su ghiaccio",
+        "Sci alpinismo (Skimo)",
+        "Slittino su ghiaccio naturale",
+        "Corsa con le ciaspole"
+      ],
+      "risposte_en": [
+        "Ice climbing",
+        "Ski mountaineering (Skimo)",
+        "Natural track luge",
+        "Snowshoe racing"
+      ],
+      "secondi": 20,
+      "testo": "Quale sport di montagna ha fatto il suo debutto assoluto come disciplina olimpica a Milano-Cortina 2026?",
+      "testo_en": "Which mountain sport made its Olympic debut at Milano-Cortina 2026?"
+    },
+    {
+      "argomento": "Mondiali 2026",
+      "argomento_en": "2026 World Cup",
+      "corretta": 1,
+      "risposte": [
+        "Italia, Francia e Germania",
+        "Stati Uniti, Canada e Messico",
+        "Spagna, Portogallo e Marocco",
+        "Brasile, Argentina e Uruguay"
+      ],
+      "risposte_en": [
+        "Italy, France, and Germany",
+        "United States, Canada, and Mexico",
+        "Spain, Portugal, and Morocco",
+        "Brazil, Argentina, and Uruguay"
+      ],
+      "secondi": 15,
+      "testo": "Quali tre Paesi hanno ospitato insieme la Coppa del Mondo FIFA di calcio del 2026?",
+      "testo_en": "Which three countries co-hosted the 2026 FIFA World Cup?"
+    },
+    {
+      "argomento": "Mondiali 2026",
+      "argomento_en": "2026 World Cup",
+      "corretta": 0,
+      "risposte": [
+        "48 squadre",
+        "40 squadre",
+        "64 squadre",
+        "32 squadre"
+      ],
+      "risposte_en": [
+        "48 teams",
+        "40 teams",
+        "64 teams",
+        "32 teams"
+      ],
+      "secondi": 20,
+      "testo": "A quante squadre nazionali è stato allargato il formato dei Mondiali di calcio a partire dal 2026?",
+      "testo_en": "To how many national teams did the FIFA World Cup expand starting in 2026?"
+    },
+    {
+      "argomento": "Mondiali 2026",
+      "argomento_en": "2026 World Cup",
+      "corretta": 1,
+      "risposte": [
+        "Maracanã",
+        "Stadio Azteca",
+        "MetLife Stadium",
+        "Rose Bowl"
+      ],
+      "risposte_en": [
+        "Maracanã",
+        "Estadio Azteca",
+        "MetLife Stadium",
+        "Rose Bowl"
+      ],
+      "secondi": 20,
+      "testo": "In quale storico stadio di Città del Messico si è giocata la partita inaugurale dei Mondiali 2026 (diventando il primo stadio a ospitare 3 inaugurazioni mondiali)?",
+      "testo_en": "Which iconic Mexico City stadium hosted the opening match of the 2026 World Cup, becoming the first stadium to host three World Cup openers?"
+    },
+    {
+      "argomento": "Mondiali 2026",
+      "argomento_en": "2026 World Cup",
+      "corretta": 0,
+      "risposte": [
+        "New York / New Jersey",
+        "Los Angeles",
+        "Dallas",
+        "Miami"
+      ],
+      "risposte_en": [
+        "New York / New Jersey",
+        "Los Angeles",
+        "Dallas",
+        "Miami"
+      ],
+      "secondi": 20,
+      "testo": "In quale area metropolitana statunitense si è disputata la finale della Coppa del Mondo 2026 (al MetLife Stadium)?",
+      "testo_en": "In which US metropolitan area was the 2026 FIFA World Cup Final held (at MetLife Stadium)?"
+    },
+    {
+      "argomento": "Calendario 2026",
+      "argomento_en": "2026 Calendar",
+      "corretta": 2,
+      "risposte": [
+        "MMXXIV",
+        "MMXVI",
+        "MMXXVI",
+        "MMXXV"
+      ],
+      "risposte_en": [
+        "MMXXIV",
+        "MMXVI",
+        "MMXXVI",
+        "MMXXV"
+      ],
+      "secondi": 15,
+      "testo": "Come si scrive l'anno 2026 in numeri romani?",
+      "testo_en": "How is the year 2026 written in Roman numerals?"
+    },
+    {
+      "argomento": "Calendario 2026",
+      "argomento_en": "2026 Calendar",
+      "corretta": 0,
+      "risposte": [
+        "Cavallo",
+        "Drago",
+        "Tigre",
+        "Serpente"
+      ],
+      "risposte_en": [
+        "Horse",
+        "Dragon",
+        "Tiger",
+        "Snake"
+      ],
+      "secondi": 20,
+      "testo": "Secondo lo zodiaco cinese, il 2026 è l'anno di quale animale?",
+      "testo_en": "According to the Chinese zodiac, 2026 is the Year of which animal?"
+    },
+    {
+      "argomento": "Calendario 2026",
+      "argomento_en": "2026 Calendar",
+      "corretta": 0,
+      "risposte": [
+        "No, il prossimo anno bisestile sarà il 2028",
+        "Sì, ha avuto 366 giorni",
+        "No, il prossimo sarà il 2027",
+        "Sì, come tutti gli anni pari"
+      ],
+      "risposte_en": [
+        "No, the next leap year is 2028",
+        "Yes, it had 366 days",
+        "No, the next one is 2027",
+        "Yes, like every even year"
+      ],
+      "secondi": 15,
+      "testo": "Il 2026 è stato un anno bisestile (con il 29 febbraio)?",
+      "testo_en": "Was 2026 a leap year (with February 29)?"
+    },
+    {
+      "argomento": "Astronomia 2026",
+      "argomento_en": "2026 Astronomy",
+      "corretta": 3,
+      "risposte": [
+        "Un'eclissi totale di Marte",
+        "La caduta della stazione spaziale",
+        "Il passaggio della cometa di Halley",
+        "Un'eclissi totale di Sole"
+      ],
+      "risposte_en": [
+        "A total eclipse of Mars",
+        "The deorbit of the space station",
+        "The return of Halley's Comet",
+        "A total solar eclipse"
+      ],
+      "secondi": 20,
+      "testo": "Quale spettacolare evento astronomico ha attraversato l'Islanda e la Spagna il 12 agosto 2026?",
+      "testo_en": "Which spectacular astronomical event crossed Iceland and Spain on August 12, 2026?"
+    },
+    {
+      "argomento": "Anniversari del 2026",
+      "argomento_en": "2026 Anniversaries",
+      "corretta": 2,
+      "risposte": [
+        "100 anni",
+        "70 anni",
+        "80 anni",
+        "75 anni"
+      ],
+      "risposte_en": [
+        "100 years",
+        "70 years",
+        "80 years",
+        "75 years"
+      ],
+      "secondi": 15,
+      "testo": "Quanti anni ha compiuto la Repubblica Italiana il 2 giugno 2026 (dal referendum del 1946)?",
+      "testo_en": "How many years did the Italian Republic celebrate on June 2, 2026 (since the 1946 referendum)?"
+    },
+    {
+      "argomento": "Anniversari del 2026",
+      "argomento_en": "2026 Anniversaries",
+      "corretta": 2,
+      "risposte": [
+        "200 anni",
+        "300 anni",
+        "250 anni",
+        "225 anni"
+      ],
+      "risposte_en": [
+        "200th anniversary",
+        "300th anniversary",
+        "250th anniversary",
+        "225th anniversary"
+      ],
+      "secondi": 15,
+      "testo": "Quanti anni ha compiuto la Dichiarazione d'Indipendenza degli Stati Uniti il 4 luglio 2026 (firmata nel 1776)?",
+      "testo_en": "Which major anniversary of the US Declaration of Independence (signed in 1776) was celebrated on July 4, 2026?"
+    },
+    {
+      "argomento": "Anniversari del 2026",
+      "argomento_en": "2026 Anniversaries",
+      "corretta": 3,
+      "risposte": [
+        "San Pietro",
+        "San Benedetto",
+        "Sant'Antonio da Padova",
+        "San Francesco d'Assisi"
+      ],
+      "risposte_en": [
+        "Saint Peter",
+        "Saint Benedict",
+        "Saint Anthony of Padua",
+        "Saint Francis of Assisi"
+      ],
+      "secondi": 20,
+      "testo": "Nel 2026 ricorrono gli 800 anni dalla morte (1226) di quale santo patrono d'Italia?",
+      "testo_en": "In 2026, Italy marks the 800th anniversary of the death (1226) of which patron saint of Italy?"
+    },
+    {
+      "argomento": "Anniversari del 2026",
+      "argomento_en": "2026 Anniversaries",
+      "corretta": 2,
+      "risposte": [
+        "Le Corbusier",
+        "Santiago Calatrava",
+        "Antoni Gaudí",
+        "Renzo Piano"
+      ],
+      "risposte_en": [
+        "Le Corbusier",
+        "Santiago Calatrava",
+        "Antoni Gaudí",
+        "Renzo Piano"
+      ],
+      "secondi": 20,
+      "testo": "Nel 2026 ricorre il centenario della morte (1926) dell'architetto catalano autore della Sagrada Família di Barcellona: chi era?",
+      "testo_en": "2026 marks the 100th anniversary of the death (1926) of the Catalan architect behind Barcelona's Sagrada Família. Who was he?"
+    },
+    {
+      "argomento": "Anniversari del 2026",
+      "argomento_en": "2026 Anniversaries",
+      "corretta": 1,
+      "risposte": [
+        "40 anni",
+        "30 anni",
+        "20 anni",
+        "25 anni"
+      ],
+      "risposte_en": [
+        "40 years",
+        "30 years",
+        "20 years",
+        "25 years"
+      ],
+      "secondi": 15,
+      "testo": "Nel 2026 i Pokémon hanno festeggiato un compleanno tondo dal loro debutto in Giappone nel 1996: quanti anni?",
+      "testo_en": "In 2026, Pokémon celebrated a milestone anniversary since its 1996 debut in Japan: how many years?"
+    },
+    {
+      "argomento": "Anniversari del 2026",
+      "argomento_en": "2026 Anniversaries",
+      "corretta": 2,
+      "risposte": [
+        "35 anni",
+        "60 anni",
+        "50 anni",
+        "40 anni"
+      ],
+      "risposte_en": [
+        "35 years",
+        "60 years",
+        "50 years",
+        "40 years"
+      ],
+      "secondi": 15,
+      "testo": "Nel 2026 l'azienda Apple, fondata da Steve Jobs, Steve Wozniak e Ronald Wayne nel 1976, ha compiuto quanti anni?",
+      "testo_en": "In 2026, Apple—founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in 1976—celebrated how many years?"
+    },
+    {
+      "argomento": "Anniversari del 2026",
+      "argomento_en": "2026 Anniversaries",
+      "corretta": 0,
+      "risposte": [
+        "Berlino",
+        "Madrid",
+        "Monaco di Baviera",
+        "Parigi"
+      ],
+      "risposte_en": [
+        "Berlin",
+        "Madrid",
+        "Munich",
+        "Paris"
+      ],
+      "secondi": 15,
+      "testo": "Nel 2026 ricorrono 20 anni dalla storica vittoria dell'Italia ai Mondiali di calcio del 2006: in quale città si giocò la finale?",
+      "testo_en": "2026 marks 20 years since Italy's 2006 FIFA World Cup triumph: in which city was the final played?"
+    },
+    {
+      "argomento": "Anniversari del 2026",
+      "argomento_en": "2026 Anniversaries",
+      "corretta": 3,
+      "risposte": [
+        "Pacific Coast Highway",
+        "Interstate 95",
+        "Blue Ridge Parkway",
+        "Route 66"
+      ],
+      "risposte_en": [
+        "Pacific Coast Highway",
+        "Interstate 95",
+        "Blue Ridge Parkway",
+        "Route 66"
+      ],
+      "secondi": 20,
+      "testo": "Quale celeberrima strada panoramica americana, inaugurata nel 1926 da Chicago a Santa Monica, ha compiuto 100 anni nel 2026?",
+      "testo_en": "Which iconic American highway, established in 1926 from Chicago to Santa Monica, turned 100 years old in 2026?"
+    },
+    {
+      "argomento": "Anniversari del 2026",
+      "argomento_en": "2026 Anniversaries",
+      "corretta": 2,
+      "risposte": [
+        "Baloo",
+        "Orso Yoghi",
+        "Winnie the Pooh",
+        "Paddington"
+      ],
+      "risposte_en": [
+        "Baloo",
+        "Yogi Bear",
+        "Winnie-the-Pooh",
+        "Paddington Bear"
+      ],
+      "secondi": 15,
+      "testo": "Quale celebre orsetto goloso di miele, creato da A. A. Milne nel 1926, ha festeggiato i suoi 100 anni nel 2026?",
+      "testo_en": "Which famous honey-loving bear, introduced by A. A. Milne in 1926, turned 100 in 2026?"
+    },
+    {
+      "argomento": "Cultura & Cinema 2026",
+      "argomento_en": "2026 Culture & Cinema",
+      "corretta": 1,
+      "risposte": [
+        "James Cameron",
+        "Christopher Nolan",
+        "Denis Villeneuve",
+        "Steven Spielberg"
+      ],
+      "risposte_en": [
+        "James Cameron",
+        "Christopher Nolan",
+        "Denis Villeneuve",
+        "Steven Spielberg"
+      ],
+      "secondi": 20,
+      "testo": "Quale celebre regista britannico ha portato al cinema nel 2026 il suo atteso kolossal tratto dall'Odissea di Omero?",
+      "testo_en": "Which acclaimed British director brought his epic adaptation of Homer's 'The Odyssey' to theaters in 2026?"
+    },
+    {
+      "argomento": "Geografia & Sport 2026",
+      "argomento_en": "2026 Geography & Sports",
+      "corretta": 3,
+      "risposte": [
+        "Piemonte",
+        "Lombardia",
+        "Valle d'Aosta",
+        "Veneto"
+      ],
+      "risposte_en": [
+        "Piedmont",
+        "Lombardy",
+        "Aosta Valley",
+        "Veneto"
+      ],
+      "secondi": 15,
+      "testo": "In quale regione italiana si trova Cortina d'Ampezzo, co-protagonista dei Giochi Invernali 2026?",
+      "testo_en": "In which Italian region is Cortina d'Ampezzo, co-host of the 2026 Winter Olympics, located?"
+    },
+    {
+      "argomento": "Verso il 2027",
+      "argomento_en": "Toward 2027",
+      "corretta": 1,
+      "risposte": [
+        "Domenica",
+        "Venerdì",
+        "Sabato",
+        "Mercoledì"
+      ],
+      "risposte_en": [
+        "Sunday",
+        "Friday",
+        "Saturday",
+        "Wednesday"
+      ],
+      "secondi": 15,
+      "testo": "Oggi, 31 dicembre 2026, è giovedì: che giorno della settimana sarà il 1° gennaio 2027?",
+      "testo_en": "Today, December 31, 2026, is a Thursday: what day of the week will January 1, 2027 be?"
+    }
+  ],
+  "titolo": "Il 2026 in un Quiz (Medio) / 2026 in a Quiz (Medium)"
+}

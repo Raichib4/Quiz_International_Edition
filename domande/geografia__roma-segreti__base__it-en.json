@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "Simboli di Roma",
+      "argomento_en": "Symbols of Rome",
+      "corretta": 0,
+      "risposte": [
+        "Colosseo",
+        "Pantheon",
+        "Circo Massimo",
+        "Castel Sant'Angelo"
+      ],
+      "risposte_en": [
+        "Colosseum",
+        "Pantheon",
+        "Circus Maximus",
+        "Castel Sant'Angelo"
+      ],
+      "secondi": 15,
+      "testo": "Quale famoso monumento romano era originariamente chiamato 'Anfiteatro Flavio'?",
+      "testo_en": "Which famous Roman monument was originally called the 'Flavian Amphitheatre'?"
+    },
+    {
+      "argomento": "Leggende",
+      "argomento_en": "Legends",
+      "corretta": 1,
+      "risposte": [
+        "Castore e Polluce",
+        "Romolo e Remo",
+        "Cesare e Bruto",
+        "Enea e Ascanio"
+      ],
+      "risposte_en": [
+        "Castor and Pollux",
+        "Romulus and Remus",
+        "Caesar and Brutus",
+        "Aeneas and Ascanius"
+      ],
+      "secondi": 15,
+      "testo": "Secondo la leggenda, quali sono i due fratelli gemelli che fondarono Roma nel 753 a.C.?",
+      "testo_en": "According to legend, who were the twin brothers who founded Rome in 753 BC?"
+    },
+    {
+      "argomento": "Leggende",
+      "argomento_en": "Legends",
+      "corretta": 2,
+      "risposte": [
+        "Un'aquila",
+        "Una leonessa",
+        "Una lupa",
+        "Una cerva"
+      ],
+      "risposte_en": [
+        "An eagle",
+        "A lioness",
+        "A she-wolf",
+        "A deer"
+      ],
+      "secondi": 15,
+      "testo": "Quale animale allattò e salvò Romolo e Remo sulle rive del Tevere secondo il mito?",
+      "testo_en": "Which animal nursed and saved Romulus and Remus by the Tiber River according to myth?"
+    },
+    {
+      "argomento": "Fontane e Piazze",
+      "argomento_en": "Fountains & Squares",
+      "corretta": 2,
+      "risposte": [
+        "Avrai sempre bel tempo",
+        "Troverai un tesoro nascosto",
+        "Tornerai sicuramente a Roma",
+        "Diventerai ricco entro un anno"
+      ],
+      "risposte_en": [
+        "You will always have sunny weather",
+        "You will find a hidden treasure",
+        "You are guaranteed to return to Rome",
+        "You will become rich within a year"
+      ],
+      "secondi": 15,
+      "testo": "Cosa dice la tradizione che succede se lanci una monetina con la mano destra sopra la spalla sinistra nella Fontana di Trevi?",
+      "testo_en": "According to tradition, what happens if you toss a coin over your left shoulder into the Trevi Fountain?"
+    },
+    {
+      "argomento": "Segreti e Curiosità",
+      "argomento_en": "Secrets & Curiosities",
+      "corretta": 2,
+      "risposte": [
+        "La statua inizia a parlare",
+        "Suonano le campane della chiesa",
+        "La bocca si chiude e ti morde la mano",
+        "Esce acqua gelata"
+      ],
+      "risposte_en": [
+        "The statue starts talking",
+        "The church bells start ringing",
+        "The mouth snaps shut and bites your hand",
+        "Ice-cold water sprays out"
+      ],
+      "secondi": 15,
+      "testo": "Secondo la leggenda, cosa succede se infili la mano nella 'Bocca della Verità' e dici una bugia?",
+      "testo_en": "According to legend, what happens if you put your hand inside the 'Mouth of Truth' and tell a lie?"
+    },
+    {
+      "argomento": "Geografia di Roma",
+      "argomento_en": "Geography of Rome",
+      "corretta": 0,
+      "risposte": [
+        "Tevere",
+        "Arno",
+        "Aniene",
+        "Po"
+      ],
+      "risposte_en": [
+        "Tiber",
+        "Arno",
+        "Aniene",
+        "Po"
+      ],
+      "secondi": 15,
+      "testo": "Qual è il fiume che attraversa il centro di Roma?",
+      "testo_en": "What is the name of the river that flows through the center of Rome?"
+    },
+    {
+      "argomento": "Geografia di Roma",
+      "argomento_en": "Geography of Rome",
+      "corretta": 2,
+      "risposte": [
+        "9",
+        "5",
+        "7",
+        "12"
+      ],
+      "risposte_en": [
+        "9",
+        "5",
+        "7",
+        "12"
+      ],
+      "secondi": 15,
+      "testo": "Quanti sono i famosi colli storici su cui fu costruita l'antica Roma?",
+      "testo_en": "How many famous historic hills was ancient Rome built upon?"
+    },
+    {
+      "argomento": "Segreti e Curiosità",
+      "argomento_en": "Secrets & Curiosities",
+      "corretta": 3,
+      "risposte": [
+        "Pappagalli",
+        "Tartarughe",
+        "Conigli",
+        "Gatti"
+      ],
+      "risposte_en": [
+        "Parrots",
+        "Turtles",
+        "Rabbits",
+        "Cats"
+      ],
+      "secondi": 15,
+      "testo": "Quali animali vivono protetti e coccolati tra le antiche rovine di Largo di Torre Argentina?",
+      "testo_en": "Which animals live in a protected sanctuary among the ancient ruins of Largo di Torre Argentina?"
+    },
+    {
+      "argomento": "Segreti e Curiosità",
+      "argomento_en": "Secrets & Curiosities",
+      "corretta": 1,
+      "risposte": [
+        "La cupola della Sinagoga",
+        "La cupola di San Pietro",
+        "La cupola del Pantheon",
+        "Il Colosseo"
+      ],
+      "risposte_en": [
+        "The Great Synagogue dome",
+        "St. Peter's Basilica dome",
+        "The Pantheon dome",
+        "The Colosseum"
+      ],
+      "secondi": 20,
+      "testo": "Sul colle Aventino, sbirciando dal celebre 'Buco della Serratura' di Piazza dei Cavalieri di Malta, quale cupola appare perfettamente incorniciata?",
+      "testo_en": "On the Aventine Hill, peeking through the famous 'Keyhole' of the Knights of Malta, which dome appears perfectly framed?"
+    },
+    {
+      "argomento": "Monumenti",
+      "argomento_en": "Monuments",
+      "corretta": 2,
+      "risposte": [
+        "Altare della Patria",
+        "Tempio di Vesta",
+        "Pantheon",
+        "Basilica di Massenzio"
+      ],
+      "risposte_en": [
+        "Altar of the Fatherland",
+        "Temple of Vesta",
+        "Pantheon",
+        "Basilica of Maxentius"
+      ],
+      "secondi": 15,
+      "testo": "Quale straordinario tempio romano ha un grande foro circolare aperto sul tetto chiamato 'oculo', da cui entra anche la pioggia?",
+      "testo_en": "Which ancient Roman temple has a giant open circular hole in its roof called the 'oculus', letting rain fall inside?"
+    },
+    {
+      "argomento": "Fontane e Piazze",
+      "argomento_en": "Fountains & Squares",
+      "corretta": 2,
+      "risposte": [
+        "Piazza di Spagna",
+        "Piazza Venezia",
+        "Piazza Navona",
+        "Piazza del Popolo"
+      ],
+      "risposte_en": [
+        "Piazza di Spagna",
+        "Piazza Venezia",
+        "Piazza Navona",
+        "Piazza del Popolo"
+      ],
+      "secondi": 15,
+      "testo": "Quale piazza di Roma ha la forma allungata di un antico stadio romano e ospita la Fontana dei Quattro Fiumi del Bernini?",
+      "testo_en": "Which Roman square keeps the oval shape of an ancient stadium and features Bernini's Fountain of the Four Rivers?"
+    },
+    {
+      "argomento": "Fontane e Piazze",
+      "argomento_en": "Fountains & Squares",
+      "corretta": 2,
+      "risposte": [
+        "Fontana delle Naiadi",
+        "Fontana delle Tartarughe",
+        "Fontana della Barcaccia",
+        "Fontana del Tritone"
+      ],
+      "risposte_en": [
+        "Fountain of the Naiads",
+        "Turtle Fountain",
+        "Fontana della Barcaccia",
+        "Triton Fountain"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama la celebre fontana a forma di barca che si trova ai piedi della scalinata di Trinità dei Monti?",
+      "testo_en": "What is the boat-shaped fountain at the foot of the Spanish Steps called?"
+    },
+    {
+      "argomento": "Segreti e Curiosità",
+      "argomento_en": "Secrets & Curiosities",
+      "corretta": 3,
+      "risposte": [
+        "Rubinetti d'oro",
+        "Boccioni",
+        "Sorgenti",
+        "Nasoni"
+      ],
+      "risposte_en": [
+        "Golden Taps",
+        "Boccioni",
+        "Springs",
+        "Nasoni (Big Noses)"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiamano le tipiche fontanelle stradali di Roma in ghisa con il beccuccio ricurvo da cui sgorga acqua freschissima?",
+      "testo_en": "What are Rome's iconic cast-iron street drinking fountains with curved spouts nicknamed?"
+    },
+    {
+      "argomento": "Cucina Romana",
+      "argomento_en": "Roman Cuisine",
+      "corretta": 1,
+      "risposte": [
+        "Burro e salvia",
+        "Pecorino Romano e pepe nero",
+        "Parmigiano e peperoncino",
+        "Ricotta e basilico"
+      ],
+      "risposte_en": [
+        "Butter and sage",
+        "Pecorino Romano and black pepper",
+        "Parmesan and chili",
+        "Ricotta and basil"
+      ],
+      "secondi": 15,
+      "testo": "Quali sono i tre ingredienti principali (oltre alla pasta e al sale) di una vera Cacio e Pepe?",
+      "testo_en": "Besides pasta and salt, what are the two signature ingredients of authentic Cacio e Pepe?"
+    },
+    {
+      "argomento": "Cucina Romana",
+      "argomento_en": "Roman Cuisine",
+      "corretta": 3,
+      "risposte": [
+        "Arrosticino",
+        "Gnocco fritto",
+        "Panzerotto",
+        "Supplì"
+      ],
+      "risposte_en": [
+        "Arrosticino",
+        "Gnocco fritto",
+        "Panzerotto",
+        "Supplì"
+      ],
+      "secondi": 15,
+      "testo": "Quale famoso antipasto fritto romano è una crocchetta di riso al pomodoro con un cuore filante di mozzarella?",
+      "testo_en": "Which beloved Roman fried street-food snack is a tomato rice croquette with melted mozzarella inside?"
+    },
+    {
+      "argomento": "Cucina Romana",
+      "argomento_en": "Roman Cuisine",
+      "corretta": 1,
+      "risposte": [
+        "Il Pecorino Romano",
+        "La panna",
+        "Il guanciale",
+        "Il tuorlo d'uovo"
+      ],
+      "risposte_en": [
+        "Pecorino Romano",
+        "Heavy cream",
+        "Guanciale",
+        "Egg yolk"
+      ],
+      "secondi": 15,
+      "testo": "Quale ingrediente NON va mai messo nella ricetta tradizionale della Carbonara romana?",
+      "testo_en": "Which ingredient is strictly NOT part of a traditional Roman Carbonara?"
+    },
+    {
+      "argomento": "Cucina Romana",
+      "argomento_en": "Roman Cuisine",
+      "corretta": 1,
+      "risposte": [
+        "Cannolo",
+        "Maritozzo",
+        "Sfogliatella",
+        "Babà"
+      ],
+      "risposte_en": [
+        "Cannolo",
+        "Maritozzo",
+        "Sfogliatella",
+        "Babà"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama il tipico dolce romano da colazione: un panino soffice spaccato a metà e stracolmo di panna montata?",
+      "testo_en": "What is the classic Roman breakfast pastry—a soft sweet bun sliced open and stuffed with whipped cream—called?"
+    },
+    {
+      "argomento": "Storia di Roma",
+      "argomento_en": "History of Rome",
+      "corretta": 0,
+      "risposte": [
+        "Il Senato e il Popolo Romano",
+        "Sempre Pronti Qui a Roma",
+        "Sovrani e Principi di Roma",
+        "Storia Passata di Questa Regione"
+      ],
+      "risposte_en": [
+        "The Senate and People of Rome",
+        "Always Ready Here in Rome",
+        "Soldiers and Princes of Rome",
+        "Sacred Palace of Queen Rome"
+      ],
+      "secondi": 15,
+      "testo": "Che cosa significa la celebre sigla 'SPQR' che si vede sui tombini, sui palazzi e sugli stemmi di Roma?",
+      "testo_en": "What does the famous motto 'SPQR' seen on Rome's emblems and manhole covers stand for?"
+    },
+    {
+      "argomento": "Monumenti",
+      "argomento_en": "Monuments",
+      "corretta": 1,
+      "risposte": [
+        "Palazzo Quirinale",
+        "Castel Sant'Angelo",
+        "Torre delle Milizie",
+        "Palazzo Farnese"
+      ],
+      "risposte_en": [
+        "Quirinal Palace",
+        "Castel Sant'Angelo",
+        "Torre delle Milizie",
+        "Palazzo Farnese"
+      ],
+      "secondi": 20,
+      "testo": "Quale edificio circolare sul Tevere fu costruito come tomba dell'imperatore Adriano e poi usato come fortezza dei Papi?",
+      "testo_en": "Which cylindrical building by the Tiber was built as Emperor Hadrian's tomb and later served as a papal fortress?"
+    },
+    {
+      "argomento": "Segreti e Curiosità",
+      "argomento_en": "Secrets & Curiosities",
+      "corretta": 0,
+      "risposte": [
+        "Il Passetto di Borgo",
+        "La Via Appia",
+        "Il Corridoio Vasariano",
+        "Il Ponte dei Sospiri"
+      ],
+      "risposte_en": [
+        "Passetto di Borgo",
+        "Appian Way",
+        "Vasari Corridor",
+        "Bridge of Sighs"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il passaggio segreto sopraelevato che collega il Vaticano a Castel Sant'Angelo?",
+      "testo_en": "What is the elevated secret passageway connecting the Vatican to Castel Sant'Angelo called?"
+    },
+    {
+      "argomento": "Segreti e Curiosità",
+      "argomento_en": "Secrets & Curiosities",
+      "corretta": 2,
+      "risposte": [
+        "Esquilino",
+        "Viminale",
+        "Gianicolo",
+        "Campidoglio"
+      ],
+      "risposte_en": [
+        "Esquiline Hill",
+        "Viminal Hill",
+        "Janiculum Hill (Gianicolo)",
+        "Capitoline Hill"
+      ],
+      "secondi": 20,
+      "testo": "Ogni giorno a mezzogiorno in punto, da quale colle di Roma viene sparato un colpo di cannone a salve dal 1847?",
+      "testo_en": "Every day at noon sharp since 1847, from which Roman hill is a blank cannon shot fired?"
+    },
+    {
+      "argomento": "Vaticano",
+      "argomento_en": "Vatican",
+      "corretta": 3,
+      "risposte": [
+        "San Marino",
+        "Principato di Monaco",
+        "Malta",
+        "Città del Vaticano"
+      ],
+      "risposte_en": [
+        "San Marino",
+        "Monaco",
+        "Malta",
+        "Vatican City"
+      ],
+      "secondi": 15,
+      "testo": "Quale Stato indipendente, il più piccolo del mondo, si trova interamente all'interno della città di Roma?",
+      "testo_en": "Which independent country, the smallest in the world, lies entirely inside the city of Rome?"
+    },
+    {
+      "argomento": "Rioni e Quartieri",
+      "argomento_en": "Districts",
+      "corretta": 3,
+      "risposte": [
+        "Prati",
+        "Testaccio",
+        "Monti",
+        "Trastevere"
+      ],
+      "risposte_en": [
+        "Prati",
+        "Testaccio",
+        "Monti",
+        "Trastevere"
+      ],
+      "secondi": 15,
+      "testo": "Quale famoso rione storico di Roma prende il nome dal fatto di trovarsi 'al di là del Tevere'?",
+      "testo_en": "Which famous historic neighborhood in Rome gets its name from being 'across the Tiber'?"
+    },
+    {
+      "argomento": "Segreti e Curiosità",
+      "argomento_en": "Secrets & Curiosities",
+      "corretta": 0,
+      "risposte": [
+        "Una collina artificiale formata da milioni di anfore romane rotte",
+        "Un antico vulcano spento",
+        "Le rovine di un circo",
+        "Un deposito di marmo di Carrara"
+      ],
+      "risposte_en": [
+        "An artificial hill made of millions of broken ancient Roman amphorae",
+        "An extinct volcano",
+        "The ruins of a circus",
+        "A marble quarry"
+      ],
+      "secondi": 20,
+      "testo": "Che cos'è il 'Monte dei Cocci' nel quartiere Testaccio?",
+      "testo_en": "What is 'Monte Testaccio' (Mount of Shards) in Rome actually made of?"
+    },
+    {
+      "argomento": "Cinema a Roma",
+      "argomento_en": "Cinema in Rome",
+      "corretta": 3,
+      "risposte": [
+        "Il gladiatore",
+        "La dolce vita",
+        "Roma città aperta",
+        "Vacanze romane"
+      ],
+      "risposte_en": [
+        "Gladiator",
+        "La Dolce Vita",
+        "Rome, Open City",
+        "Roman Holiday"
+      ],
+      "secondi": 15,
+      "testo": "Quale celebre film del 1953 con Audrey Hepburn e Gregory Peck ha reso famose in tutto il mondo le gite in Vespa per Roma e la Bocca della Verità?",
+      "testo_en": "Which classic 1953 movie starring Audrey Hepburn and Gregory Peck made Vespa rides through Rome and the Mouth of Truth world-famous?"
+    }
+  ],
+  "titolo": "Roma e i suoi Segreti (Base) / Rome & Its Secrets (Easy)"
+}

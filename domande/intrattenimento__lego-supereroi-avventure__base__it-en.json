@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "LEGO",
+      "argomento_en": "LEGO",
+      "corretta": 3,
+      "risposte": [
+        "Svezia",
+        "Germania",
+        "Paesi Bassi",
+        "Danimarca"
+      ],
+      "risposte_en": [
+        "Sweden",
+        "Germany",
+        "Netherlands",
+        "Denmark"
+      ],
+      "secondi": 15,
+      "testo": "In quale Paese europeo è nata l'azienda LEGO nel 1932?",
+      "testo_en": "In which European country was the LEGO company founded in 1932?"
+    },
+    {
+      "argomento": "LEGO",
+      "argomento_en": "LEGO",
+      "corretta": 3,
+      "risposte": [
+        "Incastro perfetto",
+        "Costruisci in alto",
+        "Mattoncino d'oro",
+        "Gioca bene"
+      ],
+      "risposte_en": [
+        "Perfect fit",
+        "Build tall",
+        "Golden brick",
+        "Play well"
+      ],
+      "secondi": 15,
+      "testo": "Che cosa significa il nome 'LEGO', nato dalle parole danesi 'leg godt'?",
+      "testo_en": "What does the name 'LEGO', from the Danish words 'leg godt', mean?"
+    },
+    {
+      "argomento": "LEGO",
+      "argomento_en": "LEGO",
+      "corretta": 2,
+      "risposte": [
+        "Cartone",
+        "Metallo",
+        "Legno",
+        "Gomma"
+      ],
+      "risposte_en": [
+        "Cardboard",
+        "Metal",
+        "Wood",
+        "Rubber"
+      ],
+      "secondi": 15,
+      "testo": "Di che materiale erano fatti i primissimi giocattoli prodotti da LEGO negli anni Trenta, prima della plastica?",
+      "testo_en": "What material were the very first LEGO toys made of in the 1930s, before plastic bricks?"
+    },
+    {
+      "argomento": "LEGO",
+      "argomento_en": "LEGO",
+      "corretta": 1,
+      "risposte": [
+        "6",
+        "8",
+        "4",
+        "12"
+      ],
+      "risposte_en": [
+        "6",
+        "8",
+        "4",
+        "12"
+      ],
+      "secondi": 15,
+      "testo": "Quanti bottoncini (stud) ci sono sulla parte superiore di un classico mattoncino LEGO 2x4?",
+      "testo_en": "How many studs are on top of a classic 2x4 LEGO brick?"
+    },
+    {
+      "argomento": "LEGO",
+      "argomento_en": "LEGO",
+      "corretta": 1,
+      "risposte": [
+        "Bianco",
+        "Giallo",
+        "Azzurro",
+        "Arancione"
+      ],
+      "risposte_en": [
+        "White",
+        "Yellow",
+        "Light blue",
+        "Orange"
+      ],
+      "secondi": 15,
+      "testo": "Quale famoso colore giallo standard hanno tradizionalmente le testoline delle minifigure LEGO classiche?",
+      "testo_en": "What classic color are the heads of traditional non-licensed LEGO minifigures?"
+    },
+    {
+      "argomento": "Supereroi Marvel",
+      "argomento_en": "Marvel Superheroes",
+      "corretta": 3,
+      "risposte": [
+        "Tony Stark",
+        "Bruce Wayne",
+        "Clark Kent",
+        "Peter Parker"
+      ],
+      "risposte_en": [
+        "Tony Stark",
+        "Bruce Wayne",
+        "Clark Kent",
+        "Peter Parker"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama il vero nome di Spider-Man nei fumetti e nei film classici?",
+      "testo_en": "What is Spider-Man's real name in the classic comics and movies?"
+    },
+    {
+      "argomento": "Supereroi Marvel",
+      "argomento_en": "Marvel Superheroes",
+      "corretta": 0,
+      "risposte": [
+        "Vibranio",
+        "Mithril",
+        "Titanio",
+        "Kryptonite"
+      ],
+      "risposte_en": [
+        "Vibranium",
+        "Mithril",
+        "Titanium",
+        "Kryptonite"
+      ],
+      "secondi": 15,
+      "testo": "Di quale metallo immaginario quasi indistruttibile è fatto lo scudo di Captain America?",
+      "testo_en": "What nearly indestructible fictional metal is Captain America's shield made of?"
+    },
+    {
+      "argomento": "Supereroi Marvel",
+      "argomento_en": "Marvel Superheroes",
+      "corretta": 3,
+      "risposte": [
+        "Tatooine",
+        "Wakanda",
+        "Krypton",
+        "Asgard"
+      ],
+      "risposte_en": [
+        "Tatooine",
+        "Wakanda",
+        "Krypton",
+        "Asgard"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama il pianeta o regno da cui proviene Thor nell'universo Marvel?",
+      "testo_en": "What is the name of Thor's home realm in the Marvel universe?"
+    },
+    {
+      "argomento": "Supereroi Marvel",
+      "argomento_en": "Marvel Superheroes",
+      "corretta": 1,
+      "risposte": [
+        "R2-D2",
+        "J.A.R.V.I.S.",
+        "C-3PO",
+        "HAL 9000"
+      ],
+      "risposte_en": [
+        "R2-D2",
+        "J.A.R.V.I.S.",
+        "C-3PO",
+        "HAL 9000"
+      ],
+      "secondi": 15,
+      "testo": "Qual è il nome dell'intelligenza artificiale originale nell'armatura di Iron Man (prima di diventare Visione)?",
+      "testo_en": "What is the name of Iron Man's original AI assistant inside his suit?"
+    },
+    {
+      "argomento": "Supereroi Marvel",
+      "argomento_en": "Marvel Superheroes",
+      "corretta": 2,
+      "risposte": [
+        "5",
+        "8",
+        "6",
+        "4"
+      ],
+      "risposte_en": [
+        "5",
+        "8",
+        "6",
+        "4"
+      ],
+      "secondi": 15,
+      "testo": "Quante sono le Gemme dell'Infinito che Thanos cerca di raccogliere nel Guanto dell'Infinito?",
+      "testo_en": "How many Infinity Stones does Thanos try to collect for the Infinity Gauntlet?"
+    },
+    {
+      "argomento": "Supereroi DC",
+      "argomento_en": "DC Superheroes",
+      "corretta": 2,
+      "risposte": [
+        "Star City",
+        "Central City",
+        "Gotham City",
+        "Metropolis"
+      ],
+      "risposte_en": [
+        "Star City",
+        "Central City",
+        "Gotham City",
+        "Metropolis"
+      ],
+      "secondi": 15,
+      "testo": "Qual è il nome della città immaginaria protetta da Batman?",
+      "testo_en": "What is the name of the fictional city protected by Batman?"
+    },
+    {
+      "argomento": "Supereroi DC",
+      "argomento_en": "DC Superheroes",
+      "corretta": 2,
+      "risposte": [
+        "James Gordon",
+        "Lucius Fox",
+        "Alfred Pennyworth",
+        "Robin"
+      ],
+      "risposte_en": [
+        "James Gordon",
+        "Lucius Fox",
+        "Alfred Pennyworth",
+        "Robin"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama il fedele maggiordomo di Bruce Wayne (Batman)?",
+      "testo_en": "What is the name of Bruce Wayne's loyal butler?"
+    },
+    {
+      "argomento": "Supereroi DC",
+      "argomento_en": "DC Superheroes",
+      "corretta": 1,
+      "risposte": [
+        "Vibranio",
+        "Kryptonite",
+        "Adamantio",
+        "Smeraldo"
+      ],
+      "risposte_en": [
+        "Vibranium",
+        "Kryptonite",
+        "Adamantium",
+        "Emerald"
+      ],
+      "secondi": 15,
+      "testo": "Quale minerale verde proveniente dal suo pianeta d'origine indebolisce Superman?",
+      "testo_en": "Which glowing green mineral from his home planet weakens Superman?"
+    },
+    {
+      "argomento": "Star Wars",
+      "argomento_en": "Star Wars",
+      "corretta": 3,
+      "risposte": [
+        "Enterprise",
+        "Morte Nera",
+        "X-Wing",
+        "Millennium Falcon"
+      ],
+      "risposte_en": [
+        "USS Enterprise",
+        "Death Star",
+        "X-Wing",
+        "Millennium Falcon"
+      ],
+      "secondi": 15,
+      "testo": "Qual è il nome della famosa nave spaziale pilotata da Han Solo e Chewbacca?",
+      "testo_en": "What is the name of the famous spaceship piloted by Han Solo and Chewbacca?"
+    },
+    {
+      "argomento": "Star Wars",
+      "argomento_en": "Star Wars",
+      "corretta": 0,
+      "risposte": [
+        "Rossa",
+        "Viola",
+        "Verde",
+        "Blu"
+      ],
+      "risposte_en": [
+        "Red",
+        "Purple",
+        "Green",
+        "Blue"
+      ],
+      "secondi": 15,
+      "testo": "Di che colore è la spada laser classica di Darth Vader?",
+      "testo_en": "What color is Darth Vader's lightsaber?"
+    },
+    {
+      "argomento": "Star Wars",
+      "argomento_en": "Star Wars",
+      "corretta": 3,
+      "risposte": [
+        "Greedo",
+        "Jabba",
+        "Chewbacca",
+        "Yoda"
+      ],
+      "risposte_en": [
+        "Greedo",
+        "Jabba",
+        "Chewbacca",
+        "Yoda"
+      ],
+      "secondi": 15,
+      "testo": "Come si chiama il piccolo personaggio verde e saggio che addestra i Jedi in Star Wars?",
+      "testo_en": "What is the name of the small, wise green Jedi Master in Star Wars?"
+    },
+    {
+      "argomento": "Star Wars",
+      "argomento_en": "Star Wars",
+      "corretta": 1,
+      "risposte": [
+        "C-3PO",
+        "BB-8",
+        "WALL-E",
+        "R2-D2"
+      ],
+      "risposte_en": [
+        "C-3PO",
+        "BB-8",
+        "WALL-E",
+        "R2-D2"
+      ],
+      "secondi": 15,
+      "testo": "Quale droide rotondo bianco e arancione debutta nella trilogia sequel di Star Wars?",
+      "testo_en": "Which round orange-and-white droid first appears in the Star Wars sequel trilogy?"
+    },
+    {
+      "argomento": "Minecraft & Videogiochi",
+      "argomento_en": "Minecraft & Video Games",
+      "corretta": 3,
+      "risposte": [
+        "Enderman",
+        "Scheletro",
+        "Zombie",
+        "Creeper"
+      ],
+      "risposte_en": [
+        "Enderman",
+        "Skeleton",
+        "Zombie",
+        "Creeper"
+      ],
+      "secondi": 15,
+      "testo": "In Minecraft, quale mostro verde silenzioso esplode quando si avvicina al giocatore?",
+      "testo_en": "In Minecraft, which silent green mob explodes when it gets close to the player?"
+    },
+    {
+      "argomento": "Minecraft & Videogiochi",
+      "argomento_en": "Minecraft & Video Games",
+      "corretta": 2,
+      "risposte": [
+        "Diamante",
+        "Pietra rossa (Redstone)",
+        "Ossidiana",
+        "Oro"
+      ],
+      "risposte_en": [
+        "Diamond",
+        "Redstone",
+        "Obsidian",
+        "Gold"
+      ],
+      "secondi": 15,
+      "testo": "In Minecraft, quali blocchi servono per costruire il portale verso il Nether?",
+      "testo_en": "In Minecraft, which blocks are needed to build the frame of a Nether Portal?"
+    },
+    {
+      "argomento": "Minecraft & Videogiochi",
+      "argomento_en": "Minecraft & Video Games",
+      "corretta": 2,
+      "risposte": [
+        "Toad",
+        "Bowser",
+        "Yoshi",
+        "Wario"
+      ],
+      "risposte_en": [
+        "Toad",
+        "Bowser",
+        "Yoshi",
+        "Wario"
+      ],
+      "secondi": 15,
+      "testo": "Qual è il nome del dinosauro verde amico di Super Mario che può ingoiare i nemici con la sua lingua?",
+      "testo_en": "What is the name of Super Mario's green dinosaur friend who swallows enemies with his tongue?"
+    },
+    {
+      "argomento": "Avventure & Fantasy",
+      "argomento_en": "Adventure & Fantasy",
+      "corretta": 2,
+      "risposte": [
+        "Aragorn",
+        "Legolas",
+        "Frodo Baggins",
+        "Bilbo Baggins"
+      ],
+      "risposte_en": [
+        "Aragorn",
+        "Legolas",
+        "Frodo Baggins",
+        "Bilbo Baggins"
+      ],
+      "secondi": 15,
+      "testo": "Nel 'Signore degli Anelli', qual è il nome dello hobbit incaricato di portare l'Unico Anello fino al Monte Fato?",
+      "testo_en": "In 'The Lord of the Rings', which hobbit is tasked with carrying the One Ring to Mount Doom?"
+    },
+    {
+      "argomento": "Avventure & Fantasy",
+      "argomento_en": "Adventure & Fantasy",
+      "corretta": 2,
+      "risposte": [
+        "L'Olandese Volante",
+        "La Vendetta della Regina Anna",
+        "La Perla Nera",
+        "Il Galeone d'Oro"
+      ],
+      "risposte_en": [
+        "The Flying Dutchman",
+        "Queen Anne's Revenge",
+        "The Black Pearl",
+        "The Golden Galleon"
+      ],
+      "secondi": 15,
+      "testo": "In 'Pirati dei Caraibi', come si chiama la leggendaria nave di Jack Sparrow?",
+      "testo_en": "In 'Pirates of the Caribbean', what is the name of Captain Jack Sparrow's beloved ship?"
+    },
+    {
+      "argomento": "Avventure & Fantasy",
+      "argomento_en": "Adventure & Fantasy",
+      "corretta": 2,
+      "risposte": [
+        "Nathan Drake",
+        "Jack Sparrow",
+        "Indiana Jones",
+        "Lara Croft"
+      ],
+      "risposte_en": [
+        "Nathan Drake",
+        "Jack Sparrow",
+        "Indiana Jones",
+        "Lara Croft"
+      ],
+      "secondi": 15,
+      "testo": "Quale famoso archeologo del cinema indossa sempre un cappello fedora e porta una frusta?",
+      "testo_en": "Which famous movie archaeologist always wears a fedora hat and carries a bullwhip?"
+    },
+    {
+      "argomento": "Avventure & Fantasy",
+      "argomento_en": "Adventure & Fantasy",
+      "corretta": 2,
+      "risposte": [
+        "Charmander",
+        "Eevee",
+        "Pikachu",
+        "Bulbasaur"
+      ],
+      "risposte_en": [
+        "Charmander",
+        "Eevee",
+        "Pikachu",
+        "Bulbasaur"
+      ],
+      "secondi": 15,
+      "testo": "Nel mondo dei Pokémon, qual è il numero 25 del Pokédex, celebre topo elettrico giallo?",
+      "testo_en": "In the Pokémon world, which famous yellow electric mouse is #25 in the Pokédex?"
+    },
+    {
+      "argomento": "Avventure & Fantasy",
+      "argomento_en": "Adventure & Fantasy",
+      "corretta": 3,
+      "risposte": [
+        "Ade",
+        "Apollo",
+        "Zeus",
+        "Poseidone"
+      ],
+      "risposte_en": [
+        "Hades",
+        "Apollo",
+        "Zeus",
+        "Poseidon"
+      ],
+      "secondi": 15,
+      "testo": "In 'Percy Jackson', quale dio greco dell'Olimpo è il padre di Percy?",
+      "testo_en": "In the 'Percy Jackson' series, which Greek Olympian god is Percy's father?"
+    }
+  ],
+  "titolo": "LEGO, Supereroi e Avventure (Base) / LEGO, Heroes & Adventures (Easy)"
+}
