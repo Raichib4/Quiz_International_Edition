@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "Autore",
+      "argomento_en": "Author",
+      "corretta": 0,
+      "risposte": [
+        "John Grisham",
+        "Stephen King",
+        "David Baldacci",
+        "Scott Turow"
+      ],
+      "risposte_en": [
+        "John Grisham",
+        "Stephen King",
+        "David Baldacci",
+        "Scott Turow"
+      ],
+      "secondi": 20,
+      "testo": "Chi ha scritto la serie Theodore Boone?",
+      "testo_en": "Who wrote the Theodore Boone series?"
+    },
+    {
+      "argomento": "Protagonista",
+      "argomento_en": "Main character",
+      "corretta": 2,
+      "risposte": [
+        "11",
+        "12",
+        "13",
+        "15"
+      ],
+      "risposte_en": [
+        "11",
+        "12",
+        "13",
+        "15"
+      ],
+      "secondi": 20,
+      "testo": "Quanti anni ha Theo Boone all'inizio della serie?",
+      "testo_en": "How old is Theo Boone at the start of the series?"
+    },
+    {
+      "argomento": "Luoghi",
+      "argomento_en": "Places",
+      "corretta": 0,
+      "risposte": [
+        "Strattenburg",
+        "Ford County",
+        "Clanton",
+        "Biloxi"
+      ],
+      "risposte_en": [
+        "Strattenburg",
+        "Ford County",
+        "Clanton",
+        "Biloxi"
+      ],
+      "secondi": 20,
+      "testo": "In quale città vive Theo?",
+      "testo_en": "In which town does Theo live?"
+    },
+    {
+      "argomento": "Famiglia",
+      "argomento_en": "Family",
+      "corretta": 1,
+      "risposte": [
+        "Insegnanti",
+        "Avvocati",
+        "Poliziotti",
+        "Medici"
+      ],
+      "risposte_en": [
+        "Teachers",
+        "Lawyers",
+        "Police officers",
+        "Doctors"
+      ],
+      "secondi": 20,
+      "testo": "Che lavoro fanno i genitori di Theo, Woods e Marcella?",
+      "testo_en": "What jobs do Theo's parents, Woods and Marcella, do?"
+    },
+    {
+      "argomento": "Famiglia",
+      "argomento_en": "Family",
+      "corretta": 0,
+      "risposte": [
+        "Boone & Boone",
+        "Boone and Associates",
+        "Strattenburg Legal",
+        "Woods & Marcella"
+      ],
+      "risposte_en": [
+        "Boone & Boone",
+        "Boone and Associates",
+        "Strattenburg Legal",
+        "Woods & Marcella"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama lo studio legale dei genitori di Theo?",
+      "testo_en": "What is Theo's parents' law firm called?"
+    },
+    {
+      "argomento": "Famiglia",
+      "argomento_en": "Family",
+      "corretta": 1,
+      "risposte": [
+        "Diritto immobiliare",
+        "Diritto di famiglia",
+        "Diritto penale",
+        "Diritto tributario"
+      ],
+      "risposte_en": [
+        "Real estate law",
+        "Family law",
+        "Criminal law",
+        "Tax law"
+      ],
+      "secondi": 20,
+      "testo": "In che ramo del diritto è specializzata Marcella Boone?",
+      "testo_en": "In which area of law does Marcella Boone specialise?"
+    },
+    {
+      "argomento": "Famiglia",
+      "argomento_en": "Family",
+      "corretta": 0,
+      "risposte": [
+        "Diritto immobiliare",
+        "Diritto di famiglia",
+        "Diritto penale",
+        "Diritto sportivo"
+      ],
+      "risposte_en": [
+        "Real estate law",
+        "Family law",
+        "Criminal law",
+        "Sports law"
+      ],
+      "secondi": 20,
+      "testo": "In che ramo del diritto lavora soprattutto Woods Boone?",
+      "testo_en": "In which area of law does Woods Boone mainly work?"
+    },
+    {
+      "argomento": "Animali",
+      "argomento_en": "Animals",
+      "corretta": 1,
+      "risposte": [
+        "Rocky",
+        "Judge",
+        "Buddy",
+        "Max"
+      ],
+      "risposte_en": [
+        "Rocky",
+        "Judge",
+        "Buddy",
+        "Max"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il cane di Theo?",
+      "testo_en": "What is Theo's dog called?"
+    },
+    {
+      "argomento": "Amici",
+      "argomento_en": "Friends",
+      "corretta": 0,
+      "risposte": [
+        "April Finnemore",
+        "Hallie",
+        "Jenny",
+        "Sandy"
+      ],
+      "risposte_en": [
+        "April Finnemore",
+        "Hallie",
+        "Jenny",
+        "Sandy"
+      ],
+      "secondi": 20,
+      "testo": "Chi è la migliore amica di Theo?",
+      "testo_en": "Who is Theo's best friend?"
+    },
+    {
+      "argomento": "Famiglia",
+      "argomento_en": "Family",
+      "corretta": 1,
+      "risposte": [
+        "Un giudice in pensione",
+        "Un ex avvocato radiato dall'albo",
+        "Un poliziotto",
+        "Un professore"
+      ],
+      "risposte_en": [
+        "A retired judge",
+        "A former lawyer who was disbarred",
+        "A policeman",
+        "A teacher"
+      ],
+      "secondi": 20,
+      "testo": "Chi è lo zio Ike?",
+      "testo_en": "Who is Uncle Ike?"
+    },
+    {
+      "argomento": "Personaggi",
+      "argomento_en": "Characters",
+      "corretta": 0,
+      "risposte": [
+        "Giudice Gantry",
+        "Giudice Duffy",
+        "Giudice Boone",
+        "Giudice Finnemore"
+      ],
+      "risposte_en": [
+        "Judge Gantry",
+        "Judge Duffy",
+        "Judge Boone",
+        "Judge Finnemore"
+      ],
+      "secondi": 20,
+      "testo": "Chi è il giudice preferito di Theo?",
+      "testo_en": "Who is Theo's favourite judge?"
+    },
+    {
+      "argomento": "Libri",
+      "argomento_en": "Books",
+      "corretta": 1,
+      "risposte": [
+        "Theodore Boone: The Abduction",
+        "Theodore Boone: Kid Lawyer",
+        "Theodore Boone: The Accused",
+        "Theodore Boone: The Fugitive"
+      ],
+      "risposte_en": [
+        "Theodore Boone: The Abduction",
+        "Theodore Boone: Kid Lawyer",
+        "Theodore Boone: The Accused",
+        "Theodore Boone: The Fugitive"
+      ],
+      "secondi": 20,
+      "testo": "Come si intitola il primo libro della serie?",
+      "testo_en": "What is the first book in the series called?"
+    },
+    {
+      "argomento": "Casi",
+      "argomento_en": "Cases",
+      "corretta": 0,
+      "risposte": [
+        "Sua moglie",
+        "Il suo socio",
+        "Un giudice",
+        "Il suo vicino"
+      ],
+      "risposte_en": [
+        "His wife",
+        "His business partner",
+        "A judge",
+        "His neighbour"
+      ],
+      "secondi": 20,
+      "testo": "Nel primo libro, Pete Duffy è processato per l'omicidio di chi?",
+      "testo_en": "In the first book, Pete Duffy is on trial for murdering whom?"
+    },
+    {
+      "argomento": "Casi",
+      "argomento_en": "Cases",
+      "corretta": 1,
+      "risposte": [
+        "April",
+        "Julio",
+        "Sandy",
+        "Woody"
+      ],
+      "risposte_en": [
+        "April",
+        "Julio",
+        "Sandy",
+        "Woody"
+      ],
+      "secondi": 20,
+      "testo": "Nel primo libro, chi rivela a Theo l'esistenza di un testimone segreto?",
+      "testo_en": "In the first book, who tells Theo about a secret witness?"
+    },
+    {
+      "argomento": "Casi",
+      "argomento_en": "Cases",
+      "corretta": 2,
+      "risposte": [
+        "Condanna",
+        "Assoluzione",
+        "Annullamento del processo (mistrial)",
+        "Patteggiamento"
+      ],
+      "risposte_en": [
+        "Conviction",
+        "Acquittal",
+        "Mistrial",
+        "Plea bargain"
+      ],
+      "secondi": 20,
+      "testo": "Come finisce il processo a Pete Duffy nel primo libro?",
+      "testo_en": "How does Pete Duffy's trial end in the first book?"
+    },
+    {
+      "argomento": "Libri",
+      "argomento_en": "Books",
+      "corretta": 1,
+      "risposte": [
+        "Theo",
+        "April",
+        "Judge",
+        "Woody"
+      ],
+      "risposte_en": [
+        "Theo",
+        "April",
+        "Judge",
+        "Woody"
+      ],
+      "secondi": 20,
+      "testo": "Nel secondo libro, The Abduction, chi scompare?",
+      "testo_en": "In the second book, The Abduction, who disappears?"
+    },
+    {
+      "argomento": "Casi",
+      "argomento_en": "Cases",
+      "corretta": 1,
+      "risposte": [
+        "Soldi rubati",
+        "Tablet rubati",
+        "Un coltello",
+        "Documenti falsi"
+      ],
+      "risposte_en": [
+        "Stolen money",
+        "Stolen tablets",
+        "A knife",
+        "Forged documents"
+      ],
+      "secondi": 20,
+      "testo": "Nel terzo libro, The Accused, cosa viene trovato nell'armadietto di Theo a scuola?",
+      "testo_en": "In the third book, The Accused, what is found in Theo's school locker?"
+    },
+    {
+      "argomento": "Casi",
+      "argomento_en": "Cases",
+      "corretta": 1,
+      "risposte": [
+        "Un centro commerciale",
+        "Una tangenziale (bypass)",
+        "Un aeroporto",
+        "Una prigione"
+      ],
+      "risposte_en": [
+        "A shopping mall",
+        "A bypass road",
+        "An airport",
+        "A prison"
+      ],
+      "secondi": 20,
+      "testo": "Nel quarto libro, The Activist, Theo si oppone alla costruzione di cosa?",
+      "testo_en": "In the fourth book, The Activist, Theo opposes the building of what?"
+    },
+    {
+      "argomento": "Diritto",
+      "argomento_en": "Law",
+      "corretta": 0,
+      "risposte": [
+        "Eminent domain (esproprio)",
+        "Habeas corpus",
+        "Presunzione di innocenza",
+        "Cauzione"
+      ],
+      "risposte_en": [
+        "Eminent domain",
+        "Habeas corpus",
+        "Presumption of innocence",
+        "Bail"
+      ],
+      "secondi": 20,
+      "testo": "Quale concetto legale è centrale in The Activist, il potere dello Stato di espropriare terreni privati?",
+      "testo_en": "Which legal concept is central to The Activist, the state's power to take private land?"
+    },
+    {
+      "argomento": "Libri",
+      "argomento_en": "Books",
+      "corretta": 1,
+      "risposte": [
+        "A New York, in taxi",
+        "A Washington DC, in metropolitana",
+        "A Chicago, in aeroporto",
+        "A Strattenburg, a scuola"
+      ],
+      "risposte_en": [
+        "In New York, in a taxi",
+        "In Washington DC, on the Metro",
+        "In Chicago, at the airport",
+        "In Strattenburg, at school"
+      ],
+      "secondi": 20,
+      "testo": "Nel quinto libro, The Fugitive, dove Theo riconosce Pete Duffy?",
+      "testo_en": "In the fifth book, The Fugitive, where does Theo spot Pete Duffy?"
+    },
+    {
+      "argomento": "Casi",
+      "argomento_en": "Cases",
+      "corretta": 0,
+      "risposte": [
+        "Copiature nei test scolastici standardizzati",
+        "Truffe elettorali",
+        "Doping sportivo",
+        "Appalti truccati"
+      ],
+      "risposte_en": [
+        "Cheating on standardized school tests",
+        "Election fraud",
+        "Sports doping",
+        "Rigged contracts"
+      ],
+      "secondi": 20,
+      "testo": "Nel sesto libro, The Scandal, lo scandalo riguarda cosa?",
+      "testo_en": "In the sixth book, The Scandal, what is the scandal about?"
+    },
+    {
+      "argomento": "Casi",
+      "argomento_en": "Cases",
+      "corretta": 1,
+      "risposte": [
+        "April",
+        "Woody Lambert",
+        "Julio",
+        "Sandy"
+      ],
+      "risposte_en": [
+        "April",
+        "Woody Lambert",
+        "Julio",
+        "Sandy"
+      ],
+      "secondi": 20,
+      "testo": "Nel settimo libro, The Accomplice, chi viene arrestato come complice di una rapina a mano armata?",
+      "testo_en": "In the seventh book, The Accomplice, who is arrested as an accomplice to an armed robbery?"
+    },
+    {
+      "argomento": "Serie",
+      "argomento_en": "Series",
+      "corretta": 2,
+      "risposte": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "risposte_en": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "secondi": 20,
+      "testo": "Quanti libri compongono la serie Theodore Boone?",
+      "testo_en": "How many books are in the Theodore Boone series?"
+    },
+    {
+      "argomento": "Protagonista",
+      "argomento_en": "Main character",
+      "corretta": 1,
+      "risposte": [
+        "Un detective o un poliziotto",
+        "Un grande avvocato processuale o un giudice",
+        "Un politico",
+        "Uno scrittore"
+      ],
+      "risposte_en": [
+        "A detective or policeman",
+        "A great trial lawyer or a judge",
+        "A politician",
+        "A writer"
+      ],
+      "secondi": 20,
+      "testo": "Cosa sogna di diventare Theo da grande?",
+      "testo_en": "What does Theo dream of becoming when he grows up?"
+    },
+    {
+      "argomento": "Diritto",
+      "argomento_en": "Law",
+      "corretta": 1,
+      "risposte": [
+        "Per copiare i compiti",
+        "Per consigli legali",
+        "Per prestiti di soldi",
+        "Per allenarsi a basket"
+      ],
+      "risposte_en": [
+        "To copy homework",
+        "For legal advice",
+        "For loans of money",
+        "To practise basketball"
+      ],
+      "secondi": 20,
+      "testo": "Perché i compagni di scuola si rivolgono a Theo?",
+      "testo_en": "Why do Theo's classmates come to him?"
+    }
+  ],
+  "titolo": "Theodore Boone di John Grisham (Medio) / Theodore Boone by John Grisham (Medium)"
+}

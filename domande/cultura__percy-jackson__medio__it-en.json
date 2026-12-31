@@ -1,0 +1,505 @@
+{
+  "domande": [
+    {
+      "argomento": "Autore",
+      "argomento_en": "Author",
+      "corretta": 1,
+      "risposte": [
+        "J.K. Rowling",
+        "Rick Riordan",
+        "Eoin Colfer",
+        "Cornelia Funke"
+      ],
+      "risposte_en": [
+        "J.K. Rowling",
+        "Rick Riordan",
+        "Eoin Colfer",
+        "Cornelia Funke"
+      ],
+      "secondi": 20,
+      "testo": "Chi ha scritto la serie Percy Jackson e gli dei dell'Olimpo?",
+      "testo_en": "Who wrote the Percy Jackson and the Olympians series?"
+    },
+    {
+      "argomento": "Protagonista",
+      "argomento_en": "Main character",
+      "corretta": 2,
+      "risposte": [
+        "Zeus",
+        "Ade",
+        "Poseidone",
+        "Apollo"
+      ],
+      "risposte_en": [
+        "Zeus",
+        "Hades",
+        "Poseidon",
+        "Apollo"
+      ],
+      "secondi": 20,
+      "testo": "Chi è il padre divino di Percy Jackson?",
+      "testo_en": "Who is Percy Jackson's divine father?"
+    },
+    {
+      "argomento": "Protagonista",
+      "argomento_en": "Main character",
+      "corretta": 0,
+      "risposte": [
+        "Sally Jackson",
+        "May Castellan",
+        "Beryl Grace",
+        "Maria di Angelo"
+      ],
+      "risposte_en": [
+        "Sally Jackson",
+        "May Castellan",
+        "Beryl Grace",
+        "Maria di Angelo"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama la madre mortale di Percy?",
+      "testo_en": "What is Percy's mortal mother's name?"
+    },
+    {
+      "argomento": "Amici",
+      "argomento_en": "Friends",
+      "corretta": 3,
+      "risposte": [
+        "Artemide",
+        "Afrodite",
+        "Demetra",
+        "Atena"
+      ],
+      "risposte_en": [
+        "Artemis",
+        "Aphrodite",
+        "Demeter",
+        "Athena"
+      ],
+      "secondi": 20,
+      "testo": "Annabeth Chase è figlia di quale dea?",
+      "testo_en": "Annabeth Chase is the daughter of which goddess?"
+    },
+    {
+      "argomento": "Amici",
+      "argomento_en": "Friends",
+      "corretta": 1,
+      "risposte": [
+        "Centauro",
+        "Satiro",
+        "Ciclope",
+        "Minotauro"
+      ],
+      "risposte_en": [
+        "Centaur",
+        "Satyr",
+        "Cyclops",
+        "Minotaur"
+      ],
+      "secondi": 20,
+      "testo": "Che tipo di creatura è Grover Underwood?",
+      "testo_en": "What kind of creature is Grover Underwood?"
+    },
+    {
+      "argomento": "Luoghi",
+      "argomento_en": "Places",
+      "corretta": 2,
+      "risposte": [
+        "In Florida",
+        "In California",
+        "A Long Island, New York",
+        "In Texas"
+      ],
+      "risposte_en": [
+        "In Florida",
+        "In California",
+        "On Long Island, New York",
+        "In Texas"
+      ],
+      "secondi": 20,
+      "testo": "Dove si trova il Campo Mezzosangue?",
+      "testo_en": "Where is Camp Half-Blood located?"
+    },
+    {
+      "argomento": "Oggetti",
+      "argomento_en": "Objects",
+      "corretta": 0,
+      "risposte": [
+        "Vortice (Anaklusmos)",
+        "Tempesta",
+        "Fulmine",
+        "Katoptris"
+      ],
+      "risposte_en": [
+        "Riptide (Anaklusmos)",
+        "Tempest",
+        "Lightning",
+        "Katoptris"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama la spada di Percy, che sembra una penna?",
+      "testo_en": "What is Percy's sword called, which looks like a pen?"
+    },
+    {
+      "argomento": "Personaggi",
+      "argomento_en": "Characters",
+      "corretta": 1,
+      "risposte": [
+        "Dioniso",
+        "Chirone",
+        "Argo",
+        "Sileno"
+      ],
+      "risposte_en": [
+        "Dionysus",
+        "Chiron",
+        "Argus",
+        "Silenus"
+      ],
+      "secondi": 20,
+      "testo": "Chi è il direttore delle attività del Campo, un centauro?",
+      "testo_en": "Who is the camp's activities director, a centaur?"
+    },
+    {
+      "argomento": "Personaggi",
+      "argomento_en": "Characters",
+      "corretta": 2,
+      "risposte": [
+        "Ares",
+        "Ermes",
+        "Dioniso",
+        "Efesto"
+      ],
+      "risposte_en": [
+        "Ares",
+        "Hermes",
+        "Dionysus",
+        "Hephaestus"
+      ],
+      "secondi": 20,
+      "testo": "Il signor D, direttore del Campo, è in realtà quale dio?",
+      "testo_en": "Mr D, the camp director, is actually which god?"
+    },
+    {
+      "argomento": "Libri",
+      "argomento_en": "Books",
+      "corretta": 3,
+      "risposte": [
+        "L'elmo di Ade",
+        "Il tridente di Poseidone",
+        "Il vello d'oro",
+        "La folgore di Zeus"
+      ],
+      "risposte_en": [
+        "Hades' helm",
+        "Poseidon's trident",
+        "The Golden Fleece",
+        "Zeus's master bolt"
+      ],
+      "secondi": 20,
+      "testo": "Nel primo libro, quale oggetto rubato Percy deve ritrovare?",
+      "testo_en": "In the first book, which stolen object must Percy recover?"
+    },
+    {
+      "argomento": "Creature",
+      "argomento_en": "Creatures",
+      "corretta": 0,
+      "risposte": [
+        "Medusa",
+        "Echidna",
+        "La Sfinge",
+        "Circe"
+      ],
+      "risposte_en": [
+        "Medusa",
+        "Echidna",
+        "The Sphinx",
+        "Circe"
+      ],
+      "secondi": 20,
+      "testo": "Chi trasforma in statue chi la guarda negli occhi nel primo libro?",
+      "testo_en": "Who turns people to stone with her gaze in the first book?"
+    },
+    {
+      "argomento": "Luoghi",
+      "argomento_en": "Places",
+      "corretta": 1,
+      "risposte": [
+        "Los Angeles",
+        "Las Vegas",
+        "New York",
+        "Denver"
+      ],
+      "risposte_en": [
+        "Los Angeles",
+        "Las Vegas",
+        "New York",
+        "Denver"
+      ],
+      "secondi": 20,
+      "testo": "In quale città Percy entra nel Casinò Lotus?",
+      "testo_en": "In which city does Percy enter the Lotus Hotel and Casino?"
+    },
+    {
+      "argomento": "Antagonisti",
+      "argomento_en": "Villains",
+      "corretta": 2,
+      "risposte": [
+        "Clarisse La Rue",
+        "Nico di Angelo",
+        "Luke Castellan",
+        "Travis Stoll"
+      ],
+      "risposte_en": [
+        "Clarisse La Rue",
+        "Nico di Angelo",
+        "Luke Castellan",
+        "Travis Stoll"
+      ],
+      "secondi": 20,
+      "testo": "Chi si rivela il traditore al Campo alla fine del primo libro?",
+      "testo_en": "Who turns out to be the traitor at camp at the end of the first book?"
+    },
+    {
+      "argomento": "Libri",
+      "argomento_en": "Books",
+      "corretta": 0,
+      "risposte": [
+        "Il vello d'oro",
+        "La folgore",
+        "Ambrosia",
+        "Il nettare"
+      ],
+      "risposte_en": [
+        "The Golden Fleece",
+        "The master bolt",
+        "Ambrosia",
+        "Nectar"
+      ],
+      "secondi": 20,
+      "testo": "Nel secondo libro, cosa serve per curare l'albero di Talia?",
+      "testo_en": "In the second book, what is needed to heal Thalia's tree?"
+    },
+    {
+      "argomento": "Personaggi",
+      "argomento_en": "Characters",
+      "corretta": 1,
+      "risposte": [
+        "Satiro",
+        "Ciclope",
+        "Centauro",
+        "Pegaso"
+      ],
+      "risposte_en": [
+        "Satyr",
+        "Cyclops",
+        "Centaur",
+        "Pegasus"
+      ],
+      "secondi": 20,
+      "testo": "Tyson, il fratellastro di Percy, è un...",
+      "testo_en": "Tyson, Percy's half-brother, is a..."
+    },
+    {
+      "argomento": "Personaggi",
+      "argomento_en": "Characters",
+      "corretta": 2,
+      "risposte": [
+        "Zeus",
+        "Poseidone",
+        "Ade",
+        "Ares"
+      ],
+      "risposte_en": [
+        "Zeus",
+        "Poseidon",
+        "Hades",
+        "Ares"
+      ],
+      "secondi": 20,
+      "testo": "Nico di Angelo è figlio di quale dio?",
+      "testo_en": "Nico di Angelo is the son of which god?"
+    },
+    {
+      "argomento": "Libri",
+      "argomento_en": "Books",
+      "corretta": 1,
+      "risposte": [
+        "Atena",
+        "Artemide",
+        "Era",
+        "Afrodite"
+      ],
+      "risposte_en": [
+        "Athena",
+        "Artemis",
+        "Hera",
+        "Aphrodite"
+      ],
+      "secondi": 20,
+      "testo": "Nel terzo libro, quale dea viene rapita dai Titani?",
+      "testo_en": "In the third book, which goddess is kidnapped by the Titans?"
+    },
+    {
+      "argomento": "Luoghi",
+      "argomento_en": "Places",
+      "corretta": 0,
+      "risposte": [
+        "Dedalo",
+        "Minosse",
+        "Efesto",
+        "Icaro"
+      ],
+      "risposte_en": [
+        "Daedalus",
+        "Minos",
+        "Hephaestus",
+        "Icarus"
+      ],
+      "secondi": 20,
+      "testo": "Nel quarto libro, Percy esplora il labirinto di chi?",
+      "testo_en": "In the fourth book, whose labyrinth does Percy explore?"
+    },
+    {
+      "argomento": "Antagonisti",
+      "argomento_en": "Villains",
+      "corretta": 2,
+      "risposte": [
+        "Atlante",
+        "Iperione",
+        "Crono",
+        "Oceano"
+      ],
+      "risposte_en": [
+        "Atlas",
+        "Hyperion",
+        "Kronos",
+        "Oceanus"
+      ],
+      "secondi": 20,
+      "testo": "Chi è il Titano principale che vuole distruggere l'Olimpo?",
+      "testo_en": "Who is the main Titan who wants to destroy Olympus?"
+    },
+    {
+      "argomento": "Profezia",
+      "argomento_en": "Prophecy",
+      "corretta": 2,
+      "risposte": [
+        "14 anni",
+        "15 anni",
+        "16 anni",
+        "18 anni"
+      ],
+      "risposte_en": [
+        "14",
+        "15",
+        "16",
+        "18"
+      ],
+      "secondi": 20,
+      "testo": "Secondo la grande profezia, a quale età il figlio dei Tre Grandi deciderà il destino dell'Olimpo?",
+      "testo_en": "According to the Great Prophecy, at what age will the child of the Big Three decide Olympus's fate?"
+    },
+    {
+      "argomento": "Mondo",
+      "argomento_en": "World",
+      "corretta": 0,
+      "risposte": [
+        "La Foschia",
+        "La Nebbia",
+        "Il Velo",
+        "L'Ombra"
+      ],
+      "risposte_en": [
+        "The Mist",
+        "The Fog",
+        "The Veil",
+        "The Shadow"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama la nebbia magica che nasconde i mostri ai mortali?",
+      "testo_en": "What is the magical mist that hides monsters from mortals called?"
+    },
+    {
+      "argomento": "Mondo",
+      "argomento_en": "World",
+      "corretta": 1,
+      "risposte": [
+        "Pizza e cola",
+        "Ambrosia e nettare",
+        "Miele e latte",
+        "Uva e vino"
+      ],
+      "risposte_en": [
+        "Pizza and cola",
+        "Ambrosia and nectar",
+        "Honey and milk",
+        "Grapes and wine"
+      ],
+      "secondi": 20,
+      "testo": "Cosa mangiano e bevono i semidei per guarire, in piccole dosi?",
+      "testo_en": "What do demigods eat and drink, in small doses, to heal?"
+    },
+    {
+      "argomento": "Creature",
+      "argomento_en": "Creatures",
+      "corretta": 1,
+      "risposte": [
+        "Pegaso",
+        "Blackjack",
+        "Tempesta",
+        "Arion"
+      ],
+      "risposte_en": [
+        "Pegasus",
+        "Blackjack",
+        "Tempest",
+        "Arion"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama il pegaso nero amico di Percy?",
+      "testo_en": "What is Percy's black pegasus friend called?"
+    },
+    {
+      "argomento": "Protagonista",
+      "argomento_en": "Main character",
+      "corretta": 2,
+      "risposte": [
+        "Rosso",
+        "Verde",
+        "Blu",
+        "Viola"
+      ],
+      "risposte_en": [
+        "Red",
+        "Green",
+        "Blue",
+        "Purple"
+      ],
+      "secondi": 20,
+      "testo": "Quale colore è speciale per Percy e sua madre, anche nel cibo?",
+      "testo_en": "Which colour is special for Percy and his mother, even in food?"
+    },
+    {
+      "argomento": "Oggetti",
+      "argomento_en": "Objects",
+      "corretta": 1,
+      "risposte": [
+        "Un mantello",
+        "Un cappellino degli Yankees",
+        "Un anello",
+        "Degli occhiali"
+      ],
+      "risposte_en": [
+        "A cloak",
+        "A Yankees cap",
+        "A ring",
+        "Glasses"
+      ],
+      "secondi": 20,
+      "testo": "Cosa rende invisibile Annabeth?",
+      "testo_en": "What makes Annabeth invisible?"
+    }
+  ],
+  "titolo": "Percy Jackson (Medio) / Percy Jackson (Medium)"
+}
