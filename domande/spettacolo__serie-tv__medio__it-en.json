@@ -1,0 +1,605 @@
+{
+  "domande": [
+    {
+      "argomento": "Comedy",
+      "argomento_en": "Comedy",
+      "corretta": 0,
+      "risposte": [
+        "Central Perk",
+        "Monk's Café",
+        "Cheers",
+        "MacLaren's"
+      ],
+      "risposte_en": [
+        "Central Perk",
+        "Monk's Café",
+        "Cheers",
+        "MacLaren's"
+      ],
+      "secondi": 20,
+      "testo": "In Friends, come si chiama il bar dove si ritrovano i protagonisti?",
+      "testo_en": "In Friends, what is the coffee house where the main characters hang out?"
+    },
+    {
+      "argomento": "Drama",
+      "argomento_en": "Drama",
+      "corretta": 1,
+      "risposte": [
+        "Scarface",
+        "Heisenberg",
+        "El Chapo",
+        "Mr. Chips"
+      ],
+      "risposte_en": [
+        "Scarface",
+        "Heisenberg",
+        "El Chapo",
+        "Mr. Chips"
+      ],
+      "secondi": 20,
+      "testo": "In Breaking Bad, qual è il nome d'arte di Walter White nel mondo della droga?",
+      "testo_en": "In Breaking Bad, what is Walter White's drug-world alias?"
+    },
+    {
+      "argomento": "Fantasy",
+      "argomento_en": "Fantasy",
+      "corretta": 2,
+      "risposte": [
+        "Lannister",
+        "Baratheon",
+        "Stark",
+        "Targaryen"
+      ],
+      "risposte_en": [
+        "Lannister",
+        "Baratheon",
+        "Stark",
+        "Targaryen"
+      ],
+      "secondi": 20,
+      "testo": "In Game of Thrones, quale casata ha come motto 'L'inverno sta arrivando'?",
+      "testo_en": "In Game of Thrones, which house's motto is 'Winter is Coming'?"
+    },
+    {
+      "argomento": "Sci-fi",
+      "argomento_en": "Sci-fi",
+      "corretta": 1,
+      "risposte": [
+        "Il Vuoto",
+        "Il Sottosopra",
+        "La Zona",
+        "L'Oltremondo"
+      ],
+      "risposte_en": [
+        "The Void",
+        "The Upside Down",
+        "The Zone",
+        "The Otherworld"
+      ],
+      "secondi": 20,
+      "testo": "In Stranger Things, come si chiama la dimensione parallela oscura?",
+      "testo_en": "In Stranger Things, what is the dark parallel dimension called?"
+    },
+    {
+      "argomento": "Comedy",
+      "argomento_en": "Comedy",
+      "corretta": 2,
+      "risposte": [
+        "Jim Halpert",
+        "Dwight Schrute",
+        "Michael Scott",
+        "Ryan Howard"
+      ],
+      "risposte_en": [
+        "Jim Halpert",
+        "Dwight Schrute",
+        "Michael Scott",
+        "Ryan Howard"
+      ],
+      "secondi": 20,
+      "testo": "In The Office (US), chi è il direttore regionale della Dunder Mifflin di Scranton?",
+      "testo_en": "In The Office (US), who is the regional manager of Dunder Mifflin Scranton?"
+    },
+    {
+      "argomento": "Animazione",
+      "argomento_en": "Animation",
+      "corretta": 1,
+      "risposte": [
+        "Quahog",
+        "Springfield",
+        "South Park",
+        "Bedrock"
+      ],
+      "risposte_en": [
+        "Quahog",
+        "Springfield",
+        "South Park",
+        "Bedrock"
+      ],
+      "secondi": 20,
+      "testo": "In che città vive la famiglia Simpson?",
+      "testo_en": "In which town does the Simpson family live?"
+    },
+    {
+      "argomento": "Sci-fi",
+      "argomento_en": "Sci-fi",
+      "corretta": 1,
+      "risposte": [
+        "Delorean",
+        "TARDIS",
+        "Enterprise",
+        "Millennium Falcon"
+      ],
+      "risposte_en": [
+        "DeLorean",
+        "TARDIS",
+        "Enterprise",
+        "Millennium Falcon"
+      ],
+      "secondi": 20,
+      "testo": "In Doctor Who, come si chiama la macchina del tempo del Dottore?",
+      "testo_en": "In Doctor Who, what is the Doctor's time machine called?"
+    },
+    {
+      "argomento": "Crime",
+      "argomento_en": "Crime",
+      "corretta": 1,
+      "risposte": [
+        "Jonny Lee Miller",
+        "Benedict Cumberbatch",
+        "Robert Downey Jr.",
+        "Hugh Laurie"
+      ],
+      "risposte_en": [
+        "Jonny Lee Miller",
+        "Benedict Cumberbatch",
+        "Robert Downey Jr.",
+        "Hugh Laurie"
+      ],
+      "secondi": 20,
+      "testo": "In Sherlock, chi interpreta Sherlock Holmes nella serie BBC?",
+      "testo_en": "In Sherlock, who plays Sherlock Holmes in the BBC series?"
+    },
+    {
+      "argomento": "Sci-fi",
+      "argomento_en": "Sci-fi",
+      "corretta": 0,
+      "risposte": [
+        "Viaggi nel tempo",
+        "Vampiri",
+        "Alieni",
+        "Supereroi"
+      ],
+      "risposte_en": [
+        "Time travel",
+        "Vampires",
+        "Aliens",
+        "Superheroes"
+      ],
+      "secondi": 20,
+      "testo": "La serie tedesca Dark ruota principalmente attorno a cosa?",
+      "testo_en": "The German series Dark mainly revolves around what?"
+    },
+    {
+      "argomento": "Crime",
+      "argomento_en": "Crime",
+      "corretta": 0,
+      "risposte": [
+        "Il Professore",
+        "Berlino",
+        "Tokyo",
+        "Denver"
+      ],
+      "risposte_en": [
+        "The Professor",
+        "Berlin",
+        "Tokyo",
+        "Denver"
+      ],
+      "secondi": 20,
+      "testo": "In La casa di carta, come si fa chiamare la mente della rapina?",
+      "testo_en": "In Money Heist, what does the mastermind of the heist call himself?"
+    },
+    {
+      "argomento": "Drama",
+      "argomento_en": "Drama",
+      "corretta": 2,
+      "risposte": [
+        "100",
+        "256",
+        "456",
+        "1.000"
+      ],
+      "risposte_en": [
+        "100",
+        "256",
+        "456",
+        "1,000"
+      ],
+      "secondi": 20,
+      "testo": "In Squid Game, quanti giocatori partecipano inizialmente al gioco?",
+      "testo_en": "In Squid Game, how many players initially take part in the game?"
+    },
+    {
+      "argomento": "Drama",
+      "argomento_en": "Drama",
+      "corretta": 1,
+      "risposte": [
+        "Vittoria",
+        "Elisabetta II",
+        "Maria I",
+        "Anna"
+      ],
+      "risposte_en": [
+        "Victoria",
+        "Elizabeth II",
+        "Mary I",
+        "Anne"
+      ],
+      "secondi": 20,
+      "testo": "The Crown racconta il regno di quale sovrana britannica?",
+      "testo_en": "The Crown tells the story of which British monarch's reign?"
+    },
+    {
+      "argomento": "Drama",
+      "argomento_en": "Drama",
+      "corretta": 1,
+      "risposte": [
+        "1979",
+        "1986",
+        "1991",
+        "2000"
+      ],
+      "risposte_en": [
+        "1979",
+        "1986",
+        "1991",
+        "2000"
+      ],
+      "secondi": 20,
+      "testo": "La miniserie Chernobyl è ambientata dopo il disastro di quale anno?",
+      "testo_en": "The miniseries Chernobyl is set after the disaster of which year?"
+    },
+    {
+      "argomento": "Crime",
+      "argomento_en": "Crime",
+      "corretta": 1,
+      "risposte": [
+        "Texas",
+        "Louisiana",
+        "Alaska",
+        "Florida"
+      ],
+      "risposte_en": [
+        "Texas",
+        "Louisiana",
+        "Alaska",
+        "Florida"
+      ],
+      "secondi": 20,
+      "testo": "In True Detective stagione 1, in quale stato USA indagano Rust Cohle e Marty Hart?",
+      "testo_en": "In True Detective season 1, in which US state do Rust Cohle and Marty Hart investigate?"
+    },
+    {
+      "argomento": "Crime",
+      "argomento_en": "Crime",
+      "corretta": 0,
+      "risposte": [
+        "Fratelli Coen",
+        "Fratelli Dardenne",
+        "Fratelli Wachowski",
+        "Fratelli Farrelly"
+      ],
+      "risposte_en": [
+        "Coen brothers",
+        "Dardenne brothers",
+        "Wachowski sisters",
+        "Farrelly brothers"
+      ],
+      "secondi": 20,
+      "testo": "Fargo è ispirata all'omonimo film di quali registi?",
+      "testo_en": "Fargo is inspired by the film of the same name by which directors?"
+    },
+    {
+      "argomento": "Drama",
+      "argomento_en": "Drama",
+      "corretta": 1,
+      "risposte": [
+        "Editoria",
+        "Pubblicità",
+        "Finanza",
+        "Cinema"
+      ],
+      "risposte_en": [
+        "Publishing",
+        "Advertising",
+        "Finance",
+        "Film"
+      ],
+      "secondi": 20,
+      "testo": "In Mad Men, in quale settore lavora Don Draper?",
+      "testo_en": "In Mad Men, in which industry does Don Draper work?"
+    },
+    {
+      "argomento": "Crime",
+      "argomento_en": "Crime",
+      "corretta": 1,
+      "risposte": [
+        "New York",
+        "New Jersey",
+        "Illinois",
+        "Nevada"
+      ],
+      "risposte_en": [
+        "New York",
+        "New Jersey",
+        "Illinois",
+        "Nevada"
+      ],
+      "secondi": 20,
+      "testo": "I Soprano sono ambientati principalmente in quale stato?",
+      "testo_en": "The Sopranos is mainly set in which state?"
+    },
+    {
+      "argomento": "Crime",
+      "argomento_en": "Crime",
+      "corretta": 2,
+      "risposte": [
+        "Chicago",
+        "Detroit",
+        "Baltimora",
+        "Boston"
+      ],
+      "risposte_en": [
+        "Chicago",
+        "Detroit",
+        "Baltimore",
+        "Boston"
+      ],
+      "secondi": 20,
+      "testo": "The Wire è ambientata in quale città americana?",
+      "testo_en": "The Wire is set in which American city?"
+    },
+    {
+      "argomento": "Drama",
+      "argomento_en": "Drama",
+      "corretta": 0,
+      "risposte": [
+        "Oceanic 815",
+        "Oceanic 714",
+        "Ajira 316",
+        "Oceanic 6"
+      ],
+      "risposte_en": [
+        "Oceanic 815",
+        "Oceanic 714",
+        "Ajira 316",
+        "Oceanic 6"
+      ],
+      "secondi": 20,
+      "testo": "In Lost, qual è il numero del volo precipitato sull'isola?",
+      "testo_en": "In Lost, what is the number of the flight that crashed on the island?"
+    },
+    {
+      "argomento": "Sci-fi",
+      "argomento_en": "Sci-fi",
+      "corretta": 0,
+      "risposte": [
+        "Mulder e Scully",
+        "Booth e Brennan",
+        "Castle e Beckett",
+        "Monk e Sharona"
+      ],
+      "risposte_en": [
+        "Mulder and Scully",
+        "Booth and Brennan",
+        "Castle and Beckett",
+        "Monk and Sharona"
+      ],
+      "secondi": 20,
+      "testo": "In X-Files, come si chiamano i due agenti protagonisti?",
+      "testo_en": "In The X-Files, what are the two lead agents called?"
+    },
+    {
+      "argomento": "Drama",
+      "argomento_en": "Drama",
+      "corretta": 0,
+      "risposte": [
+        "Mark Frost",
+        "Alan Ball",
+        "David Simon",
+        "Vince Gilligan"
+      ],
+      "risposte_en": [
+        "Mark Frost",
+        "Alan Ball",
+        "David Simon",
+        "Vince Gilligan"
+      ],
+      "secondi": 20,
+      "testo": "Twin Peaks è stata creata da David Lynch e chi altro?",
+      "testo_en": "Twin Peaks was created by David Lynch and who else?"
+    },
+    {
+      "argomento": "Comedy",
+      "argomento_en": "Comedy",
+      "corretta": 1,
+      "risposte": [
+        "George",
+        "Kramer",
+        "Newman",
+        "Frank"
+      ],
+      "risposte_en": [
+        "George",
+        "Kramer",
+        "Newman",
+        "Frank"
+      ],
+      "secondi": 20,
+      "testo": "In Seinfeld, come si chiama l'amico eccentrico di Jerry?",
+      "testo_en": "In Seinfeld, what is Jerry's eccentric friend called?"
+    },
+    {
+      "argomento": "Serie italiane",
+      "argomento_en": "Italian series",
+      "corretta": 0,
+      "risposte": [
+        "Gli occhi del cuore",
+        "Un medico in famiglia",
+        "Don Matteo",
+        "Distretto di Polizia"
+      ],
+      "risposte_en": [
+        "Gli occhi del cuore",
+        "Un medico in famiglia",
+        "Don Matteo",
+        "Distretto di Polizia"
+      ],
+      "secondi": 20,
+      "testo": "Boris è una serie satirica ambientata sul set di quale fiction?",
+      "testo_en": "Boris is a satirical series set on the set of which fictional show?"
+    },
+    {
+      "argomento": "Serie italiane",
+      "argomento_en": "Italian series",
+      "corretta": 1,
+      "risposte": [
+        "Roma",
+        "Napoli",
+        "Palermo",
+        "Bari"
+      ],
+      "risposte_en": [
+        "Rome",
+        "Naples",
+        "Palermo",
+        "Bari"
+      ],
+      "secondi": 20,
+      "testo": "Gomorra - La serie è ambientata principalmente in quale città?",
+      "testo_en": "Gomorrah (the series) is mainly set in which city?"
+    },
+    {
+      "argomento": "Serie italiane",
+      "argomento_en": "Italian series",
+      "corretta": 0,
+      "risposte": [
+        "Banda della Magliana",
+        "Banda Bassotti",
+        "Banda della Uno Bianca",
+        "Banda del buco"
+      ],
+      "risposte_en": [
+        "Banda della Magliana",
+        "Beagle Boys",
+        "White Uno gang",
+        "Hole-in-the-wall gang"
+      ],
+      "secondi": 20,
+      "testo": "Romanzo Criminale - La serie racconta la Banda della...?",
+      "testo_en": "Romanzo Criminale - The Series tells the story of which gang?"
+    },
+    {
+      "argomento": "Serie italiane",
+      "argomento_en": "Italian series",
+      "corretta": 0,
+      "risposte": [
+        "Vigàta",
+        "Montelusa",
+        "Ragusa",
+        "Scicli"
+      ],
+      "risposte_en": [
+        "Vigàta",
+        "Montelusa",
+        "Ragusa",
+        "Scicli"
+      ],
+      "secondi": 20,
+      "testo": "In Il commissario Montalbano, come si chiama la cittadina siciliana immaginaria?",
+      "testo_en": "In Inspector Montalbano, what is the fictional Sicilian town called?"
+    },
+    {
+      "argomento": "Drama",
+      "argomento_en": "Drama",
+      "corretta": 1,
+      "risposte": [
+        "Chicago",
+        "Seattle",
+        "Boston",
+        "Denver"
+      ],
+      "risposte_en": [
+        "Chicago",
+        "Seattle",
+        "Boston",
+        "Denver"
+      ],
+      "secondi": 20,
+      "testo": "In Grey's Anatomy, in quale città si trova l'ospedale?",
+      "testo_en": "In Grey's Anatomy, in which city is the hospital located?"
+    },
+    {
+      "argomento": "Comedy",
+      "argomento_en": "Comedy",
+      "corretta": 1,
+      "risposte": [
+        "Avvocato",
+        "Architetto",
+        "Medico",
+        "Insegnante"
+      ],
+      "risposte_en": [
+        "Lawyer",
+        "Architect",
+        "Doctor",
+        "Teacher"
+      ],
+      "secondi": 20,
+      "testo": "In How I Met Your Mother, qual è la professione di Ted Mosby?",
+      "testo_en": "In How I Met Your Mother, what is Ted Mosby's profession?"
+    },
+    {
+      "argomento": "Fantasy",
+      "argomento_en": "Fantasy",
+      "corretta": 0,
+      "risposte": [
+        "Geralt di Rivia",
+        "Jaskier",
+        "Ciri",
+        "Yennefer"
+      ],
+      "risposte_en": [
+        "Geralt of Rivia",
+        "Jaskier",
+        "Ciri",
+        "Yennefer"
+      ],
+      "secondi": 20,
+      "testo": "In The Witcher, come si chiama il protagonista cacciatore di mostri?",
+      "testo_en": "In The Witcher, what is the monster-hunter protagonist called?"
+    },
+    {
+      "argomento": "Drama",
+      "argomento_en": "Drama",
+      "corretta": 1,
+      "risposte": [
+        "Pierce",
+        "Roy",
+        "Logan",
+        "Kendall"
+      ],
+      "risposte_en": [
+        "Pierce",
+        "Roy",
+        "Logan",
+        "Kendall"
+      ],
+      "secondi": 20,
+      "testo": "In Succession, qual è il cognome della famiglia proprietaria dell'impero media?",
+      "testo_en": "In Succession, what is the surname of the family owning the media empire?"
+    }
+  ],
+  "titolo": "Serie TV (Medio) / TV Series (Medium)"
+}
