@@ -1,0 +1,505 @@
+{
+  "titolo": "Favole di tutti i tempi (Base) / Fairy Tales of All Time (Easy)",
+  "domande": [
+    {
+      "argomento": "Autori",
+      "argomento_en": "Authors",
+      "corretta": 1,
+      "risposte": [
+        "Fedro",
+        "Esopo",
+        "Omero",
+        "Platone"
+      ],
+      "risposte_en": [
+        "Phaedrus",
+        "Aesop",
+        "Homer",
+        "Plato"
+      ],
+      "secondi": 20,
+      "testo": "Chi scrisse le favole con animali parlanti nell'antica Grecia?",
+      "testo_en": "Who wrote fables with talking animals in ancient Greece?"
+    },
+    {
+      "argomento": "Cappuccetto Rosso",
+      "argomento_en": "Little Red Riding Hood",
+      "corretta": 2,
+      "risposte": [
+        "La volpe",
+        "L'orso",
+        "Il lupo",
+        "Il cacciatore"
+      ],
+      "risposte_en": [
+        "The fox",
+        "The bear",
+        "The wolf",
+        "The hunter"
+      ],
+      "secondi": 20,
+      "testo": "Nella favola, chi si traveste da nonna di Cappuccetto Rosso?",
+      "testo_en": "In the tale, who disguises himself as Little Red Riding Hood's grandmother?"
+    },
+    {
+      "argomento": "Cenerentola",
+      "argomento_en": "Cinderella",
+      "corretta": 0,
+      "risposte": [
+        "Una scarpetta di vetro",
+        "Un guanto",
+        "Una collana",
+        "Un anello"
+      ],
+      "risposte_en": [
+        "A glass slipper",
+        "A glove",
+        "A necklace",
+        "A ring"
+      ],
+      "secondi": 20,
+      "testo": "Che cosa perde Cenerentola scappando dal ballo a mezzanotte?",
+      "testo_en": "What does Cinderella lose fleeing the ball at midnight?"
+    },
+    {
+      "argomento": "Biancaneve",
+      "argomento_en": "Snow White",
+      "corretta": 2,
+      "risposte": [
+        "Cinque",
+        "Sei",
+        "Sette",
+        "Otto"
+      ],
+      "risposte_en": [
+        "Five",
+        "Six",
+        "Seven",
+        "Eight"
+      ],
+      "secondi": 20,
+      "testo": "Quanti sono i nani che accolgono Biancaneve?",
+      "testo_en": "How many dwarfs take in Snow White?"
+    },
+    {
+      "argomento": "Pinocchio",
+      "argomento_en": "Pinocchio",
+      "corretta": 1,
+      "risposte": [
+        "Si accorcia",
+        "Si allunga",
+        "Diventa rosso",
+        "Scompare"
+      ],
+      "risposte_en": [
+        "It shrinks",
+        "It grows longer",
+        "It turns red",
+        "It disappears"
+      ],
+      "secondi": 20,
+      "testo": "Che cosa succede al naso di Pinocchio quando dice bugie?",
+      "testo_en": "What happens to Pinocchio's nose when he lies?"
+    },
+    {
+      "argomento": "Autori",
+      "argomento_en": "Authors",
+      "corretta": 2,
+      "risposte": [
+        "Gianni Rodari",
+        "Italo Calvino",
+        "Carlo Collodi",
+        "Edmondo De Amicis"
+      ],
+      "risposte_en": [
+        "Gianni Rodari",
+        "Italo Calvino",
+        "Carlo Collodi",
+        "Edmondo De Amicis"
+      ],
+      "secondi": 20,
+      "testo": "Chi scrisse Le avventure di Pinocchio?",
+      "testo_en": "Who wrote The Adventures of Pinocchio?"
+    },
+    {
+      "argomento": "Hansel e Gretel",
+      "argomento_en": "Hansel and Gretel",
+      "corretta": 1,
+      "risposte": [
+        "Legno e pietra",
+        "Dolci e pan di zenzero",
+        "Ghiaccio",
+        "Paglia"
+      ],
+      "risposte_en": [
+        "Wood and stone",
+        "Sweets and gingerbread",
+        "Ice",
+        "Straw"
+      ],
+      "secondi": 20,
+      "testo": "Di che cosa è fatta la casetta della strega in Hansel e Gretel?",
+      "testo_en": "What is the witch's house made of in Hansel and Gretel?"
+    },
+    {
+      "argomento": "La Bella Addormentata",
+      "argomento_en": "Sleeping Beauty",
+      "corretta": 2,
+      "risposte": [
+        "Dieci",
+        "Cinquanta",
+        "Cento",
+        "Mille"
+      ],
+      "risposte_en": [
+        "Ten",
+        "Fifty",
+        "One hundred",
+        "One thousand"
+      ],
+      "secondi": 20,
+      "testo": "Per quanti anni dorme la Bella Addormentata nel bosco?",
+      "testo_en": "For how many years does Sleeping Beauty sleep?"
+    },
+    {
+      "argomento": "Il Gatto con gli Stivali",
+      "argomento_en": "Puss in Boots",
+      "corretta": 1,
+      "risposte": [
+        "Un cappello e una spada",
+        "Un paio di stivali e un sacco",
+        "Un cavallo",
+        "Una carrozza"
+      ],
+      "risposte_en": [
+        "A hat and a sword",
+        "A pair of boots and a sack",
+        "A horse",
+        "A carriage"
+      ],
+      "secondi": 20,
+      "testo": "Che cosa chiede il gatto al suo padrone per iniziare le sue astuzie?",
+      "testo_en": "What does Puss ask his master for to begin his tricks?"
+    },
+    {
+      "argomento": "Alice",
+      "argomento_en": "Alice",
+      "corretta": 2,
+      "risposte": [
+        "J.R.R. Tolkien",
+        "C.S. Lewis",
+        "Lewis Carroll",
+        "Roald Dahl"
+      ],
+      "risposte_en": [
+        "J.R.R. Tolkien",
+        "C.S. Lewis",
+        "Lewis Carroll",
+        "Roald Dahl"
+      ],
+      "secondi": 20,
+      "testo": "Chi scrisse Alice nel Paese delle Meraviglie?",
+      "testo_en": "Who wrote Alice's Adventures in Wonderland?"
+    },
+    {
+      "argomento": "Peter Pan",
+      "argomento_en": "Peter Pan",
+      "corretta": 0,
+      "risposte": [
+        "Isola che non c'è",
+        "Isola del Tesoro",
+        "Isola Felice",
+        "Isola dei Bambini"
+      ],
+      "risposte_en": [
+        "Neverland",
+        "Treasure Island",
+        "Happy Island",
+        "Children's Island"
+      ],
+      "secondi": 20,
+      "testo": "Come si chiama l'isola di Peter Pan?",
+      "testo_en": "What is Peter Pan's island called?"
+    },
+    {
+      "argomento": "Il Brutto Anatroccolo",
+      "argomento_en": "The Ugly Duckling",
+      "corretta": 1,
+      "risposte": [
+        "Un'oca",
+        "Un cigno",
+        "Un'aquila",
+        "Un pavone"
+      ],
+      "risposte_en": [
+        "A goose",
+        "A swan",
+        "An eagle",
+        "A peacock"
+      ],
+      "secondi": 20,
+      "testo": "In che cosa si trasforma il brutto anatroccolo da adulto?",
+      "testo_en": "What does the ugly duckling grow up to be?"
+    },
+    {
+      "argomento": "Autori",
+      "argomento_en": "Authors",
+      "corretta": 2,
+      "risposte": [
+        "Fratelli Grimm",
+        "Charles Perrault",
+        "Hans Christian Andersen",
+        "Oscar Wilde"
+      ],
+      "risposte_en": [
+        "Brothers Grimm",
+        "Charles Perrault",
+        "Hans Christian Andersen",
+        "Oscar Wilde"
+      ],
+      "secondi": 20,
+      "testo": "Chi scrisse Il brutto anatroccolo e La sirenetta?",
+      "testo_en": "Who wrote The Ugly Duckling and The Little Mermaid?"
+    },
+    {
+      "argomento": "La Sirenetta",
+      "argomento_en": "The Little Mermaid",
+      "corretta": 1,
+      "risposte": [
+        "I capelli",
+        "La voce",
+        "La corona",
+        "Un anello"
+      ],
+      "risposte_en": [
+        "Her hair",
+        "Her voice",
+        "Her crown",
+        "A ring"
+      ],
+      "secondi": 20,
+      "testo": "Che cosa cede la sirenetta alla strega del mare in cambio delle gambe?",
+      "testo_en": "What does the little mermaid give the sea witch in exchange for legs?"
+    },
+    {
+      "argomento": "I tre porcellini",
+      "argomento_en": "The Three Little Pigs",
+      "corretta": 2,
+      "risposte": [
+        "Paglia",
+        "Legno",
+        "Mattoni",
+        "Fango"
+      ],
+      "risposte_en": [
+        "Straw",
+        "Wood",
+        "Bricks",
+        "Mud"
+      ],
+      "secondi": 20,
+      "testo": "Di che materiale è la casa del porcellino che resiste al lupo?",
+      "testo_en": "What material is the pig's house that withstands the wolf?"
+    },
+    {
+      "argomento": "Pollicino",
+      "argomento_en": "Tom Thumb",
+      "corretta": 1,
+      "risposte": [
+        "Briciole di pane",
+        "sassolini bianchi",
+        "Fili di lana",
+        "Monete"
+      ],
+      "risposte_en": [
+        "Breadcrumbs",
+        "White pebbles",
+        "Woollen threads",
+        "Coins"
+      ],
+      "secondi": 20,
+      "testo": "Che cosa lascia Pollicino per ritrovare la strada di casa, la prima volta?",
+      "testo_en": "What does Tom Thumb drop to find his way home the first time?"
+    },
+    {
+      "argomento": "Autori",
+      "argomento_en": "Authors",
+      "corretta": 2,
+      "risposte": [
+        "Francia",
+        "Danimarca",
+        "Germania",
+        "Inghilterra"
+      ],
+      "risposte_en": [
+        "France",
+        "Denmark",
+        "Germany",
+        "England"
+      ],
+      "secondi": 20,
+      "testo": "Di quale paese erano i fratelli Grimm, raccoglitori di fiabe?",
+      "testo_en": "Which country were the Brothers Grimm, collectors of fairy tales, from?"
+    },
+    {
+      "argomento": "Aladino",
+      "argomento_en": "Aladdin",
+      "corretta": 1,
+      "risposte": [
+        "In una bottiglia",
+        "In una lampada",
+        "In un anello",
+        "In una scatola"
+      ],
+      "risposte_en": [
+        "In a bottle",
+        "In a lamp",
+        "In a ring",
+        "In a box"
+      ],
+      "secondi": 20,
+      "testo": "Dove è rinchiuso il genio che esaudisce i desideri di Aladino?",
+      "testo_en": "Where is the genie who grants Aladdin's wishes trapped?"
+    },
+    {
+      "argomento": "La cicala e la formica",
+      "argomento_en": "The Grasshopper and the Ant",
+      "corretta": 1,
+      "risposte": [
+        "La cicala",
+        "La formica",
+        "L'ape",
+        "La farfalla"
+      ],
+      "risposte_en": [
+        "The grasshopper",
+        "The ant",
+        "The bee",
+        "The butterfly"
+      ],
+      "secondi": 20,
+      "testo": "Nella favola di Esopo, chi lavora tutta l'estate per l'inverno?",
+      "testo_en": "In Aesop's fable, who works all summer for the winter?"
+    },
+    {
+      "argomento": "La volpe e l'uva",
+      "argomento_en": "The Fox and the Grapes",
+      "corretta": 1,
+      "risposte": [
+        "È troppo dolce",
+        "È acerba",
+        "È velenosa",
+        "È dei corvi"
+      ],
+      "risposte_en": [
+        "They are too sweet",
+        "They are sour",
+        "They are poisonous",
+        "They belong to crows"
+      ],
+      "secondi": 20,
+      "testo": "Che cosa dice la volpe dell'uva che non riesce a raggiungere?",
+      "testo_en": "What does the fox say about the grapes it cannot reach?"
+    },
+    {
+      "argomento": "Raperonzolo",
+      "argomento_en": "Rapunzel",
+      "corretta": 1,
+      "risposte": [
+        "Con una scala",
+        "Arrampicandosi sui suoi lunghi capelli",
+        "Con una corda",
+        "Volando"
+      ],
+      "risposte_en": [
+        "By a ladder",
+        "By climbing her long hair",
+        "By a rope",
+        "By flying"
+      ],
+      "secondi": 20,
+      "testo": "Come sale il principe sulla torre di Raperonzolo?",
+      "testo_en": "How does the prince climb Rapunzel's tower?"
+    },
+    {
+      "argomento": "La Bella e la Bestia",
+      "argomento_en": "Beauty and the Beast",
+      "corretta": 0,
+      "risposte": [
+        "Un bacio d'amore vero",
+        "Una rosa rossa",
+        "Uno specchio magico",
+        "Una pozione"
+      ],
+      "risposte_en": [
+        "A kiss of true love",
+        "A red rose",
+        "A magic mirror",
+        "A potion"
+      ],
+      "secondi": 20,
+      "testo": "Che cosa spezza l'incantesimo sulla Bestia?",
+      "testo_en": "What breaks the spell on the Beast?"
+    },
+    {
+      "argomento": "Il pifferaio",
+      "argomento_en": "The Pied Piper",
+      "corretta": 1,
+      "risposte": [
+        "Brema",
+        "Hamelin",
+        "Colonia",
+        "Monaco"
+      ],
+      "risposte_en": [
+        "Bremen",
+        "Hamelin",
+        "Cologne",
+        "Munich"
+      ],
+      "secondi": 20,
+      "testo": "Quale città libera il pifferaio dai topi nella leggenda?",
+      "testo_en": "Which town does the Pied Piper free from rats in the legend?"
+    },
+    {
+      "argomento": "Autori",
+      "argomento_en": "Authors",
+      "corretta": 0,
+      "risposte": [
+        "Charles Perrault",
+        "Jean de La Fontaine",
+        "Victor Hugo",
+        "Alexandre Dumas"
+      ],
+      "risposte_en": [
+        "Charles Perrault",
+        "Jean de La Fontaine",
+        "Victor Hugo",
+        "Alexandre Dumas"
+      ],
+      "secondi": 20,
+      "testo": "Chi raccolse fiabe come Cenerentola e Cappuccetto Rosso nella Francia del Seicento?",
+      "testo_en": "Who collected tales like Cinderella and Little Red Riding Hood in 17th-century France?"
+    },
+    {
+      "argomento": "Mago di Oz",
+      "argomento_en": "Wizard of Oz",
+      "corretta": 2,
+      "risposte": [
+        "Un cuore",
+        "Il coraggio",
+        "Un cervello",
+        "Una casa"
+      ],
+      "risposte_en": [
+        "A heart",
+        "Courage",
+        "A brain",
+        "A home"
+      ],
+      "secondi": 20,
+      "testo": "Che cosa cerca lo Spaventapasseri dal Mago di Oz?",
+      "testo_en": "What does the Scarecrow seek from the Wizard of Oz?"
+    }
+  ]
+}
