@@ -1,0 +1,1005 @@
+{
+  "titolo": "Scienze Generali (Medio-Difficile) / General Science (Medium-Hard)",
+  "domande": [
+    {
+      "argomento": "Fisica — Meccanica",
+      "argomento_en": "Physics — Mechanics",
+      "testo": "Una forza netta di 12 N agisce su un corpo di massa 3 kg. Qual è la sua accelerazione?",
+      "testo_en": "A net force of 12 N acts on a body with a mass of 3 kg. What is its acceleration?",
+      "risposte": [
+        "4 m/s²",
+        "36 m/s²",
+        "0,25 m/s²",
+        "9 m/s²"
+      ],
+      "risposte_en": [
+        "4 m/s²",
+        "36 m/s²",
+        "0.25 m/s²",
+        "9 m/s²"
+      ],
+      "corretta": 0,
+      "secondi": 25
+    },
+    {
+      "argomento": "Chimica — Acidi e basi",
+      "argomento_en": "Chemistry — Acids and bases",
+      "testo": "Quante volte è più acida una soluzione a pH 3 rispetto a una a pH 5?",
+      "testo_en": "How many times more acidic is a solution at pH 3 than one at pH 5?",
+      "risposte": [
+        "2 volte",
+        "100 volte",
+        "10 volte",
+        "1000 volte"
+      ],
+      "risposte_en": [
+        "2 times",
+        "100 times",
+        "10 times",
+        "1000 times"
+      ],
+      "corretta": 1,
+      "secondi": 25
+    },
+    {
+      "argomento": "Biologia — Cellula",
+      "argomento_en": "Biology — The cell",
+      "testo": "Quale organello produce la maggior parte dell'ATP nella respirazione cellulare aerobica?",
+      "testo_en": "Which organelle produces most of the ATP in aerobic cellular respiration?",
+      "risposte": [
+        "Ribosoma",
+        "Mitocondrio",
+        "Apparato di Golgi",
+        "Lisosoma"
+      ],
+      "risposte_en": [
+        "Ribosome",
+        "Mitochondrion",
+        "Golgi apparatus",
+        "Lysosome"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Scienze della Terra — Struttura",
+      "argomento_en": "Earth Science — Structure",
+      "testo": "Qual è lo strato più esterno e solido della Terra?",
+      "testo_en": "What is the Earth's outermost solid layer?",
+      "risposte": [
+        "Mantello",
+        "Nucleo esterno",
+        "Crosta",
+        "Nucleo interno"
+      ],
+      "risposte_en": [
+        "Mantle",
+        "Outer core",
+        "Crust",
+        "Inner core"
+      ],
+      "corretta": 2,
+      "secondi": 15
+    },
+    {
+      "argomento": "Astronomia — Pianeti",
+      "argomento_en": "Astronomy — Planets",
+      "testo": "Quale pianeta ruota su se stesso in senso retrogrado, con un giorno più lungo del suo anno?",
+      "testo_en": "Which planet rotates retrograde, with a day longer than its year?",
+      "risposte": [
+        "Marte",
+        "Venere",
+        "Mercurio",
+        "Giove"
+      ],
+      "risposte_en": [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Jupiter"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fisica — Energia",
+      "argomento_en": "Physics — Energy",
+      "testo": "Quale formula esprime l'energia cinetica di un corpo di massa m e velocità v?",
+      "testo_en": "Which formula gives the kinetic energy of a body of mass m moving at speed v?",
+      "risposte": [
+        "mv",
+        "mgh",
+        "½mv²",
+        "½kx²"
+      ],
+      "risposte_en": [
+        "mv",
+        "mgh",
+        "½mv²",
+        "½kx²"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Chimica — Elementi",
+      "argomento_en": "Chemistry — Elements",
+      "testo": "Qual è il simbolo chimico del tungsteno?",
+      "testo_en": "What is the chemical symbol for tungsten?",
+      "risposte": [
+        "Tu",
+        "Tg",
+        "W",
+        "Ws"
+      ],
+      "risposte_en": [
+        "Tu",
+        "Tg",
+        "W",
+        "Ws"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Biologia — Genetica",
+      "argomento_en": "Biology — Genetics",
+      "testo": "Nel DNA, con quale base si appaia l'adenina?",
+      "testo_en": "In DNA, which base pairs with adenine?",
+      "risposte": [
+        "Timina",
+        "Uracile",
+        "Citosina",
+        "Guanina"
+      ],
+      "risposte_en": [
+        "Thymine",
+        "Uracil",
+        "Cytosine",
+        "Guanine"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Scienze della Terra — Tettonica",
+      "argomento_en": "Earth Science — Tectonics",
+      "testo": "Le fosse oceaniche profonde si formano soprattutto dove:",
+      "testo_en": "Deep ocean trenches form mainly where:",
+      "risposte": [
+        "Una placca oceanica va in subduzione sotto un'altra placca",
+        "Due placche si allontanano in mezzo a un oceano",
+        "Due placche scorrono lateralmente senza scontrarsi",
+        "Un vulcano sottomarino emerge in superficie"
+      ],
+      "risposte_en": [
+        "An oceanic plate subducts beneath another plate",
+        "Two plates move apart in mid-ocean",
+        "Two plates slide sideways past each other",
+        "An undersea volcano rises above the surface"
+      ],
+      "corretta": 0,
+      "secondi": 25
+    },
+    {
+      "argomento": "Astronomia — Sistema solare",
+      "argomento_en": "Astronomy — Solar System",
+      "testo": "Un'unità astronomica (UA) corrisponde approssimativamente a:",
+      "testo_en": "One astronomical unit (AU) corresponds approximately to:",
+      "risposte": [
+        "384.000 km, la distanza Terra-Luna",
+        "9,46 bilioni di km, un anno luce",
+        "1 milione di km",
+        "150 milioni di km, la distanza media Terra-Sole"
+      ],
+      "risposte_en": [
+        "384,000 km, the Earth-Moon distance",
+        "9.46 trillion km, one light-year",
+        "1 million km",
+        "150 million km, the mean Earth-Sun distance"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fisica — Onde",
+      "argomento_en": "Physics — Waves",
+      "testo": "Un'onda ha frequenza 50 Hz. Qual è il suo periodo?",
+      "testo_en": "A wave has a frequency of 50 Hz. What is its period?",
+      "risposte": [
+        "0,5 s",
+        "0,02 s",
+        "2 s",
+        "20 s"
+      ],
+      "risposte_en": [
+        "0.5 s",
+        "0.02 s",
+        "2 s",
+        "20 s"
+      ],
+      "corretta": 1,
+      "secondi": 25
+    },
+    {
+      "argomento": "Chimica — Ossidoriduzione",
+      "argomento_en": "Chemistry — Redox",
+      "testo": "Qual è il numero di ossidazione dell'ossigeno nel perossido di idrogeno, H₂O₂?",
+      "testo_en": "What is the oxidation number of oxygen in hydrogen peroxide, H₂O₂?",
+      "risposte": [
+        "−2",
+        "−1",
+        "0",
+        "+1"
+      ],
+      "risposte_en": [
+        "−2",
+        "−1",
+        "0",
+        "+1"
+      ],
+      "corretta": 1,
+      "secondi": 25
+    },
+    {
+      "argomento": "Biologia — Piante",
+      "argomento_en": "Biology — Plants",
+      "testo": "Quali sono i prodotti principali della fotosintesi clorofilliana?",
+      "testo_en": "What are the main products of photosynthesis?",
+      "risposte": [
+        "Anidride carbonica e acqua",
+        "Glucosio e anidride carbonica",
+        "Ossigeno e azoto",
+        "Glucosio e ossigeno"
+      ],
+      "risposte_en": [
+        "Carbon dioxide and water",
+        "Glucose and carbon dioxide",
+        "Oxygen and nitrogen",
+        "Glucose and oxygen"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Scienze della Terra — Minerali",
+      "argomento_en": "Earth Science — Minerals",
+      "testo": "Che cosa misura la scala di Mohs?",
+      "testo_en": "What does the Mohs scale measure?",
+      "risposte": [
+        "La densità delle rocce",
+        "L'intensità dei terremoti",
+        "La durezza dei minerali alla scalfittura",
+        "La velocità del vento"
+      ],
+      "risposte_en": [
+        "The density of rocks",
+        "The intensity of earthquakes",
+        "The scratch hardness of minerals",
+        "Wind speed"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Astronomia — Stelle",
+      "argomento_en": "Astronomy — Stars",
+      "testo": "Qual è la stella più vicina al Sole?",
+      "testo_en": "What is the nearest star to the Sun?",
+      "risposte": [
+        "Sirio",
+        "Proxima Centauri",
+        "Alfa Centauri A",
+        "Stella di Barnard"
+      ],
+      "risposte_en": [
+        "Sirius",
+        "Proxima Centauri",
+        "Alpha Centauri A",
+        "Barnard's Star"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fisica — Particelle",
+      "argomento_en": "Physics — Particles",
+      "testo": "Nel Modello Standard, quale particella è la portatrice della forza elettromagnetica?",
+      "testo_en": "In the Standard Model, which particle carries the electromagnetic force?",
+      "risposte": [
+        "Gluone",
+        "Fotone",
+        "Bosone W",
+        "Bosone di Higgs"
+      ],
+      "risposte_en": [
+        "Gluon",
+        "Photon",
+        "W boson",
+        "Higgs boson"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Chimica — Legami",
+      "argomento_en": "Chemistry — Bonding",
+      "testo": "Che cosa caratterizza un legame covalente?",
+      "testo_en": "What characterises a covalent bond?",
+      "risposte": [
+        "La condivisione di coppie di elettroni tra atomi",
+        "Il trasferimento completo di elettroni tra atomi",
+        "L'attrazione tra ioni di carica opposta",
+        "La condivisione di protoni tra nuclei"
+      ],
+      "risposte_en": [
+        "The sharing of pairs of electrons between atoms",
+        "The complete transfer of electrons between atoms",
+        "The attraction between oppositely charged ions",
+        "The sharing of protons between nuclei"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Biologia — Fisiologia",
+      "argomento_en": "Biology — Physiology",
+      "testo": "Quali cellule producono l'insulina?",
+      "testo_en": "Which cells produce insulin?",
+      "risposte": [
+        "Le cellule alfa del fegato",
+        "Le cellule della tiroide",
+        "Le cellule beta delle isole di Langerhans nel pancreas",
+        "I neuroni dell'ipotalamo"
+      ],
+      "risposte_en": [
+        "The alpha cells of the liver",
+        "The cells of the thyroid",
+        "The beta cells of the islets of Langerhans in the pancreas",
+        "The neurons of the hypothalamus"
+      ],
+      "corretta": 2,
+      "secondi": 25
+    },
+    {
+      "argomento": "Scienze della Terra — Clima",
+      "argomento_en": "Earth Science — Climate",
+      "testo": "Quale gas è il principale responsabile dell'aumento antropogenico dell'effetto serra?",
+      "testo_en": "Which gas is the main driver of the human-caused increase in the greenhouse effect?",
+      "risposte": [
+        "Azoto (N₂)",
+        "Ossigeno (O₂)",
+        "Argon (Ar)",
+        "Anidride carbonica (CO₂)"
+      ],
+      "risposte_en": [
+        "Nitrogen (N₂)",
+        "Oxygen (O₂)",
+        "Argon (Ar)",
+        "Carbon dioxide (CO₂)"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Astronomia — Luna",
+      "argomento_en": "Astronomy — The Moon",
+      "testo": "Le fasi lunari sono causate principalmente da:",
+      "testo_en": "The phases of the Moon are caused mainly by:",
+      "risposte": [
+        "L'ombra della Terra che copre la Luna ogni mese",
+        "Le nubi che oscurano parti della Luna",
+        "La rotazione della Luna che ne nasconde metà illuminata",
+        "La diversa geometria Sole-Terra-Luna durante l'orbita lunare"
+      ],
+      "risposte_en": [
+        "The Earth's shadow covering the Moon every month",
+        "Clouds obscuring parts of the Moon",
+        "The Moon's rotation hiding its lit half",
+        "The changing Sun-Earth-Moon geometry during the Moon's orbit"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fisica — Elettricità",
+      "argomento_en": "Physics — Electricity",
+      "testo": "Un resistore da 3 Ω è collegato a una tensione di 9 V. Quanta corrente lo attraversa?",
+      "testo_en": "A 3 Ω resistor is connected across a voltage of 9 V. How much current flows through it?",
+      "risposte": [
+        "3 A",
+        "27 A",
+        "0,33 A",
+        "12 A"
+      ],
+      "risposte_en": [
+        "3 A",
+        "27 A",
+        "0.33 A",
+        "12 A"
+      ],
+      "corretta": 0,
+      "secondi": 25
+    },
+    {
+      "argomento": "Chimica — Soluzioni",
+      "argomento_en": "Chemistry — Solutions",
+      "testo": "0,5 mol di soluto sono sciolte in 2 litri di soluzione. Qual è la molarità?",
+      "testo_en": "0.5 mol of solute are dissolved in 2 litres of solution. What is the molarity?",
+      "risposte": [
+        "1 mol/L",
+        "0,5 mol/L",
+        "2,5 mol/L",
+        "0,25 mol/L"
+      ],
+      "risposte_en": [
+        "1 mol/L",
+        "0.5 mol/L",
+        "2.5 mol/L",
+        "0.25 mol/L"
+      ],
+      "corretta": 3,
+      "secondi": 25
+    },
+    {
+      "argomento": "Biologia — Evoluzione",
+      "argomento_en": "Biology — Evolution",
+      "testo": "Secondo la selezione naturale, quali individui tendono a lasciare più discendenti?",
+      "testo_en": "According to natural selection, which individuals tend to leave more offspring?",
+      "risposte": [
+        "Quelli con tratti ereditabili più adatti all'ambiente",
+        "Quelli più grandi in assoluto",
+        "Quelli che acquisiscono tratti durante la vita e li trasmettono",
+        "Quelli scelti casualmente dalla specie"
+      ],
+      "risposte_en": [
+        "Those with heritable traits better suited to the environment",
+        "The largest ones overall",
+        "Those that acquire traits during life and pass them on",
+        "Those chosen at random by the species"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Scienze della Terra — Ciclo dell'acqua",
+      "argomento_en": "Earth Science — Water cycle",
+      "testo": "Nel ciclo dell'acqua, il passaggio dell'acqua liquida a vapore dalle superfici è detto:",
+      "testo_en": "In the water cycle, the change of liquid water into vapour from surfaces is called:",
+      "risposte": [
+        "Evaporazione",
+        "Condensazione",
+        "Precipitazione",
+        "Infiltrazione"
+      ],
+      "risposte_en": [
+        "Evaporation",
+        "Condensation",
+        "Precipitation",
+        "Infiltration"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Astronomia — Galassie",
+      "argomento_en": "Astronomy — Galaxies",
+      "testo": "Di che tipo è la Via Lattea?",
+      "testo_en": "What type of galaxy is the Milky Way?",
+      "risposte": [
+        "Ellittica gigante",
+        "Spirale barrata",
+        "Irregolare senza struttura",
+        "Lenticolare senza bracci"
+      ],
+      "risposte_en": [
+        "Giant elliptical",
+        "Barred spiral",
+        "Irregular with no structure",
+        "Lenticular with no arms"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fisica — Acustica",
+      "argomento_en": "Physics — Acoustics",
+      "testo": "In quale mezzo il suono non può propagarsi?",
+      "testo_en": "In which medium can sound not propagate?",
+      "risposte": [
+        "Aria",
+        "Acqua",
+        "Vuoto",
+        "Acciaio"
+      ],
+      "risposte_en": [
+        "Air",
+        "Water",
+        "Vacuum",
+        "Steel"
+      ],
+      "corretta": 2,
+      "secondi": 15
+    },
+    {
+      "argomento": "Chimica — Termochimica",
+      "argomento_en": "Chemistry — Thermochemistry",
+      "testo": "In una reazione esotermica, che cosa accade all'energia?",
+      "testo_en": "In an exothermic reaction, what happens to energy?",
+      "risposte": [
+        "Viene rilasciata nell'ambiente, spesso come calore",
+        "Viene assorbita dall'ambiente",
+        "Viene distrutta",
+        "Si trasforma interamente in massa"
+      ],
+      "risposte_en": [
+        "It is released into the surroundings, often as heat",
+        "It is absorbed from the surroundings",
+        "It is destroyed",
+        "It is converted entirely into mass"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Biologia — Genetica",
+      "argomento_en": "Biology — Genetics",
+      "testo": "Quante coppie di cromosomi contiene normalmente una cellula somatica umana?",
+      "testo_en": "How many pairs of chromosomes does a normal human somatic cell contain?",
+      "risposte": [
+        "22 coppie",
+        "23 coppie",
+        "24 coppie",
+        "46 coppie"
+      ],
+      "risposte_en": [
+        "22 pairs",
+        "23 pairs",
+        "24 pairs",
+        "46 pairs"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Scienze della Terra — Rocce",
+      "argomento_en": "Earth Science — Rocks",
+      "testo": "Il marmo è una roccia metamorfica che deriva principalmente da quale roccia?",
+      "testo_en": "Marble is a metamorphic rock derived mainly from which rock?",
+      "risposte": [
+        "Granito",
+        "Arenaria",
+        "Basalto",
+        "Calcare"
+      ],
+      "risposte_en": [
+        "Granite",
+        "Sandstone",
+        "Basalt",
+        "Limestone"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Astronomia — Buchi neri",
+      "argomento_en": "Astronomy — Black holes",
+      "testo": "Che cos'è l'orizzonte degli eventi di un buco nero?",
+      "testo_en": "What is the event horizon of a black hole?",
+      "risposte": [
+        "La superficie solida del buco nero",
+        "L'anello di gas più luminoso intorno a esso",
+        "Il confine oltre il quale nemmeno la luce può sfuggire",
+        "Il punto in cui il tempo si ferma per l'osservatore esterno vicino"
+      ],
+      "risposte_en": [
+        "The solid surface of the black hole",
+        "The brightest ring of gas around it",
+        "The boundary beyond which not even light can escape",
+        "The point where time stops for a nearby outside observer"
+      ],
+      "corretta": 2,
+      "secondi": 25
+    },
+    {
+      "argomento": "Fisica — Termodinamica",
+      "argomento_en": "Physics — Thermodynamics",
+      "testo": "A quale temperatura le scale Celsius e Fahrenheit segnano lo stesso valore?",
+      "testo_en": "At what temperature do the Celsius and Fahrenheit scales show the same value?",
+      "risposte": [
+        "−40 gradi",
+        "0 gradi",
+        "−32 gradi",
+        "100 gradi"
+      ],
+      "risposte_en": [
+        "−40 degrees",
+        "0 degrees",
+        "−32 degrees",
+        "100 degrees"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Chimica — Atomo",
+      "argomento_en": "Chemistry — The atom",
+      "testo": "Due isotopi dello stesso elemento differiscono per:",
+      "testo_en": "Two isotopes of the same element differ in their:",
+      "risposte": [
+        "Numero di neutroni",
+        "Numero di protoni",
+        "Numero di elettroni in un atomo neutro",
+        "Carica del nucleo"
+      ],
+      "risposte_en": [
+        "Number of neutrons",
+        "Number of protons",
+        "Number of electrons in a neutral atom",
+        "Nuclear charge"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Biologia — Microbiologia",
+      "argomento_en": "Biology — Microbiology",
+      "testo": "Perché i batteri sono detti procarioti?",
+      "testo_en": "Why are bacteria called prokaryotes?",
+      "risposte": [
+        "Perché non hanno un nucleo delimitato da membrana",
+        "Perché non hanno DNA",
+        "Perché non hanno membrana cellulare",
+        "Perché sono sempre pluricellulari"
+      ],
+      "risposte_en": [
+        "Because they lack a membrane-bound nucleus",
+        "Because they have no DNA",
+        "Because they have no cell membrane",
+        "Because they are always multicellular"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Scienze della Terra — Terremoti",
+      "argomento_en": "Earth Science — Earthquakes",
+      "testo": "In una scala logaritmica di magnitudo, un aumento di 1 grado corrisponde a un'ampiezza delle onde circa:",
+      "testo_en": "On a logarithmic magnitude scale, an increase of 1 corresponds to a wave amplitude about:",
+      "risposte": [
+        "2 volte maggiore",
+        "100 volte maggiore",
+        "1000 volte maggiore",
+        "10 volte maggiore"
+      ],
+      "risposte_en": [
+        "2 times greater",
+        "100 times greater",
+        "1000 times greater",
+        "10 times greater"
+      ],
+      "corretta": 3,
+      "secondi": 25
+    },
+    {
+      "argomento": "Astronomia — Pianeti",
+      "argomento_en": "Astronomy — Planets",
+      "testo": "Quale pianeta del Sistema solare ha la densità media più bassa, inferiore a quella dell'acqua?",
+      "testo_en": "Which planet in the Solar System has the lowest average density, lower than that of water?",
+      "risposte": [
+        "Urano",
+        "Nettuno",
+        "Saturno",
+        "Giove"
+      ],
+      "risposte_en": [
+        "Uranus",
+        "Neptune",
+        "Saturn",
+        "Jupiter"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fisica — Pressione",
+      "argomento_en": "Physics — Pressure",
+      "testo": "Un pascal, unità SI della pressione, equivale a:",
+      "testo_en": "One pascal, the SI unit of pressure, is equal to:",
+      "risposte": [
+        "1 J/m²",
+        "1 N·m",
+        "1 N/m²",
+        "1 kg/m³"
+      ],
+      "risposte_en": [
+        "1 J/m²",
+        "1 N·m",
+        "1 N/m²",
+        "1 kg/m³"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Chimica — Composti",
+      "argomento_en": "Chemistry — Compounds",
+      "testo": "Qual è la formula dell'acido cloridrico?",
+      "testo_en": "What is the formula of hydrochloric acid?",
+      "risposte": [
+        "HClO",
+        "H₂Cl",
+        "ClOH",
+        "HCl"
+      ],
+      "risposte_en": [
+        "HClO",
+        "H₂Cl",
+        "ClOH",
+        "HCl"
+      ],
+      "corretta": 3,
+      "secondi": 15
+    },
+    {
+      "argomento": "Biologia — Fisiologia",
+      "argomento_en": "Biology — Physiology",
+      "testo": "Quale elemento metallico è contenuto nel gruppo eme dell'emoglobina e lega l'ossigeno?",
+      "testo_en": "Which metallic element is contained in the haem group of haemoglobin and binds oxygen?",
+      "risposte": [
+        "Rame",
+        "Zinco",
+        "Ferro",
+        "Magnesio"
+      ],
+      "risposte_en": [
+        "Copper",
+        "Zinc",
+        "Iron",
+        "Magnesium"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Scienze della Terra — Struttura",
+      "argomento_en": "Earth Science — Structure",
+      "testo": "Il campo magnetico terrestre è generato soprattutto dai moti convettivi di quale strato?",
+      "testo_en": "The Earth's magnetic field is generated mainly by convection currents in which layer?",
+      "risposte": [
+        "Crosta continentale",
+        "Mantello superiore solido",
+        "Nucleo interno solido",
+        "Nucleo esterno liquido di ferro e nichel"
+      ],
+      "risposte_en": [
+        "Continental crust",
+        "Solid upper mantle",
+        "Solid inner core",
+        "Liquid iron-nickel outer core"
+      ],
+      "corretta": 3,
+      "secondi": 25
+    },
+    {
+      "argomento": "Astronomia — Eclissi",
+      "argomento_en": "Astronomy — Eclipses",
+      "testo": "Durante un'eclissi solare totale, come sono allineati Sole, Terra e Luna?",
+      "testo_en": "During a total solar eclipse, how are the Sun, Earth and Moon aligned?",
+      "risposte": [
+        "La Terra si trova tra il Sole e la Luna",
+        "La Luna si trova tra il Sole e la Terra",
+        "Il Sole si trova tra la Terra e la Luna",
+        "La Luna si trova dietro la Terra rispetto al Sole"
+      ],
+      "risposte_en": [
+        "The Earth is between the Sun and the Moon",
+        "The Moon is between the Sun and the Earth",
+        "The Sun is between the Earth and the Moon",
+        "The Moon is behind the Earth as seen from the Sun"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Fisica — Onde",
+      "argomento_en": "Physics — Waves",
+      "testo": "Una sorgente sonora si avvicina a un osservatore fermo. Come cambia la frequenza percepita?",
+      "testo_en": "A sound source moves towards a stationary observer. How does the perceived frequency change?",
+      "risposte": [
+        "Aumenta",
+        "Diminuisce",
+        "Resta identica",
+        "Diventa zero"
+      ],
+      "risposte_en": [
+        "It increases",
+        "It decreases",
+        "It stays the same",
+        "It becomes zero"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Chimica — Tavola periodica",
+      "argomento_en": "Chemistry — Periodic table",
+      "testo": "A quale gruppo della tavola periodica appartengono gli alogeni, come cloro e bromo?",
+      "testo_en": "To which group of the periodic table do the halogens, such as chlorine and bromine, belong?",
+      "risposte": [
+        "Gruppo 1",
+        "Gruppo 2",
+        "Gruppo 18",
+        "Gruppo 17"
+      ],
+      "risposte_en": [
+        "Group 1",
+        "Group 2",
+        "Group 18",
+        "Group 17"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Biologia — Neuroscienze",
+      "argomento_en": "Biology — Neuroscience",
+      "testo": "Qual è la funzione principale della guaina mielinica intorno a molti assoni?",
+      "testo_en": "What is the main function of the myelin sheath around many axons?",
+      "risposte": [
+        "Produrre neurotrasmettitori",
+        "Accelerare la conduzione dell'impulso nervoso",
+        "Immagazzinare glucosio per il neurone",
+        "Impedire del tutto gli impulsi"
+      ],
+      "risposte_en": [
+        "To produce neurotransmitters",
+        "To speed up conduction of the nerve impulse",
+        "To store glucose for the neuron",
+        "To block impulses completely"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Scienze della Terra — Oceani",
+      "argomento_en": "Earth Science — Oceans",
+      "testo": "La Corrente del Golfo trasporta soprattutto:",
+      "testo_en": "The Gulf Stream mainly transports:",
+      "risposte": [
+        "Acqua fredda dall'Artico verso l'equatore",
+        "Acqua calda dal Golfo del Messico verso l'Atlantico settentrionale",
+        "Acqua dolce dai grandi fiumi europei",
+        "Sedimenti dal fondo dell'Atlantico"
+      ],
+      "risposte_en": [
+        "Cold water from the Arctic towards the equator",
+        "Warm water from the Gulf of Mexico towards the North Atlantic",
+        "Fresh water from Europe's great rivers",
+        "Sediments from the Atlantic floor"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Astronomia — Distanze",
+      "argomento_en": "Astronomy — Distances",
+      "testo": "Un anno luce è un'unità di misura di:",
+      "testo_en": "A light-year is a unit of:",
+      "risposte": [
+        "Distanza",
+        "Tempo",
+        "Velocità",
+        "Luminosità"
+      ],
+      "risposte_en": [
+        "Distance",
+        "Time",
+        "Speed",
+        "Luminosity"
+      ],
+      "corretta": 0,
+      "secondi": 15
+    },
+    {
+      "argomento": "Fisica — Meccanica",
+      "argomento_en": "Physics — Mechanics",
+      "testo": "Perché una pattinatrice ruota più veloce quando stringe le braccia al corpo?",
+      "testo_en": "Why does a figure skater spin faster when she pulls her arms in towards her body?",
+      "risposte": [
+        "Aumenta la sua massa",
+        "Diminuisce la gravità su di lei",
+        "Aumenta l'attrito col ghiaccio",
+        "Diminuisce il suo momento d'inerzia, conservando il momento angolare"
+      ],
+      "risposte_en": [
+        "Her mass increases",
+        "Gravity acting on her decreases",
+        "Friction with the ice increases",
+        "Her moment of inertia decreases while angular momentum is conserved"
+      ],
+      "corretta": 3,
+      "secondi": 25
+    },
+    {
+      "argomento": "Chimica — Elettrochimica",
+      "argomento_en": "Chemistry — Electrochemistry",
+      "testo": "Nell'elettrolisi dell'acqua, in che rapporto di volume si formano idrogeno e ossigeno?",
+      "testo_en": "In the electrolysis of water, in what volume ratio are hydrogen and oxygen produced?",
+      "risposte": [
+        "1 : 1",
+        "1 : 2",
+        "2 : 1",
+        "3 : 1"
+      ],
+      "risposte_en": [
+        "1 : 1",
+        "1 : 2",
+        "2 : 1",
+        "3 : 1"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Biologia — Ecologia",
+      "argomento_en": "Biology — Ecology",
+      "testo": "Qual è il ruolo principale dei decompositori, come molti funghi e batteri, in un ecosistema?",
+      "testo_en": "What is the main role of decomposers, such as many fungi and bacteria, in an ecosystem?",
+      "risposte": [
+        "Produrre ossigeno dalla fotosintesi",
+        "Cacciare i predatori apicali",
+        "Fissare l'azoto in tutti gli ecosistemi",
+        "Riciclare la materia organica morta in sostanze riutilizzabili"
+      ],
+      "risposte_en": [
+        "To produce oxygen by photosynthesis",
+        "To hunt apex predators",
+        "To fix nitrogen in all ecosystems",
+        "To recycle dead organic matter into reusable substances"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Scienze della Terra — Acque sotterranee",
+      "argomento_en": "Earth Science — Groundwater",
+      "testo": "Che cos'è una falda acquifera?",
+      "testo_en": "What is an aquifer?",
+      "risposte": [
+        "Un lago sotterraneo sempre a cielo aperto",
+        "Uno strato sotterraneo permeabile saturo d'acqua",
+        "Uno strato impermeabile di argilla",
+        "La superficie superiore del suolo"
+      ],
+      "risposte_en": [
+        "An underground lake that is always open to the sky",
+        "A permeable underground layer saturated with water",
+        "An impermeable layer of clay",
+        "The upper surface of the soil"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Astronomia — Telescopi",
+      "argomento_en": "Astronomy — Telescopes",
+      "testo": "In quale banda osserva principalmente il telescopio spaziale James Webb, e dove si trova?",
+      "testo_en": "In which band does the James Webb Space Telescope mainly observe, and where is it located?",
+      "risposte": [
+        "Ultravioletto, in orbita terrestre bassa",
+        "Raggi X, sulla superficie della Luna",
+        "Infrarosso, vicino al punto L2 Sole-Terra",
+        "Luce visibile, in orbita intorno a Marte"
+      ],
+      "risposte_en": [
+        "Ultraviolet, in low Earth orbit",
+        "X-rays, on the surface of the Moon",
+        "Infrared, near the Sun-Earth L2 point",
+        "Visible light, in orbit around Mars"
+      ],
+      "corretta": 2,
+      "secondi": 25
+    }
+  ]
+}

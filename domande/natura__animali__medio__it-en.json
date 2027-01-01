@@ -1,0 +1,1005 @@
+{
+  "titolo": "Animali / Animals",
+  "domande": [
+    {
+      "argomento": "Mammiferi",
+      "argomento_en": "Mammals",
+      "testo": "Come fa l'ornitorinco a individuare molte prede sott'acqua, dove tiene occhi e orecchie chiusi?",
+      "testo_en": "How does a platypus locate much of its prey underwater, where it closes its eyes and ears?",
+      "risposte": [
+        "Emette ultrasuoni e ascolta l'eco",
+        "Percepisce il calore con fossette sul muso",
+        "Rileva i campi elettrici con recettori nel becco",
+        "Vede la luce ultravioletta riflessa dalle prede"
+      ],
+      "risposte_en": [
+        "It emits ultrasound and listens for echoes",
+        "It senses heat with pits on its snout",
+        "It detects electric fields with receptors in its bill",
+        "It sees ultraviolet light reflected by prey"
+      ],
+      "corretta": 2,
+      "secondi": 25
+    },
+    {
+      "argomento": "Mammiferi",
+      "argomento_en": "Mammals",
+      "testo": "Che cosa sono anatomicamente le zanne dell'elefante?",
+      "testo_en": "Anatomically, what are an elephant's tusks?",
+      "risposte": [
+        "Incisivi superiori allungati",
+        "Canini inferiori allungati",
+        "Corna di cheratina",
+        "Premolari superiori allungati"
+      ],
+      "risposte_en": [
+        "Elongated upper incisors",
+        "Elongated lower canines",
+        "Keratin horns",
+        "Elongated upper premolars"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mammiferi",
+      "argomento_en": "Mammals",
+      "testo": "Quali sono i parenti viventi più stretti degli ippopotami?",
+      "testo_en": "What are the closest living relatives of hippopotamuses?",
+      "risposte": [
+        "I rinoceronti",
+        "I maiali",
+        "Le giraffe",
+        "I cetacei, come balene e delfini"
+      ],
+      "risposte_en": [
+        "Rhinoceroses",
+        "Pigs",
+        "Giraffes",
+        "Cetaceans, such as whales and dolphins"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mammiferi",
+      "argomento_en": "Mammals",
+      "testo": "La lunga zanna a spirale del narvalo maschio è in realtà quale dente allungato?",
+      "testo_en": "A male narwhal's long spiral tusk is actually which elongated tooth?",
+      "risposte": [
+        "L'incisivo destro",
+        "Il canino sinistro",
+        "Il molare sinistro",
+        "Il canino inferiore destro"
+      ],
+      "risposte_en": [
+        "The right incisor",
+        "The left canine",
+        "The left molar",
+        "The lower right canine"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mammiferi",
+      "argomento_en": "Mammals",
+      "testo": "Di che colore è la pelle dell'orso polare sotto la pelliccia?",
+      "testo_en": "What colour is a polar bear's skin beneath its fur?",
+      "risposte": [
+        "Bianca",
+        "Rosa",
+        "Nera",
+        "Grigio chiaro"
+      ],
+      "risposte_en": [
+        "White",
+        "Pink",
+        "Black",
+        "Pale grey"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mammiferi",
+      "argomento_en": "Mammals",
+      "testo": "Quale mammifero è l'unico capace di volo attivo e sostenuto, non solo di planare?",
+      "testo_en": "Which mammal is the only one capable of active, sustained flight rather than merely gliding?",
+      "risposte": [
+        "Il pipistrello",
+        "Lo scoiattolo volante",
+        "Il petauro dello zucchero",
+        "Il colugo"
+      ],
+      "risposte_en": [
+        "The bat",
+        "The flying squirrel",
+        "The sugar glider",
+        "The colugo"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mammiferi",
+      "argomento_en": "Mammals",
+      "testo": "Quale particolarità riproduttiva ha di solito l'armadillo a nove fasce?",
+      "testo_en": "What reproductive peculiarity does the nine-banded armadillo usually have?",
+      "risposte": [
+        "Depone uova in una tana",
+        "Partorisce sempre un solo cucciolo",
+        "I maschi portano i piccoli in una tasca",
+        "Partorisce quattro gemelli identici"
+      ],
+      "risposte_en": [
+        "It lays eggs in a burrow",
+        "It always gives birth to a single young",
+        "Males carry the young in a pouch",
+        "It gives birth to four identical young"
+      ],
+      "corretta": 3,
+      "secondi": 25
+    },
+    {
+      "argomento": "Mammiferi",
+      "argomento_en": "Mammals",
+      "testo": "Che cos'è il cosiddetto 'falso pollice' del panda gigante, utile per afferrare il bambù?",
+      "testo_en": "What is the giant panda's so-called 'false thumb', useful for gripping bamboo?",
+      "risposte": [
+        "Un sesto dito completo",
+        "Un osso sesamoide radiale ingrandito",
+        "Un artiglio retrattile",
+        "Una cartilagine del polso senza osso"
+      ],
+      "risposte_en": [
+        "A complete sixth finger",
+        "An enlarged radial sesamoid bone",
+        "A retractable claw",
+        "Wrist cartilage with no bone"
+      ],
+      "corretta": 1,
+      "secondi": 25
+    },
+    {
+      "argomento": "Mammiferi",
+      "argomento_en": "Mammals",
+      "testo": "Perché la lontra marina dipende così tanto dalla sua pelliccia fittissima?",
+      "testo_en": "Why does the sea otter depend so heavily on its extremely dense fur?",
+      "risposte": [
+        "Non sa nuotare a lungo",
+        "La pelliccia produce calore chimicamente",
+        "Non ha uno spesso strato di grasso isolante",
+        "Le serve per respirare sott'acqua"
+      ],
+      "risposte_en": [
+        "It cannot swim for long",
+        "Its fur produces heat chemically",
+        "It lacks a thick layer of insulating blubber",
+        "It needs it to breathe underwater"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mammiferi",
+      "argomento_en": "Mammals",
+      "testo": "Perché gli artigli del ghepardo sono in gran parte non retrattili?",
+      "testo_en": "Why are a cheetah's claws largely non-retractable?",
+      "risposte": [
+        "Danno trazione durante la corsa",
+        "Servono ad arrampicarsi sugli alberi",
+        "Proteggono i polpastrelli dal caldo",
+        "Aiutano a scavare tane profonde"
+      ],
+      "risposte_en": [
+        "They provide traction while running",
+        "They help it climb trees",
+        "They protect its paw pads from heat",
+        "They help it dig deep burrows"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mammiferi",
+      "argomento_en": "Mammals",
+      "testo": "Qual è il parente vivente più stretto del koala?",
+      "testo_en": "What is the koala's closest living relative?",
+      "risposte": [
+        "L'opossum",
+        "Il canguro rosso",
+        "Il diavolo della Tasmania",
+        "Il vombato"
+      ],
+      "risposte_en": [
+        "The opossum",
+        "The red kangaroo",
+        "The Tasmanian devil",
+        "The wombat"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mammiferi",
+      "argomento_en": "Mammals",
+      "testo": "A che cosa servono soprattutto i tentacoli carnosi intorno al naso della talpa dal muso stellato?",
+      "testo_en": "What are the fleshy tentacles around a star-nosed mole's nose mainly used for?",
+      "risposte": [
+        "A emettere ultrasuoni",
+        "A percepire il tatto con estrema sensibilità",
+        "A filtrare l'acqua",
+        "A percepire i campi magnetici"
+      ],
+      "risposte_en": [
+        "Emitting ultrasound",
+        "Extremely sensitive touch",
+        "Filtering water",
+        "Detecting magnetic fields"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Mammiferi",
+      "argomento_en": "Mammals",
+      "testo": "Perché il bradipo tridattilo può ruotare la testa di circa 270 gradi?",
+      "testo_en": "Why can a three-toed sloth turn its head by about 270 degrees?",
+      "risposte": [
+        "Non ha vertebre cervicali",
+        "Ha un collo fatto solo di cartilagine",
+        "Ha più vertebre cervicali della maggior parte dei mammiferi",
+        "Può ruotare l'intera colonna vertebrale"
+      ],
+      "risposte_en": [
+        "It has no neck vertebrae",
+        "Its neck is made only of cartilage",
+        "It has more neck vertebrae than most mammals",
+        "It can rotate its entire spine"
+      ],
+      "corretta": 2,
+      "secondi": 25
+    },
+    {
+      "argomento": "Uccelli",
+      "argomento_en": "Birds",
+      "testo": "Perché il barbagianni localizza così bene le prede anche al buio?",
+      "testo_en": "Why can a barn owl locate prey so accurately even in darkness?",
+      "risposte": [
+        "Le aperture delle orecchie sono asimmetriche",
+        "I suoi occhi emettono luce infrarossa",
+        "Usa l'ecolocalizzazione come i pipistrelli",
+        "Percepisce i campi elettrici delle prede"
+      ],
+      "risposte_en": [
+        "Its ear openings are asymmetrical",
+        "Its eyes emit infrared light",
+        "It uses echolocation like bats",
+        "It detects prey's electric fields"
+      ],
+      "corretta": 0,
+      "secondi": 25
+    },
+    {
+      "argomento": "Uccelli",
+      "argomento_en": "Birds",
+      "testo": "Chi cova l'unico uovo del pinguino imperatore durante l'inverno antartico?",
+      "testo_en": "Who incubates the emperor penguin's single egg during the Antarctic winter?",
+      "risposte": [
+        "La femmina, in un nido di pietre",
+        "Entrambi a turno ogni ora",
+        "Nessuno: l'uovo resta sepolto nella neve",
+        "Il maschio, tenendolo sui piedi sotto una piega di pelle"
+      ],
+      "risposte_en": [
+        "The female, in a nest of stones",
+        "Both parents, alternating every hour",
+        "No one: the egg stays buried in snow",
+        "The male, holding it on his feet under a fold of skin"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Uccelli",
+      "argomento_en": "Birds",
+      "testo": "Quante dita ha lo struzzo su ciascun piede?",
+      "testo_en": "How many toes does an ostrich have on each foot?",
+      "risposte": [
+        "Tre",
+        "Due",
+        "Quattro",
+        "Cinque"
+      ],
+      "risposte_en": [
+        "Three",
+        "Two",
+        "Four",
+        "Five"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Uccelli",
+      "argomento_en": "Birds",
+      "testo": "Quale uccello vivente ha la maggiore apertura alare?",
+      "testo_en": "Which living bird has the largest wingspan?",
+      "risposte": [
+        "Il condor delle Ande",
+        "L'aquila reale",
+        "L'albatro urlatore",
+        "Il pellicano bianco americano"
+      ],
+      "risposte_en": [
+        "The Andean condor",
+        "The golden eagle",
+        "The wandering albatross",
+        "The American white pelican"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Uccelli",
+      "argomento_en": "Birds",
+      "testo": "In quale situazione il falco pellegrino raggiunge le sue velocità più alte?",
+      "testo_en": "In which situation does a peregrine falcon reach its highest speeds?",
+      "risposte": [
+        "Nella picchiata di caccia",
+        "Nel volo orizzontale",
+        "Durante la migrazione notturna",
+        "Decollando da una scogliera"
+      ],
+      "risposte_en": [
+        "In its hunting dive",
+        "In level flight",
+        "During night migration",
+        "Taking off from a cliff"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Uccelli",
+      "argomento_en": "Birds",
+      "testo": "Da dove deriva principalmente il colore rosa dei fenicotteri?",
+      "testo_en": "Where does a flamingo's pink colour mainly come from?",
+      "risposte": [
+        "Da pigmenti prodotti nelle piume alla nascita",
+        "Dalla luce solare che tinge le piume",
+        "Da batteri che vivono sulle zampe",
+        "Dai carotenoidi presenti nel cibo"
+      ],
+      "risposte_en": [
+        "From pigments produced in its feathers at birth",
+        "From sunlight staining its feathers",
+        "From bacteria living on its legs",
+        "From carotenoids in its food"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Uccelli",
+      "argomento_en": "Birds",
+      "testo": "Quale caratteristica insolita ha il becco del kiwi?",
+      "testo_en": "What unusual feature does a kiwi's beak have?",
+      "risposte": [
+        "È cavo e pieno d'aria",
+        "Le narici si trovano sulla punta",
+        "Può ruotare come una trivella",
+        "Non ha narici"
+      ],
+      "risposte_en": [
+        "It is hollow and filled with air",
+        "Its nostrils are at the tip",
+        "It can rotate like a drill",
+        "It has no nostrils"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Uccelli",
+      "argomento_en": "Birds",
+      "testo": "Quale struttura anatomica del picchio si estende intorno al cranio?",
+      "testo_en": "Which anatomical structure in a woodpecker extends around its skull?",
+      "risposte": [
+        "La trachea",
+        "Una costola cervicale",
+        "L'apparato ioideo collegato alla lingua",
+        "Il tendine di un'ala"
+      ],
+      "risposte_en": [
+        "Its windpipe",
+        "A neck rib",
+        "The hyoid apparatus connected to its tongue",
+        "A wing tendon"
+      ],
+      "corretta": 2,
+      "secondi": 25
+    },
+    {
+      "argomento": "Uccelli",
+      "argomento_en": "Birds",
+      "testo": "Quale corvo è famoso per fabbricare strumenti uncinati con rametti e foglie?",
+      "testo_en": "Which crow is famous for making hooked tools from twigs and leaves?",
+      "risposte": [
+        "Il corvo della Nuova Caledonia",
+        "Il corvo imperiale",
+        "La cornacchia grigia",
+        "Il gracchio alpino"
+      ],
+      "risposte_en": [
+        "The New Caledonian crow",
+        "The common raven",
+        "The hooded crow",
+        "The Alpine chough"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Uccelli",
+      "argomento_en": "Birds",
+      "testo": "Che cosa succede alle placche colorate del becco della pulcinella di mare dopo la stagione riproduttiva?",
+      "testo_en": "What happens to a puffin's colourful outer beak plates after the breeding season?",
+      "risposte": [
+        "Diventano nere per sempre",
+        "Si trasformano in corna",
+        "Crescono fino a raddoppiare",
+        "Cadono, lasciando un becco più spento"
+      ],
+      "risposte_en": [
+        "They turn black permanently",
+        "They turn into horns",
+        "They grow to twice the size",
+        "They are shed, leaving a duller beak"
+      ],
+      "corretta": 3,
+      "secondi": 25
+    },
+    {
+      "argomento": "Rettili e anfibi",
+      "argomento_en": "Reptiles and amphibians",
+      "testo": "Quanto può allungarsi la lingua di molti camaleonti rispetto al corpo?",
+      "testo_en": "How far can many chameleons extend their tongues relative to their bodies?",
+      "risposte": [
+        "Al massimo un quarto del corpo",
+        "Anche più della lunghezza del corpo",
+        "Esattamente metà del corpo",
+        "Solo pochi millimetri"
+      ],
+      "risposte_en": [
+        "At most a quarter of their body length",
+        "Even farther than their body length",
+        "Exactly half their body length",
+        "Only a few millimetres"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Rettili e anfibi",
+      "argomento_en": "Reptiles and amphibians",
+      "testo": "Come si distingue spesso un coccodrillo da un alligatore a bocca chiusa?",
+      "testo_en": "How can a crocodile often be distinguished from an alligator when its mouth is closed?",
+      "risposte": [
+        "Ha sempre gli occhi azzurri",
+        "Non mostra alcun dente",
+        "Il grande quarto dente inferiore resta visibile fuori dalla mascella superiore",
+        "Ha il muso completamente rotondo"
+      ],
+      "risposte_en": [
+        "It always has blue eyes",
+        "It shows no teeth at all",
+        "Its large fourth lower tooth remains visible outside the upper jaw",
+        "Its snout is completely round"
+      ],
+      "corretta": 2,
+      "secondi": 25
+    },
+    {
+      "argomento": "Rettili e anfibi",
+      "argomento_en": "Reptiles and amphibians",
+      "testo": "Oltre al morso, che cosa aiuta il drago di Komodo a indebolire le prede?",
+      "testo_en": "Besides its bite, what helps a Komodo dragon weaken its prey?",
+      "risposte": [
+        "Ghiandole velenifere nella mandibola inferiore",
+        "Spine velenose sulla coda",
+        "Una scarica elettrica",
+        "Saliva acida che dissolve le ossa"
+      ],
+      "risposte_en": [
+        "Venom glands in its lower jaw",
+        "Venomous spines on its tail",
+        "An electric shock",
+        "Acidic saliva that dissolves bone"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Rettili e anfibi",
+      "argomento_en": "Reptiles and amphibians",
+      "testo": "Che cosa determina in gran parte il sesso dei piccoli di molte tartarughe marine?",
+      "testo_en": "What largely determines the sex of many sea turtle hatchlings?",
+      "risposte": [
+        "Il colore della sabbia",
+        "La fase lunare alla deposizione",
+        "La quantità di sale nell'acqua",
+        "La temperatura di incubazione nel nido"
+      ],
+      "risposte_en": [
+        "The colour of the sand",
+        "The Moon phase when eggs are laid",
+        "The amount of salt in the water",
+        "The incubation temperature in the nest"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Rettili e anfibi",
+      "argomento_en": "Reptiles and amphibians",
+      "testo": "Che cos'è il cosiddetto 'terzo occhio' del tuatara?",
+      "testo_en": "What is a tuatara's so-called 'third eye'?",
+      "risposte": [
+        "Un occhio completo sotto la lingua",
+        "Un organo sensibile alla luce sulla sommità del capo",
+        "Una macchia decorativa senza funzione",
+        "Una ghiandola che produce veleno"
+      ],
+      "risposte_en": [
+        "A complete eye under its tongue",
+        "A light-sensitive organ on top of its head",
+        "A decorative spot with no function",
+        "A gland that produces venom"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Rettili e anfibi",
+      "argomento_en": "Reptiles and amphibians",
+      "testo": "Come riescono molti gechi ad aderire a superfici lisce verticali?",
+      "testo_en": "How do many geckos cling to smooth vertical surfaces?",
+      "risposte": [
+        "Con ventose che creano il vuoto",
+        "Secernendo colla dalle dita",
+        "Con milioni di minuscole setole sui polpastrelli",
+        "Con artigli magnetici"
+      ],
+      "risposte_en": [
+        "With suction cups that create a vacuum",
+        "By secreting glue from their toes",
+        "With millions of tiny bristles on their toe pads",
+        "With magnetic claws"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Rettili e anfibi",
+      "argomento_en": "Reptiles and amphibians",
+      "testo": "Da dove ottengono principalmente le tossine le rane freccia velenose in natura?",
+      "testo_en": "Where do poison dart frogs in the wild mainly obtain their toxins?",
+      "risposte": [
+        "Dalla dieta di piccoli invertebrati",
+        "Le producono tutte nel fegato",
+        "Dalle foglie su cui dormono",
+        "Dall'acqua delle pozze"
+      ],
+      "risposte_en": [
+        "From their diet of small invertebrates",
+        "They produce them all in their liver",
+        "From the leaves they sleep on",
+        "From pool water"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Rettili e anfibi",
+      "argomento_en": "Reptiles and amphibians",
+      "testo": "Che cosa significa che l'axolotl è neotenico?",
+      "testo_en": "What does it mean that the axolotl is neotenic?",
+      "risposte": [
+        "Cambia sesso da adulto",
+        "Vive solo pochi mesi",
+        "Si riproduce senza fecondazione",
+        "Da adulto conserva tratti larvali, come le branchie esterne"
+      ],
+      "risposte_en": [
+        "It changes sex as an adult",
+        "It lives only a few months",
+        "It reproduces without fertilisation",
+        "As an adult it retains larval traits, such as external gills"
+      ],
+      "corretta": 3,
+      "secondi": 25
+    },
+    {
+      "argomento": "Rettili e anfibi",
+      "argomento_en": "Reptiles and amphibians",
+      "testo": "Quale comportamento riproduttivo insolito ha la femmina del cobra reale?",
+      "testo_en": "What unusual breeding behaviour does a female king cobra show?",
+      "risposte": [
+        "Porta le uova in bocca fino alla schiusa",
+        "Costruisce un nido di foglie e sorveglia le uova",
+        "Depone le uova sugli alberi",
+        "Affida le uova a un'altra femmina"
+      ],
+      "risposte_en": [
+        "She carries the eggs in her mouth until hatching",
+        "She builds a leaf nest and guards the eggs",
+        "She lays her eggs in trees",
+        "She leaves her eggs with another female"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Pesci e invertebrati acquatici",
+      "argomento_en": "Fish and aquatic invertebrates",
+      "testo": "Di che materiale è fatto principalmente lo scheletro degli squali?",
+      "testo_en": "What is a shark's skeleton mainly made of?",
+      "risposte": [
+        "Osso compatto",
+        "Cheratina",
+        "Cartilagine",
+        "Calcare"
+      ],
+      "risposte_en": [
+        "Compact bone",
+        "Keratin",
+        "Cartilage",
+        "Limestone"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Pesci e invertebrati acquatici",
+      "argomento_en": "Fish and aquatic invertebrates",
+      "testo": "Chi porta le uova fecondate nel cavalluccio marino?",
+      "testo_en": "Who carries the fertilised eggs in a seahorse?",
+      "risposte": [
+        "Il maschio, in una tasca incubatrice",
+        "La femmina, tra le pinne",
+        "Entrambi, a turno ogni giorno",
+        "Nessuno: restano attaccate alle alghe"
+      ],
+      "risposte_en": [
+        "The male, in a brood pouch",
+        "The female, between her fins",
+        "Both, alternating every day",
+        "No one: they stay attached to algae"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Pesci e invertebrati acquatici",
+      "argomento_en": "Fish and aquatic invertebrates",
+      "testo": "Che cosa succede in un gruppo di pesci pagliaccio se muore la femmina dominante?",
+      "testo_en": "What happens in a clownfish group if the dominant female dies?",
+      "risposte": [
+        "Il gruppo si scioglie definitivamente",
+        "La femmina più piccola depone subito le uova",
+        "Tutti i maschi diventano femmine",
+        "Il maschio dominante diventa femmina"
+      ],
+      "risposte_en": [
+        "The group breaks up permanently",
+        "The smallest female immediately lays eggs",
+        "All the males become females",
+        "The dominant male becomes female"
+      ],
+      "corretta": 3,
+      "secondi": 25
+    },
+    {
+      "argomento": "Pesci e invertebrati acquatici",
+      "argomento_en": "Fish and aquatic invertebrates",
+      "testo": "In molte rane pescatrici abissali, che cosa rende luminosa l'esca sulla testa?",
+      "testo_en": "In many deep-sea anglerfish, what makes the lure on the head glow?",
+      "risposte": [
+        "Cristalli di sale",
+        "Batteri bioluminescenti simbionti",
+        "Scaglie che riflettono la luce lunare",
+        "Un organo elettrico"
+      ],
+      "risposte_en": [
+        "Salt crystals",
+        "Symbiotic bioluminescent bacteria",
+        "Scales reflecting moonlight",
+        "An electric organ"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Pesci e invertebrati acquatici",
+      "argomento_en": "Fish and aquatic invertebrates",
+      "testo": "Dove si riproduce l'anguilla europea dopo la lunga migrazione dagli ambienti d'acqua dolce?",
+      "testo_en": "Where does the European eel breed after its long migration from freshwater habitats?",
+      "risposte": [
+        "Nel Mar Baltico",
+        "Nel delta del Po",
+        "Nel Mar dei Sargassi",
+        "Nel Mar Caspio"
+      ],
+      "risposte_en": [
+        "In the Baltic Sea",
+        "In the Po Delta",
+        "In the Sargasso Sea",
+        "In the Caspian Sea"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Pesci e invertebrati acquatici",
+      "argomento_en": "Fish and aquatic invertebrates",
+      "testo": "Che cos'è in realtà l'anguilla elettrica?",
+      "testo_en": "What is an electric eel actually?",
+      "risposte": [
+        "Un pesce coltello sudamericano, non una vera anguilla",
+        "Un serpente marino",
+        "Una vera anguilla europea",
+        "Un anfibio senza zampe"
+      ],
+      "risposte_en": [
+        "A South American knifefish, not a true eel",
+        "A sea snake",
+        "A true European eel",
+        "A legless amphibian"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Pesci e invertebrati acquatici",
+      "argomento_en": "Fish and aquatic invertebrates",
+      "testo": "Perché il sangue del polpo è blu?",
+      "testo_en": "Why is an octopus's blood blue?",
+      "risposte": [
+        "Contiene clorofilla",
+        "È privo di ossigeno",
+        "Contiene sali di ferro blu",
+        "Contiene emocianina, una proteina a base di rame"
+      ],
+      "risposte_en": [
+        "It contains chlorophyll",
+        "It contains no oxygen",
+        "It contains blue iron salts",
+        "It contains haemocyanin, a copper-based protein"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Pesci e invertebrati acquatici",
+      "argomento_en": "Fish and aquatic invertebrates",
+      "testo": "Che cosa può produrre il rapidissimo colpo della canocchia pavone (gambero mantide)?",
+      "testo_en": "What can a peacock mantis shrimp's extremely fast strike produce?",
+      "risposte": [
+        "Una scarica elettrica",
+        "Bolle di cavitazione nell'acqua",
+        "Un getto di inchiostro",
+        "Ultrasuoni per l'ecolocalizzazione"
+      ],
+      "risposte_en": [
+        "An electric shock",
+        "Cavitation bubbles in the water",
+        "A jet of ink",
+        "Ultrasound for echolocation"
+      ],
+      "corretta": 1,
+      "secondi": 25
+    },
+    {
+      "argomento": "Pesci e invertebrati acquatici",
+      "argomento_en": "Fish and aquatic invertebrates",
+      "testo": "Che cosa alimenta il movimento dei pedicelli ambulacrali di una stella marina?",
+      "testo_en": "What powers the movement of a starfish's tube feet?",
+      "risposte": [
+        "Muscoli collegati a uno scheletro osseo",
+        "La pressione dell'aria nelle braccia",
+        "Il sistema acquifero interno",
+        "Impulsi elettrici dal cervello"
+      ],
+      "risposte_en": [
+        "Muscles attached to a bony skeleton",
+        "Air pressure in its arms",
+        "Its internal water vascular system",
+        "Electric impulses from its brain"
+      ],
+      "corretta": 2,
+      "secondi": 25
+    },
+    {
+      "argomento": "Insetti e aracnidi",
+      "argomento_en": "Insects and arachnids",
+      "testo": "Che cosa comunica principalmente la 'danza dell'addome' di un'ape bottinatrice?",
+      "testo_en": "What does a honeybee forager's 'waggle dance' mainly communicate?",
+      "risposte": [
+        "Direzione e distanza di una fonte di cibo",
+        "L'arrivo di un predatore",
+        "La temperatura dell'alveare",
+        "Il momento di sciamare"
+      ],
+      "risposte_en": [
+        "The direction and distance of a food source",
+        "The arrival of a predator",
+        "The temperature of the hive",
+        "The time to swarm"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    },
+    {
+      "argomento": "Insetti e aracnidi",
+      "argomento_en": "Insects and arachnids",
+      "testo": "Dove svernano in grandi colonie le farfalle monarca orientali del Nord America?",
+      "testo_en": "Where do eastern North American monarch butterflies overwinter in large colonies?",
+      "risposte": [
+        "Nelle paludi della Florida",
+        "Sulle Montagne Rocciose",
+        "Nelle foreste dell'Alaska",
+        "Nelle foreste di oyamel del Messico centrale"
+      ],
+      "risposte_en": [
+        "In Florida's swamps",
+        "In the Rocky Mountains",
+        "In Alaska's forests",
+        "In the oyamel fir forests of central Mexico"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Insetti e aracnidi",
+      "argomento_en": "Insects and arachnids",
+      "testo": "Perché le formiche tagliafoglie raccolgono frammenti di foglie?",
+      "testo_en": "Why do leafcutter ants collect fragments of leaves?",
+      "risposte": [
+        "Per mangiarli direttamente in inverno",
+        "Per coltivare il fungo di cui si nutrono",
+        "Per costruire ali provvisorie",
+        "Per impermeabilizzare il formicaio"
+      ],
+      "risposte_en": [
+        "To eat them directly in winter",
+        "To cultivate the fungus they feed on",
+        "To build temporary wings",
+        "To waterproof the nest"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Insetti e aracnidi",
+      "argomento_en": "Insects and arachnids",
+      "testo": "Dove vive la ninfa della libellula prima di diventare adulta?",
+      "testo_en": "Where does a dragonfly nymph live before becoming an adult?",
+      "risposte": [
+        "Sotto la corteccia degli alberi",
+        "Nel terreno arido",
+        "In acqua",
+        "Dentro un bozzolo di seta"
+      ],
+      "risposte_en": [
+        "Under tree bark",
+        "In dry soil",
+        "In water",
+        "Inside a silk cocoon"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Insetti e aracnidi",
+      "argomento_en": "Insects and arachnids",
+      "testo": "Quale reazione produce la luce di una lucciola?",
+      "testo_en": "Which reaction produces a firefly's light?",
+      "risposte": [
+        "La luciferina reagisce con l'ossigeno grazie alla luciferasi",
+        "La clorofilla assorbe la luce lunare",
+        "Il fosforo brucia a contatto con l'acqua",
+        "Batteri elettrici si accendono e spengono"
+      ],
+      "risposte_en": [
+        "Luciferin reacts with oxygen with the help of luciferase",
+        "Chlorophyll absorbs moonlight",
+        "Phosphorus burns on contact with water",
+        "Electric bacteria switch on and off"
+      ],
+      "corretta": 0,
+      "secondi": 25
+    },
+    {
+      "argomento": "Insetti e aracnidi",
+      "argomento_en": "Insects and arachnids",
+      "testo": "Da quali strutture il ragno fa uscire la seta?",
+      "testo_en": "Through which structures does a spider release silk?",
+      "risposte": [
+        "Dalle zanne",
+        "Dalle antenne",
+        "Dai pori sulle zampe",
+        "Dalle filiere all'estremità dell'addome"
+      ],
+      "risposte_en": [
+        "Through its fangs",
+        "Through its antennae",
+        "Through pores on its legs",
+        "Through spinnerets at the tip of its abdomen"
+      ],
+      "corretta": 3,
+      "secondi": 20
+    },
+    {
+      "argomento": "Insetti e aracnidi",
+      "argomento_en": "Insects and arachnids",
+      "testo": "Perché in molte specie di zanzara solo le femmine pungono per succhiare sangue?",
+      "testo_en": "Why do only females bite for blood in many mosquito species?",
+      "risposte": [
+        "Devono riscaldare il corpo",
+        "Hanno bisogno di proteine per sviluppare le uova",
+        "Il sangue sostituisce il nettare per tutta la vita",
+        "Serve a produrre il ronzio"
+      ],
+      "risposte_en": [
+        "They need to warm their bodies",
+        "They need protein to develop their eggs",
+        "Blood replaces nectar throughout their lives",
+        "It is used to produce their buzzing"
+      ],
+      "corretta": 1,
+      "secondi": 20
+    },
+    {
+      "argomento": "Insetti e aracnidi",
+      "argomento_en": "Insects and arachnids",
+      "testo": "Quanto tempo possono trascorrere sottoterra come ninfe le cicale periodiche nordamericane?",
+      "testo_en": "How long can North American periodical cicadas spend underground as nymphs?",
+      "risposte": [
+        "Da 6 a 12 mesi",
+        "Esattamente 3 anni",
+        "13 o 17 anni, secondo la specie",
+        "Più di 50 anni"
+      ],
+      "risposte_en": [
+        "6 to 12 months",
+        "Exactly 3 years",
+        "13 or 17 years, depending on the species",
+        "More than 50 years"
+      ],
+      "corretta": 2,
+      "secondi": 20
+    },
+    {
+      "argomento": "Insetti e aracnidi",
+      "argomento_en": "Insects and arachnids",
+      "testo": "Come si difende il coleottero bombardiere quando è minacciato?",
+      "testo_en": "How does a bombardier beetle defend itself when threatened?",
+      "risposte": [
+        "Spruzza una miscela chimica quasi bollente",
+        "Produce una scarica elettrica",
+        "Si finge morto per giorni",
+        "Emette un suono che stordisce i predatori"
+      ],
+      "risposte_en": [
+        "It sprays a near-boiling chemical mixture",
+        "It produces an electric shock",
+        "It plays dead for days",
+        "It emits a sound that stuns predators"
+      ],
+      "corretta": 0,
+      "secondi": 20
+    }
+  ]
+}

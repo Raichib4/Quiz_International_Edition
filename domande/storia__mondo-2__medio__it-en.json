@@ -1,0 +1,1005 @@
+{
+  "domande": [
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 1,
+      "risposte": [
+        "Cleopatra VII",
+        "Hatshepsut",
+        "Nefertiti",
+        "Sobekneferu"
+      ],
+      "risposte_en": [
+        "Cleopatra VII",
+        "Hatshepsut",
+        "Nefertiti",
+        "Sobekneferu"
+      ],
+      "secondi": 20,
+      "testo": "Quale regina-faraone commissionò la celebre spedizione commerciale nella terra di Punt, raffigurata nel suo tempio funerario a Deir el-Bahari?",
+      "testo_en": "Which queen-pharaoh commissioned the famous trading expedition to the land of Punt, depicted in her mortuary temple at Deir el-Bahari?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 1,
+      "risposte": [
+        "Battaglia di Megiddo",
+        "Battaglia di Qadesh",
+        "Battaglia di Azio",
+        "Battaglia di Karkemish"
+      ],
+      "risposte_en": [
+        "Battle of Megiddo",
+        "Battle of Kadesh",
+        "Battle of Actium",
+        "Battle of Carchemish"
+      ],
+      "secondi": 20,
+      "testo": "Quale battaglia del XIII secolo a.C. tra Egizi e Ittiti portò a uno dei più antichi trattati di pace sopravvissuti?",
+      "testo_en": "Which 13th-century BC battle between Egyptians and Hittites led to one of the earliest surviving peace treaties?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 0,
+      "risposte": [
+        "Iscrizione di Behistun",
+        "Prisma di Sennacherib",
+        "Stele di Naram-Sin",
+        "Stele di Rosetta"
+      ],
+      "risposte_en": [
+        "Behistun Inscription",
+        "Sennacherib Prism",
+        "Victory Stele of Naram-Sin",
+        "Rosetta Stone"
+      ],
+      "secondi": 25,
+      "testo": "Quale iscrizione trilingue di Dario I, incisa su una parete rocciosa in Persia, aiutò decisamente a decifrare la scrittura cuneiforme?",
+      "testo_en": "Which trilingual inscription of Darius I, carved on a rock face in Persia, greatly helped decipher cuneiform writing?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 3,
+      "risposte": [
+        "Solone",
+        "Dracone",
+        "Pericle",
+        "Clistene"
+      ],
+      "risposte_en": [
+        "Solon",
+        "Draco",
+        "Pericles",
+        "Cleisthenes"
+      ],
+      "secondi": 20,
+      "testo": "Chi riformò Atene nel 508-507 a.C. riorganizzando i cittadini in dieci tribù basate sui demi, ponendo le basi della democrazia?",
+      "testo_en": "Who reformed Athens in 508-507 BC by reorganizing citizens into ten tribes based on demes, laying the foundations of democracy?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 2,
+      "risposte": [
+        "Samudragupta",
+        "Chandragupta Maurya",
+        "Ashoka",
+        "Kanishka"
+      ],
+      "risposte_en": [
+        "Samudragupta",
+        "Chandragupta Maurya",
+        "Ashoka",
+        "Kanishka"
+      ],
+      "secondi": 20,
+      "testo": "Quale imperatore Maurya, dopo la sanguinosa conquista del Kalinga, diffuse editti ispirati al dhamma e alla non violenza?",
+      "testo_en": "Which Maurya emperor, after the bloody conquest of Kalinga, issued edicts inspired by dhamma and non-violence?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 1,
+      "risposte": [
+        "Sima Qian",
+        "Zhang Qian",
+        "Ban Chao",
+        "Xuanzang"
+      ],
+      "risposte_en": [
+        "Sima Qian",
+        "Zhang Qian",
+        "Ban Chao",
+        "Xuanzang"
+      ],
+      "secondi": 20,
+      "testo": "Quale inviato dell'imperatore Han Wudi viaggiò in Asia centrale dal 138 a.C., aprendo le rotte che divennero la Via della Seta?",
+      "testo_en": "Which envoy of Han emperor Wudi traveled to Central Asia from 138 BC, opening the routes that became the Silk Road?"
+    },
+    {
+      "argomento": "Antichità",
+      "argomento_en": "Antiquity",
+      "corretta": 1,
+      "risposte": [
+        "Marco Aurelio",
+        "Caracalla",
+        "Diocleziano",
+        "Traiano"
+      ],
+      "risposte_en": [
+        "Marcus Aurelius",
+        "Caracalla",
+        "Diocletian",
+        "Trajan"
+      ],
+      "secondi": 20,
+      "testo": "Quale imperatore emanò nel 212 d.C. la Constitutio Antoniniana, concedendo la cittadinanza a quasi tutti gli uomini liberi dell'impero romano?",
+      "testo_en": "Which emperor issued the Constitutio Antoniniana in 212 AD, granting citizenship to almost all free men in the Roman Empire?"
+    },
+    {
+      "argomento": "Africa antica",
+      "argomento_en": "Ancient Africa",
+      "corretta": 0,
+      "risposte": [
+        "Ezana",
+        "Zera Yaqob",
+        "Menelik II",
+        "Lalibela"
+      ],
+      "risposte_en": [
+        "Ezana",
+        "Zara Yaqob",
+        "Menelik II",
+        "Lalibela"
+      ],
+      "secondi": 20,
+      "testo": "Quale re di Aksum, nel IV secolo, adottò il cristianesimo e fece sostituire sulle monete il disco e la mezzaluna con la croce?",
+      "testo_en": "Which king of Aksum adopted Christianity in the 4th century and replaced the disc and crescent on coins with the cross?"
+    },
+    {
+      "argomento": "Asia medievale",
+      "argomento_en": "Medieval Asia",
+      "corretta": 2,
+      "risposte": [
+        "Yang Guifei",
+        "Cixi",
+        "Wu Zetian",
+        "Lü Zhi"
+      ],
+      "risposte_en": [
+        "Yang Guifei",
+        "Cixi",
+        "Wu Zetian",
+        "Lü Zhi"
+      ],
+      "secondi": 20,
+      "testo": "Chi fu l'unica donna a regnare sulla Cina come imperatore a pieno titolo, fondando nel 690 la dinastia Zhou?",
+      "testo_en": "Who was the only woman to rule China as emperor in her own right, founding the Zhou dynasty in 690?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Ibn Sina",
+        "Al-Khwarizmi",
+        "Ibn al-Haytham",
+        "Omar Khayyam"
+      ],
+      "risposte_en": [
+        "Ibn Sina",
+        "Al-Khwarizmi",
+        "Ibn al-Haytham",
+        "Omar Khayyam"
+      ],
+      "secondi": 20,
+      "testo": "Quale matematico di Baghdad, autore di un trattato sull'algebra nel IX secolo, diede il nome all'algoritmo nella sua forma latinizzata?",
+      "testo_en": "Which Baghdad mathematician, author of a 9th-century treatise on algebra, gave his Latinized name to the algorithm?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Yusuf ibn Tashfin",
+        "Abd al-Rahman III",
+        "Almanzor",
+        "Abd al-Rahman I"
+      ],
+      "risposte_en": [
+        "Yusuf ibn Tashfin",
+        "Abd al-Rahman III",
+        "Almanzor",
+        "Abd al-Rahman I"
+      ],
+      "secondi": 20,
+      "testo": "Chi si proclamò califfo a Cordova nel 929, facendo di al-Andalus uno degli stati più ricchi e colti d'Europa?",
+      "testo_en": "Who proclaimed himself caliph in Cordoba in 929, making al-Andalus one of Europe's richest and most learned states?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 1,
+      "risposte": [
+        "Svezia",
+        "Islanda",
+        "Norvegia",
+        "Irlanda"
+      ],
+      "risposte_en": [
+        "Sweden",
+        "Iceland",
+        "Norway",
+        "Ireland"
+      ],
+      "secondi": 15,
+      "testo": "In quale paese fu fondato nel 930 l'Althing, una delle più antiche assemblee parlamentari del mondo?",
+      "testo_en": "In which country was the Althing, one of the world's oldest parliamentary assemblies, founded in 930?"
+    },
+    {
+      "argomento": "Asia medievale",
+      "argomento_en": "Medieval Asia",
+      "corretta": 0,
+      "risposte": [
+        "Murasaki Shikibu",
+        "Izumi Shikibu",
+        "Sei Shonagon",
+        "Dama Sarashina"
+      ],
+      "risposte_en": [
+        "Murasaki Shikibu",
+        "Izumi Shikibu",
+        "Sei Shonagon",
+        "Lady Sarashina"
+      ],
+      "secondi": 20,
+      "testo": "Chi scrisse, nella corte Heian di inizio XI secolo, il Genji Monogatari, spesso considerato il primo romanzo della letteratura mondiale?",
+      "testo_en": "Who wrote The Tale of Genji at the early 11th-century Heian court, often considered the world's first novel?"
+    },
+    {
+      "argomento": "Asia medievale",
+      "argomento_en": "Medieval Asia",
+      "corretta": 0,
+      "risposte": [
+        "Bi Sheng",
+        "Cai Lun",
+        "Shen Kuo",
+        "Su Song"
+      ],
+      "risposte_en": [
+        "Bi Sheng",
+        "Cai Lun",
+        "Shen Kuo",
+        "Su Song"
+      ],
+      "secondi": 20,
+      "testo": "Quale artigiano cinese inventò intorno al 1040, sotto la dinastia Song, la stampa a caratteri mobili in argilla cotta?",
+      "testo_en": "Which Chinese craftsman invented movable type made of baked clay around 1040, under the Song dynasty?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 3,
+      "risposte": [
+        "Parigi",
+        "Salamanca",
+        "Oxford",
+        "Bologna"
+      ],
+      "risposte_en": [
+        "Paris",
+        "Salamanca",
+        "Oxford",
+        "Bologna"
+      ],
+      "secondi": 15,
+      "testo": "Quale città ospita l'università fondata nel 1088, considerata la più antica d'Europa in attività continuativa?",
+      "testo_en": "Which city is home to the university founded in 1088, considered Europe's oldest in continuous operation?"
+    },
+    {
+      "argomento": "Medioevo",
+      "argomento_en": "Middle Ages",
+      "corretta": 0,
+      "risposte": [
+        "Battaglia di Hattin",
+        "Battaglia di Manzicerta",
+        "Battaglia di Ain Jalut",
+        "Battaglia dello Yarmuk"
+      ],
+      "risposte_en": [
+        "Battle of Hattin",
+        "Battle of Manzikert",
+        "Battle of Ain Jalut",
+        "Battle of Yarmouk"
+      ],
+      "secondi": 20,
+      "testo": "Quale vittoria di Saladino nel 1187 aprì la strada alla riconquista di Gerusalemme da parte delle forze musulmane?",
+      "testo_en": "Which victory by Saladin in 1187 opened the way for Muslim forces to recapture Jerusalem?"
+    },
+    {
+      "argomento": "Africa medievale",
+      "argomento_en": "Medieval Africa",
+      "corretta": 2,
+      "risposte": [
+        "Mapungubwe",
+        "Aksum",
+        "Grande Zimbabwe",
+        "Kilwa Kisiwani"
+      ],
+      "risposte_en": [
+        "Mapungubwe",
+        "Aksum",
+        "Great Zimbabwe",
+        "Kilwa Kisiwani"
+      ],
+      "secondi": 20,
+      "testo": "Quale città medievale dell'Africa australe, centro del commercio di oro e avorio, è celebre per i suoi grandi recinti in pietra a secco?",
+      "testo_en": "Which medieval southern African city, a center of the gold and ivory trade, is famous for its great dry-stone enclosures?"
+    },
+    {
+      "argomento": "Americhe precolombiane",
+      "argomento_en": "Pre-Columbian Americas",
+      "corretta": 3,
+      "risposte": [
+        "Cholula",
+        "Texcoco",
+        "Tlaxcala",
+        "Tenochtitlan"
+      ],
+      "risposte_en": [
+        "Cholula",
+        "Texcoco",
+        "Tlaxcala",
+        "Tenochtitlan"
+      ],
+      "secondi": 15,
+      "testo": "Quale capitale mexica fu fondata nel 1325 su un'isola del lago Texcoco, dove oggi sorge Città del Messico?",
+      "testo_en": "Which Mexica capital was founded in 1325 on an island in Lake Texcoco, where Mexico City stands today?"
+    },
+    {
+      "argomento": "Asia medievale",
+      "argomento_en": "Medieval Asia",
+      "corretta": 0,
+      "risposte": [
+        "Samarcanda",
+        "Bukhara",
+        "Tabriz",
+        "Herat"
+      ],
+      "risposte_en": [
+        "Samarkand",
+        "Bukhara",
+        "Tabriz",
+        "Herat"
+      ],
+      "secondi": 20,
+      "testo": "Quale città scelse Timur, detto Tamerlano, come capitale del suo impero alla fine del XIV secolo, adornandola di monumenti grandiosi?",
+      "testo_en": "Which city did Timur, known as Tamerlane, choose as capital of his empire in the late 14th century, adorning it with grand monuments?"
+    },
+    {
+      "argomento": "Americhe precolombiane",
+      "argomento_en": "Pre-Columbian Americas",
+      "corretta": 1,
+      "risposte": [
+        "Tupac Inca Yupanqui",
+        "Pachacuti",
+        "Huayna Capac",
+        "Atahualpa"
+      ],
+      "risposte_en": [
+        "Tupac Inca Yupanqui",
+        "Pachacuti",
+        "Huayna Capac",
+        "Atahualpa"
+      ],
+      "secondi": 20,
+      "testo": "Quale sovrano trasformò nel XV secolo il piccolo regno di Cusco nell'impero inca, dopo aver respinto l'invasione dei Chanka?",
+      "testo_en": "Which ruler turned the small kingdom of Cusco into the Inca Empire in the 15th century, after repelling the Chanka invasion?"
+    },
+    {
+      "argomento": "Età moderna",
+      "argomento_en": "Early modern era",
+      "corretta": 0,
+      "risposte": [
+        "Vasco da Gama",
+        "Pedro Álvares Cabral",
+        "Bartolomeu Dias",
+        "Afonso de Albuquerque"
+      ],
+      "risposte_en": [
+        "Vasco da Gama",
+        "Pedro Álvares Cabral",
+        "Bartolomeu Dias",
+        "Afonso de Albuquerque"
+      ],
+      "secondi": 15,
+      "testo": "Chi raggiunse Calicut in India nel 1498, aprendo la prima rotta marittima diretta dall'Europa all'Asia?",
+      "testo_en": "Who reached Calicut in India in 1498, opening the first direct sea route from Europe to Asia?"
+    },
+    {
+      "argomento": "Età moderna",
+      "argomento_en": "Early modern era",
+      "corretta": 3,
+      "risposte": [
+        "Galileo Galilei",
+        "Giovanni Keplero",
+        "Tycho Brahe",
+        "Niccolò Copernico"
+      ],
+      "risposte_en": [
+        "Galileo Galilei",
+        "Johannes Kepler",
+        "Tycho Brahe",
+        "Nicolaus Copernicus"
+      ],
+      "secondi": 15,
+      "testo": "Quale astronomo pubblicò nel 1543 il De revolutionibus, proponendo un sistema eliocentrico con la Terra in orbita intorno al Sole?",
+      "testo_en": "Which astronomer published De revolutionibus in 1543, proposing a heliocentric system with Earth orbiting the Sun?"
+    },
+    {
+      "argomento": "Età moderna",
+      "argomento_en": "Early modern era",
+      "corretta": 0,
+      "risposte": [
+        "Battaglia di Lepanto",
+        "Battaglia di Navarino",
+        "Battaglia di Prevesa",
+        "Spedizione di Algeri"
+      ],
+      "risposte_en": [
+        "Battle of Lepanto",
+        "Battle of Navarino",
+        "Battle of Preveza",
+        "Algiers expedition"
+      ],
+      "secondi": 15,
+      "testo": "In quale battaglia navale del 1571 la Lega Santa sconfisse la flotta ottomana nel golfo di Patrasso?",
+      "testo_en": "In which 1571 naval battle did the Holy League defeat the Ottoman fleet in the Gulf of Patras?"
+    },
+    {
+      "argomento": "Asia moderna",
+      "argomento_en": "Early modern Asia",
+      "corretta": 2,
+      "risposte": [
+        "Battaglia di Nagashino",
+        "Assedio di Osaka",
+        "Battaglia di Sekigahara",
+        "Battaglia di Okehazama"
+      ],
+      "risposte_en": [
+        "Battle of Nagashino",
+        "Siege of Osaka",
+        "Battle of Sekigahara",
+        "Battle of Okehazama"
+      ],
+      "secondi": 20,
+      "testo": "Quale battaglia del 1600 decise l'unificazione del Giappone a favore di Tokugawa Ieyasu?",
+      "testo_en": "Which battle in 1600 decided the unification of Japan in favor of Tokugawa Ieyasu?"
+    },
+    {
+      "argomento": "Asia moderna",
+      "argomento_en": "Early modern Asia",
+      "corretta": 3,
+      "risposte": [
+        "Aurangzeb",
+        "Tipu Sultan",
+        "Maharana Pratap",
+        "Shivaji"
+      ],
+      "risposte_en": [
+        "Aurangzeb",
+        "Tipu Sultan",
+        "Maharana Pratap",
+        "Shivaji"
+      ],
+      "secondi": 20,
+      "testo": "Chi fondò nel XVII secolo l'Impero Maratha nell'India occidentale, facendosi incoronare a Raigad nel 1674?",
+      "testo_en": "Who founded the Maratha Empire in western India in the 17th century and was crowned at Raigad in 1674?"
+    },
+    {
+      "argomento": "Asia moderna",
+      "argomento_en": "Early modern Asia",
+      "corretta": 0,
+      "risposte": [
+        "Battaglia di Plassey",
+        "Battaglia di Buxar",
+        "Terza battaglia di Panipat",
+        "Battaglia di Wandiwash"
+      ],
+      "risposte_en": [
+        "Battle of Plassey",
+        "Battle of Buxar",
+        "Third Battle of Panipat",
+        "Battle of Wandiwash"
+      ],
+      "secondi": 25,
+      "testo": "In quale battaglia del 1757 le forze della Compagnia britannica delle Indie orientali, guidate da Robert Clive, sconfissero il nawab del Bengala?",
+      "testo_en": "In which 1757 battle did British East India Company forces under Robert Clive defeat the Nawab of Bengal?"
+    },
+    {
+      "argomento": "Età moderna",
+      "argomento_en": "Early modern era",
+      "corretta": 1,
+      "risposte": [
+        "Barbados",
+        "Canada",
+        "Giamaica",
+        "Bahamas"
+      ],
+      "risposte_en": [
+        "Barbados",
+        "Canada",
+        "Jamaica",
+        "Bahamas"
+      ],
+      "secondi": 15,
+      "testo": "Quale vasto territorio la Francia cedette alla Gran Bretagna con il Trattato di Parigi del 1763, alla fine della guerra dei Sette anni?",
+      "testo_en": "Which vast territory did France cede to Britain under the Treaty of Paris of 1763, at the end of the Seven Years' War?"
+    },
+    {
+      "argomento": "Ottocento",
+      "argomento_en": "Nineteenth century",
+      "corretta": 1,
+      "risposte": [
+        "Regno Unito",
+        "Francia",
+        "Spagna",
+        "Paesi Bassi"
+      ],
+      "risposte_en": [
+        "United Kingdom",
+        "France",
+        "Spain",
+        "Netherlands"
+      ],
+      "secondi": 15,
+      "testo": "Da quale paese gli Stati Uniti acquistarono la Louisiana nel 1803, raddoppiando quasi il proprio territorio?",
+      "testo_en": "From which country did the United States purchase Louisiana in 1803, nearly doubling its territory?"
+    },
+    {
+      "argomento": "Ottocento",
+      "argomento_en": "Nineteenth century",
+      "corretta": 2,
+      "risposte": [
+        "Abolizione della proprietà privata",
+        "Diritto divino dei re",
+        "Uguaglianza dei cittadini davanti alla legge",
+        "Suffragio universale maschile"
+      ],
+      "risposte_en": [
+        "Abolition of private property",
+        "Divine right of kings",
+        "Equality of citizens before the law",
+        "Universal male suffrage"
+      ],
+      "secondi": 20,
+      "testo": "Quale principio fondamentale affermò il Codice napoleonico del 1804, poi modello per molti ordinamenti europei?",
+      "testo_en": "Which fundamental principle did the Napoleonic Code of 1804 affirm, later becoming a model for many European legal systems?"
+    },
+    {
+      "argomento": "Africa ottocentesca",
+      "argomento_en": "Nineteenth-century Africa",
+      "corretta": 2,
+      "risposte": [
+        "Moshoeshoe",
+        "Dingane",
+        "Shaka",
+        "Cetshwayo"
+      ],
+      "risposte_en": [
+        "Moshoeshoe",
+        "Dingane",
+        "Shaka",
+        "Cetshwayo"
+      ],
+      "secondi": 25,
+      "testo": "Quale leader zulu riorganizzò l'esercito con reggimenti per classi d'età e la lancia corta iklwa, creando un potente regno nell'Africa australe?",
+      "testo_en": "Which Zulu leader reorganized the army with age-based regiments and the short iklwa spear, building a powerful kingdom in southern Africa?"
+    },
+    {
+      "argomento": "Americhe ottocentesche",
+      "argomento_en": "Nineteenth-century Americas",
+      "corretta": 3,
+      "risposte": [
+        "Pedro II",
+        "Tiradentes",
+        "José Bonifácio",
+        "Pedro I"
+      ],
+      "risposte_en": [
+        "Pedro II",
+        "Tiradentes",
+        "José Bonifácio",
+        "Pedro I"
+      ],
+      "secondi": 15,
+      "testo": "Chi proclamò l'indipendenza del Brasile nel 1822 e ne divenne il primo imperatore?",
+      "testo_en": "Who proclaimed Brazil's independence in 1822 and became its first emperor?"
+    },
+    {
+      "argomento": "Asia ottocentesca",
+      "argomento_en": "Nineteenth-century Asia",
+      "corretta": 1,
+      "risposte": [
+        "Sun Yat-sen",
+        "Hong Xiuquan",
+        "Kang Youwei",
+        "Zeng Guofan"
+      ],
+      "risposte_en": [
+        "Sun Yat-sen",
+        "Hong Xiuquan",
+        "Kang Youwei",
+        "Zeng Guofan"
+      ],
+      "secondi": 20,
+      "testo": "Chi guidò la rivolta dei Taiping, proclamandosi fratello minore di Gesù e fondando il Regno Celeste della Grande Pace?",
+      "testo_en": "Who led the Taiping Rebellion, claiming to be the younger brother of Jesus and founding the Heavenly Kingdom of Great Peace?"
+    },
+    {
+      "argomento": "Asia ottocentesca",
+      "argomento_en": "Nineteenth-century Asia",
+      "corretta": 3,
+      "risposte": [
+        "Rama IV (Mongkut)",
+        "Rama VI (Vajiravudh)",
+        "Rama VII (Prajadhipok)",
+        "Rama V (Chulalongkorn)"
+      ],
+      "risposte_en": [
+        "Rama IV (Mongkut)",
+        "Rama VI (Vajiravudh)",
+        "Rama VII (Prajadhipok)",
+        "Rama V (Chulalongkorn)"
+      ],
+      "secondi": 25,
+      "testo": "Quale re del Siam, sul trono dal 1868 al 1910, modernizzò il paese con riforme amministrative e l'abolizione graduale della schiavitù?",
+      "testo_en": "Which king of Siam, on the throne from 1868 to 1910, modernized the country with administrative reforms and the gradual abolition of slavery?"
+    },
+    {
+      "argomento": "Ottocento",
+      "argomento_en": "Nineteenth century",
+      "corretta": 0,
+      "risposte": [
+        "Nuova Zelanda",
+        "Australia",
+        "Regno Unito",
+        "Finlandia"
+      ],
+      "risposte_en": [
+        "New Zealand",
+        "Australia",
+        "United Kingdom",
+        "Finland"
+      ],
+      "secondi": 15,
+      "testo": "Quale paese fu il primo autogovernato al mondo a concedere il voto alle donne, nel 1893?",
+      "testo_en": "Which country was the first self-governing nation in the world to grant women the vote, in 1893?"
+    },
+    {
+      "argomento": "Africa ottocentesca",
+      "argomento_en": "Nineteenth-century Africa",
+      "corretta": 1,
+      "risposte": [
+        "Battaglia di Coatit",
+        "Battaglia di Adua",
+        "Battaglia di Amba Alagi",
+        "Battaglia di Dogali"
+      ],
+      "risposte_en": [
+        "Battle of Coatit",
+        "Battle of Adwa",
+        "Battle of Amba Alagi",
+        "Battle of Dogali"
+      ],
+      "secondi": 20,
+      "testo": "In quale battaglia del 1896 le forze etiopi di Menelik II sconfissero l'esercito italiano, fermando la colonizzazione dell'Etiopia?",
+      "testo_en": "In which 1896 battle did Menelik II's Ethiopian forces defeat the Italian army, halting the colonization of Ethiopia?"
+    },
+    {
+      "argomento": "Africa ottocentesca",
+      "argomento_en": "Nineteenth-century Africa",
+      "corretta": 0,
+      "risposte": [
+        "Regno del Benin",
+        "Regno Ashanti",
+        "Regno del Dahomey",
+        "Impero Oyo"
+      ],
+      "risposte_en": [
+        "Kingdom of Benin",
+        "Ashanti Kingdom",
+        "Kingdom of Dahomey",
+        "Oyo Empire"
+      ],
+      "secondi": 25,
+      "testo": "Quale regno dell'Africa occidentale fu saccheggiato nel 1897 da una spedizione punitiva britannica che ne disperse i celebri bronzi nei musei del mondo?",
+      "testo_en": "Which West African kingdom was looted in 1897 by a British punitive expedition that scattered its famous bronzes among museums worldwide?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "Twentieth century",
+      "corretta": 3,
+      "risposte": [
+        "Corrispondenza Hussein-McMahon",
+        "Dichiarazione Balfour",
+        "Trattato di Sèvres",
+        "Accordo Sykes-Picot"
+      ],
+      "risposte_en": [
+        "Hussein-McMahon Correspondence",
+        "Balfour Declaration",
+        "Treaty of Sèvres",
+        "Sykes-Picot Agreement"
+      ],
+      "secondi": 20,
+      "testo": "Quale accordo segreto del 1916 tra Gran Bretagna e Francia prevedeva la spartizione delle province arabe dell'Impero ottomano?",
+      "testo_en": "Which secret 1916 agreement between Britain and France planned the division of the Ottoman Empire's Arab provinces?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "Twentieth century",
+      "corretta": 2,
+      "risposte": [
+        "Zahi Hawass",
+        "Jean-François Champollion",
+        "Howard Carter",
+        "Flinders Petrie"
+      ],
+      "risposte_en": [
+        "Zahi Hawass",
+        "Jean-François Champollion",
+        "Howard Carter",
+        "Flinders Petrie"
+      ],
+      "secondi": 15,
+      "testo": "Quale archeologo scoprì nel 1922, nella Valle dei Re, la tomba quasi intatta di Tutankhamon?",
+      "testo_en": "Which archaeologist discovered the nearly intact tomb of Tutankhamun in the Valley of the Kings in 1922?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "Twentieth century",
+      "corretta": 2,
+      "risposte": [
+        "1927",
+        "1931",
+        "1934",
+        "1937"
+      ],
+      "risposte_en": [
+        "1927",
+        "1931",
+        "1934",
+        "1937"
+      ],
+      "secondi": 20,
+      "testo": "In quale anno iniziò la Lunga Marcia, la ritirata dell'Armata Rossa cinese dal Jiangxi durante la quale Mao Zedong emerse come leader comunista?",
+      "testo_en": "In which year did the Long March begin, the Chinese Red Army's retreat from Jiangxi during which Mao Zedong emerged as the Communist leader?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "Twentieth century",
+      "corretta": 0,
+      "risposte": [
+        "Quattro",
+        "Sei",
+        "Due",
+        "Tre"
+      ],
+      "risposte_en": [
+        "Four",
+        "Six",
+        "Two",
+        "Three"
+      ],
+      "secondi": 15,
+      "testo": "Quante portaerei di squadra perse il Giappone nella battaglia delle Midway del giugno 1942?",
+      "testo_en": "How many fleet carriers did Japan lose at the Battle of Midway in June 1942?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "Twentieth century",
+      "corretta": 3,
+      "risposte": [
+        "Amburgo",
+        "Francoforte",
+        "Monaco di Baviera",
+        "Norimberga"
+      ],
+      "risposte_en": [
+        "Hamburg",
+        "Frankfurt",
+        "Munich",
+        "Nuremberg"
+      ],
+      "secondi": 15,
+      "testo": "In quale città si tennero nel 1945-46 i processi internazionali contro i principali leader nazisti?",
+      "testo_en": "In which city were the international trials of the main Nazi leaders held in 1945-46?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "Twentieth century",
+      "corretta": 3,
+      "risposte": [
+        "Incheon",
+        "Seul",
+        "Pyongyang",
+        "Panmunjom"
+      ],
+      "risposte_en": [
+        "Incheon",
+        "Seoul",
+        "Pyongyang",
+        "Panmunjom"
+      ],
+      "secondi": 20,
+      "testo": "Dove fu firmato nel 1953 l'armistizio che fermò i combattimenti della guerra di Corea senza un trattato di pace?",
+      "testo_en": "Where was the armistice signed in 1953 that halted the fighting in the Korean War without a peace treaty?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "Twentieth century",
+      "corretta": 2,
+      "risposte": [
+        "Battaglia di Ia Drang",
+        "Assedio di Khe Sanh",
+        "Battaglia di Dien Bien Phu",
+        "Offensiva del Tet"
+      ],
+      "risposte_en": [
+        "Battle of Ia Drang",
+        "Siege of Khe Sanh",
+        "Battle of Dien Bien Phu",
+        "Tet Offensive"
+      ],
+      "secondi": 20,
+      "testo": "Quale sconfitta francese del 1954 in Vietnam portò agli Accordi di Ginevra e alla divisione temporanea del paese?",
+      "testo_en": "Which French defeat in Vietnam in 1954 led to the Geneva Accords and the country's temporary division?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "Twentieth century",
+      "corretta": 2,
+      "risposte": [
+        "Léopold Sédar Senghor",
+        "Julius Nyerere",
+        "Kwame Nkrumah",
+        "Jomo Kenyatta"
+      ],
+      "risposte_en": [
+        "Léopold Sédar Senghor",
+        "Julius Nyerere",
+        "Kwame Nkrumah",
+        "Jomo Kenyatta"
+      ],
+      "secondi": 15,
+      "testo": "Chi guidò il Ghana all'indipendenza nel 1957, diventandone il primo primo ministro?",
+      "testo_en": "Who led Ghana to independence in 1957, becoming its first prime minister?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "Twentieth century",
+      "corretta": 0,
+      "risposte": [
+        "Alexander Dubček",
+        "Gustav Husák",
+        "Antonín Novotný",
+        "Václav Havel"
+      ],
+      "risposte_en": [
+        "Alexander Dubček",
+        "Gustav Husák",
+        "Antonín Novotný",
+        "Václav Havel"
+      ],
+      "secondi": 20,
+      "testo": "Chi guidò la Primavera di Praga del 1968 con l'idea di un «socialismo dal volto umano»?",
+      "testo_en": "Who led the Prague Spring of 1968 with the idea of 'socialism with a human face'?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "Twentieth century",
+      "corretta": 2,
+      "risposte": [
+        "Spagna",
+        "Cile",
+        "Portogallo",
+        "Grecia"
+      ],
+      "risposte_en": [
+        "Spain",
+        "Chile",
+        "Portugal",
+        "Greece"
+      ],
+      "secondi": 15,
+      "testo": "In quale paese la Rivoluzione dei Garofani del 25 aprile 1974 rovesciò pacificamente il regime dell'Estado Novo?",
+      "testo_en": "In which country did the Carnation Revolution of 25 April 1974 peacefully overthrow the Estado Novo regime?"
+    },
+    {
+      "argomento": "Novecento",
+      "argomento_en": "Twentieth century",
+      "corretta": 3,
+      "risposte": [
+        "Sharpeville",
+        "Città del Capo",
+        "Durban",
+        "Soweto"
+      ],
+      "risposte_en": [
+        "Sharpeville",
+        "Cape Town",
+        "Durban",
+        "Soweto"
+      ],
+      "secondi": 25,
+      "testo": "In quale township sudafricana la protesta studentesca del 16 giugno 1976 contro l'insegnamento in afrikaans fu repressa nel sangue dalla polizia dell'apartheid?",
+      "testo_en": "In which South African township was the student protest of 16 June 1976 against teaching in Afrikaans bloodily suppressed by apartheid police?"
+    },
+    {
+      "argomento": "Storia contemporanea",
+      "argomento_en": "Contemporary history",
+      "corretta": 1,
+      "risposte": [
+        "Zhou Enlai",
+        "Deng Xiaoping",
+        "Jiang Zemin",
+        "Hua Guofeng"
+      ],
+      "risposte_en": [
+        "Zhou Enlai",
+        "Deng Xiaoping",
+        "Jiang Zemin",
+        "Hua Guofeng"
+      ],
+      "secondi": 20,
+      "testo": "Chi avviò nel 1978 le riforme di apertura economica della Cina, con zone economiche speciali e investimenti stranieri?",
+      "testo_en": "Who launched China's economic opening reforms in 1978, with special economic zones and foreign investment?"
+    },
+    {
+      "argomento": "Storia contemporanea",
+      "argomento_en": "Contemporary history",
+      "corretta": 3,
+      "risposte": [
+        "Israele e Libano",
+        "Egitto e Siria",
+        "Israele e Giordania",
+        "Egitto e Israele"
+      ],
+      "risposte_en": [
+        "Israel and Lebanon",
+        "Egypt and Syria",
+        "Israel and Jordan",
+        "Egypt and Israel"
+      ],
+      "secondi": 20,
+      "testo": "Tra quali due paesi gli Accordi di Camp David del 1978 posero le basi per il trattato di pace firmato l'anno successivo?",
+      "testo_en": "Between which two countries did the 1978 Camp David Accords lay the groundwork for the peace treaty signed the following year?"
+    },
+    {
+      "argomento": "Storia contemporanea",
+      "argomento_en": "Contemporary history",
+      "corretta": 2,
+      "risposte": [
+        "Three Mile Island",
+        "Windscale",
+        "Chernobyl",
+        "Fukushima Daiichi"
+      ],
+      "risposte_en": [
+        "Three Mile Island",
+        "Windscale",
+        "Chernobyl",
+        "Fukushima Daiichi"
+      ],
+      "secondi": 20,
+      "testo": "Quale centrale nucleare ucraina subì il 26 aprile 1986 l'esplosione del reattore numero 4, uno dei più gravi incidenti nucleari civili della storia?",
+      "testo_en": "Which Ukrainian nuclear power plant suffered the explosion of reactor number 4 on 26 April 1986, one of the worst civilian nuclear accidents in history?"
+    }
+  ],
+  "titolo": "Storia del Mondo 2 (Medio-Difficile) / World History 2 (Medium-Hard)"
+}
